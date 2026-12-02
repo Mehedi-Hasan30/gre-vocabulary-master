@@ -72,6 +72,23 @@ Verified: `npm test` 47/47, `npm run check` clean, `npm run smoke` 40/40,
 `npm run data` 0 errors / 0 warnings, navigation suite 26/26, 0 console errors,
 CLS 0 on all seven pages. Details: `NAVIGATION_REPORT.md`.
 
+## Deployment (2026-12-02)
+
+- Repository: <https://github.com/Mehedi-Hasan30/gre-vocabulary-master>
+  (public, default branch `main`).
+- Live site: <https://mehedi-hasan30.github.io/gre-vocabulary-master/>
+- GitHub Pages is configured as `main` / `/ (root)` with HTTPS enforced. The
+  first build completed successfully from commit `28a6098`.
+- `.nojekyll` disables Jekyll processing; `.gitignore` keeps dependencies,
+  logs, caches, secrets and local artifacts out of the repository.
+- All application URLs are relative, so the site works both at the server root
+  and under the `/gre-vocabulary-master/` project path.
+- Verified against the live URL: every page, the word detail route, search,
+  daily reveal, practice answer flow, revision rating flow, progress chart,
+  manifest, service worker scope, offline cache, reset-to-top header and mobile
+  tab bar. 40/40 smoke checks, 26/26 navigation checks, 0 console errors,
+  0 horizontal overflow, CLS 0.
+
 ## Requirements checklist
 
 | Requirement | Status | Evidence |
