@@ -1,0 +1,544 @@
+[
+  {
+    "id": "w-c-0261",
+    "word": "cabal",
+    "pronunciation": "/kəˈbɑːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small secret group plotting political action.",
+    "bengaliMeaning": "গোপন রাজনৈতিক দল",
+    "detailedExplanation": "A cabal is a small, secretive faction that conspires to gain power or influence. The word suggests intrigue and exclusion rather than open organization.",
+    "example": "The minister was undermined by a cabal of rivals.",
+    "sentenceExplanation": "The minister was weakened by a secret group of rivals.",
+    "synonyms": [
+      "conspiracy",
+      "faction",
+      "junta",
+      "clique"
+    ],
+    "antonyms": [
+      "open assembly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, intrigue, and organizational power.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0262",
+    "word": "cabaret",
+    "pronunciation": "/ˌkæbəˈreɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A nightclub show with music, dancing, and comedy.",
+    "bengaliMeaning": "সঙ্গীত-নাচের রাত্রিকালীন অনুষ্ঠান",
+    "detailedExplanation": "A cabaret is a form of entertainment in a nightclub or restaurant, combining song, dance, and comedy, often with a satirical edge. The word can also mean the venue itself.",
+    "example": "They watched a cabaret in a small Parisian club.",
+    "sentenceExplanation": "They saw a song-and-dance show in a small Paris club.",
+    "synonyms": [
+      "show",
+      "revue",
+      "nightclub",
+      "performance"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Entertainment, nightlife, and theater.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0263",
+    "word": "cackle",
+    "pronunciation": "/ˈkækəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To laugh harshly, or the sound a hen makes.",
+    "bengaliMeaning": "কর্কশ হাসি; মুরগির ডাক",
+    "detailedExplanation": "To cackle is to laugh in a sharp, broken way, or to make the clucking sound of a hen. The word often suggests something sinister or silly.",
+    "example": "The old woman began to cackle at the joke.",
+    "sentenceExplanation": "The old woman started laughing sharply at the joke.",
+    "synonyms": [
+      "chuckle",
+      "guffaw",
+      "cluck",
+      "snicker"
+    ],
+    "antonyms": [
+      "sob"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Laughter, hens, and comic description.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0264",
+    "word": "cadre",
+    "pronunciation": "/ˈkɑːdrə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small group of trained people forming the core of an organization.",
+    "bengaliMeaning": "প্রশিক্ষিত মূল দল",
+    "detailedExplanation": "A cadre is a nucleus of trained activists or officers around which a larger group is built, especially in political or military organizations. It implies discipline and commitment.",
+    "example": "The party trained a cadre of young organizers.",
+    "sentenceExplanation": "The party trained a core group of young organizers.",
+    "synonyms": [
+      "core",
+      "nucleus",
+      "team",
+      "corps"
+    ],
+    "antonyms": [
+      "rank and file"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, military organization, and leadership.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0265",
+    "word": "cairn",
+    "pronunciation": "/kern/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A mound of stones built as a marker or memorial.",
+    "bengaliMeaning": "পাথরের স্তূপ; পথচিহ্ন",
+    "detailedExplanation": "A cairn is a human-made pile of stones, often marking a trail, summit, or grave. It is common in upland landscapes and has ancient ceremonial uses.",
+    "example": "We followed the cairns across the foggy moor.",
+    "sentenceExplanation": "We followed the stone markers across the foggy moor.",
+    "synonyms": [
+      "mound",
+      "marker",
+      "monument",
+      "pile"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Hiking, archaeology, and upland landscapes.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0266",
+    "word": "calamari",
+    "pronunciation": "/ˌkæləˈmɑːri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Squid prepared as food, usually fried.",
+    "bengaliMeaning": "রান্না করা স্কুইড",
+    "detailedExplanation": "Calamari is squid served as food, often sliced into rings, coated in batter, and fried. The word is Italian and common on restaurant menus.",
+    "example": "They ordered calamari with lemon and garlic.",
+    "sentenceExplanation": "They asked for fried squid with lemon and garlic.",
+    "synonyms": [
+      "squid",
+      "seafood",
+      "octopus"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Restaurants, seafood, and Mediterranean cooking.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0267",
+    "word": "calculus",
+    "pronunciation": "/ˈkælkjələs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A branch of mathematics dealing with rates of change, or a hard deposit on teeth.",
+    "bengaliMeaning": "ক্যালকুলাস; দাঁতের পাথর",
+    "detailedExplanation": "Calculus is the mathematical study of continuous change, using derivatives and integrals. In medicine, it means a stony deposit such as a kidney or dental calculus.",
+    "example": "She studied calculus before her physics exam.",
+    "sentenceExplanation": "She learned the mathematics of change before her physics exam.",
+    "synonyms": [
+      "mathematics",
+      "analysis",
+      "computation"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Mathematics, physics, and medicine.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0268",
+    "word": "caliph",
+    "pronunciation": "/ˈkeɪlɪf/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A political and religious leader of a Muslim state.",
+    "bengaliMeaning": "খলিফা; মুসলিম রাষ্ট্রের ধর্মীয় ও রাজনৈতিক নেতা",
+    "detailedExplanation": "A caliph was the chief ruler of the Islamic world after the Prophet Muhammad, combining political and religious authority. The office is historical, though claims to it persist.",
+    "example": "The caliph ruled from a fortified capital.",
+    "sentenceExplanation": "The Muslim ruler governed from a fortified capital.",
+    "synonyms": [
+      "ruler",
+      "emir",
+      "sultan",
+      "leader"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Islamic history, politics, and religion.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0269",
+    "word": "calligraphy",
+    "pronunciation": "/kəˈlɪɡrəfi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The art of beautiful handwriting.",
+    "bengaliMeaning": "সুন্দর হস্তাক্ষর শিল্প",
+    "detailedExplanation": "Calligraphy is the art of writing with decorative, expressive strokes, highly developed in Arabic, Chinese, and European traditions. It treats writing as a visual art.",
+    "example": "The manuscript is famous for its elegant calligraphy.",
+    "sentenceExplanation": "The old book is known for its beautiful handwriting.",
+    "synonyms": [
+      "handwriting",
+      "penmanship",
+      "lettering",
+      "script"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Art, manuscripts, and cultural traditions.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0270",
+    "word": "calve",
+    "pronunciation": "/kɑːv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give birth to a calf, or to break off a piece of ice.",
+    "bengaliMeaning": "বাছুর জন্ম দেওয়া; বরফ খণ্ড বিচ্ছিন্ন হওয়া",
+    "detailedExplanation": "To calve is to give birth, used of cattle, or for a glacier to shed a mass of ice into the sea. The two senses share the idea of a large body releasing a smaller part.",
+    "example": "The glacier will calve huge blocks of ice in summer.",
+    "sentenceExplanation": "The glacier will break off large pieces of ice in summer.",
+    "synonyms": [
+      "give birth",
+      "deliver",
+      "shed",
+      "detach"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Farming, glaciology, and animal reproduction.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0271",
+    "word": "cameo",
+    "pronunciation": "/ˈkæmioʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small role played by a famous actor, or a carved gem.",
+    "bengaliMeaning": "ছোট বিশেষ ভূমিকা; খোদাই করা রত্ন",
+    "detailedExplanation": "A cameo is a brief appearance by a notable person in a film or play, or a gem carved with a raised profile. The word implies a small but distinctive part.",
+    "example": "The director made a cameo in his own film.",
+    "sentenceExplanation": "The director appeared briefly in his own movie.",
+    "synonyms": [
+      "appearance",
+      "role",
+      "bit part",
+      "carving"
+    ],
+    "antonyms": [
+      "lead role"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Film, theater, acting, and jewelry.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0272",
+    "word": "camouflage",
+    "pronunciation": "/ˈkæməflɑːʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Colouring or covering that hides something, or to conceal.",
+    "bengaliMeaning": "ছদ্মবেশ; আত্মগোপন",
+    "detailedExplanation": "Camouflage is the use of colours, patterns, or materials to blend into surroundings, used by animals and soldiers. As a verb it means to disguise or conceal.",
+    "example": "The soldiers wore camouflage in the forest.",
+    "sentenceExplanation": "The soldiers wore hiding colours in the forest.",
+    "synonyms": [
+      "disguise",
+      "concealment",
+      "cover",
+      "mask"
+    ],
+    "antonyms": [
+      "exposure",
+      "display"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Military tactics, wildlife, and concealment.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0273",
+    "word": "canard",
+    "pronunciation": "/kəˈnɑːrd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A false story or rumour spread as if true.",
+    "bengaliMeaning": "মিথ্যা গুজব",
+    "detailedExplanation": "A canard is an unfounded rumour or deliberately misleading story, often repeated to damage someone. The word implies something fabricated rather than merely mistaken.",
+    "example": "The claim that the vaccine alters DNA is a canard.",
+    "sentenceExplanation": "The claim that the vaccine changes DNA is a false rumor.",
+    "synonyms": [
+      "rumor",
+      "falsehood",
+      "fabrication",
+      "hoax"
+    ],
+    "antonyms": [
+      "truth",
+      "fact"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, politics, and misinformation.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0274",
+    "word": "candelabra",
+    "pronunciation": "/ˌkændəˈlɑːbrə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large branched holder for several candles.",
+    "bengaliMeaning": "বহু-শাখা মোমবাতি ধারক",
+    "detailedExplanation": "A candelabra is a decorative stand with multiple arms for holding candles, often made of metal or crystal. The singular is sometimes 'candelabrum'.",
+    "example": "A silver candelabra stood at the centre of the table.",
+    "sentenceExplanation": "A silver holder for several candles stood in the middle of the table.",
+    "synonyms": [
+      "candlestick",
+      "holder",
+      "chandelier"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Interiors, ceremonies, and antiques.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0275",
+    "word": "canine",
+    "pronunciation": "/ˈkeɪnaɪn/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Relating to dogs, or a pointed tooth.",
+    "bengaliMeaning": "কুকুরসংক্রান্ত; শ্বদন্ত",
+    "detailedExplanation": "Canine means belonging to dogs or dog-like animals, and as a noun it refers to the pointed teeth beside the incisors. The word is used in anatomy and zoology.",
+    "example": "The vet examined the dog's canine teeth.",
+    "sentenceExplanation": "The animal doctor checked the dog's pointed teeth.",
+    "synonyms": [
+      "dog-like",
+      "dental",
+      "tooth"
+    ],
+    "antonyms": [
+      "feline"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Animals, dentistry, and anatomy.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0276",
+    "word": "canister",
+    "pronunciation": "/ˈkænɪstər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A metal container for storing dry goods or gas.",
+    "bengaliMeaning": "ধাতব পাত্র; ক্যানিস্টার",
+    "detailedExplanation": "A canister is a sealed container, often cylindrical and made of metal, used for flour, tea, film, or pressurized gas. The word suggests sturdy storage.",
+    "example": "She kept the flour in a metal canister.",
+    "sentenceExplanation": "She stored the flour in a metal container.",
+    "synonyms": [
+      "container",
+      "tin",
+      "jar",
+      "cylinder"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Kitchens, storage, and industrial equipment.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0277",
+    "word": "canker",
+    "pronunciation": "/ˈkæŋkər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A destructive sore or influence that spreads and corrupts.",
+    "bengaliMeaning": "ক্ষয়কারী ঘা; নষ্টকারী প্রভাব",
+    "detailedExplanation": "A canker is an ulcerous sore in plants or animals, or a corrupting influence in a group. As a verb it means to infect or rot something gradually.",
+    "example": "Corruption acted as a canker on the institution.",
+    "sentenceExplanation": "Corruption slowly damaged the institution like a spreading sore.",
+    "synonyms": [
+      "blight",
+      "ulcer",
+      "corruption",
+      "rot"
+    ],
+    "antonyms": [
+      "cure",
+      "remedy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Plant disease, medicine, and moral decay.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0278",
+    "word": "canny",
+    "pronunciation": "/ˈkæni/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shrewd and careful, especially in practical matters.",
+    "bengaliMeaning": "চতুর ও সতর্ক",
+    "detailedExplanation": "Canny describes practical shrewdness, especially in money or politics, combined with caution. It is usually approving, unlike 'cunning', which implies deceit.",
+    "example": "The canny investor sold before prices fell.",
+    "sentenceExplanation": "The shrewd investor sold before prices dropped.",
+    "synonyms": [
+      "shrewd",
+      "astute",
+      "prudent",
+      "sharp"
+    ],
+    "antonyms": [
+      "naive",
+      "reckless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Finance, politics, and practical judgment.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0279",
+    "word": "canopy",
+    "pronunciation": "/ˈkænəpi/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A covering suspended above, such as a forest roof or awning.",
+    "bengaliMeaning": "ছাউনি; গাছের উপরের আচ্ছাদন",
+    "detailedExplanation": "A canopy is a cloth or structural covering, or the upper layer of branches in a forest. As a verb it means to cover or shelter like a canopy.",
+    "example": "The dense canopy blocked most of the sunlight.",
+    "sentenceExplanation": "The thick roof of branches kept out most of the sun.",
+    "synonyms": [
+      "awning",
+      "cover",
+      "shade",
+      "shelter"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Forests, architecture, and outdoor events.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0280",
+    "word": "cantata",
+    "pronunciation": "/kænˈtɑːtə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A musical work for voices and instruments, often religious.",
+    "bengaliMeaning": "কণ্ঠ ও বাদ্যযন্ত্রের সংগীতরচনা",
+    "detailedExplanation": "A cantata is a medium-length choral work with soloists and orchestra, common in the Baroque period and often based on a religious text. It is shorter than an oratorio.",
+    "example": "The choir performed a Bach cantata on Sunday.",
+    "sentenceExplanation": "The choir sang a short religious choral work by Bach on Sunday.",
+    "synonyms": [
+      "oratorio",
+      "chorale",
+      "composition"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Classical music, church services, and performance.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

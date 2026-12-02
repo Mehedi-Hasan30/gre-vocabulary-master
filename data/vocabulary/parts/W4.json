@@ -1,0 +1,437 @@
+[
+  {
+    "id": "w-w-0071",
+    "word": "warp",
+    "pronunciation": "/wɔːrp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To become bent or twisted out of shape, or to distort something.",
+    "bengaliMeaning": "বেঁকে যাওয়া; বিকৃত করা",
+    "detailedExplanation": "To warp is to bend or twist, especially under heat or moisture, or to distort judgment and meaning. The figurative sense often describes bias or corruption.",
+    "example": "The wooden door had warped in the damp air.",
+    "sentenceExplanation": "The wooden door had bent out of shape in the wet air.",
+    "synonyms": [
+      "bend",
+      "twist",
+      "distort",
+      "contort"
+    ],
+    "antonyms": [
+      "straighten",
+      "flatten"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Woodwork, physics, and distorted judgment.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0072",
+    "word": "warrior",
+    "pronunciation": "/ˈwɒriər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who fights in battles, especially a skilled one.",
+    "bengaliMeaning": "যোদ্ধা",
+    "detailedExplanation": "A warrior is someone experienced in fighting, often in a historical or tribal setting. The word can carry admiration for courage and discipline.",
+    "example": "The warrior carried a shield and a long spear.",
+    "sentenceExplanation": "The fighter carried a shield and a long spear.",
+    "synonyms": [
+      "fighter",
+      "soldier",
+      "combatant",
+      "serviceman"
+    ],
+    "antonyms": [
+      "civilian",
+      "pacifist"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "History, mythology, and descriptions of combat.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0073",
+    "word": "warship",
+    "pronunciation": "/ˈwɔːrʃɪp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large naval vessel armed for combat.",
+    "bengaliMeaning": "যুদ্ধজাহাজ",
+    "detailedExplanation": "A warship is a ship built and equipped for naval warfare, such as a destroyer or frigate. The term is broader than a specific class of vessel.",
+    "example": "The warship patrolled the narrow strait.",
+    "sentenceExplanation": "The armed naval vessel guarded the narrow passage.",
+    "synonyms": [
+      "battleship",
+      "destroyer",
+      "frigate",
+      "vessel"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Naval history, defense, and maritime affairs.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0074",
+    "word": "wash",
+    "pronunciation": "/wɒʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To clean with water, or a thin layer of color.",
+    "bengaliMeaning": "ধোয়া; পাতলা রঙের আস্তরণ",
+    "detailedExplanation": "To wash is to clean with water or another liquid. As a noun it can mean the act of cleaning or a thin, transparent layer of paint.",
+    "example": "She washed the mud from her boots.",
+    "sentenceExplanation": "She cleaned the mud off her boots with water.",
+    "synonyms": [
+      "cleanse",
+      "rinse",
+      "bathe",
+      "coat"
+    ],
+    "antonyms": [
+      "dirty",
+      "soil"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Housework, art, and everyday cleaning.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0075",
+    "word": "wasp",
+    "pronunciation": "/wɒsp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A flying insect with a narrow waist and a painful sting.",
+    "bengaliMeaning": "বোলতা",
+    "detailedExplanation": "A wasp is a stinging insect related to bees but usually more aggressive and brightly marked. The word can also describe a sharp temper.",
+    "example": "A wasp built a nest under the roof.",
+    "sentenceExplanation": "A stinging insect made a home beneath the roof.",
+    "synonyms": [
+      "hornet",
+      "insect",
+      "stinger"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Nature, gardens, and insect encounters.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0076",
+    "word": "wasteland",
+    "pronunciation": "/ˈweɪstlænd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An empty, barren area of land, or a neglected field of activity.",
+    "bengaliMeaning": "পরিত্যক্ত ভূমি; অনুর্বর এলাকা",
+    "detailedExplanation": "A wasteland is land that is empty, damaged, or unable to support life. Figuratively, it describes a field or period lacking value or progress.",
+    "example": "The factory left behind a polluted wasteland.",
+    "sentenceExplanation": "The factory left an area of land that was polluted and empty.",
+    "synonyms": [
+      "desert",
+      "barrens",
+      "wilderness",
+      "void"
+    ],
+    "antonyms": [
+      "oasis",
+      "garden"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, environmental damage, and figurative emptiness.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0077",
+    "word": "watch",
+    "pronunciation": "/wɒtʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To look at attentively, or a small clock worn on the wrist.",
+    "bengaliMeaning": "দেখা; নজর রাখা; হাতঘড়ি",
+    "detailedExplanation": "To watch is to observe something over time, often with care. As a noun it can be a wrist clock or a period of guard duty.",
+    "example": "They watched the storm approach from the porch.",
+    "sentenceExplanation": "They observed the storm coming closer from the porch.",
+    "synonyms": [
+      "observe",
+      "view",
+      "monitor",
+      "guard"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Observation, security, and everyday timekeeping.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0078",
+    "word": "watchful",
+    "pronunciation": "/ˈwɒtʃfəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Careful to notice danger or changes.",
+    "bengaliMeaning": "সতর্ক; সজাগ",
+    "detailedExplanation": "Watchful describes close and alert attention, especially to possible danger. It suggests sustained vigilance rather than a single glance.",
+    "example": "A watchful guard stood beside the gate.",
+    "sentenceExplanation": "An alert guard stood next to the gate.",
+    "synonyms": [
+      "alert",
+      "vigilant",
+      "attentive",
+      "observant"
+    ],
+    "antonyms": [
+      "careless",
+      "inattentive",
+      "sleepy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Security, parenting, and careful observation.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0079",
+    "word": "water",
+    "pronunciation": "/ˈwɔːtər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The clear liquid essential for life, or to supply plants with it.",
+    "bengaliMeaning": "পানি; পানি দেওয়া",
+    "detailedExplanation": "Water is the common liquid that forms rivers, rain, and seas and is essential to life. As a verb it means to pour water on plants or land.",
+    "example": "He watered the plants before leaving.",
+    "sentenceExplanation": "He gave the plants water before going away.",
+    "synonyms": [
+      "liquid",
+      "rain",
+      "irrigate",
+      "moisten"
+    ],
+    "antonyms": [
+      "drought",
+      "dryness"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Nature, gardening, and everyday life.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0080",
+    "word": "waterfall",
+    "pronunciation": "/ˈwɔːtərfɔːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place where a river falls over a steep drop.",
+    "bengaliMeaning": "জলপ্রপাত",
+    "detailedExplanation": "A waterfall is a natural cascade where water drops from a height. The word often appears in landscape description and tourism.",
+    "example": "The waterfall thundered into the pool below.",
+    "sentenceExplanation": "The falling water roared into the pool beneath it.",
+    "synonyms": [
+      "cascade",
+      "falls",
+      "cataract",
+      "chute"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Geography, travel, and nature writing.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0081",
+    "word": "waver",
+    "pronunciation": "/ˈweɪvər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To become unsteady or to hesitate between choices.",
+    "bengaliMeaning": "দোল খাওয়া; দ্বিধা করা",
+    "detailedExplanation": "To waver is to move unsteadily or to lose confidence in a decision. It often describes someone whose courage or commitment is weakening.",
+    "example": "Her voice wavered as she gave the news.",
+    "sentenceExplanation": "Her voice shook as she told the news.",
+    "synonyms": [
+      "falter",
+      "hesitate",
+      "tremble",
+      "vacillate"
+    ],
+    "antonyms": [
+      "steady",
+      "persist",
+      "decide"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Emotional speech, indecision, and physical unsteadiness.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0082",
+    "word": "wax",
+    "pronunciation": "/wæks/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A soft substance used for polish, or to grow larger.",
+    "bengaliMeaning": "মোম; বৃদ্ধি পাওয়া",
+    "detailedExplanation": "Wax is a soft material used in candles and polish. As a verb it means to increase or grow, especially in literary phrases like 'wax lyrical'.",
+    "example": "The moon will wax until it is full.",
+    "sentenceExplanation": "The moon will grow larger until it is completely round.",
+    "synonyms": [
+      "polish",
+      "increase",
+      "grow",
+      "expand"
+    ],
+    "antonyms": [
+      "wane",
+      "shrink"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Candles, moon phases, and literary growth.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0083",
+    "word": "wayward",
+    "pronunciation": "/ˈweɪwərd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Difficult to control and likely to disobey.",
+    "bengaliMeaning": "একগুঁয়ে; অবাধ্য",
+    "detailedExplanation": "Wayward describes someone or something that resists guidance and goes its own way. It can be affectionate when used of a child or pet.",
+    "example": "The wayward dog ignored every command.",
+    "sentenceExplanation": "The disobedient dog paid no attention to any order.",
+    "synonyms": [
+      "unruly",
+      "willful",
+      "errant",
+      "defiant"
+    ],
+    "antonyms": [
+      "obedient",
+      "docile",
+      "compliant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Character description, parenting, and unpredictable behavior.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0084",
+    "word": "weak",
+    "pronunciation": "/wiːk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lacking strength, power, or conviction.",
+    "bengaliMeaning": "দুর্বল",
+    "detailedExplanation": "Weak describes a lack of physical strength, influence, or persuasive force. It can refer to a person, an argument, or a structure.",
+    "example": "The bridge was too weak to carry heavy trucks.",
+    "sentenceExplanation": "The bridge did not have enough strength for heavy trucks.",
+    "synonyms": [
+      "feeble",
+      "frail",
+      "fragile",
+      "faint"
+    ],
+    "antonyms": [
+      "strong",
+      "powerful",
+      "sturdy"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Health, structures, and arguments.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0085",
+    "word": "weaken",
+    "pronunciation": "/ˈwiːkən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make or become less strong.",
+    "bengaliMeaning": "দুর্বল করা বা হওয়া",
+    "detailedExplanation": "To weaken is to reduce strength, influence, or intensity. It can describe physical damage, failing resolve, or a diluted argument.",
+    "example": "The illness weakened him for several weeks.",
+    "sentenceExplanation": "The sickness left him with less strength for many weeks.",
+    "synonyms": [
+      "undermine",
+      "impair",
+      "dilute",
+      "soften"
+    ],
+    "antonyms": [
+      "strengthen",
+      "fortify",
+      "reinforce"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, politics, and structural damage.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

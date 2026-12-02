@@ -1,0 +1,519 @@
+[
+  {
+    "id": "w-z-0032",
+    "word": "zither",
+    "pronunciation": "/ˈzɪðər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A stringed instrument played by plucking over a flat sounding board.",
+    "bengaliMeaning": "জিদার নামের তারের বাদ্যযন্ত্র",
+    "detailedExplanation": "A zither has many strings stretched across a shallow wooden body and is plucked with the fingers or a plectrum. It is common in central European and Asian folk music.",
+    "example": "She played a gentle melody on the zither.",
+    "sentenceExplanation": "She performed a soft tune on a flat stringed instrument.",
+    "synonyms": [
+      "lyre",
+      "harp",
+      "instrument"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Folk music, instrument description, and cultural history.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0033",
+    "word": "zodiac",
+    "pronunciation": "/ˈzoʊdiæk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A belt of the sky divided into twelve astrological signs.",
+    "bengaliMeaning": "রাশিচক্র",
+    "detailedExplanation": "The zodiac is an imaginary band of the sky containing twelve constellations used in astrology. The word also refers to a diagram of these signs.",
+    "example": "Her zodiac sign is Gemini.",
+    "sentenceExplanation": "Her astrological sign is Gemini.",
+    "synonyms": [
+      "constellations",
+      "horoscope",
+      "astrology"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Astrology, astronomy, and popular culture.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0034",
+    "word": "zoetrope",
+    "pronunciation": "/ˈzoʊɪtroʊp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A spinning device that creates the illusion of moving pictures.",
+    "bengaliMeaning": "ঘূর্ণায়মান চিত্রযন্ত্র",
+    "detailedExplanation": "A zoetrope is an early animation device with a rotating cylinder of sequential images that appear to move when viewed through slits. It is a precursor of cinema.",
+    "example": "The museum's zoetrope delighted visiting children.",
+    "sentenceExplanation": "The museum's spinning picture device charmed the children who visited.",
+    "synonyms": [
+      "animation",
+      "illusion",
+      "projector"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Film history, optical toys, and museums.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0035",
+    "word": "zombie",
+    "pronunciation": "/ˈzɒmbi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A reanimated corpse, or a person who seems lifeless and mechanical.",
+    "bengaliMeaning": "জম্বি; প্রাণহীন মানুষ",
+    "detailedExplanation": "A zombie is a fictional undead creature, or informally a person who moves through life without energy or awareness. The figurative use is common in criticism of work and routine.",
+    "example": "He stumbled through the morning like a zombie.",
+    "sentenceExplanation": "He moved through the morning as if he had no energy or awareness.",
+    "synonyms": [
+      "undead",
+      "ghoul",
+      "automaton",
+      "drudge"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Horror fiction, film, and informal descriptions of exhaustion.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0036",
+    "word": "zone",
+    "pronunciation": "/zoʊn/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An area with a particular purpose or character, or to divide into areas.",
+    "bengaliMeaning": "এলাকা; অঞ্চল; অঞ্চলে ভাগ করা",
+    "detailedExplanation": "A zone is a region defined by a feature, rule, or use, such as a flood zone or a time zone. As a verb it means to designate areas for specific purposes.",
+    "example": "The city created a pedestrian zone downtown.",
+    "sentenceExplanation": "The city set aside an area downtown for people on foot.",
+    "synonyms": [
+      "area",
+      "region",
+      "district",
+      "sector"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Geography, urban planning, and regulation.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0037",
+    "word": "zoo",
+    "pronunciation": "/zuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place where wild animals are kept for public display.",
+    "bengaliMeaning": "চিড়িয়াখানা",
+    "detailedExplanation": "A zoo is a facility that houses wild animals for exhibition, conservation, and sometimes breeding. Modern zoos often emphasize education and species protection.",
+    "example": "The children saw elephants at the zoo.",
+    "sentenceExplanation": "The children watched elephants at the animal park.",
+    "synonyms": [
+      "menagerie",
+      "animal park",
+      "zoological garden"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Family outings, conservation, and animal welfare.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0038",
+    "word": "zoology",
+    "pronunciation": "/zoʊˈɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The scientific study of animals.",
+    "bengaliMeaning": "প্রাণিবিজ্ঞান",
+    "detailedExplanation": "Zoology is the branch of biology concerned with animal structure, behavior, classification, and evolution. It covers everything from insects to mammals.",
+    "example": "She studied zoology before becoming a wildlife guide.",
+    "sentenceExplanation": "She studied animal science before working as a wildlife guide.",
+    "synonyms": [
+      "biology",
+      "animal science",
+      "natural history"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Science education, research, and conservation.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0039",
+    "word": "zoom",
+    "pronunciation": "/zuːm/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move very quickly, or to adjust a lens for a closer view.",
+    "bengaliMeaning": "দ্রুত চলা; জুম করা",
+    "detailedExplanation": "To zoom is to travel rapidly or to change a camera lens's focal length. The noun refers to the sound or act of rapid movement.",
+    "example": "The camera can zoom in on distant details.",
+    "sentenceExplanation": "The camera can bring faraway details closer.",
+    "synonyms": [
+      "speed",
+      "hurtle",
+      "rush",
+      "focus"
+    ],
+    "antonyms": [
+      "crawl",
+      "dawdle"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Photography, vehicles, and descriptions of speed.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0040",
+    "word": "zoospore",
+    "pronunciation": "/ˈzoʊəspɔːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A motile spore that swims by means of a tail-like flagellum.",
+    "bengaliMeaning": "চলনশীল রেণু",
+    "detailedExplanation": "A zoospore is an asexual spore produced by some algae and fungi that moves through water using flagella. It is a technical term in botany and microbiology.",
+    "example": "The algae release a zoospore into the water.",
+    "sentenceExplanation": "The algae send out a swimming spore into the water.",
+    "synonyms": [
+      "spore",
+      "swimming spore",
+      "cell"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, microbiology, and life cycles.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0041",
+    "word": "zucchini",
+    "pronunciation": "/zuːˈkiːni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long green summer squash used as a vegetable.",
+    "bengaliMeaning": "জুকিনি; এক ধরনের সবুজ লাউ",
+    "detailedExplanation": "Zucchini is a variety of summer squash with dark green skin, cooked as a vegetable. The word is Italian in origin and more common in American English than 'courgette'.",
+    "example": "She sliced the zucchini for the salad.",
+    "sentenceExplanation": "She cut the green squash into pieces for the salad.",
+    "synonyms": [
+      "courgette",
+      "squash",
+      "gourd"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Cooking, gardening, and food markets.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0042",
+    "word": "zwieback",
+    "pronunciation": "/ˈzwiːbæk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sweetened bread baked twice until crisp.",
+    "bengaliMeaning": "দুইবার সেঁকা শুকনো রুটি",
+    "detailedExplanation": "Zwieback is a dry, crisp biscuit made by baking bread twice, often given to infants or eaten with tea. The name is German for 'twice baked'.",
+    "example": "The baby chewed on a piece of zwieback.",
+    "sentenceExplanation": "The baby gnawed on a piece of twice-baked bread.",
+    "synonyms": [
+      "biscuit",
+      "rusk",
+      "cracker",
+      "toast"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Baking, infant food, and European cuisine.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0043",
+    "word": "zygote",
+    "pronunciation": "/ˈzaɪɡoʊt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A cell formed when an egg is fertilized.",
+    "bengaliMeaning": "নিষিক্ত ডিম্বাণু; জাইগোট",
+    "detailedExplanation": "A zygote is the single cell produced by the fusion of sperm and egg, which then divides to form an embryo. It is a basic concept in genetics and developmental biology.",
+    "example": "The zygote divides rapidly in the first days.",
+    "sentenceExplanation": "The fertilized cell splits quickly during the first days.",
+    "synonyms": [
+      "embryo",
+      "cell",
+      "fertilized egg"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Biology, reproduction, and genetics.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0044",
+    "word": "zymology",
+    "pronunciation": "/zaɪˈmɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The scientific study of fermentation.",
+    "bengaliMeaning": "গাঁজন-বিজ্ঞান",
+    "detailedExplanation": "Zymology is the branch of chemistry and biology that studies fermentation, including the action of yeasts and enzymes. It is closely related to brewing and winemaking.",
+    "example": "His work in zymology improved the brewery's process.",
+    "sentenceExplanation": "His research into fermentation made the brewery's method better.",
+    "synonyms": [
+      "fermentation science",
+      "biochemistry",
+      "brewing"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Food science, brewing, and industrial chemistry.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0045",
+    "word": "zymotic",
+    "pronunciation": "/zaɪˈmɒtɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to fermentation or, in older use, to infectious disease.",
+    "bengaliMeaning": "গাঁজনসংক্রান্ত; সংক্রামক",
+    "detailedExplanation": "Zymotic means connected with fermentation, and in nineteenth-century medicine it described diseases thought to spread by a fermenting process. The medical sense is now historical.",
+    "example": "The old text described zymotic fevers spreading through the city.",
+    "sentenceExplanation": "The old book said that infectious fevers were spreading through the city.",
+    "synonyms": [
+      "fermentative",
+      "infectious",
+      "contagious"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "History of medicine and fermentation science.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0046",
+    "word": "zymurgy",
+    "pronunciation": "/ˈzaɪmɜːrdʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The branch of chemistry dealing with fermentation in brewing.",
+    "bengaliMeaning": "মদ ও বিয়ার তৈরির গাঁজন-বিদ্যা",
+    "detailedExplanation": "Zymurgy is the practical science of fermentation, especially as applied to brewing and winemaking. It is narrower than zymology and focuses on industrial technique.",
+    "example": "The course in zymurgy covered yeast handling and brewing.",
+    "sentenceExplanation": "The class on fermentation dealt with yeast and making beer.",
+    "synonyms": [
+      "brewing",
+      "fermentation",
+      "distilling"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Brewing, winemaking, and applied chemistry.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0047",
+    "word": "zooid",
+    "pronunciation": "/ˈzoʊɔɪd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An individual organism that forms part of a colony.",
+    "bengaliMeaning": "উপনিবেশের একটি স্বতন্ত্র জীব",
+    "detailedExplanation": "A zooid is a single animal in a colony of organisms such as corals or bryozoans, often specialized for feeding or reproduction. It is a technical zoological term.",
+    "example": "Each zooid in the coral has its own tentacles.",
+    "sentenceExplanation": "Each individual animal in the coral has its own tentacles.",
+    "synonyms": [
+      "organism",
+      "polyp",
+      "individual"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Marine biology, corals, and colonial organisms.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0048",
+    "word": "zebrine",
+    "pronunciation": "/ˈziːbraɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Resembling or relating to a zebra.",
+    "bengaliMeaning": "জেব্রাসদৃশ",
+    "detailedExplanation": "Zebrine describes something with the appearance or characteristics of a zebra, especially striped patterns. It is a rare descriptive word used in zoology and literary prose.",
+    "example": "The fabric had a bold zebrine pattern.",
+    "sentenceExplanation": "The cloth had a striking pattern like a zebra's coat.",
+    "synonyms": [
+      "striped",
+      "equine",
+      "patterned"
+    ],
+    "antonyms": [
+      "plain",
+      "solid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Zoology, textiles, and descriptive writing.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0049",
+    "word": "zemstvo",
+    "pronunciation": "/ˈzemstvə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A local council in pre-revolutionary Russia.",
+    "bengaliMeaning": "রাশিয়ার স্থানীয় পরিষদ",
+    "detailedExplanation": "A zemstvo was an elected local government body in imperial Russia, responsible for schools, roads, and health services. The institution is a topic in Russian history.",
+    "example": "The zemstvo funded a new village school.",
+    "sentenceExplanation": "The local council paid for a new school in the village.",
+    "synonyms": [
+      "council",
+      "assembly",
+      "authority"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Russian history and local government.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0050",
+    "word": "zibeline",
+    "pronunciation": "/ˈzɪbəlaɪn/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "The fur of the sable, or a soft fabric resembling it.",
+    "bengaliMeaning": "সেবল পশুর লোম; নরম কাপড়",
+    "detailedExplanation": "Zibeline is sable fur or a soft, plush fabric made to imitate it. The word appears mainly in fashion and historical descriptions of luxury clothing.",
+    "example": "The coat was trimmed with dark zibeline.",
+    "sentenceExplanation": "The coat was edged with soft sable fur.",
+    "synonyms": [
+      "sable",
+      "fur",
+      "plush"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Fashion history, luxury goods, and costume description.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0051",
+    "word": "zonal",
+    "pronunciation": "/ˈzoʊnəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a zone or arranged in zones.",
+    "bengaliMeaning": "অঞ্চলভিত্তিক; বলয়সংক্রান্ত",
+    "detailedExplanation": "Zonal means connected with zones or organized by region, used in geography, climate science, and sports competitions. It emphasizes division into bands or areas.",
+    "example": "The zonal climate varies from coast to mountain.",
+    "sentenceExplanation": "The climate of each region differs from the coast to the mountains.",
+    "synonyms": [
+      "regional",
+      "sectional",
+      "territorial",
+      "banded"
+    ],
+    "antonyms": [
+      "global",
+      "uniform"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, climate science, and sports leagues.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

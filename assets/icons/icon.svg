@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="GRE Vocabulary Master">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20352c"/>
+      <stop offset="1" stop-color="#122019"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8b56a"/>
+      <stop offset="1" stop-color="#b98f3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#ink)"/>
+  <rect x="30" y="30" width="452" height="452" rx="88" fill="none" stroke="#e8dcc0" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M148 392h216" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <text x="256" y="330" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="268" font-weight="700" fill="#f6f0e1" letter-spacing="-10">G</text>
+  <circle cx="386" cy="132" r="12" fill="url(#gold)"/>
+  <path d="M110 132h56M138 104v56" stroke="#e8dcc0" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+</svg>

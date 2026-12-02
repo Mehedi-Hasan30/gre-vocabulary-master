@@ -1,0 +1,3689 @@
+[
+  {
+    "id": "w-t-0110",
+    "word": "tableau",
+    "pronunciation": "/ˈtæbloʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A striking or dramatic scene, often staged.",
+    "bengaliMeaning": "দৃশ্য; নাটকীয় চিত্র",
+    "detailedExplanation": "A tableau is a vivid arrangement of people or objects, such as a living picture on stage or a memorable scene in a story. It is meant to be seen as a whole.",
+    "example": "The final tableau showed the family reunited.",
+    "sentenceExplanation": "The final staged scene showed the family reunited.",
+    "synonyms": [
+      "scene",
+      "picture",
+      "vignette",
+      "spectacle"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Theater, art, and narrative description.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0111",
+    "word": "taboo",
+    "pronunciation": "/təˈbuː/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A forbidden subject or practice, or forbidden by custom.",
+    "bengaliMeaning": "নিষিদ্ধ বিষয় বা প্রথা",
+    "detailedExplanation": "A taboo is a social or religious prohibition so strong that open discussion is avoided. As an adjective it means forbidden or unmentionable.",
+    "example": "In that community, discussing money was a taboo.",
+    "sentenceExplanation": "In that community, talking about money was forbidden by custom.",
+    "synonyms": [
+      "prohibition",
+      "ban",
+      "interdiction",
+      "forbidden"
+    ],
+    "antonyms": [
+      "permitted"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Culture, religion, and social norms.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0002",
+    "word": "tacit",
+    "pronunciation": "/ˈtæsɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Understood without being stated openly.",
+    "bengaliMeaning": "অব্যক্ত; নীরবে স্বীকৃত",
+    "detailedExplanation": "A tacit agreement or assumption is implied by behaviour rather than written or spoken. The word often appears in phrases like 'tacit approval'.",
+    "example": "There was a tacit understanding that nobody would mention the incident.",
+    "sentenceExplanation": "Everyone knew, without anyone saying it, that the event would not be discussed.",
+    "synonyms": [
+      "implicit",
+      "unspoken",
+      "implied",
+      "unstated"
+    ],
+    "antonyms": [
+      "explicit",
+      "stated",
+      "open"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, negotiation, and analysis of unspoken rules.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0001",
+    "word": "taciturn",
+    "pronunciation": "/ˈtæsɪtɜːn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Habitually silent and reluctant to speak.",
+    "bengaliMeaning": "স্বল্পভাষী; কথাবার্তায় অনিচ্ছুক",
+    "detailedExplanation": "A taciturn person says little by nature, not necessarily from hostility. The word contrasts with 'garrulous' and often suggests reserve or depth.",
+    "example": "The taciturn farmer answered questions with a single word.",
+    "sentenceExplanation": "The quiet farmer replied to every question using only one word.",
+    "synonyms": [
+      "reticent",
+      "reserved",
+      "laconic",
+      "uncommunicative"
+    ],
+    "antonyms": [
+      "talkative",
+      "garrulous",
+      "voluble"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of personality in biography and fiction.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/taciturn"
+    ]
+  },
+  {
+    "id": "w-t-0041",
+    "word": "tack",
+    "pronunciation": "/tæk/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A small nail, or a course of action; to fasten lightly.",
+    "bengaliMeaning": "ছোট পেরেক; পথ বা কৌশল; হালকাভাবে আটকানো",
+    "detailedExplanation": "A tack can be a short nail or a change of direction, especially in sailing or argument. As a verb it means to fasten something lightly or to add a temporary element.",
+    "example": "The carpenter used a tack to hold the paper in place.",
+    "sentenceExplanation": "The carpenter used a small nail to keep the paper in position.",
+    "synonyms": [
+      "nail",
+      "pin",
+      "approach",
+      "course"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Carpentry, sailing, and discussions of strategy.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0042",
+    "word": "tackle",
+    "pronunciation": "/ˈtækəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To deal with a difficult problem, or to stop an opponent in sport.",
+    "bengaliMeaning": "মোকাবিলা করা; খেলায় প্রতিপক্ষকে থামানো",
+    "detailedExplanation": "To tackle is to confront a problem or task with energy, or to bring an opponent to the ground in sport. The word suggests direct, practical action.",
+    "example": "The committee must tackle the housing shortage.",
+    "sentenceExplanation": "The committee has to deal directly with the lack of housing.",
+    "synonyms": [
+      "address",
+      "confront",
+      "handle",
+      "undertake"
+    ],
+    "antonyms": [
+      "avoid",
+      "ignore",
+      "evade"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Problem solving, sports, and project management.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0043",
+    "word": "tact",
+    "pronunciation": "/tækt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The ability to say or do the right thing without offending people.",
+    "bengaliMeaning": "পরিস্থিতি বুঝে নম্রভাবে কথা বলার দক্ষতা",
+    "detailedExplanation": "Tact is social sensitivity in action: knowing how to raise a difficult subject without causing unnecessary embarrassment. It is close to diplomacy but operates in everyday relationships.",
+    "example": "She handled the complaint with tact and patience.",
+    "sentenceExplanation": "She dealt with the complaint sensitively and calmly.",
+    "synonyms": [
+      "diplomacy",
+      "discretion",
+      "sensitivity",
+      "grace"
+    ],
+    "antonyms": [
+      "bluntness",
+      "insensitivity",
+      "rudeness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Workplace relations, difficult conversations, and diplomacy.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0003",
+    "word": "tactful",
+    "pronunciation": "/ˈtæktfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Careful not to offend or upset people.",
+    "bengaliMeaning": "কৌশলী ও শিষ্ট; অপমান এড়িয়ে চলা",
+    "detailedExplanation": "A tactful remark handles a sensitive matter without causing unnecessary hurt. The word praises social skill rather than honesty alone.",
+    "example": "She gave a tactful answer that avoided blaming anyone.",
+    "sentenceExplanation": "Her reply was careful and polite, and it did not accuse anyone.",
+    "synonyms": [
+      "diplomatic",
+      "discreet",
+      "considerate",
+      "sensitive"
+    ],
+    "antonyms": [
+      "blunt",
+      "tactless",
+      "insensitive"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Workplace communication and sensitive personal situations.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0044",
+    "word": "tactic",
+    "pronunciation": "/ˈtæktɪk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A planned action used to achieve a particular aim.",
+    "bengaliMeaning": "কৌশল; পরিকল্পিত পদক্ষেপ",
+    "detailedExplanation": "A tactic is a specific move within a larger strategy, often used to gain an advantage. It can be neutral or manipulative depending on the aim.",
+    "example": "Changing the subject was a delaying tactic.",
+    "sentenceExplanation": "Changing the topic was a way to postpone the discussion.",
+    "synonyms": [
+      "method",
+      "maneuver",
+      "ploy",
+      "strategy"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Negotiation, politics, sport, and military planning.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0045",
+    "word": "tactile",
+    "pronunciation": "/ˈtæktəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the sense of touch.",
+    "bengaliMeaning": "স্পর্শসংক্রান্ত",
+    "detailedExplanation": "Tactile describes anything connected with touch or the physical feel of a surface. It is often used to praise textures that are pleasant to handle.",
+    "example": "The artist is known for her tactile sculptures.",
+    "sentenceExplanation": "The artist is famous for sculptures that invite touching.",
+    "synonyms": [
+      "haptic",
+      "physical",
+      "textural",
+      "touching"
+    ],
+    "antonyms": [
+      "visual",
+      "intangible"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, design, materials, and sensory description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0046",
+    "word": "taint",
+    "pronunciation": "/teɪnt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To spoil or contaminate something, especially a reputation.",
+    "bengaliMeaning": "দূষিত করা; কলঙ্কিত করা",
+    "detailedExplanation": "To taint is to introduce something harmful or morally suspect, whether bacteria in food or doubt in a reputation. The effect is usually lasting and hard to remove.",
+    "example": "The scandal tainted the mayor's reputation.",
+    "sentenceExplanation": "The scandal damaged the mayor's good name.",
+    "synonyms": [
+      "contaminate",
+      "pollute",
+      "stain",
+      "corrupt"
+    ],
+    "antonyms": [
+      "purify",
+      "cleanse",
+      "clear"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Food safety, reputation, and moral contamination.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0047",
+    "word": "talent",
+    "pronunciation": "/ˈtælənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A natural ability to do something well.",
+    "bengaliMeaning": "প্রাকৃতিক দক্ষতা; প্রতিভা",
+    "detailedExplanation": "Talent is an innate or early-developed capacity for a particular activity. It differs from skill because it suggests natural aptitude rather than only trained ability.",
+    "example": "She has a rare talent for languages.",
+    "sentenceExplanation": "She is naturally very good at learning languages.",
+    "synonyms": [
+      "gift",
+      "aptitude",
+      "flair",
+      "ability"
+    ],
+    "antonyms": [
+      "inability",
+      "ineptitude"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Education, arts, sport, and recruitment.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0048",
+    "word": "talisman",
+    "pronunciation": "/ˈtælɪzmən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An object believed to bring good luck or protection.",
+    "bengaliMeaning": "কবচ; সৌভাগ্যের প্রতীক",
+    "detailedExplanation": "A talisman is a small object thought to have magical protective power. It is more personal than an amulet in some traditions, but the words often overlap.",
+    "example": "He kept a small stone talisman in his pocket.",
+    "sentenceExplanation": "He carried a little lucky stone in his pocket.",
+    "synonyms": [
+      "amulet",
+      "charm",
+      "fetish",
+      "token"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Folklore, religion, and descriptions of lucky objects.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0049",
+    "word": "tally",
+    "pronunciation": "/ˈtæli/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A count or record, or to count something.",
+    "bengaliMeaning": "হিসাব; গণনা করা",
+    "detailedExplanation": "A tally is a running count or the record of one, and as a verb it means to count or correspond. It is common in informal and business contexts.",
+    "example": "The final tally showed more than a thousand visitors.",
+    "sentenceExplanation": "The final count recorded over a thousand visitors.",
+    "synonyms": [
+      "count",
+      "record",
+      "total",
+      "reckoning"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Counting, accounts, and informal records.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0050",
+    "word": "tame",
+    "pronunciation": "/teɪm/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Not wild, or to make an animal or situation calm and controlled.",
+    "bengaliMeaning": "পোষ; নিয়ন্ত্রণে আনা",
+    "detailedExplanation": "Tame describes an animal accustomed to humans or a situation that is dull and controlled. As a verb it means to domesticate or to make something less powerful.",
+    "example": "The once wild horse is now gentle and tame.",
+    "sentenceExplanation": "The horse that used to be wild is now calm and used to people.",
+    "synonyms": [
+      "domesticated",
+      "docile",
+      "gentle",
+      "subdue"
+    ],
+    "antonyms": [
+      "wild",
+      "feral",
+      "untamed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Animals, gardens, and descriptions of dullness.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0051",
+    "word": "tamper",
+    "pronunciation": "/ˈtæmpər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To interfere with something in a damaging or dishonest way.",
+    "bengaliMeaning": "অনুচিতভাবে হস্তক্ষেপ করা; নষ্ট করা",
+    "detailedExplanation": "To tamper is to meddle with something, often to alter it secretly or improperly. It implies harm or illegality rather than helpful adjustment.",
+    "example": "Someone had tampered with the lock.",
+    "sentenceExplanation": "Someone had interfered with the lock in a suspicious way.",
+    "synonyms": [
+      "interfere",
+      "meddle",
+      "fiddle",
+      "manipulate"
+    ],
+    "antonyms": [
+      "leave alone",
+      "respect"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Security, evidence, machinery, and official records.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0052",
+    "word": "tangent",
+    "pronunciation": "/ˈtændʒənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A completely different line of thought or action.",
+    "bengaliMeaning": "সম্পর্কহীন প্রসঙ্গ; স্পর্শক",
+    "detailedExplanation": "A tangent is a departure from the main subject, often introduced accidentally in conversation. In geometry it is a line touching a curve at one point.",
+    "example": "His lecture went off on a tangent about ancient roads.",
+    "sentenceExplanation": "His talk drifted away from the main topic to ancient roads.",
+    "synonyms": [
+      "digression",
+      "aside",
+      "deviation"
+    ],
+    "antonyms": [
+      "focus",
+      "main point"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Conversation, lectures, and geometry.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0004",
+    "word": "tangential",
+    "pronunciation": "/tænˈdʒenʃl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Only slightly connected to the main subject.",
+    "bengaliMeaning": "প্রাসঙ্গিকতার স্পর্শমাত্র; মূল বিষয়ের সঙ্গে সামান্য সম্পর্কিত",
+    "detailedExplanation": "A tangential point drifts away from the central issue, sometimes usefully and sometimes as a distraction. The word is common in academic feedback.",
+    "example": "The final chapter feels tangential to the book's main argument.",
+    "sentenceExplanation": "The last section seems only loosely related to the book's central claim.",
+    "synonyms": [
+      "peripheral",
+      "incidental",
+      "marginal",
+      "digressive"
+    ],
+    "antonyms": [
+      "central",
+      "relevant",
+      "essential"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academic writing, editing, and meeting feedback.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0005",
+    "word": "tangible",
+    "pronunciation": "/ˈtændʒəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Real and able to be touched or clearly seen.",
+    "bengaliMeaning": "স্পষ্ট ও বাস্তব; স্পর্শযোগ্য",
+    "detailedExplanation": "Tangible benefits or evidence are concrete rather than theoretical. The word is often used to contrast practical results with vague promises.",
+    "example": "The project has produced tangible improvements in air quality.",
+    "sentenceExplanation": "The scheme has led to real, measurable improvements in the air.",
+    "synonyms": [
+      "concrete",
+      "palpable",
+      "real",
+      "substantial"
+    ],
+    "antonyms": [
+      "intangible",
+      "abstract",
+      "theoretical"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business results, policy evaluation, and evidence.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0053",
+    "word": "tangle",
+    "pronunciation": "/ˈtæŋɡəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To twist things together into a confused mass, or such a mass.",
+    "bengaliMeaning": "জট পাকানো; জট",
+    "detailedExplanation": "To tangle is to become twisted or complicated, whether physically like hair or metaphorically like an argument. The noun names the resulting knot or confusion.",
+    "example": "The wires behind the desk were badly tangled.",
+    "sentenceExplanation": "The cables behind the desk were twisted into a messy knot.",
+    "synonyms": [
+      "knot",
+      "snarl",
+      "entwine",
+      "mess"
+    ],
+    "antonyms": [
+      "untangle",
+      "straighten",
+      "unravel"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Hair, cables, arguments, and complicated situations.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0054",
+    "word": "tantalize",
+    "pronunciation": "/ˈtæntəlaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To tease someone by showing something desirable but keeping it away.",
+    "bengaliMeaning": "প্রলুব্ধ করা; দেখিয়ে পাওয়া না দেওয়া",
+    "detailedExplanation": "To tantalize is to arouse desire or hope without satisfying it. The word often describes a promise that remains frustratingly out of reach.",
+    "example": "The menu tantalized us with dishes we could not afford.",
+    "sentenceExplanation": "The menu made us want expensive dishes we could not buy.",
+    "synonyms": [
+      "tease",
+      "tempt",
+      "entice",
+      "torment"
+    ],
+    "antonyms": [
+      "satisfy",
+      "fulfill"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Desire, marketing, and frustrating near-misses.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0006",
+    "word": "tantamount",
+    "pronunciation": "/ˈtæntəmaʊnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Equivalent in effect to something, usually something bad.",
+    "bengaliMeaning": "সমতুল্য; কার্যত একই অর্থ বহনকারী",
+    "detailedExplanation": "If one action is tantamount to another, it has the same practical meaning, even if described differently. The word is usually followed by 'to'.",
+    "example": "Refusing to answer was tantamount to admitting the charge.",
+    "sentenceExplanation": "By declining to respond, he effectively accepted the accusation.",
+    "synonyms": [
+      "equivalent",
+      "comparable",
+      "as good as",
+      "synonymous"
+    ],
+    "antonyms": [
+      "different",
+      "unrelated",
+      "opposite"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, politics, and formal argument.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/tantamount"
+    ]
+  },
+  {
+    "id": "w-t-0055",
+    "word": "tantrum",
+    "pronunciation": "/ˈtæntrəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sudden outburst of anger, especially by a child.",
+    "bengaliMeaning": "রাগের বিক্ষোভ; খেয়ালি রাগ",
+    "detailedExplanation": "A tantrum is an uncontrolled display of anger or frustration, often noisy and brief. It is usually associated with children but can describe adults behaving childishly.",
+    "example": "The toddler threw a tantrum in the supermarket.",
+    "sentenceExplanation": "The young child had a noisy fit of anger in the store.",
+    "synonyms": [
+      "fit",
+      "outburst",
+      "flare-up",
+      "scene"
+    ],
+    "antonyms": [
+      "calm",
+      "composure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Child behavior, emotional outbursts, and criticism of adults.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0056",
+    "word": "tardy",
+    "pronunciation": "/ˈtɑːrdi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Late or delayed.",
+    "bengaliMeaning": "বিলম্বিত; দেরি করা",
+    "detailedExplanation": "Tardy means arriving or happening after the expected time. It is more formal than 'late' and is common in school and workplace records.",
+    "example": "Three students were tardy for the morning class.",
+    "sentenceExplanation": "Three students arrived late for the morning lesson.",
+    "synonyms": [
+      "late",
+      "delayed",
+      "overdue",
+      "slow"
+    ],
+    "antonyms": [
+      "punctual",
+      "early",
+      "timely"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Attendance, appointments, and formal schedules.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0057",
+    "word": "target",
+    "pronunciation": "/ˈtɑːrɡɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An aim or goal, or to aim at something.",
+    "bengaliMeaning": "লক্ষ্য; লক্ষ্য করা",
+    "detailedExplanation": "A target is an object, person, or result that one aims to reach or hit. As a verb it means to select or aim at something, often deliberately.",
+    "example": "The company missed its sales target this quarter.",
+    "sentenceExplanation": "The company did not reach the sales goal it had set.",
+    "synonyms": [
+      "goal",
+      "aim",
+      "objective",
+      "mark"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Business, marketing, sport, and military language.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0007",
+    "word": "tarnish",
+    "pronunciation": "/ˈtɑːnɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To damage a reputation or dull a metal surface.",
+    "bengaliMeaning": "কলঙ্কিত করা; উজ্জ্বলতা নষ্ট করা",
+    "detailedExplanation": "Silver tarnishes when it reacts with air, and a reputation tarnishes when scandal touches it. The metaphor stresses a loss of shine that is hard to restore.",
+    "example": "The scandal tarnished the university's reputation for honesty.",
+    "sentenceExplanation": "The affair damaged the university's good name for integrity.",
+    "synonyms": [
+      "stain",
+      "sully",
+      "blemish",
+      "besmirch"
+    ],
+    "antonyms": [
+      "polish",
+      "enhance",
+      "cleanse"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reputation management, politics, and material description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0058",
+    "word": "tarry",
+    "pronunciation": "/ˈtæri/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stay somewhere longer than expected; to delay.",
+    "bengaliMeaning": "দেরি করা; থেমে থাকা",
+    "detailedExplanation": "To tarry is to linger or delay, often in a literary or old-fashioned tone. It can suggest pleasant lingering or unnecessary postponement.",
+    "example": "We tarried by the river until the light faded.",
+    "sentenceExplanation": "We stayed by the river until it began to get dark.",
+    "synonyms": [
+      "linger",
+      "dawdle",
+      "delay",
+      "loiter"
+    ],
+    "antonyms": [
+      "hurry",
+      "depart",
+      "rush"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description, travel, and deliberate delay.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0059",
+    "word": "tart",
+    "pronunciation": "/tɑːrt/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Sharp or sour in taste, or a small pie.",
+    "bengaliMeaning": "টক; ছোট পাই",
+    "detailedExplanation": "Tart describes a sharp, sour flavor or a remark that is unpleasantly severe. As a noun it is a shallow pastry with filling.",
+    "example": "The apples were too tart to eat raw.",
+    "sentenceExplanation": "The apples were so sour that they could not be eaten uncooked.",
+    "synonyms": [
+      "sour",
+      "sharp",
+      "acidic",
+      "caustic"
+    ],
+    "antonyms": [
+      "sweet",
+      "mild",
+      "gentle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food, taste, and sharp remarks.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0060",
+    "word": "task",
+    "pronunciation": "/tæsk/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A piece of work to be done, or to assign work to someone.",
+    "bengaliMeaning": "কাজ; দায়িত্ব",
+    "detailedExplanation": "A task is a defined piece of work, often part of a larger project. As a verb it means to give someone a responsibility, sometimes in a demanding way.",
+    "example": "The manager tasked her with organizing the event.",
+    "sentenceExplanation": "The manager gave her the job of organizing the event.",
+    "synonyms": [
+      "job",
+      "assignment",
+      "chore",
+      "duty"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Work, project management, and daily responsibilities.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0061",
+    "word": "tatter",
+    "pronunciation": "/ˈtætər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A torn piece of cloth, or to tear into shreds.",
+    "bengaliMeaning": "ছেঁড়া কাপড়ের টুকরো; ছিঁড়ে ফেলা",
+    "detailedExplanation": "A tatter is a ragged fragment, and the verb means to reduce something to such fragments. The plural 'tatters' often describes clothing that is badly torn.",
+    "example": "The flag hung in tatters after the storm.",
+    "sentenceExplanation": "The flag was torn into ragged strips after the storm.",
+    "synonyms": [
+      "shred",
+      "rag",
+      "scrap",
+      "tear"
+    ],
+    "antonyms": [
+      "whole",
+      "mend"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Clothing, flags, and descriptions of severe damage.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0062",
+    "word": "taunt",
+    "pronunciation": "/tɔːnt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To provoke or mock someone with insulting remarks.",
+    "bengaliMeaning": "খোঁচা দিয়ে বিরক্ত করা; উপহাস",
+    "detailedExplanation": "To taunt is to tease or provoke in a way designed to upset the other person. It is more aggressive than playful teasing and often aims to get a reaction.",
+    "example": "The older boys taunted him about his accent.",
+    "sentenceExplanation": "The older boys mocked him because of the way he spoke.",
+    "synonyms": [
+      "mock",
+      "jeer",
+      "provoke",
+      "ridicule"
+    ],
+    "antonyms": [
+      "praise",
+      "comfort",
+      "flatter"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Bullying, rivalry, and hostile teasing.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0008",
+    "word": "taut",
+    "pronunciation": "/tɔːt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Stretched tight; showing tension.",
+    "bengaliMeaning": "টানটান; উত্তেজনাপূর্ণ",
+    "detailedExplanation": "A taut rope is pulled tight, and taut prose or nerves are controlled and tense. The word often suggests readiness or strain.",
+    "example": "The atmosphere in the room was taut as the votes were counted.",
+    "sentenceExplanation": "Everyone felt tense while the votes were being counted.",
+    "synonyms": [
+      "tight",
+      "tense",
+      "strained",
+      "rigid"
+    ],
+    "antonyms": [
+      "slack",
+      "loose",
+      "relaxed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physical description, writing style, and emotional atmosphere.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/taut"
+    ]
+  },
+  {
+    "id": "w-t-0009",
+    "word": "tautology",
+    "pronunciation": "/tɔːˈtɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A statement that repeats the same idea in different words.",
+    "bengaliMeaning": "পুনরুক্তি; একই কথা ভিন্ন শব্দে বলা",
+    "detailedExplanation": "A tautology adds no information because the second part restates the first, as in 'a free gift'. The word is a criticism in logic and style.",
+    "example": "The phrase 'future plans' is a mild tautology.",
+    "sentenceExplanation": "The expression repeats the idea of planning for what is ahead.",
+    "synonyms": [
+      "redundancy",
+      "repetition",
+      "circularity",
+      "pleonasm"
+    ],
+    "antonyms": [
+      "conciseness",
+      "brevity",
+      "economy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Logic, editing, and criticism of repetitive writing.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0063",
+    "word": "tavern",
+    "pronunciation": "/ˈtævərn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An old-fashioned inn or bar serving food and drink.",
+    "bengaliMeaning": "সরাইখানা; পানশালা",
+    "detailedExplanation": "A tavern is a place where people gather to drink and eat, especially in historical settings. The word often suggests a warm, rustic, or slightly rowdy atmosphere.",
+    "example": "Travelers gathered at the tavern after the long ride.",
+    "sentenceExplanation": "The travelers met at the inn after their long journey.",
+    "synonyms": [
+      "inn",
+      "pub",
+      "bar",
+      "alehouse"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Historical fiction, travel, and social drinking places.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0064",
+    "word": "tawdry",
+    "pronunciation": "/ˈtɔːdri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showy and cheap in appearance or quality.",
+    "bengaliMeaning": "চটকদার কিন্তু সস্তা",
+    "detailedExplanation": "Tawdry describes something that tries to look attractive but is actually cheap or in poor taste. It often suggests vulgar display rather than genuine elegance.",
+    "example": "The hotel lobby was decorated with tawdry gold ornaments.",
+    "sentenceExplanation": "The hotel lobby was filled with cheap, showy gold decorations.",
+    "synonyms": [
+      "gaudy",
+      "cheap",
+      "flashy",
+      "meretricious"
+    ],
+    "antonyms": [
+      "elegant",
+      "tasteful",
+      "refined"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fashion, decoration, and criticism of vulgar display.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0065",
+    "word": "tawny",
+    "pronunciation": "/ˈtɔːni/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Brownish-orange or golden-brown in color.",
+    "bengaliMeaning": "সোনালি-বাদামি রঙের",
+    "detailedExplanation": "Tawny describes a warm brown or golden-brown shade, often used for hair, skin, animals, or autumn landscapes. It is a descriptive color word rather than a judgment.",
+    "example": "The lion's tawny coat blended into the dry grass.",
+    "sentenceExplanation": "The lion's golden-brown fur matched the dry grass.",
+    "synonyms": [
+      "brownish",
+      "golden",
+      "bronze",
+      "tan"
+    ],
+    "antonyms": [
+      "pale",
+      "colorless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Colors of animals, hair, landscapes, and food.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0066",
+    "word": "teach",
+    "pronunciation": "/tiːtʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give someone knowledge or skill.",
+    "bengaliMeaning": "শেখানো; শিক্ষা দেওয়া",
+    "detailedExplanation": "To teach is to help someone learn by explaining, demonstrating, or guiding practice. It focuses on the learner's understanding rather than simply giving information.",
+    "example": "She teaches history at a local school.",
+    "sentenceExplanation": "She gives history lessons at a school nearby.",
+    "synonyms": [
+      "instruct",
+      "educate",
+      "train",
+      "coach"
+    ],
+    "antonyms": [
+      "learn",
+      "misinform"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Education, training, and everyday guidance.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0067",
+    "word": "tease",
+    "pronunciation": "/tiːz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make fun of someone playfully or unkindly.",
+    "bengaliMeaning": "খ্যাপানো; ঠাট্টা করা",
+    "detailedExplanation": "To tease is to provoke mild annoyance in fun, but it can become cruel if the target is distressed. The tone depends on intent and the relationship.",
+    "example": "Her brothers teased her about her new haircut.",
+    "sentenceExplanation": "Her brothers made fun of her new hairstyle.",
+    "synonyms": [
+      "mock",
+      "taunt",
+      "rib",
+      "provoke"
+    ],
+    "antonyms": [
+      "comfort",
+      "praise"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Friendship, family, and playful or hostile humor.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0068",
+    "word": "technical",
+    "pronunciation": "/ˈteknɪkəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to specialized knowledge, machines, or practical methods.",
+    "bengaliMeaning": "কারিগরি; প্রযুক্তিগত",
+    "detailedExplanation": "Technical describes material that requires specialized knowledge or relates to technology and method. It can also mean strictly literal, as in a technical detail.",
+    "example": "The report was too technical for general readers.",
+    "sentenceExplanation": "The report used too much specialist language for ordinary readers.",
+    "synonyms": [
+      "specialized",
+      "mechanical",
+      "procedural",
+      "expert"
+    ],
+    "antonyms": [
+      "simple",
+      "general",
+      "lay"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, engineering, manuals, and specialized writing.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0069",
+    "word": "technique",
+    "pronunciation": "/tekˈniːk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A particular way of doing something skillfully.",
+    "bengaliMeaning": "কৌশল; দক্ষ পদ্ধতি",
+    "detailedExplanation": "A technique is a method or procedure used to achieve a result, especially in art, sport, or science. It usually implies practiced skill rather than a casual approach.",
+    "example": "The surgeon used a new technique to repair the artery.",
+    "sentenceExplanation": "The surgeon used a new method to fix the blood vessel.",
+    "synonyms": [
+      "method",
+      "procedure",
+      "approach",
+      "skill"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Arts, medicine, sport, and practical skills.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0070",
+    "word": "tedious",
+    "pronunciation": "/ˈtiːdiəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Boring and lasting too long.",
+    "bengaliMeaning": "ক্লান্তিকর; একঘেয়ে",
+    "detailedExplanation": "Tedious describes work or speech that is dull, repetitive, and feels endless. It emphasizes the fatigue of duration more than active annoyance.",
+    "example": "Copying the data by hand was tedious work.",
+    "sentenceExplanation": "Copying the information by hand was boring and slow.",
+    "synonyms": [
+      "boring",
+      "monotonous",
+      "dreary",
+      "laborious"
+    ],
+    "antonyms": [
+      "engaging",
+      "exciting",
+      "brief"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Repetitive work, long speeches, and dull tasks.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0071",
+    "word": "teem",
+    "pronunciation": "/tiːm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To be full of or swarming with things.",
+    "bengaliMeaning": "ভরপুর থাকা; ভিড় করা",
+    "detailedExplanation": "To teem means to be crowded or abundant with something, often used of insects, people, or ideas. It usually takes 'with' and suggests lively multiplicity.",
+    "example": "The pond teems with frogs in spring.",
+    "sentenceExplanation": "The pond is full of frogs during spring.",
+    "synonyms": [
+      "swarm",
+      "abound",
+      "overflow",
+      "bristle"
+    ],
+    "antonyms": [
+      "lack",
+      "empty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nature, crowded places, and abundant ideas.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0072",
+    "word": "teeter",
+    "pronunciation": "/ˈtiːtər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move unsteadily as if about to fall.",
+    "bengaliMeaning": "টালমাটাল হওয়া; পড়ে যাওয়ার উপক্রম হওয়া",
+    "detailedExplanation": "To teeter is to balance unsteadily or be close to falling, literally or figuratively. It often describes a situation near a tipping point.",
+    "example": "The tower teetered on the edge of the cliff.",
+    "sentenceExplanation": "The tower swayed unsteadily at the edge of the cliff.",
+    "synonyms": [
+      "wobble",
+      "stagger",
+      "totter",
+      "waver"
+    ],
+    "antonyms": [
+      "steady",
+      "stabilize"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physical balance, unstable situations, and narrow margins.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0010",
+    "word": "temerity",
+    "pronunciation": "/təˈmerəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive boldness or audacity.",
+    "bengaliMeaning": "দুঃসাহস; ঔদ্ধত্য",
+    "detailedExplanation": "Temerity is boldness that seems reckless or disrespectful, especially in someone with little standing. The word often appears in the phrase 'had the temerity to'.",
+    "example": "He had the temerity to correct the professor's translation.",
+    "sentenceExplanation": "He boldly and rudely pointed out an error in the professor's work.",
+    "synonyms": [
+      "audacity",
+      "nerve",
+      "effrontery",
+      "impudence"
+    ],
+    "antonyms": [
+      "timidity",
+      "caution",
+      "deference"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social criticism and literary description of boldness.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0073",
+    "word": "temper",
+    "pronunciation": "/ˈtempər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A person's usual mood, or to moderate something.",
+    "bengaliMeaning": "মেজাজ; প্রশমিত করা",
+    "detailedExplanation": "Temper can mean a tendency to become angry or a general state of mind. As a verb it means to soften or balance something, as in tempering criticism.",
+    "example": "He lost his temper during the argument.",
+    "sentenceExplanation": "He became angry during the disagreement.",
+    "synonyms": [
+      "mood",
+      "disposition",
+      "moderate",
+      "soften"
+    ],
+    "antonyms": [
+      "aggravate",
+      "intensify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Emotions, metalworking, and balanced judgment.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0074",
+    "word": "temperament",
+    "pronunciation": "/ˈtempərəmənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person's natural character and emotional tendencies.",
+    "bengaliMeaning": "স্বভাব; মেজাজ",
+    "detailedExplanation": "Temperament refers to the stable emotional patterns that shape how someone reacts to the world. It is broader and more enduring than a temporary mood.",
+    "example": "Her calm temperament made her good in a crisis.",
+    "sentenceExplanation": "Her naturally calm character helped her handle emergencies well.",
+    "synonyms": [
+      "disposition",
+      "character",
+      "nature",
+      "personality"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Psychology, personality description, and child development.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0011",
+    "word": "temperate",
+    "pronunciation": "/ˈtempərət/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Moderate in behaviour; mild in climate.",
+    "bengaliMeaning": "সংযত; নাতিশীতোষ্ণ",
+    "detailedExplanation": "A temperate person avoids extremes, and a temperate climate is neither very hot nor very cold. The word is a compliment about balance.",
+    "example": "The report called for a more temperate debate on immigration.",
+    "sentenceExplanation": "The report asked for a calmer, less extreme discussion about immigration.",
+    "synonyms": [
+      "moderate",
+      "restrained",
+      "mild",
+      "balanced"
+    ],
+    "antonyms": [
+      "extreme",
+      "intemperate",
+      "harsh"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Climate, personal conduct, and political tone.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0075",
+    "word": "tempest",
+    "pronunciation": "/ˈtempɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A violent storm, or a noisy disturbance.",
+    "bengaliMeaning": "প্রচণ্ড ঝড়; তীব্র আলোড়ন",
+    "detailedExplanation": "A tempest is a severe storm with strong winds, and figuratively a violent emotional or political disturbance. It is more dramatic and literary than 'storm'.",
+    "example": "The ship survived a terrible tempest in the Atlantic.",
+    "sentenceExplanation": "The ship made it through a very violent storm in the Atlantic.",
+    "synonyms": [
+      "storm",
+      "gale",
+      "squall",
+      "turmoil"
+    ],
+    "antonyms": [
+      "calm",
+      "stillness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Weather, sea voyages, and dramatic emotional conflict.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0076",
+    "word": "template",
+    "pronunciation": "/ˈtempleɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A model or pattern used as a guide for making something.",
+    "bengaliMeaning": "নমুনা; ছাঁচ",
+    "detailedExplanation": "A template is a standard form that can be copied or filled in, used in design, writing, and computing. It saves effort by preserving a proven structure.",
+    "example": "The team used a template for the project report.",
+    "sentenceExplanation": "The team followed a standard pattern for the project report.",
+    "synonyms": [
+      "pattern",
+      "model",
+      "mold",
+      "blueprint"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Design, documents, software, and manufacturing.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0077",
+    "word": "tempo",
+    "pronunciation": "/ˈtempoʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The speed at which music or an activity proceeds.",
+    "bengaliMeaning": "গতির ছন্দ; লয়",
+    "detailedExplanation": "Tempo is the pace of music or, by extension, the speed of any activity. It often suggests a rhythm that can be fast, slow, or changing.",
+    "example": "The tempo of the song increased near the end.",
+    "sentenceExplanation": "The song became faster near its ending.",
+    "synonyms": [
+      "pace",
+      "speed",
+      "rhythm",
+      "rate"
+    ],
+    "antonyms": [
+      "slowness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, performance, and the pace of events.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0078",
+    "word": "temporal",
+    "pronunciation": "/ˈtempərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to time or worldly life rather than eternity.",
+    "bengaliMeaning": "কালসংক্রান্ত; ইহজাগতিক",
+    "detailedExplanation": "Temporal means connected with time or ordinary worldly affairs, often contrasted with spiritual or eternal matters. In grammar, it can also mean expressing time.",
+    "example": "The monks renounced temporal power.",
+    "sentenceExplanation": "The monks gave up worldly political authority.",
+    "synonyms": [
+      "worldly",
+      "secular",
+      "chronological",
+      "earthly"
+    ],
+    "antonyms": [
+      "spiritual",
+      "eternal",
+      "timeless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, philosophy, grammar, and discussions of time.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0079",
+    "word": "temporary",
+    "pronunciation": "/ˈtempəreri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lasting only for a short time.",
+    "bengaliMeaning": "অস্থায়ী; সাময়িক",
+    "detailedExplanation": "Temporary describes something that is not permanent and is expected to end or change. It is neutral and common in work, housing, and planning.",
+    "example": "The bridge is closed for temporary repairs.",
+    "sentenceExplanation": "The bridge is shut while short-term repairs are carried out.",
+    "synonyms": [
+      "brief",
+      "provisional",
+      "short-term",
+      "transient"
+    ],
+    "antonyms": [
+      "permanent",
+      "lasting",
+      "enduring"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Work, housing, repairs, and short-term arrangements.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0080",
+    "word": "tempt",
+    "pronunciation": "/tempt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone want to do something, often something unwise.",
+    "bengaliMeaning": "প্রলুব্ধ করা",
+    "detailedExplanation": "To tempt is to attract someone toward a choice, especially one they may regret. It can be neutral in marketing or moral in religious contexts.",
+    "example": "The warm weather tempted us to skip work.",
+    "sentenceExplanation": "The pleasant weather made us want to miss work.",
+    "synonyms": [
+      "entice",
+      "lure",
+      "attract",
+      "seduce"
+    ],
+    "antonyms": [
+      "deter",
+      "discourage",
+      "repel"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Desire, marketing, moral choices, and food.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0013",
+    "word": "tenable",
+    "pronunciation": "/ˈtenəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Defensible against criticism or objection.",
+    "bengaliMeaning": "যুক্তিসঙ্গতভাবে সমর্থনযোগ্য",
+    "detailedExplanation": "A tenable argument can withstand scrutiny, while an untenable one collapses under pressure. The word is common in academic and legal debate.",
+    "example": "The explanation was no longer tenable once the documents were released.",
+    "sentenceExplanation": "The account could not be defended any more after the papers became public.",
+    "synonyms": [
+      "defensible",
+      "plausible",
+      "sound",
+      "justifiable"
+    ],
+    "antonyms": [
+      "untenable",
+      "indefensible",
+      "implausible"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academic argument, law, and policy debate.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0012",
+    "word": "tenacious",
+    "pronunciation": "/təˈneɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Holding firmly to a goal or belief; not easily removed.",
+    "bengaliMeaning": "অধ্যবসায়ী; দৃঢ়ভাবে ধরে থাকা",
+    "detailedExplanation": "A tenacious person persists despite obstacles, and a tenacious grip or idea is hard to shake. The word usually praises determination.",
+    "example": "Her tenacious questioning eventually exposed the accounting error.",
+    "sentenceExplanation": "She kept asking determined questions until the mistake in the accounts was found.",
+    "synonyms": [
+      "persistent",
+      "determined",
+      "dogged",
+      "resolute"
+    ],
+    "antonyms": [
+      "yielding",
+      "irresolute",
+      "weak-willed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, sport, and praise for persistence.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/tenacious"
+    ]
+  },
+  {
+    "id": "w-t-0112",
+    "word": "tenacity",
+    "pronunciation": "/təˈnæsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of holding on firmly or persisting.",
+    "bengaliMeaning": "অধ্যবসায়; দৃঢ়তা",
+    "detailedExplanation": "Tenacity is determined persistence in the face of difficulty, or the quality of gripping something tightly. It is usually an admiring term.",
+    "example": "Her tenacity finally won the committee over.",
+    "sentenceExplanation": "Her persistence finally persuaded the committee.",
+    "synonyms": [
+      "persistence",
+      "determination",
+      "grip",
+      "resolve"
+    ],
+    "antonyms": [
+      "weakness",
+      "irresolution"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Character, sport, and difficult goals.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0081",
+    "word": "tenant",
+    "pronunciation": "/ˈtenənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who rents land or property from a landlord.",
+    "bengaliMeaning": "ভাড়াটে; প্রজা",
+    "detailedExplanation": "A tenant occupies property under a rental agreement and pays rent to the owner. The word is central to housing law and landlord-tenant relations.",
+    "example": "The tenant complained about the broken heating.",
+    "sentenceExplanation": "The person renting the flat complained that the heating was broken.",
+    "synonyms": [
+      "renter",
+      "occupant",
+      "leaseholder",
+      "lodger"
+    ],
+    "antonyms": [
+      "landlord",
+      "owner"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Housing, rental agreements, and property law.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0082",
+    "word": "tend",
+    "pronunciation": "/tend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To be likely to do something, or to care for someone.",
+    "bengaliMeaning": "প্রবণ হওয়া; যত্ন নেওয়া",
+    "detailedExplanation": "Tend has two common senses: to have a tendency, or to look after people, animals, or plants. Context makes the meaning clear.",
+    "example": "Prices tend to rise before the holidays.",
+    "sentenceExplanation": "Prices usually go up before the holiday season.",
+    "synonyms": [
+      "incline",
+      "lean",
+      "care for",
+      "nurture"
+    ],
+    "antonyms": [
+      "neglect",
+      "avoid"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Trends, habits, gardening, and caregiving.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0083",
+    "word": "tendency",
+    "pronunciation": "/ˈtendənsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A usual way of behaving or a likelihood to do something.",
+    "bengaliMeaning": "প্রবণতা; ঝোঁক",
+    "detailedExplanation": "A tendency is a recurring inclination or pattern, either in a person or in data. It suggests a general direction rather than a fixed rule.",
+    "example": "He has a tendency to interrupt when excited.",
+    "sentenceExplanation": "He often cuts in when he becomes excited.",
+    "synonyms": [
+      "inclination",
+      "trend",
+      "habit",
+      "disposition"
+    ],
+    "antonyms": [
+      "aversion",
+      "disinclination"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Behavior, statistics, and predictions.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0113",
+    "word": "tendentious",
+    "pronunciation": "/tenˈdenʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Expressing a strong bias rather than being fair.",
+    "bengaliMeaning": "পক্ষপাতদুষ্ট",
+    "detailedExplanation": "Tendentious describes writing or argument that pushes a particular viewpoint, often by selecting evidence unfairly. It is a criticism of hidden bias.",
+    "example": "The documentary was tendentious and ignored contrary evidence.",
+    "sentenceExplanation": "The documentary was biased and ignored opposing evidence.",
+    "synonyms": [
+      "biased",
+      "partisan",
+      "prejudiced",
+      "slanted"
+    ],
+    "antonyms": [
+      "impartial",
+      "objective"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, history, and argument analysis.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0084",
+    "word": "tender",
+    "pronunciation": "/ˈtendər/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Gentle and caring, or to offer something formally.",
+    "bengaliMeaning": "কোমল; আনুষ্ঠানিকভাবে প্রস্তাব করা",
+    "detailedExplanation": "Tender describes gentle care or physical softness, and as a verb it means to offer formally, as in tendering a resignation. The senses are unrelated but both common.",
+    "example": "She gave the child a tender hug.",
+    "sentenceExplanation": "She hugged the child gently and affectionately.",
+    "synonyms": [
+      "gentle",
+      "kind",
+      "soft",
+      "offer"
+    ],
+    "antonyms": [
+      "harsh",
+      "rough",
+      "withdraw"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Care, food texture, and formal offers or contracts.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0014",
+    "word": "tenet",
+    "pronunciation": "/ˈtenɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A core principle of a belief or system.",
+    "bengaliMeaning": "মূলনীতি; বিশ্বাসের ভিত্তি",
+    "detailedExplanation": "A tenet is a fundamental doctrine held by a religion, profession, or ideology. The word is formal and usually refers to something widely accepted within a group.",
+    "example": "One central tenet of the profession is that patients come first.",
+    "sentenceExplanation": "A basic principle of the job is that the needs of patients take priority.",
+    "synonyms": [
+      "principle",
+      "doctrine",
+      "belief",
+      "precept"
+    ],
+    "antonyms": [
+      "heresy",
+      "rejection",
+      "doubt"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, professional ethics, and political theory.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0015",
+    "word": "tentative",
+    "pronunciation": "/ˈtentətɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not certain or final; done with hesitation.",
+    "bengaliMeaning": "সাময়িক; দ্বিধাপূর্ণ",
+    "detailedExplanation": "A tentative agreement or conclusion is provisional and may change. The word can also describe a hesitant manner.",
+    "example": "The two sides reached a tentative agreement on pay.",
+    "sentenceExplanation": "They arrived at a provisional deal about wages that still needed confirmation.",
+    "synonyms": [
+      "provisional",
+      "uncertain",
+      "hesitant",
+      "preliminary"
+    ],
+    "antonyms": [
+      "definite",
+      "final",
+      "confident"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Negotiation, research, and descriptions of uncertainty.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0016",
+    "word": "tenuous",
+    "pronunciation": "/ˈtenjuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very weak or slight.",
+    "bengaliMeaning": "ক্ষীণ; দুর্বল সংযোগযুক্ত",
+    "detailedExplanation": "A tenuous link or argument is thin and easily broken. The word often criticises reasoning that relies on a slight connection.",
+    "example": "The evidence for the claim was tenuous at best.",
+    "sentenceExplanation": "The proof for the assertion was extremely weak.",
+    "synonyms": [
+      "flimsy",
+      "slight",
+      "fragile",
+      "shaky"
+    ],
+    "antonyms": [
+      "strong",
+      "solid",
+      "convincing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Evidence analysis, argument criticism, and formal writing.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0085",
+    "word": "tenure",
+    "pronunciation": "/ˈtenjər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The right to hold a job permanently, or the period of holding something.",
+    "bengaliMeaning": "স্থায়ী চাকরির অধিকার; মেয়াদ",
+    "detailedExplanation": "Tenure is the status of permanent employment, especially for professors, or the period during which someone holds an office or property. It implies security and duration.",
+    "example": "She was granted tenure after ten years of teaching.",
+    "sentenceExplanation": "After ten years of teaching, she won a permanent position.",
+    "synonyms": [
+      "term",
+      "incumbency",
+      "possession",
+      "appointment"
+    ],
+    "antonyms": [
+      "dismissal",
+      "eviction"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academia, employment law, and property.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0017",
+    "word": "tepid",
+    "pronunciation": "/ˈtepɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Only slightly warm; lacking enthusiasm.",
+    "bengaliMeaning": "ঈষদুষ্ণ; উৎসাহহীন",
+    "detailedExplanation": "Tepid water is lukewarm, and a tepid response is unenthusiastic. The word is a mild criticism of half-hearted support.",
+    "example": "The proposal received a tepid response from the committee.",
+    "sentenceExplanation": "The committee reacted to the plan without much interest or support.",
+    "synonyms": [
+      "lukewarm",
+      "half-hearted",
+      "indifferent",
+      "unenthusiastic"
+    ],
+    "antonyms": [
+      "enthusiastic",
+      "fervent",
+      "heated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews, politics, and descriptions of temperature or support.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0018",
+    "word": "terminate",
+    "pronunciation": "/ˈtɜːmɪneɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To bring something to an end.",
+    "bengaliMeaning": "সমাপ্ত করা; বন্ধ করা",
+    "detailedExplanation": "To terminate is to end a contract, employment, or process, often formally. The word is neutral in technical contexts and blunt in personal ones.",
+    "example": "The company terminated the contract after repeated delays.",
+    "sentenceExplanation": "The firm officially ended the agreement because of the repeated hold-ups.",
+    "synonyms": [
+      "end",
+      "conclude",
+      "cancel",
+      "discontinue"
+    ],
+    "antonyms": [
+      "begin",
+      "continue",
+      "extend"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Employment, contracts, and technical processes.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0086",
+    "word": "terminology",
+    "pronunciation": "/ˌtɜːrmɪˈnɑːlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The special words used in a particular subject.",
+    "bengaliMeaning": "পরিভাষা; বিশেষ শব্দাবলি",
+    "detailedExplanation": "Terminology is the set of technical terms belonging to a field. Using it correctly signals expertise, but excessive use can exclude non-specialists.",
+    "example": "Medical terminology can confuse ordinary readers.",
+    "sentenceExplanation": "Special medical words can be hard for general readers to understand.",
+    "synonyms": [
+      "jargon",
+      "vocabulary",
+      "nomenclature",
+      "language"
+    ],
+    "antonyms": [
+      "plain language"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, law, medicine, and technical writing.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0087",
+    "word": "terminus",
+    "pronunciation": "/ˈtɜːrmɪnəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The final stop or end point of a route or process.",
+    "bengaliMeaning": "শেষ স্টেশন; অন্তিম বিন্দু",
+    "detailedExplanation": "A terminus is the end of a transport line or, more broadly, the final point of a journey or process. It is formal and often geographical.",
+    "example": "The train waited at the terminus for passengers.",
+    "sentenceExplanation": "The train waited at the last station for people to board.",
+    "synonyms": [
+      "end",
+      "terminal",
+      "destination",
+      "conclusion"
+    ],
+    "antonyms": [
+      "origin",
+      "start",
+      "beginning"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Transport, journeys, and formal endpoints.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0019",
+    "word": "terse",
+    "pronunciation": "/tɜːs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Brief and often unfriendly in expression.",
+    "bengaliMeaning": "সংক্ষিপ্ত ও রুক্ষ",
+    "detailedExplanation": "A terse reply is short to the point of coldness. The word combines concision with a hint of impatience.",
+    "example": "His terse email simply said the meeting was cancelled.",
+    "sentenceExplanation": "His very short message stated only that the meeting would not take place.",
+    "synonyms": [
+      "curt",
+      "brusque",
+      "laconic",
+      "abrupt"
+    ],
+    "antonyms": [
+      "verbose",
+      "courteous",
+      "expansive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Workplace communication and literary dialogue.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/terse"
+    ]
+  },
+  {
+    "id": "w-t-0020",
+    "word": "testify",
+    "pronunciation": "/ˈtestɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give evidence in court; to serve as proof.",
+    "bengaliMeaning": "সাক্ষ্য দেওয়া; প্রমাণ হওয়া",
+    "detailedExplanation": "To testify is to state what one knows under oath, or to show clearly that something is true. The word is central to legal proceedings.",
+    "example": "Two witnesses agreed to testify against the former manager.",
+    "sentenceExplanation": "Two people who saw what happened agreed to give evidence against the ex-manager.",
+    "synonyms": [
+      "attest",
+      "depose",
+      "swear",
+      "witness"
+    ],
+    "antonyms": [
+      "conceal",
+      "deny",
+      "withhold"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Courts, hearings, and formal evidence.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0088",
+    "word": "testimony",
+    "pronunciation": "/ˈtestɪmoʊni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A formal statement given as evidence, especially in court.",
+    "bengaliMeaning": "সাক্ষ্য; সাক্ষ্যের বিবৃতি",
+    "detailedExplanation": "Testimony is a spoken or written statement offered as proof, particularly by a witness in legal proceedings. It can also mean public evidence of someone's character or experience.",
+    "example": "Her testimony helped the jury reach a verdict.",
+    "sentenceExplanation": "Her statement in court helped the jury decide the case.",
+    "synonyms": [
+      "evidence",
+      "statement",
+      "declaration",
+      "witness"
+    ],
+    "antonyms": [
+      "denial",
+      "refutation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Courts, hearings, religion, and public evidence.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0021",
+    "word": "tether",
+    "pronunciation": "/ˈteðə/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To tie something with a rope; a limit or restraint.",
+    "bengaliMeaning": "দড়ি দিয়ে বাঁধা; সীমাবদ্ধতা",
+    "detailedExplanation": "To tether is to fasten an animal or object so it cannot move far. Figuratively, people are tethered to jobs, places, or habits.",
+    "example": "The boat was tethered to the dock during the storm.",
+    "sentenceExplanation": "The vessel was tied to the pier so it would not drift in the bad weather.",
+    "synonyms": [
+      "tie",
+      "fasten",
+      "secure",
+      "restrain"
+    ],
+    "antonyms": [
+      "release",
+      "untie",
+      "free"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Nautical, agricultural, and figurative descriptions of restraint.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0089",
+    "word": "texture",
+    "pronunciation": "/ˈtekstʃər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The feel or appearance of a surface or substance.",
+    "bengaliMeaning": "গঠন; পৃষ্ঠের অনুভূতি",
+    "detailedExplanation": "Texture is the physical feel of a surface or the overall character of a work, such as music or writing. It is a sensory word used in art, food, and design.",
+    "example": "The rough texture of the stone made it hard to polish.",
+    "sentenceExplanation": "The stone's uneven surface was difficult to make smooth.",
+    "synonyms": [
+      "grain",
+      "feel",
+      "surface",
+      "consistency"
+    ],
+    "antonyms": [
+      "smoothness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Art, food, fabric, music, and writing.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0090",
+    "word": "thaw",
+    "pronunciation": "/θɔː/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To become liquid after freezing, or a warming of relations.",
+    "bengaliMeaning": "গলানো; সম্পর্কের উন্নতি",
+    "detailedExplanation": "To thaw is to melt after being frozen, and figuratively to become less hostile or formal. The political sense often describes a warming of tensions.",
+    "example": "The ice on the pond began to thaw in March.",
+    "sentenceExplanation": "The ice on the pond started to melt in March.",
+    "synonyms": [
+      "melt",
+      "soften",
+      "defrost",
+      "warm"
+    ],
+    "antonyms": [
+      "freeze",
+      "harden",
+      "chill"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, food, and improving political relations.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0124",
+    "word": "theatrical",
+    "pronunciation": "/θiˈætrɪkəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the theater, or exaggerated for effect.",
+    "bengaliMeaning": "নাট্যবিষয়ক; অতিরঞ্জিত",
+    "detailedExplanation": "Theatrical means connected with stage performance, or behaviour that is deliberately showy and dramatic. The figurative sense can be admiring or critical.",
+    "example": "His theatrical gesture drew every eye in the room.",
+    "sentenceExplanation": "His exaggerated, dramatic gesture drew every eye in the room.",
+    "synonyms": [
+      "dramatic",
+      "showy",
+      "histrionic",
+      "stagey"
+    ],
+    "antonyms": [
+      "understated",
+      "natural"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Performance, behavior, and description.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0091",
+    "word": "theft",
+    "pronunciation": "/θeft/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The crime of stealing something.",
+    "bengaliMeaning": "চুরি; চুরি করা",
+    "detailedExplanation": "Theft is the act of taking property without permission, legally defined as stealing. It is broader than robbery because it does not require force or threat.",
+    "example": "The theft of the paintings remained unsolved.",
+    "sentenceExplanation": "No one had been caught for stealing the paintings.",
+    "synonyms": [
+      "stealing",
+      "larceny",
+      "pilfering",
+      "robbery"
+    ],
+    "antonyms": [
+      "return",
+      "restitution"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, law, policing, and security.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0092",
+    "word": "theme",
+    "pronunciation": "/θiːm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The central subject or idea of a work or discussion.",
+    "bengaliMeaning": "মূল বিষয়; থিম",
+    "detailedExplanation": "A theme is the main idea running through a text, event, or argument. It is broader than a topic because it usually carries meaning or interpretation.",
+    "example": "Loss is the central theme of the novel.",
+    "sentenceExplanation": "The main idea running through the novel is loss.",
+    "synonyms": [
+      "subject",
+      "motif",
+      "topic",
+      "idea"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Literature, art, music, and discussion.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0125",
+    "word": "theology",
+    "pronunciation": "/θiˈɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The study of religion and religious belief.",
+    "bengaliMeaning": "ধর্মতত্ত্ব",
+    "detailedExplanation": "Theology is the systematic study of the nature of God and religious doctrine, pursued through reason, scripture, and tradition. It is distinct from religious practice itself.",
+    "example": "He studied theology before entering the ministry.",
+    "sentenceExplanation": "He studied religious doctrine before becoming a minister.",
+    "synonyms": [
+      "divinity",
+      "religious studies",
+      "doctrine",
+      "belief"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, academia, and ministry.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0093",
+    "word": "theory",
+    "pronunciation": "/ˈθɪəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A systematic explanation of facts or a proposed idea.",
+    "bengaliMeaning": "তত্ত্ব; মতবাদ",
+    "detailedExplanation": "In science, a theory is a well-supported explanation, not a guess. In everyday speech it can mean a personal hypothesis, so context matters.",
+    "example": "The theory explains how the disease spreads.",
+    "sentenceExplanation": "The explanation describes the way the illness moves between people.",
+    "synonyms": [
+      "hypothesis",
+      "explanation",
+      "framework",
+      "model"
+    ],
+    "antonyms": [
+      "fact",
+      "practice"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, philosophy, and everyday speculation.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0094",
+    "word": "therapeutic",
+    "pronunciation": "/ˌθerəˈpjuːtɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having a healing or calming effect.",
+    "bengaliMeaning": "চিকিৎসামূলক; আরোগ্যকারী",
+    "detailedExplanation": "Therapeutic describes treatments or experiences that improve health or well-being. It can refer to formal medicine or to calming activities such as music or gardening.",
+    "example": "Gardening has a therapeutic effect on her.",
+    "sentenceExplanation": "Working in the garden helps her feel calm and well.",
+    "synonyms": [
+      "healing",
+      "curative",
+      "restorative",
+      "calming"
+    ],
+    "antonyms": [
+      "harmful",
+      "damaging"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, mental health, and calming activities.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0126",
+    "word": "therapy",
+    "pronunciation": "/ˈθerəpi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Treatment intended to relieve or cure a disorder.",
+    "bengaliMeaning": "চিকিৎসা; থেরাপি",
+    "detailedExplanation": "Therapy is treatment for a physical or mental condition, ranging from medication and exercise to talking treatments. The word implies an ongoing process of healing.",
+    "example": "She began therapy for her anxiety last year.",
+    "sentenceExplanation": "She started treatment for her anxiety last year.",
+    "synonyms": [
+      "treatment",
+      "remedy",
+      "counseling",
+      "care"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, mental health, and rehabilitation.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0095",
+    "word": "thermal",
+    "pronunciation": "/ˈθɜːrməl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to heat or temperature.",
+    "bengaliMeaning": "তাপসংক্রান্ত",
+    "detailedExplanation": "Thermal means connected with heat, often in science or clothing. It is a neutral technical word used for energy, insulation, and springs.",
+    "example": "The hikers wore thermal jackets in the snow.",
+    "sentenceExplanation": "The walkers wore heat-retaining jackets in the snow.",
+    "synonyms": [
+      "heat-related",
+      "caloric",
+      "warm"
+    ],
+    "antonyms": [
+      "cooling"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physics, clothing, and geothermal features.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0096",
+    "word": "thesis",
+    "pronunciation": "/ˈθiːsɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long research paper, or a central claim in an argument.",
+    "bengaliMeaning": "গবেষণাপত্র; মূল বক্তব্য",
+    "detailedExplanation": "A thesis can be a major academic dissertation or the main claim that an essay defends. Both senses involve a sustained argument or investigation.",
+    "example": "Her thesis argues that cities need more trees.",
+    "sentenceExplanation": "Her main claim is that cities should have more trees.",
+    "synonyms": [
+      "dissertation",
+      "argument",
+      "proposition",
+      "claim"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Academia, essays, and formal debate.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0097",
+    "word": "thicket",
+    "pronunciation": "/ˈθɪkɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A dense group of bushes or small trees.",
+    "bengaliMeaning": "ঘন ঝোপ",
+    "detailedExplanation": "A thicket is a tangled mass of shrubs or small trees that is difficult to pass through. Figuratively, it can mean a confusing cluster of rules or details.",
+    "example": "The rabbit disappeared into a thicket of brambles.",
+    "sentenceExplanation": "The rabbit ran into a dense patch of thorny bushes.",
+    "synonyms": [
+      "brush",
+      "copse",
+      "undergrowth",
+      "tangle"
+    ],
+    "antonyms": [
+      "clearing"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Landscape, wildlife, and figurative confusion.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0098",
+    "word": "thief",
+    "pronunciation": "/θiːf/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who steals things.",
+    "bengaliMeaning": "চোর",
+    "detailedExplanation": "A thief is someone who takes property dishonestly, often secretly rather than by force. The word is general and can describe both petty and serious theft.",
+    "example": "The thief slipped out through the back door.",
+    "sentenceExplanation": "The person who stole something left quietly through the rear exit.",
+    "synonyms": [
+      "robber",
+      "burglar",
+      "pilferer",
+      "crook"
+    ],
+    "antonyms": [
+      "guardian",
+      "benefactor"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Crime, security, and storytelling.",
+    "greRelevance": "Low",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0099",
+    "word": "thieve",
+    "pronunciation": "/θiːv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To steal, especially repeatedly.",
+    "bengaliMeaning": "চুরি করা",
+    "detailedExplanation": "To thieve is to steal, often as a habitual activity. It is less common than 'steal' and usually appears in literary or descriptive writing.",
+    "example": "The boys thieved apples from the orchard.",
+    "sentenceExplanation": "The boys stole apples from the fruit garden.",
+    "synonyms": [
+      "steal",
+      "rob",
+      "pilfer",
+      "purloin"
+    ],
+    "antonyms": [
+      "return",
+      "restore"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary descriptions of theft and habitual stealing.",
+    "greRelevance": "Low",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0100",
+    "word": "thorough",
+    "pronunciation": "/ˈθɜːroʊ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Complete and careful in every detail.",
+    "bengaliMeaning": "পুঙ্খানুপুঙ্খ; সম্পূর্ণ",
+    "detailedExplanation": "Thorough describes work that is careful, complete, and leaves nothing out. It is a positive quality in research, cleaning, and investigation.",
+    "example": "The inspector made a thorough examination of the building.",
+    "sentenceExplanation": "The inspector examined the building carefully and completely.",
+    "synonyms": [
+      "complete",
+      "exhaustive",
+      "meticulous",
+      "detailed"
+    ],
+    "antonyms": [
+      "careless",
+      "superficial",
+      "partial"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Research, inspections, cleaning, and planning.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0022",
+    "word": "thwart",
+    "pronunciation": "/θwɔːt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To prevent someone from achieving something.",
+    "bengaliMeaning": "ব্যর্থ করা; বাধা দিয়ে ঠেকানো",
+    "detailedExplanation": "To thwart is to block a plan or ambition, often just in time. The word implies active opposition rather than passive failure.",
+    "example": "The security services thwarted an attempt to disrupt the ceremony.",
+    "sentenceExplanation": "The guards stopped a plan to cause trouble at the event.",
+    "synonyms": [
+      "foil",
+      "frustrate",
+      "obstruct",
+      "defeat"
+    ],
+    "antonyms": [
+      "assist",
+      "enable",
+      "support"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Security, politics, and descriptions of opposition.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/thwart"
+    ]
+  },
+  {
+    "id": "w-t-0023",
+    "word": "timorous",
+    "pronunciation": "/ˈtɪmərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Fearful and lacking confidence.",
+    "bengaliMeaning": "ভীরু; আত্মবিশ্বাসহীন",
+    "detailedExplanation": "A timorous person is easily frightened and hesitant to act. The word is more literary than 'timid' and often suggests a gentle nervousness.",
+    "example": "The timorous witness needed reassurance before speaking.",
+    "sentenceExplanation": "The frightened witness had to be calmed before giving evidence.",
+    "synonyms": [
+      "timid",
+      "fearful",
+      "apprehensive",
+      "bashful"
+    ],
+    "antonyms": [
+      "bold",
+      "fearless",
+      "confident"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of nervous temperament.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0114",
+    "word": "tirade",
+    "pronunciation": "/ˈtaɪreɪd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long, angry speech of criticism.",
+    "bengaliMeaning": "দীর্ঘ ক্ষোভপূর্ণ ভাষণ",
+    "detailedExplanation": "A tirade is an extended outburst of harsh denunciation, often delivered with little restraint. It implies more emotion than reasoned argument.",
+    "example": "He launched into a tirade against the new policy.",
+    "sentenceExplanation": "He began a long, angry attack on the new policy.",
+    "synonyms": [
+      "diatribe",
+      "harangue",
+      "rant",
+      "invective"
+    ],
+    "antonyms": [
+      "praise"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Anger, public criticism, and confrontation.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0024",
+    "word": "titanic",
+    "pronunciation": "/taɪˈtænɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Of enormous size, strength, or importance.",
+    "bengaliMeaning": "বিশাল; দৈত্যাকার",
+    "detailedExplanation": "Titanic struggles or achievements are on a vast scale. The word comes from the Titans of Greek myth and is often used for historic efforts.",
+    "example": "The reform was a titanic undertaking that consumed a decade.",
+    "sentenceExplanation": "The reform was an enormous project that took ten years.",
+    "synonyms": [
+      "colossal",
+      "gigantic",
+      "monumental",
+      "immense"
+    ],
+    "antonyms": [
+      "tiny",
+      "trivial",
+      "minor"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "History, engineering, and descriptions of huge efforts.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/titanic"
+    ]
+  },
+  {
+    "id": "w-t-0025",
+    "word": "toady",
+    "pronunciation": "/ˈtəʊdi/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A person who flatters and serves others for gain.",
+    "bengaliMeaning": "তোষামোদকারী; চাটুকার",
+    "detailedExplanation": "A toady is a sycophant who trades dignity for favour. The word is strongly critical and often used in political and workplace descriptions.",
+    "example": "The director surrounded himself with toadies who never disagreed.",
+    "sentenceExplanation": "The director kept flatterers around him who always agreed.",
+    "synonyms": [
+      "sycophant",
+      "flatterer",
+      "lickspittle",
+      "crawler"
+    ],
+    "antonyms": [
+      "critic",
+      "independent",
+      "dissenter"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political satire and workplace criticism.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0026",
+    "word": "tolerant",
+    "pronunciation": "/ˈtɒlərənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Willing to accept differences or difficulties.",
+    "bengaliMeaning": "সহনশীল; সহিষ্ণু",
+    "detailedExplanation": "A tolerant person accepts views and customs different from their own, or endures hardship without complaint. The word is a virtue in plural societies.",
+    "example": "The city has a long tradition of tolerant coexistence.",
+    "sentenceExplanation": "People of different backgrounds have lived together peacefully there for a long time.",
+    "synonyms": [
+      "open-minded",
+      "accepting",
+      "broad-minded",
+      "forbearing"
+    ],
+    "antonyms": [
+      "intolerant",
+      "bigoted",
+      "narrow-minded"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Social values, politics, and descriptions of endurance.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0027",
+    "word": "torpid",
+    "pronunciation": "/ˈtɔːpɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sluggish and inactive, often from cold or fatigue.",
+    "bengaliMeaning": "নিষ্ক্রিয়; জড়বৎ",
+    "detailedExplanation": "Torpid describes a body or mind that has slowed almost to a stop. Animals in hibernation become torpid, and so can a dull institution.",
+    "example": "The heat left the whole office torpid by mid-afternoon.",
+    "sentenceExplanation": "The high temperature made everyone in the office slow and sleepy after lunch.",
+    "synonyms": [
+      "lethargic",
+      "sluggish",
+      "dormant",
+      "inert"
+    ],
+    "antonyms": [
+      "active",
+      "lively",
+      "energetic"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biology, medicine, and descriptions of inactivity.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0115",
+    "word": "torpor",
+    "pronunciation": "/ˈtɔːrpər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A state of inactivity and sluggishness.",
+    "bengaliMeaning": "অলসতা; নিষ্ক্রিয়তা",
+    "detailedExplanation": "Torpor is a dull state of physical or mental inactivity, such as the dormancy of hibernating animals or a person's lethargy. It implies more than simple tiredness.",
+    "example": "The heat left the whole office in torpor.",
+    "sentenceExplanation": "The heat left the whole office sluggish and inactive.",
+    "synonyms": [
+      "lethargy",
+      "sluggishness",
+      "dormancy",
+      "inertia"
+    ],
+    "antonyms": [
+      "energy",
+      "activity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biology, heat, and lack of energy.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0028",
+    "word": "tortuous",
+    "pronunciation": "/ˈtɔːtʃuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Full of twists and turns; excessively complicated.",
+    "bengaliMeaning": "আঁকাবাঁকা; জটিল",
+    "detailedExplanation": "A tortuous route winds unpredictably, and tortuous reasoning is unnecessarily convoluted. The word is often confused with 'torturous', which means painful.",
+    "example": "The negotiations followed a tortuous path before reaching a settlement.",
+    "sentenceExplanation": "The talks went through many complicated twists before an agreement was reached.",
+    "synonyms": [
+      "winding",
+      "convoluted",
+      "twisting",
+      "circuitous"
+    ],
+    "antonyms": [
+      "straight",
+      "direct",
+      "simple"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Travel description, law, and criticism of complexity.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0029",
+    "word": "totter",
+    "pronunciation": "/ˈtɒtə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move unsteadily as if about to fall.",
+    "bengaliMeaning": "টলমল করে চলা; পড়তে পড়তে হাঁটা",
+    "detailedExplanation": "To totter is to walk with shaky balance, often because of age, injury, or weakness. The word can also describe an institution close to collapse.",
+    "example": "The old man tottered to the door without his stick.",
+    "sentenceExplanation": "The elderly man walked unsteadily toward the door without his walking aid.",
+    "synonyms": [
+      "stagger",
+      "wobble",
+      "lurch",
+      "teeter"
+    ],
+    "antonyms": [
+      "stride",
+      "steady",
+      "balance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of movement, age, and instability.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/totter"
+    ]
+  },
+  {
+    "id": "w-t-0030",
+    "word": "tractable",
+    "pronunciation": "/ˈtræktəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Easy to control or deal with.",
+    "bengaliMeaning": "নিয়ন্ত্রণযোগ্য; সহজে পরিচালনা করা যায় এমন",
+    "detailedExplanation": "A tractable problem or person can be managed without great resistance. The word is neutral in mathematics and can be critical when it suggests excessive compliance.",
+    "example": "The new system turned a tractable task into a bureaucratic nightmare.",
+    "sentenceExplanation": "The new procedure made a manageable job far more complicated.",
+    "synonyms": [
+      "manageable",
+      "docile",
+      "compliant",
+      "governable"
+    ],
+    "antonyms": [
+      "unruly",
+      "intractable",
+      "stubborn"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Management, mathematics, and descriptions of control.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0116",
+    "word": "traduce",
+    "pronunciation": "/trəˈdjuːs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To speak falsely about someone in order to damage their reputation.",
+    "bengaliMeaning": "কুৎসা রটানো; বদনাম করা",
+    "detailedExplanation": "To traduce is to defame or misrepresent someone maliciously, often by twisting their words. It is a formal word for slanderous attack.",
+    "example": "The article traduced her record without evidence.",
+    "sentenceExplanation": "The article damaged her reputation without evidence.",
+    "synonyms": [
+      "defame",
+      "slander",
+      "vilify",
+      "misrepresent"
+    ],
+    "antonyms": [
+      "praise",
+      "honour"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Defamation, politics, and reputation.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0031",
+    "word": "tranquil",
+    "pronunciation": "/ˈtræŋkwɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Calm, quiet, and peaceful.",
+    "bengaliMeaning": "শান্ত; নিস্তব্ধ",
+    "detailedExplanation": "A tranquil place or mind is free from disturbance. The word is often used in travel writing and descriptions of nature.",
+    "example": "The garden offered a tranquil escape from the traffic.",
+    "sentenceExplanation": "The garden provided a quiet and peaceful place away from the noisy roads.",
+    "synonyms": [
+      "serene",
+      "peaceful",
+      "placid",
+      "still"
+    ],
+    "antonyms": [
+      "turbulent",
+      "noisy",
+      "agitated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, nature writing, and descriptions of mood.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0117",
+    "word": "transcend",
+    "pronunciation": "/trænˈsend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To go beyond the limits of something.",
+    "bengaliMeaning": "অতিক্রম করা; ছাড়িয়ে যাওয়া",
+    "detailedExplanation": "To transcend is to rise above ordinary limits, categories, or differences. It is often used of art, spirituality, or qualities that surpass expectations.",
+    "example": "Great music can transcend language and culture.",
+    "sentenceExplanation": "Great music can rise above differences of language and culture.",
+    "synonyms": [
+      "surpass",
+      "exceed",
+      "rise above",
+      "overtake"
+    ],
+    "antonyms": [
+      "fall short"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, spirituality, and surpassing limits.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0032",
+    "word": "transcribe",
+    "pronunciation": "/trænˈskraɪb/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To write down spoken words or copy text exactly.",
+    "bengaliMeaning": "লিখিত রূপ দেওয়া; নকল করা",
+    "detailedExplanation": "To transcribe is to turn speech or handwriting into a written record. The word is common in research, medicine, and music.",
+    "example": "The assistant transcribed the interview overnight.",
+    "sentenceExplanation": "The assistant wrote out the whole conversation during the night.",
+    "synonyms": [
+      "write out",
+      "record",
+      "copy",
+      "reproduce"
+    ],
+    "antonyms": [
+      "erase",
+      "delete",
+      "ignore"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Research, journalism, medicine, and music notation.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0118",
+    "word": "transgress",
+    "pronunciation": "/trænzˈɡres/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To break a law, rule, or moral boundary.",
+    "bengaliMeaning": "লঙ্ঘন করা",
+    "detailedExplanation": "To transgress is to go beyond an established limit, especially a moral or legal one. It is more formal than 'break' and often implies a serious violation.",
+    "example": "Anyone who transgresses the code will be fined.",
+    "sentenceExplanation": "Anyone who breaks the code will be fined.",
+    "synonyms": [
+      "violate",
+      "breach",
+      "infringe",
+      "offend"
+    ],
+    "antonyms": [
+      "obey",
+      "comply"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, ethics, and social rules.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0033",
+    "word": "transient",
+    "pronunciation": "/ˈtrænziənt/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Lasting only a short time; a temporary visitor.",
+    "bengaliMeaning": "ক্ষণস্থায়ী; অস্থায়ী",
+    "detailedExplanation": "Transient conditions or feelings pass quickly. As a noun, a transient is someone who stays only briefly, often used in social policy.",
+    "example": "The improvement in the economy proved transient.",
+    "sentenceExplanation": "The economic upturn did not last long.",
+    "synonyms": [
+      "temporary",
+      "fleeting",
+      "ephemeral",
+      "brief"
+    ],
+    "antonyms": [
+      "permanent",
+      "lasting",
+      "enduring"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Economics, medicine, and descriptions of short duration.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0034",
+    "word": "transitory",
+    "pronunciation": "/ˈtrænzɪtri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not permanent; quickly passing.",
+    "bengaliMeaning": "অস্থায়ী; দ্রুত অতিবাহিত",
+    "detailedExplanation": "Transitory is close to 'transient' but often describes phases or states that are part of a process. The word carries a philosophical tone about impermanence.",
+    "example": "The pain was transitory and faded within an hour.",
+    "sentenceExplanation": "The discomfort was temporary and disappeared after about an hour.",
+    "synonyms": [
+      "temporary",
+      "momentary",
+      "fleeting",
+      "impermanent"
+    ],
+    "antonyms": [
+      "permanent",
+      "lasting",
+      "eternal"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Philosophy, medicine, and formal descriptions of change.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0035",
+    "word": "transparent",
+    "pronunciation": "/trænsˈpærənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Easy to see through; open and honest.",
+    "bengaliMeaning": "স্বচ্ছ; প্রকাশ্য ও সৎ",
+    "detailedExplanation": "Transparent glass lets light through, and transparent institutions allow scrutiny. The figurative sense is central to debates about governance.",
+    "example": "The committee promised a transparent process for choosing the site.",
+    "sentenceExplanation": "The committee said the selection of the location would be open to public inspection.",
+    "synonyms": [
+      "clear",
+      "open",
+      "accountable",
+      "candid"
+    ],
+    "antonyms": [
+      "opaque",
+      "secretive",
+      "hidden"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Governance, materials, and communication ethics.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0036",
+    "word": "travesty",
+    "pronunciation": "/ˈtrævəsti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A grotesque or absurd imitation of something serious.",
+    "bengaliMeaning": "উপহাস; বিকৃত অনুকরণ",
+    "detailedExplanation": "A travesty is a mockery of justice, art, or truth, often because something important has been handled badly. The word is a strong condemnation.",
+    "example": "The trial was described as a travesty of justice.",
+    "sentenceExplanation": "Critics said the trial made a mockery of fair legal process.",
+    "synonyms": [
+      "mockery",
+      "parody",
+      "caricature",
+      "sham"
+    ],
+    "antonyms": [
+      "authentic version",
+      "tribute",
+      "honour"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, politics, and arts criticism.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0119",
+    "word": "trenchant",
+    "pronunciation": "/ˈtrentʃənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Incisive, forceful, and clearly expressed.",
+    "bengaliMeaning": "তীক্ষ্ণ ও স্পষ্ট",
+    "detailedExplanation": "Trenchant describes criticism or analysis that cuts to the heart of a matter with clarity and force. It is a compliment for sharp, effective expression.",
+    "example": "Her trenchant analysis exposed the flaw in the plan.",
+    "sentenceExplanation": "Her sharp analysis exposed the flaw in the plan.",
+    "synonyms": [
+      "incisive",
+      "penetrating",
+      "pointed",
+      "forceful"
+    ],
+    "antonyms": [
+      "vague",
+      "weak"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism, analysis, and clear argument.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0037",
+    "word": "trepidation",
+    "pronunciation": "/ˌtrepɪˈdeɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A feeling of fear or anxiety about something to come.",
+    "bengaliMeaning": "আশঙ্কা; ভবিষ্যৎ নিয়ে ভয়",
+    "detailedExplanation": "Trepidation is nervous anticipation, often before a difficult event. The word is more formal and literary than 'nervousness'.",
+    "example": "She opened the results envelope with trepidation.",
+    "sentenceExplanation": "She felt anxious as she opened the envelope containing the results.",
+    "synonyms": [
+      "apprehension",
+      "anxiety",
+      "unease",
+      "misgiving"
+    ],
+    "antonyms": [
+      "confidence",
+      "calm",
+      "assurance"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of anticipation and anxiety.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0120",
+    "word": "tribute",
+    "pronunciation": "/ˈtrɪbjuːt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An act of praise or respect, or a payment to a ruler.",
+    "bengaliMeaning": "শ্রদ্ধাঞ্জলি; কর",
+    "detailedExplanation": "A tribute is something said or done to show admiration, or historically a payment made by one ruler to another as a sign of submission. The praise sense is most common.",
+    "example": "The concert was a tribute to the late composer.",
+    "sentenceExplanation": "The concert was an act of respect for the late composer.",
+    "synonyms": [
+      "homage",
+      "honour",
+      "accolade",
+      "payment"
+    ],
+    "antonyms": [
+      "insult"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Memorials, praise, and historical taxation.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0121",
+    "word": "trite",
+    "pronunciation": "/traɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Overused and therefore lacking freshness or impact.",
+    "bengaliMeaning": "বহুল প্রচলিত; নীরস",
+    "detailedExplanation": "Trite describes an idea or phrase so common that it has lost force, such as a trite saying. It is a criticism of predictability rather than falsehood.",
+    "example": "The speech was full of trite phrases about teamwork.",
+    "sentenceExplanation": "The speech was full of overused phrases about teamwork.",
+    "synonyms": [
+      "hackneyed",
+      "banal",
+      "stale",
+      "commonplace"
+    ],
+    "antonyms": [
+      "original",
+      "fresh"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Writing, speeches, and criticism of cliché.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0122",
+    "word": "triumph",
+    "pronunciation": "/ˈtraɪʌmf/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A great victory or achievement, or to win decisively.",
+    "bengaliMeaning": "বিজয়; মহাসাফল্য",
+    "detailedExplanation": "A triumph is a notable success or the joy of victory. As a verb it means to win or prevail, often after difficulty.",
+    "example": "The rescue was a triumph of careful planning.",
+    "sentenceExplanation": "The rescue was a great success achieved through careful planning.",
+    "synonyms": [
+      "victory",
+      "success",
+      "conquest",
+      "achievement"
+    ],
+    "antonyms": [
+      "defeat",
+      "failure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, achievement, and celebration.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0038",
+    "word": "trivial",
+    "pronunciation": "/ˈtrɪviəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Of little importance or value.",
+    "bengaliMeaning": "তুচ্ছ; নগণ্য",
+    "detailedExplanation": "Trivial matters are too small to deserve much attention. The word can criticise someone for focusing on unimportant details.",
+    "example": "The argument began over a trivial mistake in the invoice.",
+    "sentenceExplanation": "The quarrel started because of a very small error in the bill.",
+    "synonyms": [
+      "insignificant",
+      "petty",
+      "minor",
+      "negligible"
+    ],
+    "antonyms": [
+      "important",
+      "significant",
+      "major"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday conflict and criticism of misplaced priorities.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0039",
+    "word": "truculent",
+    "pronunciation": "/ˈtrʌkjələnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Aggressively defiant and quick to argue.",
+    "bengaliMeaning": "আক্রমণাত্মক; ঝগড়াটে",
+    "detailedExplanation": "A truculent person or statement is hostile and combative, often spoiling for a fight. The word is stronger than 'rude'.",
+    "example": "The minister's truculent response turned a routine question into a confrontation.",
+    "sentenceExplanation": "The minister answered so aggressively that an ordinary question became a fight.",
+    "synonyms": [
+      "belligerent",
+      "combative",
+      "defiant",
+      "pugnacious"
+    ],
+    "antonyms": [
+      "conciliatory",
+      "peaceable",
+      "cooperative"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, negotiation, and descriptions of aggression.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0123",
+    "word": "truncate",
+    "pronunciation": "/trʌŋˈkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To shorten something by cutting off its end.",
+    "bengaliMeaning": "সংক্ষিপ্ত করা; শেষ অংশ কেটে ফেলা",
+    "detailedExplanation": "To truncate is to cut short or remove part of something, such as a text, a line, or a geometric shape. It often implies an abrupt or incomplete ending.",
+    "example": "The editor had to truncate the article for space.",
+    "sentenceExplanation": "The editor had to shorten the article to fit the space.",
+    "synonyms": [
+      "shorten",
+      "cut",
+      "abridge",
+      "clip"
+    ],
+    "antonyms": [
+      "extend",
+      "lengthen"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Editing, mathematics, and data.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0040",
+    "word": "turbid",
+    "pronunciation": "/ˈtɜːbɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cloudy and unclear because of suspended particles.",
+    "bengaliMeaning": "ঘোলা; অস্বচ্ছ",
+    "detailedExplanation": "Turbid water is muddy and hard to see through, and turbid writing or thinking is confused. The word is often used in environmental reports.",
+    "example": "The river ran turbid for days after the landslide.",
+    "sentenceExplanation": "The water in the river was thick and muddy for several days after the landslip.",
+    "synonyms": [
+      "murky",
+      "cloudy",
+      "muddy",
+      "opaque"
+    ],
+    "antonyms": [
+      "clear",
+      "limpid",
+      "transparent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Environmental science and descriptions of unclear water.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0101",
+    "word": "turbulent",
+    "pronunciation": "/ˈtɜːrbjələnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Marked by disorder, conflict, or rough movement.",
+    "bengaliMeaning": "অশান্ত; উত্তাল",
+    "detailedExplanation": "Turbulent describes air or water in violent motion, or a period full of conflict and instability. It implies unpredictable disturbance rather than steady difficulty.",
+    "example": "The country went through a turbulent decade of reform.",
+    "sentenceExplanation": "The country went through a decade of disorder and change.",
+    "synonyms": [
+      "tumultuous",
+      "stormy",
+      "unstable",
+      "chaotic"
+    ],
+    "antonyms": [
+      "calm",
+      "stable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, weather, and periods of change.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0102",
+    "word": "turgid",
+    "pronunciation": "/ˈtɜːrdʒɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Swollen, or pompous and overblown in style.",
+    "bengaliMeaning": "ফোলা; আত্মম্ভরিতাপূর্ণ",
+    "detailedExplanation": "Turgid literally means swollen or distended, and is used critically of writing that is inflated and pompous. The figurative sense is more common in reviews.",
+    "example": "The essay was turgid and full of empty phrases.",
+    "sentenceExplanation": "The essay was pompous and full of empty phrases.",
+    "synonyms": [
+      "bombastic",
+      "inflated",
+      "pompous",
+      "swollen"
+    ],
+    "antonyms": [
+      "concise",
+      "plain"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism, medicine, and style.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0103",
+    "word": "turmoil",
+    "pronunciation": "/ˈtɜːrmɔɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A state of great disturbance or confusion.",
+    "bengaliMeaning": "উত্তাল অবস্থা; বিশৃঙ্খলা",
+    "detailedExplanation": "Turmoil is intense confusion, disorder, or emotional upheaval. It can describe a nation in crisis or a person's inner conflict.",
+    "example": "The company was in turmoil after the chief resigned.",
+    "sentenceExplanation": "The company was in chaos after the chief resigned.",
+    "synonyms": [
+      "upheaval",
+      "chaos",
+      "disorder",
+      "unrest"
+    ],
+    "antonyms": [
+      "calm",
+      "order"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crises, politics, and emotional conflict.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0104",
+    "word": "turpitude",
+    "pronunciation": "/ˈtɜːrpɪtuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Depraved or wicked behaviour.",
+    "bengaliMeaning": "দুর্নীতি; নীচতা",
+    "detailedExplanation": "Turpitude is moral corruption or baseness, often used in legal phrases such as 'moral turpitude'. It implies serious wickedness rather than a minor fault.",
+    "example": "The licence was revoked for moral turpitude.",
+    "sentenceExplanation": "The licence was withdrawn because of morally corrupt conduct.",
+    "synonyms": [
+      "depravity",
+      "wickedness",
+      "baseness",
+      "corruption"
+    ],
+    "antonyms": [
+      "virtue",
+      "integrity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, ethics, and moral judgment.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0105",
+    "word": "tutelage",
+    "pronunciation": "/ˈtuːtəlɪdʒ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Guidance and instruction from a teacher or mentor.",
+    "bengaliMeaning": "অভিভাবকত্ব; শিক্ষাদান",
+    "detailedExplanation": "Tutelage is the state of being under a tutor's care and instruction, or the protective authority of a guardian. It implies personal, sustained teaching.",
+    "example": "Under his tutelage she became a skilled translator.",
+    "sentenceExplanation": "Under his guidance she became a skilled translator.",
+    "synonyms": [
+      "guidance",
+      "instruction",
+      "mentorship",
+      "protection"
+    ],
+    "antonyms": [
+      "neglect"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Education, mentorship, and guardianship.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0106",
+    "word": "twinge",
+    "pronunciation": "/twɪndʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A sudden sharp pain or brief feeling of guilt.",
+    "bengaliMeaning": "হঠাৎ ব্যথা; হালকা অনুশোচনা",
+    "detailedExplanation": "A twinge is a short, sharp sensation, physical or emotional, such as a twinge of pain or guilt. It is brief and usually mild.",
+    "example": "He felt a twinge of guilt about missing the call.",
+    "sentenceExplanation": "He felt a brief pang of guilt about missing the call.",
+    "synonyms": [
+      "pang",
+      "ache",
+      "stab",
+      "spasm"
+    ],
+    "antonyms": [
+      "comfort"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Pain, conscience, and brief sensations.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0107",
+    "word": "tycoon",
+    "pronunciation": "/taɪˈkuːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A wealthy and powerful business leader.",
+    "bengaliMeaning": "ধনকুবের ব্যবসায়ী",
+    "detailedExplanation": "A tycoon is a person of great wealth and influence in industry or finance, often self-made. The word can suggest admiration or criticism of excessive power.",
+    "example": "The shipping tycoon owned half the harbour.",
+    "sentenceExplanation": "The wealthy shipping businessman owned half the harbour.",
+    "synonyms": [
+      "magnate",
+      "mogul",
+      "industrialist",
+      "baron"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, finance, and profiles of wealth.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0108",
+    "word": "tyranny",
+    "pronunciation": "/ˈtɪrəni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Cruel and unjust use of power.",
+    "bengaliMeaning": "স্বৈরাচার; অত্যাচার",
+    "detailedExplanation": "Tyranny is oppressive rule by a single person or small group, marked by abuse of power and denial of rights. It can also describe any cruel domination.",
+    "example": "The revolution was fought against tyranny.",
+    "sentenceExplanation": "The revolution was fought against cruel and unjust rule.",
+    "synonyms": [
+      "despotism",
+      "oppression",
+      "dictatorship",
+      "absolutism"
+    ],
+    "antonyms": [
+      "freedom",
+      "democracy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, history, and human rights.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-t-0109",
+    "word": "tyrant",
+    "pronunciation": "/ˈtaɪrənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A cruel ruler with absolute power.",
+    "bengaliMeaning": "স্বৈরশাসক; অত্যাচারী শাসক",
+    "detailedExplanation": "A tyrant is a ruler who governs arbitrarily and oppressively, or any person who dominates others cruelly. The word is strongly condemnatory.",
+    "example": "The tyrant banned all opposition newspapers.",
+    "sentenceExplanation": "The cruel ruler banned all opposition newspapers.",
+    "synonyms": [
+      "despot",
+      "dictator",
+      "oppressor",
+      "autocrat"
+    ],
+    "antonyms": [
+      "democrat"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, history, and abuse of power.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

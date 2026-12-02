@@ -1,0 +1,2954 @@
+[
+  {
+    "id": "w-v-0041",
+    "word": "vacate",
+    "pronunciation": "/vəˈkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To leave a place or position empty.",
+    "bengaliMeaning": "খালি করা; ছেড়ে যাওয়া",
+    "detailedExplanation": "To vacate is to leave a room, building, job, or position so that it becomes available. It is formal and often used in legal or official contexts.",
+    "example": "Tenants must vacate the building by Friday.",
+    "sentenceExplanation": "The people renting the flats have to leave the building before Friday.",
+    "synonyms": [
+      "leave",
+      "evacuate",
+      "quit",
+      "abandon"
+    ],
+    "antonyms": [
+      "occupy",
+      "fill",
+      "remain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Housing, jobs, and official notices.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0042",
+    "word": "vaccination",
+    "pronunciation": "/ˌvæksɪˈneɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of giving a vaccine to protect against disease.",
+    "bengaliMeaning": "টিকাদান",
+    "detailedExplanation": "Vaccination introduces a weakened or harmless part of a pathogen to train the immune system. It is a public-health measure rather than a treatment for existing illness.",
+    "example": "The campaign increased vaccination rates in rural areas.",
+    "sentenceExplanation": "The campaign helped more people in the countryside receive protective injections.",
+    "synonyms": [
+      "immunization",
+      "inoculation",
+      "injection"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Public health, medicine, and disease prevention.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0001",
+    "word": "vacillate",
+    "pronunciation": "/ˈvæsəleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To keep changing one's mind between options.",
+    "bengaliMeaning": "দ্বিধায় দোলাচল করা; সিদ্ধান্তে অস্থির থাকা",
+    "detailedExplanation": "To vacillate is to waver repeatedly, unable to commit to a choice. The word criticises indecision and is common in political analysis.",
+    "example": "The committee vacillated for weeks before choosing a site.",
+    "sentenceExplanation": "The committee kept changing its mind for weeks before deciding on a location.",
+    "synonyms": [
+      "waver",
+      "hesitate",
+      "dither",
+      "oscillate"
+    ],
+    "antonyms": [
+      "decide",
+      "commit",
+      "resolve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, management, and descriptions of indecision.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0043",
+    "word": "vacuity",
+    "pronunciation": "/væˈkjuːəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Emptiness of mind or meaning; lack of thought.",
+    "bengaliMeaning": "শূন্যতা; চিন্তাহীনতা",
+    "detailedExplanation": "Vacuity is a lack of substance, especially in ideas or expression. It often criticizes speech or writing that sounds impressive but says nothing.",
+    "example": "The speech was polished but full of vacuity.",
+    "sentenceExplanation": "The speech sounded smooth but contained no real ideas.",
+    "synonyms": [
+      "emptiness",
+      "blankness",
+      "inanity",
+      "hollowness"
+    ],
+    "antonyms": [
+      "substance",
+      "depth",
+      "meaning"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of empty rhetoric, art, or thought.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0002",
+    "word": "vacuous",
+    "pronunciation": "/ˈvækjuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing no thought or intelligence; empty.",
+    "bengaliMeaning": "শূন্যগর্ভ; বুদ্ধিহীন",
+    "detailedExplanation": "A vacuous remark sounds meaningful but contains nothing. The word is a sharp criticism of empty rhetoric or shallow entertainment.",
+    "example": "The interview was full of vacuous promises about change.",
+    "sentenceExplanation": "The discussion contained empty assurances about reform without any substance.",
+    "synonyms": [
+      "empty",
+      "mindless",
+      "inane",
+      "hollow"
+    ],
+    "antonyms": [
+      "thoughtful",
+      "substantial",
+      "profound"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of speech, media, and political rhetoric.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vacuous"
+    ]
+  },
+  {
+    "id": "w-v-0044",
+    "word": "vagabond",
+    "pronunciation": "/ˈvæɡəbɒnd/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person who wanders from place to place without a home.",
+    "bengaliMeaning": "ভবঘুরে; ঘুরে বেড়ানো",
+    "detailedExplanation": "A vagabond travels without fixed work or home, often by choice or necessity. The word can be romantic or disapproving depending on tone.",
+    "example": "The old vagabond slept under the bridge.",
+    "sentenceExplanation": "The homeless wanderer slept beneath the bridge.",
+    "synonyms": [
+      "wanderer",
+      "drifter",
+      "nomad",
+      "tramp"
+    ],
+    "antonyms": [
+      "settler",
+      "resident"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Travel, homelessness, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0003",
+    "word": "vagary",
+    "pronunciation": "/ˈveɪɡəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An unexpected and unpredictable change or caprice.",
+    "bengaliMeaning": "খামখেয়ালি পরিবর্তন; অস্থিরতা",
+    "detailedExplanation": "Vagaries are the strange turns of fate, weather, or human behaviour that cannot be planned for. The word is usually plural.",
+    "example": "The harvest depends on the vagaries of the weather.",
+    "sentenceExplanation": "The size of the crop is at the mercy of unpredictable weather conditions.",
+    "synonyms": [
+      "caprice",
+      "whim",
+      "fluctuation",
+      "quirk"
+    ],
+    "antonyms": [
+      "certainty",
+      "regularity",
+      "constancy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Agriculture, economics, and descriptions of unpredictability.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0045",
+    "word": "vagrant",
+    "pronunciation": "/ˈveɪɡrənt/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person without a home or steady work, or wandering.",
+    "bengaliMeaning": "ভবঘুরে; অস্থায়ী",
+    "detailedExplanation": "Vagrant is a legal and social term for someone who wanders without a home or visible means of support. It can sound harsh or outdated, so context matters.",
+    "example": "The city opened a shelter for vagrant men.",
+    "sentenceExplanation": "The city started a place where homeless men could stay.",
+    "synonyms": [
+      "drifter",
+      "tramp",
+      "wanderer",
+      "itinerant"
+    ],
+    "antonyms": [
+      "resident",
+      "settler"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social policy, homelessness, and legal language.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0046",
+    "word": "vague",
+    "pronunciation": "/veɪɡ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not clear or precise in meaning or form.",
+    "bengaliMeaning": "অস্পষ্ট; অনির্দিষ্ট",
+    "detailedExplanation": "Vague describes statements, plans, or memories that lack detail or clear boundaries. It often implies that more precision is needed.",
+    "example": "He gave a vague answer about his plans.",
+    "sentenceExplanation": "His reply about what he would do was not specific.",
+    "synonyms": [
+      "unclear",
+      "ambiguous",
+      "indistinct",
+      "imprecise"
+    ],
+    "antonyms": [
+      "clear",
+      "specific",
+      "definite"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions, plans, memories, and unclear language.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0004",
+    "word": "vain",
+    "pronunciation": "/veɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessively proud of oneself; unsuccessful or pointless.",
+    "bengaliMeaning": "অহংকারী; বৃথা",
+    "detailedExplanation": "Vain can describe vanity or effort that achieves nothing, as in 'a vain attempt'. The two senses are distinguished by context.",
+    "example": "Rescuers made a vain attempt to reach the climbers before nightfall.",
+    "sentenceExplanation": "The rescue team tried without success to get to the climbers before dark.",
+    "synonyms": [
+      "futile",
+      "conceited",
+      "unsuccessful",
+      "proud"
+    ],
+    "antonyms": [
+      "modest",
+      "successful",
+      "effective"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of effort, character, and appearance.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vain"
+    ]
+  },
+  {
+    "id": "w-v-0047",
+    "word": "valediction",
+    "pronunciation": "/ˌvælɪˈdɪkʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A farewell speech or the act of saying goodbye.",
+    "bengaliMeaning": "বিদায়ী ভাষণ; বিদায়",
+    "detailedExplanation": "A valediction is a formal farewell, especially at a graduation or the end of a letter. It is more ceremonial than a simple goodbye.",
+    "example": "His valediction moved the graduating class.",
+    "sentenceExplanation": "His farewell speech touched the students who were graduating.",
+    "synonyms": [
+      "farewell",
+      "goodbye",
+      "leave-taking"
+    ],
+    "antonyms": [
+      "greeting",
+      "welcome"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Graduations, speeches, and formal letters.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0048",
+    "word": "valedictory",
+    "pronunciation": "/ˌvælɪˈdɪktəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a farewell, especially a graduation speech.",
+    "bengaliMeaning": "বিদায়সংক্রান্ত",
+    "detailedExplanation": "Valedictory describes a speech or address given at a farewell, most often by a graduating student. It can also mean any final statement before leaving.",
+    "example": "She delivered the valedictory address at commencement.",
+    "sentenceExplanation": "She gave the farewell speech at the graduation ceremony.",
+    "synonyms": [
+      "farewell",
+      "parting",
+      "final"
+    ],
+    "antonyms": [
+      "welcoming",
+      "inaugural"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Graduation ceremonies and formal farewells.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0049",
+    "word": "valetudinarian",
+    "pronunciation": "/ˌvælɪtjuːdɪˈneriən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person who is excessively concerned with poor health.",
+    "bengaliMeaning": "অতিরিক্ত রোগভীত ব্যক্তি",
+    "detailedExplanation": "A valetudinarian is preoccupied with illness or weakness, often to the point of hypochondria. The word is formal and slightly mocking.",
+    "example": "The valetudinarian complained of a new ailment each week.",
+    "sentenceExplanation": "The man obsessed with his health found a different illness every week.",
+    "synonyms": [
+      "hypochondriac",
+      "invalid",
+      "complainer"
+    ],
+    "antonyms": [
+      "stoic",
+      "robust"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal or humorous descriptions of health anxiety.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0005",
+    "word": "valiant",
+    "pronunciation": "/ˈvæliənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing courage in the face of danger.",
+    "bengaliMeaning": "বীরত্বপূর্ণ; সাহসী",
+    "detailedExplanation": "A valiant effort or fighter shows brave determination, even if the outcome is uncertain. The word is often used in praise of those who face great odds.",
+    "example": "The villagers made a valiant effort to save the bridge.",
+    "sentenceExplanation": "The local people tried bravely to rescue the bridge from destruction.",
+    "synonyms": [
+      "brave",
+      "heroic",
+      "courageous",
+      "intrepid"
+    ],
+    "antonyms": [
+      "cowardly",
+      "timid",
+      "faint-hearted"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Military history, sport, and praise for courage.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0006",
+    "word": "validate",
+    "pronunciation": "/ˈvælɪdeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To confirm that something is true or acceptable.",
+    "bengaliMeaning": "বৈধতা প্রমাণ করা; সমর্থন করা",
+    "detailedExplanation": "To validate is to check or prove that a claim, document, or feeling is legitimate. The word is common in research, law, and emotional support.",
+    "example": "The study was designed to validate the earlier findings.",
+    "sentenceExplanation": "The research aimed to confirm that the previous results were correct.",
+    "synonyms": [
+      "confirm",
+      "verify",
+      "substantiate",
+      "endorse"
+    ],
+    "antonyms": [
+      "invalidate",
+      "disprove",
+      "reject"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Research, law, and formal verification.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0050",
+    "word": "valor",
+    "pronunciation": "/ˈvælər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great courage, especially in battle.",
+    "bengaliMeaning": "বীরত্ব; সাহস",
+    "detailedExplanation": "Valor is courageous behavior in the face of danger, traditionally associated with soldiers. It is a literary and honorific word.",
+    "example": "The soldier was decorated for valor under fire.",
+    "sentenceExplanation": "The soldier received an award for bravery during shooting.",
+    "synonyms": [
+      "bravery",
+      "courage",
+      "heroism",
+      "gallantry"
+    ],
+    "antonyms": [
+      "cowardice",
+      "timidity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military honors, literature, and formal praise.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0051",
+    "word": "valuable",
+    "pronunciation": "/ˈvæljuəbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Worth a lot of money or very useful.",
+    "bengaliMeaning": "মূল্যবান; উপকারী",
+    "detailedExplanation": "Valuable can mean expensive or highly useful, depending on context. It often describes advice, time, or relationships as well as objects.",
+    "example": "Her advice was valuable during the crisis.",
+    "sentenceExplanation": "Her suggestions were very useful when trouble arose.",
+    "synonyms": [
+      "precious",
+      "costly",
+      "useful",
+      "worthwhile"
+    ],
+    "antonyms": [
+      "worthless",
+      "cheap",
+      "useless"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Finance, advice, relationships, and objects.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0052",
+    "word": "value",
+    "pronunciation": "/ˈvæljuː/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The worth of something, or to regard it as important.",
+    "bengaliMeaning": "মূল্য; গুরুত্ব দেওয়া",
+    "detailedExplanation": "Value can be monetary worth or personal importance, and as a verb it means to appreciate or assess something. The context distinguishes price from principle.",
+    "example": "She values honesty more than popularity.",
+    "sentenceExplanation": "She considers honesty more important than being liked.",
+    "synonyms": [
+      "worth",
+      "importance",
+      "appreciate",
+      "prize"
+    ],
+    "antonyms": [
+      "disdain",
+      "worthlessness"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Ethics, economics, relationships, and appraisal.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0053",
+    "word": "vandal",
+    "pronunciation": "/ˈvændəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who deliberately damages property.",
+    "bengaliMeaning": "ভাঙচুরকারী",
+    "detailedExplanation": "A vandal destroys or defaces public or private property, often for fun or protest. The word comes from a historical group but is now general.",
+    "example": "The vandals spray-painted the station walls.",
+    "sentenceExplanation": "The people damaging property painted graffiti on the station walls.",
+    "synonyms": [
+      "destroyer",
+      "defacer",
+      "hooligan",
+      "saboteur"
+    ],
+    "antonyms": [
+      "preserver",
+      "protector"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, public property, and security.",
+    "greRelevance": "Low",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0054",
+    "word": "vandalism",
+    "pronunciation": "/ˈvændəlɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The deliberate destruction or damage of property.",
+    "bengaliMeaning": "ভাঙচুর",
+    "detailedExplanation": "Vandalism is intentional damage to property, ranging from graffiti to broken windows. It is a legal and social problem rather than accidental wear.",
+    "example": "The school spent thousands repairing vandalism.",
+    "sentenceExplanation": "The school paid a large sum to fix damage caused on purpose.",
+    "synonyms": [
+      "destruction",
+      "defacement",
+      "damage",
+      "sabotage"
+    ],
+    "antonyms": [
+      "preservation",
+      "repair"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, urban policy, and property damage.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0007",
+    "word": "vanguard",
+    "pronunciation": "/ˈvænɡɑːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The leading position or group in a movement.",
+    "bengaliMeaning": "অগ্রভাগ; অগ্রণী দল",
+    "detailedExplanation": "The vanguard is the front of an army or the most advanced part of a social movement. The word often praises innovation and leadership.",
+    "example": "The city was in the vanguard of the recycling movement.",
+    "sentenceExplanation": "The city was among the first and most active in promoting recycling.",
+    "synonyms": [
+      "forefront",
+      "frontline",
+      "avant-garde",
+      "leadership"
+    ],
+    "antonyms": [
+      "rear",
+      "rearguard",
+      "fringe"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, art, and descriptions of leadership.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0055",
+    "word": "vanish",
+    "pronunciation": "/ˈvænɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To disappear suddenly or completely.",
+    "bengaliMeaning": "অদৃশ্য হওয়া; হারিয়ে যাওয়া",
+    "detailedExplanation": "To vanish is to disappear, often mysteriously or completely. It is stronger than 'fade' and can describe people, objects, or hopes.",
+    "example": "The keys seemed to vanish from the table.",
+    "sentenceExplanation": "The keys appeared to disappear from the table.",
+    "synonyms": [
+      "disappear",
+      "evaporate",
+      "fade",
+      "depart"
+    ],
+    "antonyms": [
+      "appear",
+      "materialize",
+      "remain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Missing objects, magic, and lost hopes.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0056",
+    "word": "vanity",
+    "pronunciation": "/ˈvænəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive pride in oneself, or something pointless.",
+    "bengaliMeaning": "অহংকার; নিরর্থকতা",
+    "detailedExplanation": "Vanity is excessive concern with appearance or reputation, or the quality of being futile. The two senses appear in phrases like 'vanity project' and 'all is vanity'.",
+    "example": "His vanity was hurt when nobody praised the speech.",
+    "sentenceExplanation": "He felt wounded because no one complimented his talk.",
+    "synonyms": [
+      "conceit",
+      "narcissism",
+      "futility",
+      "emptiness"
+    ],
+    "antonyms": [
+      "humility",
+      "modesty",
+      "worth"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Character criticism, religion, and pointless projects.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0057",
+    "word": "vanquish",
+    "pronunciation": "/ˈvæŋkwɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To defeat thoroughly in battle or competition.",
+    "bengaliMeaning": "সম্পূর্ণভাবে পরাজিত করা",
+    "detailedExplanation": "To vanquish is to overcome an opponent decisively, often in a dramatic or literary context. It implies total defeat rather than a narrow win.",
+    "example": "The general vanquished the invading army.",
+    "sentenceExplanation": "The general completely defeated the army that had invaded.",
+    "synonyms": [
+      "defeat",
+      "conquer",
+      "subdue",
+      "overcome"
+    ],
+    "antonyms": [
+      "lose",
+      "surrender",
+      "yield"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Battles, sport, and dramatic victories.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0008",
+    "word": "vapid",
+    "pronunciation": "/ˈvæpɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Dull and lacking interest or substance.",
+    "bengaliMeaning": "নীরস; উদ্দীপনাহীন",
+    "detailedExplanation": "Vapid conversation or entertainment is flat and forgettable. The word is close to 'vacuous' but emphasises dullness rather than emptiness.",
+    "example": "The party was filled with vapid small talk.",
+    "sentenceExplanation": "The gathering was full of boring, meaningless chatter.",
+    "synonyms": [
+      "dull",
+      "insipid",
+      "bland",
+      "uninspired"
+    ],
+    "antonyms": [
+      "lively",
+      "stimulating",
+      "interesting"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reviews, social observation, and cultural criticism.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0058",
+    "word": "vapor",
+    "pronunciation": "/ˈveɪpər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A substance in gas form, especially one that is usually liquid.",
+    "bengaliMeaning": "বাষ্প",
+    "detailedExplanation": "Vapor is the gaseous state of a substance that is normally liquid or solid at room temperature. It is a scientific term, distinct from visible mist.",
+    "example": "Water vapor rose from the hot pavement.",
+    "sentenceExplanation": "Steam from the heated ground went up into the air.",
+    "synonyms": [
+      "mist",
+      "steam",
+      "fog",
+      "gas"
+    ],
+    "antonyms": [
+      "liquid",
+      "solid"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, chemistry, and descriptions of mist.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0059",
+    "word": "vaporize",
+    "pronunciation": "/ˈveɪpəraɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To turn into vapor or destroy completely.",
+    "bengaliMeaning": "বাষ্পে পরিণত করা; সম্পূর্ণ ধ্বংস করা",
+    "detailedExplanation": "To vaporize is to convert a substance into vapor, or figuratively to obliterate something. The literal sense is scientific; the figurative sense is dramatic.",
+    "example": "The laser can vaporize a thin layer of metal.",
+    "sentenceExplanation": "The laser can turn a very thin layer of metal into gas.",
+    "synonyms": [
+      "evaporate",
+      "dissolve",
+      "obliterate",
+      "annihilate"
+    ],
+    "antonyms": [
+      "condense",
+      "solidify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physics, weapons, and dramatic destruction.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0060",
+    "word": "variability",
+    "pronunciation": "/ˌveriəˈbɪləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of changing or differing over time.",
+    "bengaliMeaning": "পরিবর্তনশীলতা",
+    "detailedExplanation": "Variability is the extent to which something varies, common in statistics and climate science. It describes range and inconsistency rather than a single value.",
+    "example": "The study measured variability in rainfall.",
+    "sentenceExplanation": "The research recorded how much rainfall changed.",
+    "synonyms": [
+      "variation",
+      "inconsistency",
+      "fluctuation",
+      "diversity"
+    ],
+    "antonyms": [
+      "uniformity",
+      "stability"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Statistics, climate, and scientific measurement.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0009",
+    "word": "variable",
+    "pronunciation": "/ˈveəriəbl/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Likely to change; a factor that can vary.",
+    "bengaliMeaning": "পরিবর্তনশীল; চলক",
+    "detailedExplanation": "Variable conditions are not constant, and in research a variable is a factor being measured. The word is neutral and technical.",
+    "example": "The results were affected by variable weather conditions.",
+    "sentenceExplanation": "The outcome was influenced by weather that kept changing.",
+    "synonyms": [
+      "changeable",
+      "fluctuating",
+      "unstable",
+      "factor"
+    ],
+    "antonyms": [
+      "constant",
+      "fixed",
+      "steady"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Science, statistics, and descriptions of conditions.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0061",
+    "word": "variance",
+    "pronunciation": "/ˈveriəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A difference or disagreement, or a statistical measure of spread.",
+    "bengaliMeaning": "পার্থক্য; ভিন্নতা",
+    "detailedExplanation": "Variance can mean a discrepancy between things or a formal statistical measure of how spread out data are. The context signals the technical or everyday sense.",
+    "example": "There was a slight variance between the two reports.",
+    "sentenceExplanation": "The two reports differed a little.",
+    "synonyms": [
+      "difference",
+      "discrepancy",
+      "deviation",
+      "spread"
+    ],
+    "antonyms": [
+      "agreement",
+      "consistency"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Statistics, accounting, and formal comparisons.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0062",
+    "word": "variant",
+    "pronunciation": "/ˈveriənt/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A different version of something.",
+    "bengaliMeaning": "ভিন্ন রূপ; প্রকারভেদ",
+    "detailedExplanation": "A variant is a version that differs from others in some details while remaining related. It is common in language, biology, and product design.",
+    "example": "The new variant spreads more quickly.",
+    "sentenceExplanation": "The newer version of the virus passes between people faster.",
+    "synonyms": [
+      "version",
+      "form",
+      "variation",
+      "type"
+    ],
+    "antonyms": [
+      "original",
+      "standard"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Language, biology, products, and software.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0063",
+    "word": "variation",
+    "pronunciation": "/ˌveriˈeɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A change or difference in condition, amount, or form.",
+    "bengaliMeaning": "পরিবর্তন; ভিন্নতা",
+    "detailedExplanation": "Variation is the fact of differing or changing, and it can refer to a specific version. It is a neutral word used across science, music, and design.",
+    "example": "There is wide variation in prices between shops.",
+    "sentenceExplanation": "Prices differ a great deal from one shop to another.",
+    "synonyms": [
+      "difference",
+      "change",
+      "fluctuation",
+      "diversity"
+    ],
+    "antonyms": [
+      "uniformity",
+      "sameness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, music, prices, and design.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0064",
+    "word": "varied",
+    "pronunciation": "/ˈverid/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Including many different types or features.",
+    "bengaliMeaning": "বিভিন্ন ধরনের; বৈচিত্র্যময়",
+    "detailedExplanation": "Varied describes something made up of different kinds or showing change, often positively. It suggests richness rather than chaotic inconsistency.",
+    "example": "The festival offers a varied program of music and dance.",
+    "sentenceExplanation": "The festival has a diverse schedule of music and dance.",
+    "synonyms": [
+      "diverse",
+      "assorted",
+      "mixed",
+      "eclectic"
+    ],
+    "antonyms": [
+      "uniform",
+      "monotonous",
+      "identical"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Programs, diets, landscapes, and experience.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0010",
+    "word": "variegated",
+    "pronunciation": "/ˈveəriɡeɪtɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Varied in colour or character.",
+    "bengaliMeaning": "বহুবর্ণ; বৈচিত্র্যময়",
+    "detailedExplanation": "Variegated leaves have patterns of different colours, and a variegated group contains many types. The word praises diversity.",
+    "example": "The garden was planted with variegated shrubs.",
+    "sentenceExplanation": "The garden contained bushes with leaves of several different colours.",
+    "synonyms": [
+      "multicoloured",
+      "diverse",
+      "varied",
+      "mottled"
+    ],
+    "antonyms": [
+      "uniform",
+      "monochrome",
+      "homogeneous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, design, and descriptions of diversity.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0065",
+    "word": "varnish",
+    "pronunciation": "/ˈvɑːrnɪʃ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A clear protective coating, or to cover something with it.",
+    "bengaliMeaning": "বার্ণিশ; চকচকে আবরণ",
+    "detailedExplanation": "Varnish is a transparent finish that protects wood or other surfaces. Figuratively, to varnish something is to give it a polished but possibly deceptive appearance.",
+    "example": "The table was protected with a thin layer of varnish.",
+    "sentenceExplanation": "A thin coat of clear finish protected the table.",
+    "synonyms": [
+      "lacquer",
+      "gloss",
+      "coating",
+      "polish"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Woodwork, art, and figurative polishing.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0066",
+    "word": "vary",
+    "pronunciation": "/ˈveri/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To change or differ from something else.",
+    "bengaliMeaning": "পরিবর্তন হওয়া; ভিন্ন হওয়া",
+    "detailedExplanation": "To vary is to undergo change or to differ among members of a group. It is a general verb used in science, pricing, and everyday description.",
+    "example": "Prices vary according to season.",
+    "sentenceExplanation": "The cost changes depending on the time of year.",
+    "synonyms": [
+      "differ",
+      "change",
+      "fluctuate",
+      "range"
+    ],
+    "antonyms": [
+      "remain",
+      "uniform"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Prices, conditions, behavior, and scientific data.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0067",
+    "word": "vascular",
+    "pronunciation": "/ˈvæskjələr/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to blood vessels or the tubes that carry fluids in plants.",
+    "bengaliMeaning": "রক্তনালীসংক্রান্ত; সংবহনতন্ত্রের",
+    "detailedExplanation": "Vascular describes the network of vessels that transport blood in animals or water and nutrients in plants. It is a technical biological term.",
+    "example": "The disease affects the vascular system.",
+    "sentenceExplanation": "The illness harms the network of blood vessels.",
+    "synonyms": [
+      "circulatory",
+      "arterial",
+      "venous"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, biology, and plant science.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0068",
+    "word": "vase",
+    "pronunciation": "/veɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A container used for holding cut flowers.",
+    "bengaliMeaning": "ফুলদানি",
+    "detailedExplanation": "A vase is a decorative container, usually taller than it is wide, for displaying flowers. The word is simple but can appear in discussions of art and ceramics.",
+    "example": "She placed the roses in a glass vase.",
+    "sentenceExplanation": "She put the roses into a clear container for flowers.",
+    "synonyms": [
+      "container",
+      "vessel",
+      "urn",
+      "pot"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Home decoration, flowers, and ceramics.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0069",
+    "word": "vassal",
+    "pronunciation": "/ˈvæsəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who pledged loyalty and service to a lord in return for land.",
+    "bengaliMeaning": "সামন্ত; অধীনস্থ প্রজা",
+    "detailedExplanation": "A vassal held land from a lord and owed military or other service in return. The term belongs to feudal history but can describe someone in a subordinate relationship.",
+    "example": "The vassal swore loyalty to the duke.",
+    "sentenceExplanation": "The lesser noble promised to serve the duke faithfully.",
+    "synonyms": [
+      "servant",
+      "subject",
+      "liegeman",
+      "dependent"
+    ],
+    "antonyms": [
+      "lord",
+      "sovereign"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Feudal history, politics, and dependency.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0011",
+    "word": "vast",
+    "pronunciation": "/vɑːst/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely large in area, amount, or degree.",
+    "bengaliMeaning": "বিশাল; বিপুল",
+    "detailedExplanation": "Vast describes scale that is hard to grasp, from deserts to sums of money. The word is stronger than 'big' and often creates a sense of awe.",
+    "example": "The vast plain stretched beyond the horizon.",
+    "sentenceExplanation": "The enormous flat land extended farther than the eye could see.",
+    "synonyms": [
+      "immense",
+      "enormous",
+      "expansive",
+      "boundless"
+    ],
+    "antonyms": [
+      "tiny",
+      "small",
+      "limited"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Geography, economics, and descriptions of scale.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vast"
+    ]
+  },
+  {
+    "id": "w-v-0070",
+    "word": "vault",
+    "pronunciation": "/vɔːlt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An arched roof or secure room, or to jump over something.",
+    "bengaliMeaning": "খিলান; সুরক্ষিত কক্ষ; লাফ দেওয়া",
+    "detailedExplanation": "A vault is an arched structure or a strongroom for valuables, and as a verb it means to leap over an obstacle. The senses are unrelated but both common.",
+    "example": "The thieves broke into the bank vault.",
+    "sentenceExplanation": "The robbers forced their way into the bank's secure room.",
+    "synonyms": [
+      "strongroom",
+      "arch",
+      "leap",
+      "spring"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Architecture, banking, and athletics.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0012",
+    "word": "vaunt",
+    "pronunciation": "/vɔːnt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To boast about something proudly.",
+    "bengaliMeaning": "গর্ব করে বলা; বড়াই করা",
+    "detailedExplanation": "To vaunt is to display one's achievements or qualities boastfully. The word is literary and usually critical.",
+    "example": "The company vaunted its green credentials while increasing emissions.",
+    "sentenceExplanation": "The firm boasted about being environmentally friendly even though it was producing more pollution.",
+    "synonyms": [
+      "boast",
+      "brag",
+      "trumpet",
+      "flaunt"
+    ],
+    "antonyms": [
+      "downplay",
+      "disparage",
+      "conceal"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Marketing criticism, politics, and literary description.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vaunt"
+    ]
+  },
+  {
+    "id": "w-v-0071",
+    "word": "vaunted",
+    "pronunciation": "/ˈvɔːntɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Praised too highly, often without good reason.",
+    "bengaliMeaning": "অতিরিক্ত প্রশংসিত; দাম্ভিকভাবে প্রচারিত",
+    "detailedExplanation": "Vaunted describes something that has been boasted about, often with the implication that the praise is exaggerated. It is frequently used critically.",
+    "example": "The vaunted new system crashed on its first day.",
+    "sentenceExplanation": "The much-praised new system failed on the day it started.",
+    "synonyms": [
+      "celebrated",
+      "boasted",
+      "trumpeted",
+      "acclaimed"
+    ],
+    "antonyms": [
+      "unheralded",
+      "modest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Marketing, politics, and criticism of hype.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0072",
+    "word": "veer",
+    "pronunciation": "/vɪr/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To change direction suddenly.",
+    "bengaliMeaning": "হঠাৎ দিক পরিবর্তন করা",
+    "detailedExplanation": "To veer is to turn sharply or change course, literally or figuratively. It often describes wind, vehicles, or a conversation moving unexpectedly.",
+    "example": "The car veered off the road.",
+    "sentenceExplanation": "The vehicle turned suddenly and left the road.",
+    "synonyms": [
+      "swerve",
+      "turn",
+      "deviate",
+      "shift"
+    ],
+    "antonyms": [
+      "continue",
+      "straighten"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Driving, wind, and changing opinions.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0073",
+    "word": "vegetable",
+    "pronunciation": "/ˈvedʒtəbəl/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A plant grown for food, or relating to plants.",
+    "bengaliMeaning": "সবজি; উদ্ভিজ্জ",
+    "detailedExplanation": "A vegetable is an edible plant or part of one, used in cooking. The word is everyday and foundational rather than specialized.",
+    "example": "She added fresh vegetables to the soup.",
+    "sentenceExplanation": "She put newly picked plants into the soup.",
+    "synonyms": [
+      "produce",
+      "greens",
+      "plant"
+    ],
+    "antonyms": [
+      "meat"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Food, cooking, nutrition, and farming.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0074",
+    "word": "vegetation",
+    "pronunciation": "/ˌvedʒəˈteɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Plants in general, especially those covering an area.",
+    "bengaliMeaning": "উদ্ভিদসমূহ; গাছপালা",
+    "detailedExplanation": "Vegetation refers to the plant life of a region, often described by type or density. It is a collective and ecological term.",
+    "example": "Dense vegetation covered the hillside.",
+    "sentenceExplanation": "Thick plant growth covered the side of the hill.",
+    "synonyms": [
+      "plants",
+      "flora",
+      "greenery",
+      "foliage"
+    ],
+    "antonyms": [
+      "barrenness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Ecology, geography, and landscape description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0075",
+    "word": "vehemence",
+    "pronunciation": "/ˈviːəməns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Intensity of feeling or force in expression.",
+    "bengaliMeaning": "তীব্রতা; আবেগের প্রাবল্য",
+    "detailedExplanation": "Vehemence is the strength of emotion behind a statement or action. It can be admirable or alarming, depending on whether the force seems justified.",
+    "example": "She denied the accusation with unexpected vehemence.",
+    "sentenceExplanation": "She rejected the charge with surprisingly strong feeling.",
+    "synonyms": [
+      "intensity",
+      "fervor",
+      "passion",
+      "force"
+    ],
+    "antonyms": [
+      "mildness",
+      "apathy",
+      "calm"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Arguments, speeches, and emotional confrontations.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0013",
+    "word": "vehement",
+    "pronunciation": "/ˈviːəmənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing very strong feeling or force.",
+    "bengaliMeaning": "প্রবল; তীব্র আবেগপূর্ণ",
+    "detailedExplanation": "A vehement denial or protest is forceful and passionate. The word can describe sincere conviction or aggressive insistence.",
+    "example": "She issued a vehement denial of the allegations.",
+    "sentenceExplanation": "She strongly and forcefully rejected the accusations.",
+    "synonyms": [
+      "fierce",
+      "passionate",
+      "forceful",
+      "intense"
+    ],
+    "antonyms": [
+      "mild",
+      "half-hearted",
+      "indifferent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, law, and descriptions of strong feeling.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vehement"
+    ]
+  },
+  {
+    "id": "w-v-0076",
+    "word": "veil",
+    "pronunciation": "/veɪl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A piece of cloth worn to cover the face, or to conceal something.",
+    "bengaliMeaning": "ঘোমটা; আবরণ; ঢেকে রাখা",
+    "detailedExplanation": "A veil is a covering cloth, and as a verb it means to hide or obscure. Figuratively, it can describe secrecy or a thin layer that disguises reality.",
+    "example": "A thin veil of mist covered the valley.",
+    "sentenceExplanation": "A light layer of mist hid the valley.",
+    "synonyms": [
+      "cover",
+      "screen",
+      "shroud",
+      "cloak"
+    ],
+    "antonyms": [
+      "reveal",
+      "expose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Clothing, weather, and figurative concealment.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0077",
+    "word": "vein",
+    "pronunciation": "/veɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A tube that carries blood, or a distinct style or mood.",
+    "bengaliMeaning": "শিরা; বিশেষ ধারা বা মেজাজ",
+    "detailedExplanation": "A vein is a blood vessel returning blood to the heart, but the word also describes a layer of mineral in rock or a particular tone in writing. Context makes the sense clear.",
+    "example": "The doctor found a suitable vein in his arm.",
+    "sentenceExplanation": "The doctor located a blood vessel in his arm that could be used.",
+    "synonyms": [
+      "blood vessel",
+      "streak",
+      "layer",
+      "mood"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Anatomy, geology, and descriptions of style.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0078",
+    "word": "velocity",
+    "pronunciation": "/vəˈlɒsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The speed of something moving in a particular direction.",
+    "bengaliMeaning": "বেগ; গতিবেগ",
+    "detailedExplanation": "Velocity is speed combined with direction, a technical term in physics. In everyday writing it often means simply speed, especially of fast movement.",
+    "example": "The velocity of the river increased after the rain.",
+    "sentenceExplanation": "The river flowed faster after the rainfall.",
+    "synonyms": [
+      "speed",
+      "pace",
+      "rate",
+      "momentum"
+    ],
+    "antonyms": [
+      "stillness",
+      "slowness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physics, traffic, and descriptions of fast movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0079",
+    "word": "velvet",
+    "pronunciation": "/ˈvelvɪt/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A soft fabric with a thick pile, or something soft like it.",
+    "bengaliMeaning": "মখমল; কোমল",
+    "detailedExplanation": "Velvet is a rich fabric with a smooth, dense surface. The word often suggests luxury and softness, and can describe textures or tones that feel similarly smooth.",
+    "example": "The curtains were made of deep red velvet.",
+    "sentenceExplanation": "The window coverings were made from a soft, thick red cloth.",
+    "synonyms": [
+      "plush",
+      "silk",
+      "fabric",
+      "softness"
+    ],
+    "antonyms": [
+      "roughness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fashion, interiors, and descriptions of texture.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0014",
+    "word": "venal",
+    "pronunciation": "/ˈviːnl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Willing to act dishonestly in exchange for money.",
+    "bengaliMeaning": "ঘুষখোর; অর্থের বিনিময়ে অসাধু",
+    "detailedExplanation": "A venal official can be bought, unlike a venial fault which is minor. The words are often confused, but venal always concerns corruption.",
+    "example": "The investigation exposed a venal inspector who ignored safety violations.",
+    "sentenceExplanation": "The inquiry revealed an official who took money and overlooked dangerous breaches.",
+    "synonyms": [
+      "corrupt",
+      "bribable",
+      "dishonest",
+      "mercenary"
+    ],
+    "antonyms": [
+      "incorruptible",
+      "honest",
+      "principled"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political corruption, law, and moral criticism.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0080",
+    "word": "venality",
+    "pronunciation": "/vɪˈnæləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Willingness to be bribed or to act dishonestly for money.",
+    "bengaliMeaning": "ঘুষখোরতা; অর্থের বিনিময়ে অসাধুতা",
+    "detailedExplanation": "Venality is the quality of being open to bribery or corrupt gain. It usually criticizes officials or institutions that can be bought.",
+    "example": "The investigation exposed venality among local officials.",
+    "sentenceExplanation": "The inquiry revealed that local officials could be bribed.",
+    "synonyms": [
+      "corruption",
+      "bribery",
+      "dishonesty",
+      "mercenariness"
+    ],
+    "antonyms": [
+      "integrity",
+      "honesty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, law, and official corruption.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0081",
+    "word": "vend",
+    "pronunciation": "/vend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To sell goods, especially in a small shop or machine.",
+    "bengaliMeaning": "বিক্রি করা; বিক্রয় করা",
+    "detailedExplanation": "To vend is to sell, often in a formal or commercial context. It appears in words like vendor and vending machine.",
+    "example": "Local farmers vend their produce at the market.",
+    "sentenceExplanation": "Local farmers sell their crops at the market.",
+    "synonyms": [
+      "sell",
+      "market",
+      "retail",
+      "peddle"
+    ],
+    "antonyms": [
+      "buy",
+      "purchase"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Retail, markets, and commercial transactions.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0015",
+    "word": "vendetta",
+    "pronunciation": "/venˈdetə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long bitter feud or campaign of revenge.",
+    "bengaliMeaning": "প্রতিশোধের দীর্ঘ দ্বন্দ্ব",
+    "detailedExplanation": "A vendetta is a prolonged campaign against a person or group, driven by resentment. The word can be literal, as in family feuds, or figurative in politics.",
+    "example": "The minister accused the newspaper of conducting a personal vendetta.",
+    "sentenceExplanation": "The minister claimed the paper was waging a long campaign against him out of spite.",
+    "synonyms": [
+      "feud",
+      "blood feud",
+      "campaign",
+      "revenge"
+    ],
+    "antonyms": [
+      "reconciliation",
+      "truce",
+      "forgiveness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, crime reporting, and family history.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0082",
+    "word": "vendor",
+    "pronunciation": "/ˈvendər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or company that sells something.",
+    "bengaliMeaning": "বিক্রেতা; সরবরাহকারী",
+    "detailedExplanation": "A vendor sells goods or services, often at a market, event, or as a business supplier. It is a neutral commercial term.",
+    "example": "The vendor sold fresh bread from a small stall.",
+    "sentenceExplanation": "The seller offered newly baked bread from a little stand.",
+    "synonyms": [
+      "seller",
+      "supplier",
+      "merchant",
+      "trader"
+    ],
+    "antonyms": [
+      "buyer",
+      "customer"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Markets, procurement, and business contracts.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0016",
+    "word": "veneer",
+    "pronunciation": "/vəˈnɪə/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A thin decorative surface; a superficial appearance.",
+    "bengaliMeaning": "বাইরের আস্তরণ; বাহ্যিক চাকচিক্য",
+    "detailedExplanation": "A veneer of politeness or civilisation is a thin layer covering something rougher underneath. The word often criticises hypocrisy.",
+    "example": "The meeting maintained a veneer of civility despite the anger.",
+    "sentenceExplanation": "People stayed outwardly polite even though they were furious.",
+    "synonyms": [
+      "facade",
+      "surface",
+      "gloss",
+      "mask"
+    ],
+    "antonyms": [
+      "substance",
+      "reality",
+      "depth"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social criticism, design, and literary description.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0017",
+    "word": "venerable",
+    "pronunciation": "/ˈvenərəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deserving respect because of age, wisdom, or character.",
+    "bengaliMeaning": "শ্রদ্ধেয়; প্রাচীন ও সম্মানিত",
+    "detailedExplanation": "A venerable institution or person commands respect earned over time. The word is formal and often used in tributes.",
+    "example": "The venerable society has published its journal for two centuries.",
+    "sentenceExplanation": "The respected organisation has been producing its publication for two hundred years.",
+    "synonyms": [
+      "respected",
+      "esteemed",
+      "revered",
+      "honoured"
+    ],
+    "antonyms": [
+      "disreputable",
+      "contemptible",
+      "unknown"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Institutions, biography, and formal tribute.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0018",
+    "word": "venerate",
+    "pronunciation": "/ˈvenəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To regard with deep respect or reverence.",
+    "bengaliMeaning": "গভীর শ্রদ্ধা করা; পূজা করা",
+    "detailedExplanation": "To venerate is to honour someone or something as sacred or exceptionally worthy. The word is stronger than 'admire'.",
+    "example": "The village still venerates the doctor who ended the epidemic.",
+    "sentenceExplanation": "The community continues to honour deeply the physician who stopped the outbreak.",
+    "synonyms": [
+      "revere",
+      "worship",
+      "honour",
+      "esteem"
+    ],
+    "antonyms": [
+      "despise",
+      "scorn",
+      "disrespect"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, history, and formal tribute.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0083",
+    "word": "vengeance",
+    "pronunciation": "/ˈvendʒəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Punishment inflicted in return for a wrong.",
+    "bengaliMeaning": "প্রতিশোধ; প্রতিহিংসা",
+    "detailedExplanation": "Vengeance is retaliation for harm, often driven by anger rather than justice. It is stronger and more personal than punishment imposed by law.",
+    "example": "He sought vengeance for his brother's death.",
+    "sentenceExplanation": "He wanted to punish those responsible for his brother's death.",
+    "synonyms": [
+      "revenge",
+      "retribution",
+      "reprisal",
+      "retaliation"
+    ],
+    "antonyms": [
+      "forgiveness",
+      "mercy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Conflict, crime, and dramatic narratives.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0084",
+    "word": "vengeful",
+    "pronunciation": "/ˈvendʒfəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Eager to punish someone for a wrong.",
+    "bengaliMeaning": "প্রতিশোধপরায়ণ",
+    "detailedExplanation": "A vengeful person wants to hurt those who have harmed them. The word is critical and suggests that the desire for retaliation has become a consuming motive.",
+    "example": "The vengeful king ordered the village burned.",
+    "sentenceExplanation": "The king, wanting revenge, commanded that the village be set on fire.",
+    "synonyms": [
+      "revengeful",
+      "spiteful",
+      "retaliatory",
+      "bitter"
+    ],
+    "antonyms": [
+      "forgiving",
+      "merciful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Character descriptions, conflict, and fiction.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0019",
+    "word": "venial",
+    "pronunciation": "/ˈviːniəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "A minor fault that can be forgiven.",
+    "bengaliMeaning": "ক্ষমাযোগ্য; সামান্য দোষ",
+    "detailedExplanation": "A venial sin or error is slight and does not deserve severe punishment. The word is often contrasted with 'mortal' in religious language.",
+    "example": "The judge treated the omission as a venial error rather than fraud.",
+    "sentenceExplanation": "The judge regarded the failure to include something as a small mistake, not dishonesty.",
+    "synonyms": [
+      "forgivable",
+      "minor",
+      "pardonable",
+      "trivial"
+    ],
+    "antonyms": [
+      "unforgivable",
+      "grave",
+      "mortal"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, law, and moral judgement.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/venial"
+    ]
+  },
+  {
+    "id": "w-v-0085",
+    "word": "venison",
+    "pronunciation": "/ˈvenɪsən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The meat of a deer.",
+    "bengaliMeaning": "হরিণের মাংস",
+    "detailedExplanation": "Venison is deer meat used as food, especially in hunting and traditional cooking. It is a specific culinary term rather than a general word for meat.",
+    "example": "The restaurant serves venison with wild berries.",
+    "sentenceExplanation": "The restaurant offers deer meat accompanied by wild fruit.",
+    "synonyms": [
+      "deer meat",
+      "game",
+      "meat"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Cooking, hunting, and restaurant menus.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0020",
+    "word": "venomous",
+    "pronunciation": "/ˈvenəməs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Producing poison; full of bitter hatred.",
+    "bengaliMeaning": "বিষাক্ত; বিদ্বেষপূর্ণ",
+    "detailedExplanation": "Venomous animals inject poison, and venomous remarks are full of malice. The figurative sense is common in political writing.",
+    "example": "The debate was marked by venomous personal attacks.",
+    "sentenceExplanation": "The discussion was dominated by bitter and hateful insults.",
+    "synonyms": [
+      "poisonous",
+      "spiteful",
+      "malicious",
+      "virulent"
+    ],
+    "antonyms": [
+      "harmless",
+      "kind",
+      "benevolent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Biology, politics, and descriptions of hostile speech.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0086",
+    "word": "vent",
+    "pronunciation": "/vent/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An opening for air or liquid, or to express strong feelings.",
+    "bengaliMeaning": "ছিদ্র; বাতাসের পথ; আবেগ প্রকাশ করা",
+    "detailedExplanation": "A vent lets air, gas, or liquid escape, and as a verb it means to release feelings or opinions. The figurative sense often implies relief rather than careful discussion.",
+    "example": "She vented her frustration to a friend.",
+    "sentenceExplanation": "She expressed her annoyance to a friend to feel better.",
+    "synonyms": [
+      "opening",
+      "outlet",
+      "release",
+      "express"
+    ],
+    "antonyms": [
+      "suppress",
+      "block"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Buildings, machinery, and emotional expression.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0087",
+    "word": "ventilate",
+    "pronunciation": "/ˈventɪleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To allow fresh air into a room or discuss an issue openly.",
+    "bengaliMeaning": "বাতাস চলাচল করানো; খোলাখুলি আলোচনা করা",
+    "detailedExplanation": "To ventilate is to supply fresh air or, figuratively, to bring an issue into open discussion. The physical sense is common in building and health contexts.",
+    "example": "Open the windows to ventilate the kitchen.",
+    "sentenceExplanation": "Open the windows so fresh air can enter the kitchen.",
+    "synonyms": [
+      "air",
+      "freshen",
+      "circulate",
+      "discuss"
+    ],
+    "antonyms": [
+      "stifle",
+      "seal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Buildings, health, and open discussion.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0088",
+    "word": "venture",
+    "pronunciation": "/ˈventʃər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A risky new project, or to dare to do something.",
+    "bengaliMeaning": "উদ্যোগ; ঝুঁকি নেওয়া",
+    "detailedExplanation": "A venture is a business or activity involving risk, and as a verb it means to dare to go or say something. It implies willingness to accept uncertainty.",
+    "example": "They launched a new venture in renewable energy.",
+    "sentenceExplanation": "They started a risky new business in clean energy.",
+    "synonyms": [
+      "enterprise",
+      "undertaking",
+      "risk",
+      "dare"
+    ],
+    "antonyms": [
+      "avoid",
+      "withdraw"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, exploration, and personal risk.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0089",
+    "word": "venue",
+    "pronunciation": "/ˈvenjuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The place where an event happens.",
+    "bengaliMeaning": "অনুষ্ঠানের স্থান; মিলনস্থল",
+    "detailedExplanation": "A venue is the location of a concert, meeting, trial, or sports event. It is a neutral organizational word common in planning.",
+    "example": "The venue can hold two thousand people.",
+    "sentenceExplanation": "The place chosen for the event has room for two thousand people.",
+    "synonyms": [
+      "location",
+      "site",
+      "place",
+      "setting"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Events, law, sport, and event planning.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0021",
+    "word": "veracity",
+    "pronunciation": "/vəˈræsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Truthfulness or accuracy.",
+    "bengaliMeaning": "সত্যতা; নির্ভুলতা",
+    "detailedExplanation": "Veracity is the quality of being true or accurate, whether of a person or a report. The word is common in journalism and law.",
+    "example": "The veracity of the witness's account was tested in court.",
+    "sentenceExplanation": "The truthfulness of what the witness said was examined during the trial.",
+    "synonyms": [
+      "truthfulness",
+      "accuracy",
+      "honesty",
+      "reliability"
+    ],
+    "antonyms": [
+      "falsehood",
+      "dishonesty",
+      "inaccuracy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, law, and research integrity.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0090",
+    "word": "veranda",
+    "pronunciation": "/vəˈrændə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A covered platform attached to the outside of a house.",
+    "bengaliMeaning": "বারান্দা; ঘরের বাইরের ছাউনিযুক্ত অংশ",
+    "detailedExplanation": "A veranda is a roofed outdoor area along the side of a house, used for sitting or drying things. The spelling 'verandah' is also common.",
+    "example": "They drank tea on the veranda at sunset.",
+    "sentenceExplanation": "They had tea on the covered porch as the sun went down.",
+    "synonyms": [
+      "porch",
+      "gallery",
+      "balcony",
+      "terrace"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Architecture, homes, and warm-climate living.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0091",
+    "word": "verbal",
+    "pronunciation": "/ˈvɜːrbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to words or spoken language.",
+    "bengaliMeaning": "মৌখিক; শব্দসংক্রান্ত",
+    "detailedExplanation": "Verbal means connected with words, and often specifically spoken rather than written. In careful usage it does not mean 'wordy' or 'hostile' unless context makes that clear.",
+    "example": "They reached a verbal agreement before signing.",
+    "sentenceExplanation": "They agreed by speaking before anything was written down.",
+    "synonyms": [
+      "spoken",
+      "oral",
+      "linguistic",
+      "worded"
+    ],
+    "antonyms": [
+      "written",
+      "nonverbal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Communication, contracts, and language.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0092",
+    "word": "verbalize",
+    "pronunciation": "/ˈvɜːrbəlaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To express something in words.",
+    "bengaliMeaning": "শব্দে প্রকাশ করা",
+    "detailedExplanation": "To verbalize is to put a thought or feeling into words, especially when it was previously unspoken. It is common in psychology and communication advice.",
+    "example": "He struggled to verbalize his fear.",
+    "sentenceExplanation": "He found it hard to put his fear into words.",
+    "synonyms": [
+      "articulate",
+      "express",
+      "utter",
+      "phrase"
+    ],
+    "antonyms": [
+      "suppress",
+      "hide"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Therapy, communication, and self-expression.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0093",
+    "word": "verbatim",
+    "pronunciation": "/vɜːrˈbeɪtɪm/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "Using exactly the same words as the original.",
+    "bengaliMeaning": "হুবহু শব্দে; অবিকল",
+    "detailedExplanation": "Verbatim means word for word, without paraphrasing or summarizing. It is common in reporting, law, and transcription.",
+    "example": "The report quoted the witness verbatim.",
+    "sentenceExplanation": "The report repeated the witness's exact words.",
+    "synonyms": [
+      "word-for-word",
+      "exact",
+      "literal",
+      "faithful"
+    ],
+    "antonyms": [
+      "paraphrased",
+      "summarized"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reporting, law, transcription, and translation.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0022",
+    "word": "verbose",
+    "pronunciation": "/vɜːˈbəʊs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Using more words than necessary.",
+    "bengaliMeaning": "বহুকথা; অপ্রয়োজনীয় শব্দবহুল",
+    "detailedExplanation": "Verbose writing or speech is long-winded and harder to follow than it needs to be. The word is a criticism of style, not of the speaker's knowledge.",
+    "example": "The report was so verbose that the main finding was buried.",
+    "sentenceExplanation": "The document used so many words that the key conclusion was hard to find.",
+    "synonyms": [
+      "wordy",
+      "long-winded",
+      "prolix",
+      "rambling"
+    ],
+    "antonyms": [
+      "concise",
+      "succinct",
+      "terse"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Editing, academic feedback, and criticism of style.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0023",
+    "word": "verdant",
+    "pronunciation": "/ˈvɜːdnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Green with growing plants.",
+    "bengaliMeaning": "সবুজে ভরা; ঘন সবুজ",
+    "detailedExplanation": "Verdant describes land covered in lush green vegetation. The word is literary and often used in travel and nature writing.",
+    "example": "The valley remained verdant even in the dry season.",
+    "sentenceExplanation": "The valley stayed covered in green plants even during the dry months.",
+    "synonyms": [
+      "lush",
+      "green",
+      "leafy",
+      "fertile"
+    ],
+    "antonyms": [
+      "barren",
+      "arid",
+      "dry"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Travel writing, poetry, and landscape description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0094",
+    "word": "verdict",
+    "pronunciation": "/ˈvɜːrdɪkt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A decision reached by a jury or a considered judgment.",
+    "bengaliMeaning": "রায়; সিদ্ধান্ত",
+    "detailedExplanation": "A verdict is a formal decision, especially by a jury, or a considered opinion after evidence. It implies that a judgment has been reached.",
+    "example": "The jury returned a verdict of not guilty.",
+    "sentenceExplanation": "The jury decided that the accused was not guilty.",
+    "synonyms": [
+      "judgment",
+      "decision",
+      "ruling",
+      "finding"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Courts, investigations, and formal judgments.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0095",
+    "word": "verdure",
+    "pronunciation": "/ˈvɜːrdʒər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Green vegetation or the freshness of green plants.",
+    "bengaliMeaning": "সবুজ গাছপালা; সতেজ সবুজ",
+    "detailedExplanation": "Verdure is the green color and growth of healthy plants, often used in literary landscape description. It suggests lushness and life.",
+    "example": "The valley was covered in fresh spring verdure.",
+    "sentenceExplanation": "The valley was full of new green plant growth.",
+    "synonyms": [
+      "greenery",
+      "foliage",
+      "vegetation",
+      "lushness"
+    ],
+    "antonyms": [
+      "barrenness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary landscape description and nature writing.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0096",
+    "word": "verge",
+    "pronunciation": "/vɜːrdʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The edge of something, or to be close to a state.",
+    "bengaliMeaning": "প্রান্ত; নিকটে হওয়া",
+    "detailedExplanation": "A verge is a border or edge, and the verb 'verge on' means to come close to a particular quality or state. It often appears in phrases like 'on the verge of tears'.",
+    "example": "The company is on the verge of collapse.",
+    "sentenceExplanation": "The company is very close to failing completely.",
+    "synonyms": [
+      "edge",
+      "brink",
+      "threshold",
+      "border"
+    ],
+    "antonyms": [
+      "center",
+      "middle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Edges, thresholds, and approaching states.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0097",
+    "word": "verification",
+    "pronunciation": "/ˌverɪfɪˈkeɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The process of checking that something is true or accurate.",
+    "bengaliMeaning": "যাচাই; সত্যতা প্রমাণ",
+    "detailedExplanation": "Verification is the act of confirming facts, identities, or claims through evidence. It is central to research, security, and quality control.",
+    "example": "The agency requires verification of every application.",
+    "sentenceExplanation": "The office needs each application to be checked for accuracy.",
+    "synonyms": [
+      "confirmation",
+      "validation",
+      "proof",
+      "authentication"
+    ],
+    "antonyms": [
+      "disproof",
+      "refutation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Research, security, and quality control.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0024",
+    "word": "verify",
+    "pronunciation": "/ˈverɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To check or prove that something is true.",
+    "bengaliMeaning": "যাচাই করা; সত্যতা প্রমাণ করা",
+    "detailedExplanation": "To verify is to confirm facts through evidence or careful checking. The word is central to research, auditing, and journalism.",
+    "example": "The newspaper failed to verify the claims before publication.",
+    "sentenceExplanation": "The paper did not check whether the assertions were true before printing them.",
+    "synonyms": [
+      "confirm",
+      "validate",
+      "authenticate",
+      "substantiate"
+    ],
+    "antonyms": [
+      "disprove",
+      "refute",
+      "assume"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Research, auditing, and fact-checking.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0025",
+    "word": "verisimilitude",
+    "pronunciation": "/ˌverɪsɪˈmɪlɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The appearance of being true or realistic.",
+    "bengaliMeaning": "সত্যের আভাস; বাস্তবসম্মত দেখানো",
+    "detailedExplanation": "Verisimilitude is the quality that makes fiction or a performance feel believable. The word is common in literary and film criticism.",
+    "example": "The novel's verisimilitude comes from small details about work and money.",
+    "sentenceExplanation": "The book feels realistic because of its precise touches about jobs and finances.",
+    "synonyms": [
+      "realism",
+      "plausibility",
+      "authenticity",
+      "credibility"
+    ],
+    "antonyms": [
+      "implausibility",
+      "artificiality",
+      "fantasy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary theory, film criticism, and narrative analysis.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0098",
+    "word": "veritable",
+    "pronunciation": "/ˈverɪtəbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Used to emphasize that something is truly what it is called.",
+    "bengaliMeaning": "সত্যিকার; প্রকৃত অর্থে",
+    "detailedExplanation": "Veritable is an intensifier meaning genuine or worthy of the name, often used before a metaphor. It stresses that a description is accurate rather than exaggerated.",
+    "example": "The archive is a veritable treasure house of local history.",
+    "sentenceExplanation": "The collection is genuinely a rich store of local history.",
+    "synonyms": [
+      "genuine",
+      "actual",
+      "true",
+      "real"
+    ],
+    "antonyms": [
+      "false",
+      "pretended"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Emphatic description, journalism, and literary prose.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0100",
+    "word": "vermilion",
+    "pronunciation": "/vərˈmɪliən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A bright red or scarlet color.",
+    "bengaliMeaning": "উজ্জ্বল লাল; সিঁদুরলাল",
+    "detailedExplanation": "Vermilion is a vivid red pigment or color, often associated with lacquer, paint, and traditional art. It is a descriptive color word with a slightly literary feel.",
+    "example": "The temple doors were painted vermilion.",
+    "sentenceExplanation": "The doors of the temple were coated in bright red paint.",
+    "synonyms": [
+      "scarlet",
+      "crimson",
+      "red",
+      "cinnabar"
+    ],
+    "antonyms": [
+      "pale",
+      "colorless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, architecture, and vivid color description.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0099",
+    "word": "vermin",
+    "pronunciation": "/ˈvɜːrmɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Small animals that are harmful or troublesome, or despised people.",
+    "bengaliMeaning": "ক্ষতিকর পোকামাকড় বা প্রাণী; ঘৃণ্য ব্যক্তি",
+    "detailedExplanation": "Vermin refers collectively to pests such as rats and insects, and can be used insultingly for people considered worthless. The figurative use is dehumanizing.",
+    "example": "The old barn was overrun with vermin.",
+    "sentenceExplanation": "The old farm building was full of harmful pests.",
+    "synonyms": [
+      "pests",
+      "parasites",
+      "rodents",
+      "scum"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Pest control, hygiene, and hostile descriptions of people.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0026",
+    "word": "vernacular",
+    "pronunciation": "/vəˈnækjələ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "The everyday language of a region or group.",
+    "bengaliMeaning": "স্থানীয় ভাষা; চলিত ভাষা",
+    "detailedExplanation": "The vernacular is the ordinary speech of ordinary people, as opposed to formal or literary language. The word can celebrate accessibility or mark something as local.",
+    "example": "The pamphlet was written in the vernacular so that everyone could understand it.",
+    "sentenceExplanation": "The booklet used everyday local language so all readers could follow it.",
+    "synonyms": [
+      "dialect",
+      "local language",
+      "colloquial",
+      "everyday speech"
+    ],
+    "antonyms": [
+      "formal language",
+      "Latin",
+      "jargon"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Linguistics, literature, and cultural history.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vernacular"
+    ]
+  },
+  {
+    "id": "w-v-0027",
+    "word": "versatile",
+    "pronunciation": "/ˈvɜːsətaɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Able to be used for many different purposes.",
+    "bengaliMeaning": "বহুমুখী; নানা কাজে ব্যবহারযোগ্য",
+    "detailedExplanation": "A versatile tool, actor, or material adapts to many roles. The word is a strong compliment about range.",
+    "example": "The versatile space serves as a classroom by day and a theatre by night.",
+    "sentenceExplanation": "The room can be used as a teaching area in the daytime and a performance venue in the evening.",
+    "synonyms": [
+      "adaptable",
+      "multipurpose",
+      "flexible",
+      "all-round"
+    ],
+    "antonyms": [
+      "limited",
+      "single-purpose",
+      "inflexible"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Design, careers, and praise for adaptability.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/versatile"
+    ]
+  },
+  {
+    "id": "w-v-0028",
+    "word": "vertigo",
+    "pronunciation": "/ˈvɜːtɪɡəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sensation of dizziness and loss of balance.",
+    "bengaliMeaning": "মাথা ঘোরা; ভারসাম্যহীনতার অনুভূতি",
+    "detailedExplanation": "Vertigo is the feeling that one or the surroundings are spinning, often caused by inner-ear problems. The word can also describe emotional disorientation.",
+    "example": "He suffered from vertigo on the narrow bridge.",
+    "sentenceExplanation": "The narrow bridge made him feel dizzy and unsteady.",
+    "synonyms": [
+      "dizziness",
+      "giddiness",
+      "light-headedness",
+      "disorientation"
+    ],
+    "antonyms": [
+      "balance",
+      "steadiness",
+      "stability"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine and descriptions of height or disorientation.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vertigo"
+    ]
+  },
+  {
+    "id": "w-v-0029",
+    "word": "vestige",
+    "pronunciation": "/ˈvestɪdʒ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small remaining trace of something that has disappeared.",
+    "bengaliMeaning": "অবশেষ; চিহ্নমাত্র",
+    "detailedExplanation": "A vestige is a fragment or sign left after the main thing is gone. The word is common in history, biology, and archaeology.",
+    "example": "The old wall is the last vestige of the original monastery.",
+    "sentenceExplanation": "The surviving wall is the only remaining trace of the first religious building.",
+    "synonyms": [
+      "trace",
+      "remnant",
+      "remains",
+      "relic"
+    ],
+    "antonyms": [
+      "whole",
+      "entirety",
+      "absence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "History, archaeology, and evolutionary biology.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0030",
+    "word": "vex",
+    "pronunciation": "/veks/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To annoy or worry someone.",
+    "bengaliMeaning": "বিরক্ত করা; উদ্বেগ সৃষ্টি করা",
+    "detailedExplanation": "To vex is to cause mild but persistent irritation or concern. The word is stronger than 'bother' and often appears in formal or literary contexts.",
+    "example": "The delay vexed passengers who had already missed their connections.",
+    "sentenceExplanation": "The hold-up irritated travellers who had already lost their onward journeys.",
+    "synonyms": [
+      "annoy",
+      "irritate",
+      "trouble",
+      "perturb"
+    ],
+    "antonyms": [
+      "soothe",
+      "please",
+      "comfort"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal and literary descriptions of irritation.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0031",
+    "word": "viable",
+    "pronunciation": "/ˈvaɪəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Capable of working successfully.",
+    "bengaliMeaning": "কার্যকর; টিকে থাকতে সক্ষম",
+    "detailedExplanation": "A viable plan or business can survive and succeed in practice. In biology, a viable organism is able to live.",
+    "example": "The proposal was not financially viable without government support.",
+    "sentenceExplanation": "The plan could not succeed economically unless the state helped pay for it.",
+    "synonyms": [
+      "feasible",
+      "workable",
+      "practicable",
+      "sustainable"
+    ],
+    "antonyms": [
+      "unworkable",
+      "impractical",
+      "hopeless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business planning, science, and policy analysis.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0032",
+    "word": "vicarious",
+    "pronunciation": "/vɪˈkeəriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Experienced through another person rather than directly.",
+    "bengaliMeaning": "অন্যের অভিজ্ঞতার মাধ্যমে অনুভূত",
+    "detailedExplanation": "Vicarious pleasure or suffering is felt by watching or imagining someone else's experience. The word is common in discussions of media and empathy.",
+    "example": "Readers enjoy a vicarious sense of adventure through the explorer's diary.",
+    "sentenceExplanation": "Readers feel excitement by sharing the explorer's experiences second-hand.",
+    "synonyms": [
+      "second-hand",
+      "indirect",
+      "surrogate",
+      "empathetic"
+    ],
+    "antonyms": [
+      "direct",
+      "first-hand",
+      "personal"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Psychology, media studies, and literary response.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0033",
+    "word": "vicissitude",
+    "pronunciation": "/vɪˈsɪsɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A change of circumstances, often unwelcome.",
+    "bengaliMeaning": "পরিবর্তনশীল অবস্থা; ভাগ্যের ওঠানামা",
+    "detailedExplanation": "Vicissitudes are the ups and downs of life, fortune, or a career. The word is usually plural and literary.",
+    "example": "The memoir records the vicissitudes of a long diplomatic career.",
+    "sentenceExplanation": "The book describes the many changes of fortune during years in diplomacy.",
+    "synonyms": [
+      "fluctuation",
+      "change",
+      "ups and downs",
+      "reversal"
+    ],
+    "antonyms": [
+      "stability",
+      "constancy",
+      "continuity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Memoir, history, and formal descriptions of fortune.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0034",
+    "word": "vigilant",
+    "pronunciation": "/ˈvɪdʒɪlənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Watching carefully for possible danger.",
+    "bengaliMeaning": "সতর্ক; সজাগ",
+    "detailedExplanation": "A vigilant person or system stays alert to threats. The word praises attention and readiness rather than fearfulness.",
+    "example": "Staff remained vigilant for signs of infection.",
+    "sentenceExplanation": "The workers stayed alert for any indication that people were becoming ill.",
+    "synonyms": [
+      "alert",
+      "watchful",
+      "attentive",
+      "observant"
+    ],
+    "antonyms": [
+      "careless",
+      "inattentive",
+      "negligent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Security, medicine, and safety management.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vigilant"
+    ]
+  },
+  {
+    "id": "w-v-0035",
+    "word": "vilify",
+    "pronunciation": "/ˈvɪlɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To speak or write about someone in a very hostile way.",
+    "bengaliMeaning": "কুৎসা করা; তীব্র নিন্দা করা",
+    "detailedExplanation": "To vilify is to attack someone's reputation with abusive language. The word implies unfair or excessive condemnation.",
+    "example": "The campaign sought to vilify anyone who questioned the policy.",
+    "sentenceExplanation": "The campaign tried to portray critics of the policy as wicked people.",
+    "synonyms": [
+      "defame",
+      "slander",
+      "denigrate",
+      "malign"
+    ],
+    "antonyms": [
+      "praise",
+      "honour",
+      "defend"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, media criticism, and legal defamation.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vilify"
+    ]
+  },
+  {
+    "id": "w-v-0036",
+    "word": "vindicate",
+    "pronunciation": "/ˈvɪndɪkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To clear someone of blame or prove that they were right.",
+    "bengaliMeaning": "নির্দোষ প্রমাণ করা; সঠিক প্রমাণিত করা",
+    "detailedExplanation": "To vindicate is to show that an accused person was innocent or that a doubted decision was correct. The word brings a sense of justified relief.",
+    "example": "The released files vindicated the journalist who had been dismissed.",
+    "sentenceExplanation": "The published documents proved that the sacked reporter had been right.",
+    "synonyms": [
+      "absolve",
+      "exonerate",
+      "justify",
+      "clear"
+    ],
+    "antonyms": [
+      "blame",
+      "condemn",
+      "incriminate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, journalism, and historical reassessment.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0037",
+    "word": "vindictive",
+    "pronunciation": "/vɪnˈdɪktɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having a strong desire for revenge.",
+    "bengaliMeaning": "প্রতিশোধপরায়ণ",
+    "detailedExplanation": "A vindictive person wants to hurt those who have wronged them, even after the original dispute is settled. The word is a strong moral criticism.",
+    "example": "The vindictive manager cut the team's budget after losing an argument.",
+    "sentenceExplanation": "The manager punished the team financially because he had been contradicted.",
+    "synonyms": [
+      "vengeful",
+      "spiteful",
+      "resentful",
+      "malicious"
+    ],
+    "antonyms": [
+      "forgiving",
+      "magnanimous",
+      "merciful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Workplace conflict, politics, and moral description.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/vindictive"
+    ]
+  },
+  {
+    "id": "w-v-0038",
+    "word": "virtuoso",
+    "pronunciation": "/ˌvɜːtʃuˈəʊsəʊ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person with exceptional skill, especially in music.",
+    "bengaliMeaning": "বিশেষ দক্ষ শিল্পী; নিপুণ",
+    "detailedExplanation": "A virtuoso performs with technical brilliance and expressive control. The word can be used for other fields but is most common in music.",
+    "example": "The violinist was hailed as a virtuoso at the age of sixteen.",
+    "sentenceExplanation": "People praised the sixteen-year-old as an exceptionally skilled musician.",
+    "synonyms": [
+      "master",
+      "expert",
+      "prodigy",
+      "maestro"
+    ],
+    "antonyms": [
+      "amateur",
+      "novice",
+      "bungler"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Music criticism and praise for exceptional skill.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/virtuoso"
+    ]
+  },
+  {
+    "id": "w-v-0039",
+    "word": "virulent",
+    "pronunciation": "/ˈvɪrələnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely harmful or bitterly hostile.",
+    "bengaliMeaning": "অত্যন্ত বিষাক্ত; তীব্র বিদ্বেষপূর্ণ",
+    "detailedExplanation": "A virulent disease spreads aggressively, and virulent criticism is intensely hostile. The word combines biological and rhetorical force.",
+    "example": "The outbreak was caused by a particularly virulent strain.",
+    "sentenceExplanation": "The epidemic was triggered by a form of the germ that spread very aggressively.",
+    "synonyms": [
+      "deadly",
+      "toxic",
+      "hostile",
+      "venomous"
+    ],
+    "antonyms": [
+      "mild",
+      "harmless",
+      "friendly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, politics, and descriptions of intense hostility.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0040",
+    "word": "viscous",
+    "pronunciation": "/ˈvɪskəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Thick and sticky, flowing slowly.",
+    "bengaliMeaning": "ঘন ও আঠালো; ধীরে প্রবাহিত",
+    "detailedExplanation": "A viscous liquid resists flow, like honey or oil. The word is technical but also used for slow, heavy movement.",
+    "example": "The viscous syrup took several minutes to pour.",
+    "sentenceExplanation": "The thick, sticky liquid flowed so slowly that it took minutes to come out.",
+    "synonyms": [
+      "thick",
+      "sticky",
+      "glutinous",
+      "syrupy"
+    ],
+    "antonyms": [
+      "thin",
+      "watery",
+      "fluid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Chemistry, cooking, and physical description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/viscous"
+    ]
+  }
+]

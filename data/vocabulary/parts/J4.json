@@ -1,0 +1,582 @@
+[
+  {
+    "id": "w-j-0080",
+    "word": "jealous",
+    "pronunciation": "/ˈdʒeləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Feeling resentment toward someone else's advantages or success.",
+    "bengaliMeaning": "ঈর্ষান্বিত",
+    "detailedExplanation": "Jealous describes envy of another person's possessions, qualities, or success, often mixed with insecurity. It can also mean fiercely protective of a relationship.",
+    "example": "He felt jealous of his brother's success.",
+    "sentenceExplanation": "He resented his brother's achievements.",
+    "synonyms": [
+      "envious",
+      "covetous",
+      "possessive",
+      "resentful"
+    ],
+    "antonyms": [
+      "content",
+      "generous",
+      "trusting"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Relationships, rivalry, and emotional description.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0081",
+    "word": "jeep",
+    "pronunciation": "/dʒiːp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sturdy four-wheel-drive vehicle used on rough ground.",
+    "bengaliMeaning": "জিপ গাড়ি",
+    "detailedExplanation": "A jeep is a small, rugged motor vehicle originally designed for military use and now popular for off-road driving. The word is often written with a capital J as a brand.",
+    "example": "They drove the jeep over the rocky trail.",
+    "sentenceExplanation": "They steered the tough vehicle along the rocky path.",
+    "synonyms": [
+      "vehicle",
+      "off-roader",
+      "SUV",
+      "truck"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Travel, military history, and rough terrain.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0082",
+    "word": "jelly",
+    "pronunciation": "/ˈdʒeli/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A soft, semitransparent food made from fruit juice and gelatin.",
+    "bengaliMeaning": "জেলি; ফলের জেল",
+    "detailedExplanation": "Jelly is a sweet, wobbly dessert set with gelatin or pectin. The word can also describe any soft, jelly-like substance.",
+    "example": "The children ate jelly with their ice cream.",
+    "sentenceExplanation": "The children had a soft fruit dessert with their ice cream.",
+    "synonyms": [
+      "gelatin",
+      "jam",
+      "preserve",
+      "gel"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Food, desserts, and descriptions of texture.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0083",
+    "word": "jerkin",
+    "pronunciation": "/ˈdʒɜːrkɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sleeveless jacket, often made of leather.",
+    "bengaliMeaning": "স্লিভলেস চামড়ার জ্যাকেট",
+    "detailedExplanation": "A jerkin is a close-fitting sleeveless jacket worn over a shirt, historically by men and now in some traditional or ceremonial dress. It is a costume and fashion term.",
+    "example": "The hunter wore a leather jerkin over his shirt.",
+    "sentenceExplanation": "The hunter had a sleeveless leather jacket over his shirt.",
+    "synonyms": [
+      "vest",
+      "jacket",
+      "waistcoat"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Historical costume, fashion, and outdoor clothing.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0084",
+    "word": "jersey",
+    "pronunciation": "/ˈdʒɜːrzi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A knitted shirt worn in sport, or a soft knitted fabric.",
+    "bengaliMeaning": "জার্সি; খেলার শার্ট",
+    "detailedExplanation": "A jersey is a sports shirt, or a fine knitted fabric originally from the island of Jersey. The word is common in sport, fashion, and textile description.",
+    "example": "The player pulled on a striped jersey.",
+    "sentenceExplanation": "The player put on a striped sports shirt.",
+    "synonyms": [
+      "shirt",
+      "sweater",
+      "knitwear",
+      "top"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Sports, clothing, and fabrics.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0085",
+    "word": "jet",
+    "pronunciation": "/dʒet/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A fast aircraft, or a stream of liquid or gas forced out.",
+    "bengaliMeaning": "জেট বিমান; তীব্র ধারা",
+    "detailedExplanation": "A jet is an aircraft powered by jet engines, or a narrow stream of fluid or gas ejected under pressure. As a verb it means to travel by jet or to spurt out.",
+    "example": "The jet climbed steeply after takeoff.",
+    "sentenceExplanation": "The fast aircraft rose sharply after leaving the ground.",
+    "synonyms": [
+      "aircraft",
+      "stream",
+      "spray",
+      "spurt"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Aviation, fluids, and descriptions of speed.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0086",
+    "word": "jetty",
+    "pronunciation": "/ˈdʒeti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A structure built out into water for landing boats.",
+    "bengaliMeaning": "জেটি; নৌকাঘাট",
+    "detailedExplanation": "A jetty is a pier or landing stage projecting into the sea or a river, used for mooring boats or protecting a harbor. It is a coastal engineering term.",
+    "example": "Waves broke against the stone jetty.",
+    "sentenceExplanation": "Waves crashed on the stone landing structure.",
+    "synonyms": [
+      "pier",
+      "dock",
+      "wharf",
+      "quay"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Harbors, coastal travel, and marine construction.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0087",
+    "word": "jewel",
+    "pronunciation": "/ˈdʒuːəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A precious stone, or a highly valued person or thing.",
+    "bengaliMeaning": "মণি; রত্ন",
+    "detailedExplanation": "A jewel is a cut gemstone or an ornament containing one. Figuratively, it describes someone or something treasured for rare quality.",
+    "example": "The crown was set with a single large jewel.",
+    "sentenceExplanation": "The crown held one big precious stone.",
+    "synonyms": [
+      "gem",
+      "gemstone",
+      "treasure",
+      "ornament"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Jewelry, art, and figurative praise.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0088",
+    "word": "jib",
+    "pronunciation": "/dʒɪb/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A triangular sail at the front of a boat, or to refuse to proceed.",
+    "bengaliMeaning": "সামনের ত্রিকোণ পাল; অনিচ্ছা প্রকাশ করা",
+    "detailedExplanation": "A jib is a small triangular sail set forward of the mast. As a verb, 'to jib' means to balk or refuse, especially of a horse or a person.",
+    "example": "The sailors trimmed the jib in the wind.",
+    "sentenceExplanation": "The crew adjusted the front sail as the wind blew.",
+    "synonyms": [
+      "sail",
+      "canvas",
+      "balk",
+      "refuse"
+    ],
+    "antonyms": [
+      "agree",
+      "proceed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sailing and descriptions of refusal.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0089",
+    "word": "jiffy",
+    "pronunciation": "/ˈdʒɪfi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very short time; a moment.",
+    "bengaliMeaning": "মুহূর্ত; এক নিমেষ",
+    "detailedExplanation": "Jiffy is informal for a brief moment, almost always used in the phrase 'in a jiffy'. It suggests speed and ease rather than a precise duration.",
+    "example": "I'll be back in a jiffy.",
+    "sentenceExplanation": "I will return in a very short moment.",
+    "synonyms": [
+      "moment",
+      "instant",
+      "second",
+      "flash"
+    ],
+    "antonyms": [
+      "age",
+      "eternity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal speech and promises of quick return.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0090",
+    "word": "jig",
+    "pronunciation": "/dʒɪɡ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A lively dance, or a device that guides a tool.",
+    "bengaliMeaning": "দ্রুত নাচ; যন্ত্রের সহায়ক ফিক্সচার",
+    "detailedExplanation": "A jig is a fast traditional dance or its music. In manufacturing, it is a device that holds work and guides a tool. The senses are unrelated but both standard.",
+    "example": "The dancers broke into a lively jig.",
+    "sentenceExplanation": "The dancers started a quick traditional dance.",
+    "synonyms": [
+      "dance",
+      "reel",
+      "fixture",
+      "guide"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Folk music, dance, and machining.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0091",
+    "word": "jigsaw",
+    "pronunciation": "/ˈdʒɪɡsɔː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A puzzle of interlocking pieces, or a fine-toothed saw.",
+    "bengaliMeaning": "জিগস পাজল; সূক্ষ্ম করাত",
+    "detailedExplanation": "A jigsaw is a picture cut into interlocking pieces for reassembly, or a narrow saw for curved cuts. The puzzle sense dominates everyday use.",
+    "example": "They finished the jigsaw after dinner.",
+    "sentenceExplanation": "They completed the interlocking picture puzzle after dinner.",
+    "synonyms": [
+      "puzzle",
+      "saw",
+      "mosaic"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Games, woodwork, and problem solving.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0092",
+    "word": "jingo",
+    "pronunciation": "/ˈdʒɪŋɡoʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who aggressively supports war or a nationalist policy.",
+    "bengaliMeaning": "যুদ্ধপ্রবণ জাতীয়তাবাদী",
+    "detailedExplanation": "A jingo is a chauvinist who advocates an aggressive foreign policy, often from the phrase 'by Jingo'. The word is critical and implies blustering patriotism.",
+    "example": "The jingo demanded war without hesitation.",
+    "sentenceExplanation": "The aggressive nationalist called for war at once.",
+    "synonyms": [
+      "chauvinist",
+      "nationalist",
+      "militarist",
+      "hawk"
+    ],
+    "antonyms": [
+      "pacifist",
+      "dove"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, foreign policy, and criticism of nationalism.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0093",
+    "word": "jink",
+    "pronunciation": "/dʒɪŋk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To change direction quickly to avoid something.",
+    "bengaliMeaning": "হঠাৎ দিক পরিবর্তন করে এড়ানো",
+    "detailedExplanation": "To jink is to dodge or swerve sharply, especially in sport or pursuit. The word suggests a nimble, unpredictable movement rather than a planned turn.",
+    "example": "The runner had to jink past the defender.",
+    "sentenceExplanation": "The runner had to swerve quickly around the defender.",
+    "synonyms": [
+      "dodge",
+      "swerve",
+      "duck",
+      "evade"
+    ],
+    "antonyms": [
+      "confront",
+      "face"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sports, pursuit, and evasive movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0094",
+    "word": "jinx",
+    "pronunciation": "/dʒɪŋks/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A supposed curse bringing bad luck, or to bring bad luck to.",
+    "bengaliMeaning": "অলক্ষুণে অভিশাপ; অশুভ ডেকে আনা",
+    "detailedExplanation": "A jinx is a person or thing believed to bring bad luck, or the curse itself. As a verb it means to cause misfortune, often playfully in sports.",
+    "example": "Some players believe it is a jinx to mention a no-hitter.",
+    "sentenceExplanation": "Some players think mentioning a perfect game brings bad luck.",
+    "synonyms": [
+      "curse",
+      "hex",
+      "hoodoo",
+      "spell"
+    ],
+    "antonyms": [
+      "blessing",
+      "charm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Superstition, sports, and informal talk of luck.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0095",
+    "word": "jitney",
+    "pronunciation": "/ˈdʒɪtni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small bus or shared taxi charging a low fare.",
+    "bengaliMeaning": "ছোট ভাড়ার বাস",
+    "detailedExplanation": "A jitney is an informal passenger vehicle, often a minibus, that runs a fixed route for a small fare. The term is chiefly American and somewhat old-fashioned.",
+    "example": "The jitney carried workers to the factory.",
+    "sentenceExplanation": "The small bus took workers to the factory.",
+    "synonyms": [
+      "minibus",
+      "shuttle",
+      "taxi",
+      "bus"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Urban transport and informal travel.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0096",
+    "word": "jitterbug",
+    "pronunciation": "/ˈdʒɪtərbʌɡ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A lively dance of the 1940s, or to dance it.",
+    "bengaliMeaning": "চঞ্চল নাচবিশেষ",
+    "detailedExplanation": "The jitterbug is an energetic swing dance popular in the 1930s and 1940s, involving lifts and rapid footwork. As a verb it means to dance in that style.",
+    "example": "The couple danced the jitterbug at the party.",
+    "sentenceExplanation": "The pair performed the fast swing dance at the party.",
+    "synonyms": [
+      "swing",
+      "dance",
+      "boogie"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Music history, dance, and retro culture.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0097",
+    "word": "job",
+    "pronunciation": "/dʒɒb/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Paid work or a task, or to do casual work.",
+    "bengaliMeaning": "চাকরি; কাজ",
+    "detailedExplanation": "A job is paid employment or a specific task. As a verb it means to work casually or to do a particular piece of work, often for hire.",
+    "example": "She found a job at the library.",
+    "sentenceExplanation": "She got paid work at the library.",
+    "synonyms": [
+      "employment",
+      "position",
+      "task",
+      "work"
+    ],
+    "antonyms": [
+      "unemployment"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Employment, daily tasks, and casual work.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0098",
+    "word": "join",
+    "pronunciation": "/dʒɔɪn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To connect or become part of something.",
+    "bengaliMeaning": "যুক্ত করা; যোগ দেওয়া",
+    "detailedExplanation": "To join is to fasten things together, to become a member, or to meet up with others. The word is broad and appears in physical, social, and organizational contexts.",
+    "example": "Please join the two wires carefully.",
+    "sentenceExplanation": "Please connect the two wires carefully.",
+    "synonyms": [
+      "connect",
+      "unite",
+      "attach",
+      "enroll"
+    ],
+    "antonyms": [
+      "separate",
+      "leave",
+      "divide"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Construction, membership, and social meetings.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0099",
+    "word": "joint",
+    "pronunciation": "/dʒɔɪnt/",
+    "partOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "A place where things are connected, or shared by two or more.",
+    "bengaliMeaning": "জোড়; যৌথ",
+    "detailedExplanation": "A joint is a connection between bones or parts, and as an adjective it means shared by two or more parties. As a verb it means to cut into pieces at the joints.",
+    "example": "The joint of the pipe was leaking.",
+    "sentenceExplanation": "The connection in the pipe was leaking.",
+    "synonyms": [
+      "junction",
+      "connection",
+      "shared",
+      "combined"
+    ],
+    "antonyms": [
+      "separate",
+      "individual"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Anatomy, carpentry, and shared arrangements.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0100",
+    "word": "joist",
+    "pronunciation": "/dʒɔɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A horizontal beam supporting a floor or ceiling.",
+    "bengaliMeaning": "মেঝের নিচের আড়কাঠ",
+    "detailedExplanation": "A joist is one of a series of parallel beams that support floorboards or a ceiling. The word is standard in carpentry and building construction.",
+    "example": "The carpenter nailed a joist beneath the floor.",
+    "sentenceExplanation": "The carpenter fixed a support beam under the floor.",
+    "synonyms": [
+      "beam",
+      "rafter",
+      "girder",
+      "support"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Construction, carpentry, and building repair.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

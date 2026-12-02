@@ -1,0 +1,3291 @@
+[
+  {
+    "id": "w-c-0001",
+    "word": "cacophony",
+    "pronunciation": "/kəˈkɒfəni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A harsh, unpleasant mixture of loud sounds.",
+    "bengaliMeaning": "কর্কশ ও বিরক্তিকর শব্দের মিশ্রণ",
+    "detailedExplanation": "Cacophony names a jumble of sounds that is ugly or jarring rather than merely loud. It is often used figuratively for discordant speech, prose, or opinions that clash noisily together.",
+    "example": "The cacophony of car horns outside made conversation impossible.",
+    "sentenceExplanation": "The loud, harsh mix of horns stopped people from talking.",
+    "synonyms": [
+      "din",
+      "racket",
+      "discord",
+      "clamor",
+      "dissonance"
+    ],
+    "antonyms": [
+      "harmony",
+      "euphony",
+      "silence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for noisy crowds, traffic, and writing that sounds jarring to the ear.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0002",
+    "word": "cajole",
+    "pronunciation": "/kəˈdʒəʊl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To persuade someone gently with flattery or pleasant talk.",
+    "bengaliMeaning": "মিষ্টি কথায় বা তোষামোদে রাজি করানো",
+    "detailedExplanation": "Cajole implies coaxing rather than forcing; the persuader uses charm, praise, or soft words to wear down resistance. It commonly appears with into, as in cajole someone into doing something.",
+    "example": "She cajoled her brother into lending her the car for the weekend.",
+    "sentenceExplanation": "She gently persuaded her brother to lend her the car.",
+    "synonyms": [
+      "coax",
+      "wheedle",
+      "persuade",
+      "sweet-talk",
+      "inveigle"
+    ],
+    "antonyms": [
+      "bully",
+      "force",
+      "coerce"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Common for family, workplace, and diplomatic persuasion where pressure is indirect.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0003",
+    "word": "callous",
+    "pronunciation": "/ˈkæləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing no sympathy for other people's suffering.",
+    "bengaliMeaning": "নির্মম; অন্যের কষ্টে উদাসীন",
+    "detailedExplanation": "Callous describes a hardened insensitivity to pain or hardship, as if feeling had grown a thick skin. It is stronger than careless and always critical, unlike the neutral noun callus, which is hardened skin.",
+    "example": "His callous remark about the victims shocked even his supporters.",
+    "sentenceExplanation": "His cruel, unfeeling comment upset even the people on his side.",
+    "synonyms": [
+      "unfeeling",
+      "heartless",
+      "insensitive",
+      "indifferent",
+      "hardened"
+    ],
+    "antonyms": [
+      "compassionate",
+      "tender",
+      "sympathetic"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used to condemn indifference to suffering in people, policies, or remarks.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0004",
+    "word": "candid",
+    "pronunciation": "/ˈkændɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Honest and direct, even about awkward matters.",
+    "bengaliMeaning": "স্পষ্টবাদী ও সৎ",
+    "detailedExplanation": "Candid praise or criticism is frank and unguarded, given without spin. Unlike blunt, candid usually carries approval, suggesting refreshing honesty rather than rudeness.",
+    "example": "In a candid interview, the coach admitted his team had been outplayed.",
+    "sentenceExplanation": "The coach honestly accepted that his team had played worse.",
+    "synonyms": [
+      "frank",
+      "forthright",
+      "outspoken",
+      "direct",
+      "honest"
+    ],
+    "antonyms": [
+      "evasive",
+      "guarded",
+      "insincere"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Frequent in interviews, memoirs, and reviews that value plain honesty.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0005",
+    "word": "capricious",
+    "pronunciation": "/kəˈprɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Given to sudden changes of mood or behaviour.",
+    "bengaliMeaning": "খামখেয়ালি; অস্থিরমতি",
+    "detailedExplanation": "Capricious people or systems act on whim with no predictable pattern, so the word criticises unreliability. It is often applied to weather, markets, rulers, and fictional gods.",
+    "example": "The capricious weather ruined three of our planned picnics.",
+    "sentenceExplanation": "The weather changed unpredictably and spoiled the outings.",
+    "synonyms": [
+      "fickle",
+      "erratic",
+      "whimsical",
+      "unpredictable",
+      "mercurial"
+    ],
+    "antonyms": [
+      "steady",
+      "consistent",
+      "predictable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for unpredictable authority, climate, markets, and moody individuals.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0006",
+    "word": "castigate",
+    "pronunciation": "/ˈkæstɪɡeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To criticise someone severely.",
+    "bengaliMeaning": "কঠোর ভর্ৎসনা করা",
+    "detailedExplanation": "Castigate is formal and forceful, suggesting public, harsh condemnation in print or speech. It is stronger than rebuke but milder than excoriate.",
+    "example": "The editorial castigated the council for ignoring the housing crisis.",
+    "sentenceExplanation": "The newspaper article strongly condemned the council's failure on housing.",
+    "synonyms": [
+      "rebuke",
+      "reprimand",
+      "condemn",
+      "upbraid",
+      "excoriate"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "applaud"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Common in journalism and formal criticism of officials or institutions.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0007",
+    "word": "catharsis",
+    "pronunciation": "/kəˈθɑːsɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The relief felt after releasing strong emotion.",
+    "bengaliMeaning": "মানসিক মুক্তি; আবেগ নিঃসরণের পর স্বস্তি",
+    "detailedExplanation": "Catharsis came from Greek ideas of purification, and Aristotle used it for the emotional release produced by tragedy. Today it covers crying, shouting, or art that lets pent-up feeling drain away.",
+    "example": "Writing about the accident gave her a sense of catharsis.",
+    "sentenceExplanation": "Putting the experience into words released her held-in feelings.",
+    "synonyms": [
+      "release",
+      "purgation",
+      "purging",
+      "cleansing"
+    ],
+    "antonyms": [
+      "repression",
+      "suppression"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in psychology, literary criticism, and talk about emotional relief.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0008",
+    "word": "caustic",
+    "pronunciation": "/ˈkɔːstɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Bitterly sarcastic in a way that hurts.",
+    "bengaliMeaning": "কটু; তীব্র বিদ্রূপপূর্ণ",
+    "detailedExplanation": "Caustic literally means burning, like caustic soda, and figuratively describes remarks that corrode what they touch. It usually modifies wit, humour, or comments rather than whole personalities.",
+    "example": "Her caustic wit made the panel laugh but left the candidate shaken.",
+    "sentenceExplanation": "Her sharply mocking humour amused the judges and unsettled the applicant.",
+    "synonyms": [
+      "sarcastic",
+      "biting",
+      "mordant",
+      "scathing",
+      "acerbic"
+    ],
+    "antonyms": [
+      "mild",
+      "gentle",
+      "complimentary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for sharp humour, reviews, and political commentary that stings.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0009",
+    "word": "cachet",
+    "pronunciation": "/ˈkæʃeɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Prestige or respect that makes something special.",
+    "bengaliMeaning": "সম্মান ও বিশেষ মর্যাদা",
+    "detailedExplanation": "Cachet is the aura of distinction attached to a brand, title, address, or invitation. It suggests social approval and exclusivity rather than measurable worth.",
+    "example": "The award gave the small gallery a cachet it had never enjoyed.",
+    "sentenceExplanation": "Winning the prize brought the gallery new prestige.",
+    "synonyms": [
+      "prestige",
+      "status",
+      "kudos",
+      "distinction",
+      "standing"
+    ],
+    "antonyms": [
+      "disrepute",
+      "shame"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in cultural commentary and marketing about status and exclusivity.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0010",
+    "word": "cadence",
+    "pronunciation": "/ˈkeɪdəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A rhythmic rise and fall of sound, especially in speech or music.",
+    "bengaliMeaning": "সুরের ওঠানামা; ছন্দ",
+    "detailedExplanation": "Cadence is the pattern of stressed and unstressed beats in speech, music, or verse. In prose criticism it names the music of sentences, and in military use it means the rhythm of marching.",
+    "example": "The poet's slow cadence made even ordinary lines sound solemn.",
+    "sentenceExplanation": "The poet's measured rhythm gave plain lines a serious tone.",
+    "synonyms": [
+      "rhythm",
+      "beat",
+      "metre",
+      "lilt",
+      "modulation"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in poetry criticism, music writing, and descriptions of speech.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0011",
+    "word": "calamitous",
+    "pronunciation": "/kəˈlæmɪtəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing great damage or suffering.",
+    "bengaliMeaning": "বিপর্যয়কর; সর্বনাশা",
+    "detailedExplanation": "Calamitous describes events whose consequences are disastrous, such as wars, policies, or floods. It is more formal and weightier than bad or unfortunate.",
+    "example": "The invasion proved calamitous for the region's fragile economy.",
+    "sentenceExplanation": "The attack had disastrous effects on the area's weak economy.",
+    "synonyms": [
+      "disastrous",
+      "catastrophic",
+      "ruinous",
+      "devastating"
+    ],
+    "antonyms": [
+      "fortunate",
+      "beneficial",
+      "harmless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in history, politics, and policy writing about grave failures.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0012",
+    "word": "callow",
+    "pronunciation": "/ˈkæləʊ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Young and lacking experience or judgement.",
+    "bengaliMeaning": "অনভিজ্ঞ ও কাঁচা",
+    "detailedExplanation": "Callow literally means unfledged, like a bird not yet able to fly. It gently mocks inexperience, often of young men entering work, politics, or love.",
+    "example": "The callow intern asked questions that seasoned staff had long stopped asking.",
+    "sentenceExplanation": "The inexperienced intern raised basic points that older workers had forgotten.",
+    "synonyms": [
+      "inexperienced",
+      "immature",
+      "green",
+      "naive",
+      "unseasoned"
+    ],
+    "antonyms": [
+      "seasoned",
+      "mature",
+      "experienced"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in character sketches and commentary on youth and inexperience.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0013",
+    "word": "camaraderie",
+    "pronunciation": "/ˌkæməˈrɑːdəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Warm friendship among people who share an activity.",
+    "bengaliMeaning": "সহকর্মীদের মধ্যে আন্তরিক বন্ধুত্ব",
+    "detailedExplanation": "Camaraderie is group spirit built on shared hardship or purpose, as among soldiers, teammates, or colleagues. It is warmer and more collective than plain friendship.",
+    "example": "The long night shifts created a camaraderie the staff still remember.",
+    "sentenceExplanation": "Working nights together produced a closeness the employees value.",
+    "synonyms": [
+      "fellowship",
+      "comradeship",
+      "solidarity",
+      "esprit de corps"
+    ],
+    "antonyms": [
+      "hostility",
+      "estrangement"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used about teams, workplaces, military units, and close communities.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0014",
+    "word": "candor",
+    "pronunciation": "/ˈkændə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being open and honest.",
+    "bengaliMeaning": "অকপটতা; সরল সততা",
+    "detailedExplanation": "Candor is the noun form of candid: frankness that invites trust, even when the truth is uncomfortable. It often appears in phrases such as with surprising candor.",
+    "example": "She spoke with such candor that the interviewer put down his notes.",
+    "sentenceExplanation": "Her honesty was so striking that the reporter stopped writing.",
+    "synonyms": [
+      "frankness",
+      "openness",
+      "honesty",
+      "directness",
+      "forthrightness"
+    ],
+    "antonyms": [
+      "deceit",
+      "evasiveness",
+      "hypocrisy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Common in memoirs, interviews, and praise for honest public speech.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0015",
+    "word": "capitulate",
+    "pronunciation": "/kəˈpɪtjʊleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stop resisting and accept the opponent's demands.",
+    "bengaliMeaning": "আত্মসমর্পণ করা; নতি স্বীকার করা",
+    "detailedExplanation": "Capitulate means to surrender on terms after a period of resistance, and it is often used figuratively for giving in to pressure. It implies defeat, unlike negotiate, which implies bargaining.",
+    "example": "After weeks of protest, the management finally capitulated to the union's demands.",
+    "sentenceExplanation": "The company gave in to the workers after long demonstrations.",
+    "synonyms": [
+      "surrender",
+      "yield",
+      "submit",
+      "concede",
+      "relent"
+    ],
+    "antonyms": [
+      "resist",
+      "fight",
+      "hold out"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in military history, labour disputes, and political bargaining.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0016",
+    "word": "caricature",
+    "pronunciation": "/ˈkærɪkətjʊə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A drawing or description that exaggerates features for comic effect.",
+    "bengaliMeaning": "ব্যঙ্গচিত্র; অতিরঞ্জিত বর্ণনা",
+    "detailedExplanation": "A caricature distorts selected traits to mock or amuse, and as a verb it means to portray someone unfairly as a type. The aim is recognition through exaggeration, not accurate likeness.",
+    "example": "The magazine's caricature of the mayor gave him an enormous nose and tiny hands.",
+    "sentenceExplanation": "The comic drawing exaggerated the mayor's features for humour.",
+    "synonyms": [
+      "parody",
+      "lampoon",
+      "satire",
+      "burlesque",
+      "send-up"
+    ],
+    "antonyms": [
+      "portrait",
+      "likeness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in art, journalism, and criticism of distorted public portrayals.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0017",
+    "word": "cascade",
+    "pronunciation": "/kæˈskeɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To fall or flow rapidly in large amounts.",
+    "bengaliMeaning": "ঝরনার মতো নেমে আসা; ধারাবাহিকভাবে ছড়িয়ে পড়া",
+    "detailedExplanation": "Cascade suggests a chain of falling or spreading effects, like water over rocks or consequences tumbling one after another. It stresses continuous downward movement rather than a single drop.",
+    "example": "One delay caused problems to cascade through the entire schedule.",
+    "sentenceExplanation": "A single hold-up set off a chain of further delays.",
+    "synonyms": [
+      "tumble",
+      "pour",
+      "spill",
+      "plunge",
+      "flood"
+    ],
+    "antonyms": [
+      "trickle",
+      "drip"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for water, data, and chains of consequences in reports.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0018",
+    "word": "catastrophe",
+    "pronunciation": "/kəˈtæstrəfi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sudden event causing great damage or suffering.",
+    "bengaliMeaning": "মহাবিপর্যয়",
+    "detailedExplanation": "Catastrophe is a large-scale disaster, from a Greek word meaning an overturning. It is also used loosely for any disastrous failure, especially in sport or the theatre.",
+    "example": "The flood was a catastrophe that displaced thousands of families.",
+    "sentenceExplanation": "The flood was a disaster that forced many families from their homes.",
+    "synonyms": [
+      "disaster",
+      "calamity",
+      "tragedy",
+      "cataclysm"
+    ],
+    "antonyms": [
+      "blessing",
+      "success",
+      "triumph"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for natural disasters, policy failures, and dramatic setbacks.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0019",
+    "word": "categorical",
+    "pronunciation": "/ˌkætəˈɡɒrɪkəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Stated absolutely, with no conditions or exceptions.",
+    "bengaliMeaning": "স্পষ্ট ও শর্তহীন; দ্ব্যর্থহীন",
+    "detailedExplanation": "A categorical denial or assurance leaves no room for doubt or qualification. In logic, a categorical statement asserts something unconditionally, in contrast to a hypothetical one.",
+    "example": "The minister issued a categorical denial of any secret deal.",
+    "sentenceExplanation": "The minister stated absolutely that no hidden agreement existed.",
+    "synonyms": [
+      "absolute",
+      "unconditional",
+      "unequivocal",
+      "explicit",
+      "unqualified"
+    ],
+    "antonyms": [
+      "qualified",
+      "tentative",
+      "conditional"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Frequent in politics, law, and logic for unqualified claims.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0020",
+    "word": "caucus",
+    "pronunciation": "/ˈkɔːkəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A private meeting of members of a political group.",
+    "bengaliMeaning": "দলীয় গোপন বৈঠক",
+    "detailedExplanation": "Caucus entered English through American politics and names a closed meeting where a faction decides strategy or chooses candidates. It can also mean the faction itself.",
+    "example": "The party caucus met behind closed doors to choose a new leader.",
+    "sentenceExplanation": "Party members gathered privately to select their next head.",
+    "synonyms": [
+      "meeting",
+      "conclave",
+      "assembly",
+      "faction",
+      "gathering"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in reporting on parties, legislatures, and internal politics.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0021",
+    "word": "cavalier",
+    "pronunciation": "/ˌkævəˈlɪə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing a careless lack of concern for others or for risks.",
+    "bengaliMeaning": "বেপরোয়া; অন্যদের প্রতি উদাসীন",
+    "detailedExplanation": "Cavalier as an adjective criticises dismissive arrogance, as in a cavalier attitude to safety. Historically it named a mounted royalist supporter in the English civil war.",
+    "example": "His cavalier treatment of the evidence undermined the whole report.",
+    "sentenceExplanation": "His offhand disregard for the facts weakened the report.",
+    "synonyms": [
+      "dismissive",
+      "offhand",
+      "arrogant",
+      "careless",
+      "supercilious"
+    ],
+    "antonyms": [
+      "respectful",
+      "attentive",
+      "cautious"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used to criticise careless attitudes towards rules, safety, or feelings.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0022",
+    "word": "cavil",
+    "pronunciation": "/ˈkævɪl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To raise trivial objections for no good reason.",
+    "bengaliMeaning": "তুচ্ছ বিষয়ে দোষ ধরা",
+    "detailedExplanation": "To cavil is to quibble over small points, often as a way of avoiding the main issue. The tone is formal and slightly archaic, but the word still appears in academic argument.",
+    "example": "Critics caviled at the wording while ignoring the report's central finding.",
+    "sentenceExplanation": "The critics complained about small details instead of the main result.",
+    "synonyms": [
+      "quibble",
+      "nitpick",
+      "carp",
+      "split hairs"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Used in reviews and debate for petty, distracting objections.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0023",
+    "word": "caliber",
+    "pronunciation": "/ˈkælɪbə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality or level of someone's ability.",
+    "bengaliMeaning": "সামর্থ্যের মান; গুণমান",
+    "detailedExplanation": "Caliber, spelled calibre in British English, first measured the width of a gun's bore. It now rates people or work, especially in the phrase of the highest caliber.",
+    "example": "The journal attracts scholars of the highest caliber.",
+    "sentenceExplanation": "The publication draws researchers of the best quality.",
+    "synonyms": [
+      "quality",
+      "standard",
+      "ability",
+      "stature",
+      "excellence"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in hiring, reviews, and praise of professional quality.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0024",
+    "word": "canvass",
+    "pronunciation": "/ˈkænvəs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To ask people for support or opinions, especially in politics.",
+    "bengaliMeaning": "ভোটারদের সমর্থন বা মতামত চাওয়া",
+    "detailedExplanation": "Canvass means to survey or solicit systematically, door to door or by telephone. It is often confused with canvas, the cloth, which has the same pronunciation.",
+    "example": "Volunteers canvassed the neighbourhood to explain the new tax proposal.",
+    "sentenceExplanation": "Helpers went door to door to discuss the tax plan with residents.",
+    "synonyms": [
+      "survey",
+      "poll",
+      "solicit",
+      "campaign",
+      "drum up"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Standard in election reporting and market research.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0025",
+    "word": "carnal",
+    "pronunciation": "/ˈkɑːnəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to bodily desires, especially sexual ones.",
+    "bengaliMeaning": "দৈহিক; কামসংক্রান্ত",
+    "detailedExplanation": "Carnal is formal and often religious in tone, contrasting the flesh with the spirit. It appears mainly in phrases such as carnal desire or carnal knowledge.",
+    "example": "The poem's carnal imagery shocked readers when it first appeared.",
+    "sentenceExplanation": "The poem's sexual images offended its earliest audience.",
+    "synonyms": [
+      "bodily",
+      "physical",
+      "sensual",
+      "fleshly",
+      "sexual"
+    ],
+    "antonyms": [
+      "spiritual",
+      "chaste"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in religious, literary, and legal writing about bodily appetite.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0026",
+    "word": "catalyst",
+    "pronunciation": "/ˈkætəlɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something that speeds up change or action.",
+    "bengaliMeaning": "পরিবর্তনের ত্বরক; অনুঘটক",
+    "detailedExplanation": "In chemistry a catalyst speeds a reaction without being consumed, and the figurative sense keeps that idea of triggering change without being the main cause. A person or event can be a catalyst for reform.",
+    "example": "The report became a catalyst for reform across the department.",
+    "sentenceExplanation": "The report triggered changes throughout the organisation.",
+    "synonyms": [
+      "stimulus",
+      "trigger",
+      "spur",
+      "impetus",
+      "spark"
+    ],
+    "antonyms": [
+      "inhibitor",
+      "obstacle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Common in science, business, and policy writing about change.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0027",
+    "word": "catholic",
+    "pronunciation": "/ˈkæθəlɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Wide-ranging in interests or sympathies; universal.",
+    "bengaliMeaning": "সর্বব্যাপী; উদার ও বিস্তৃত রুচির",
+    "detailedExplanation": "With a lower-case c, catholic means broad and universal in taste or sympathy, as in catholic interests. It is not the religious sense and is often used to praise an eclectic mind.",
+    "example": "Her catholic reading ranged from physics to medieval poetry.",
+    "sentenceExplanation": "Her wide reading covered science as well as old literature.",
+    "synonyms": [
+      "universal",
+      "broad",
+      "wide-ranging",
+      "eclectic",
+      "liberal"
+    ],
+    "antonyms": [
+      "narrow",
+      "provincial",
+      "parochial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in profiles and reviews to praise broad, unconfined taste.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0028",
+    "word": "cautious",
+    "pronunciation": "/ˈkɔːʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Careful to avoid danger or mistakes.",
+    "bengaliMeaning": "সতর্ক",
+    "detailedExplanation": "Cautious is everyday academic vocabulary that praises prudence, though it can also hint at timidity. Cautious optimism is a very common collocation in forecasting.",
+    "example": "Economists offered cautious optimism about the coming year.",
+    "sentenceExplanation": "Experts were hopeful but careful about the year ahead.",
+    "synonyms": [
+      "careful",
+      "wary",
+      "prudent",
+      "guarded",
+      "circumspect"
+    ],
+    "antonyms": [
+      "reckless",
+      "rash",
+      "careless"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in forecasts, advice, and descriptions of prudent behaviour.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0029",
+    "word": "cache",
+    "pronunciation": "/kæʃ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hidden store of things kept for future use.",
+    "bengaliMeaning": "গুপ্ত ভাণ্ডার; সংরক্ষিত মজুত",
+    "detailedExplanation": "A cache is a secret or protected supply, whether of food, weapons, documents, or data. In computing it is a small fast memory that saves time by keeping frequently used items close.",
+    "example": "The explorers found a cache of supplies buried near the summit.",
+    "sentenceExplanation": "The climbers discovered hidden goods stored close to the top.",
+    "synonyms": [
+      "hoard",
+      "store",
+      "stockpile",
+      "stash",
+      "reserve"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Used for hidden supplies and for data storage in computing.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0030",
+    "word": "calamity",
+    "pronunciation": "/kəˈlæmɪti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An event that brings great harm or distress.",
+    "bengaliMeaning": "বিপদ; মহাবিপত্তি",
+    "detailedExplanation": "Calamity is a serious misfortune, personal or public, and slightly more elevated than disaster. It often appears in historical and religious writing about famine, war, or ruin.",
+    "example": "The loss of the harvest was a calamity for the whole village.",
+    "sentenceExplanation": "The failed crop was a disaster for everyone in the village.",
+    "synonyms": [
+      "disaster",
+      "catastrophe",
+      "misfortune",
+      "tragedy",
+      "blow"
+    ],
+    "antonyms": [
+      "blessing",
+      "boon"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in history, religion, and reports of grave collective misfortune.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0031",
+    "word": "captivate",
+    "pronunciation": "/ˈkæptɪveɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To attract and hold someone's attention strongly.",
+    "bengaliMeaning": "মুগ্ধ করা; মন কেড়ে নেওয়া",
+    "detailedExplanation": "To captivate is to charm someone so completely that attention is captured, as the root suggests. It suits performances, stories, and personalities rather than arguments.",
+    "example": "The storyteller captivated the children with tales of the sea.",
+    "sentenceExplanation": "The children were completely absorbed by the storyteller's sea stories.",
+    "synonyms": [
+      "enchant",
+      "mesmerize",
+      "engross",
+      "charm",
+      "spellbind"
+    ],
+    "antonyms": [
+      "bore",
+      "repel",
+      "disgust"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in reviews and descriptions of charisma or powerful art.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0032",
+    "word": "cartel",
+    "pronunciation": "/kɑːˈtel/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A group of firms that agree to control prices and limit competition.",
+    "bengaliMeaning": "ব্যবসায়িক গোষ্ঠী যা মূল্য নিয়ন্ত্রণ করে",
+    "detailedExplanation": "Cartel is an economics and legal term for collusion between producers, usually to fix prices or output, and it is often illegal. It is also used for organised criminal networks.",
+    "example": "Regulators fined the cartel for fixing the price of cement.",
+    "sentenceExplanation": "Authorities punished the firms for secretly agreeing on prices.",
+    "synonyms": [
+      "syndicate",
+      "consortium",
+      "combine",
+      "trust",
+      "alliance"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Common in business news, antitrust law, and economics.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0033",
+    "word": "casualty",
+    "pronunciation": "/ˈkæʒuəlti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person killed or injured in an accident or war.",
+    "bengaliMeaning": "হতাহত ব্যক্তি",
+    "detailedExplanation": "Casualty counts the human cost of an event, and in figurative use it means anything harmed by a change, as in a casualty of budget cuts. The word does not distinguish death from injury.",
+    "example": "The final casualty figures were far higher than the first reports suggested.",
+    "sentenceExplanation": "Many more people were hurt or killed than early reports claimed.",
+    "synonyms": [
+      "victim",
+      "fatality",
+      "loss",
+      "sufferer"
+    ],
+    "antonyms": [
+      "survivor"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in war reporting, emergency news, and figurative talk of losses.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0034",
+    "word": "cease",
+    "pronunciation": "/siːs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stop happening or doing something.",
+    "bengaliMeaning": "বন্ধ হওয়া বা করা",
+    "detailedExplanation": "Cease is the formal equivalent of stop and is common in legal and official phrasing such as cease and desist or cease to exist. It often sounds more final than pause.",
+    "example": "The factory ceased production when the parts failed to arrive.",
+    "sentenceExplanation": "The plant stopped making goods because supplies did not come.",
+    "synonyms": [
+      "stop",
+      "halt",
+      "discontinue",
+      "end",
+      "desist"
+    ],
+    "antonyms": [
+      "begin",
+      "continue",
+      "resume"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Standard in legal notices, official statements, and formal writing.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0035",
+    "word": "cede",
+    "pronunciation": "/siːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give up power, land, or a right to another.",
+    "bengaliMeaning": "ছেড়ে দেওয়া; হস্তান্তর করা",
+    "detailedExplanation": "Cede is formal and usually territorial or political: a country cedes land, a leader cedes control. In debate it can mean conceding a point to an opponent.",
+    "example": "The company refused to cede control of its most profitable division.",
+    "sentenceExplanation": "The firm would not hand over authority over its best business.",
+    "synonyms": [
+      "surrender",
+      "relinquish",
+      "yield",
+      "concede",
+      "hand over"
+    ],
+    "antonyms": [
+      "retain",
+      "keep",
+      "seize"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in treaties, corporate disputes, and formal argument.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0036",
+    "word": "celebrated",
+    "pronunciation": "/ˈselɪbreɪtɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Widely praised and famous.",
+    "bengaliMeaning": "বিখ্যাত; প্রশংসিত",
+    "detailedExplanation": "Celebrated describes people or works honoured by public acclaim, and it is stronger than merely well known. Here it is an adjective, not the past tense of the verb celebrate.",
+    "example": "The celebrated architect designed three of the city's landmarks.",
+    "sentenceExplanation": "The famous and admired architect created several well-known buildings.",
+    "synonyms": [
+      "renowned",
+      "acclaimed",
+      "illustrious",
+      "famed",
+      "distinguished"
+    ],
+    "antonyms": [
+      "obscure",
+      "unknown",
+      "forgotten"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in cultural journalism and formal introductions of notable people.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0037",
+    "word": "celerity",
+    "pronunciation": "/sɪˈlerɪti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Speed in acting or moving.",
+    "bengaliMeaning": "দ্রুততা; তৎপরতা",
+    "detailedExplanation": "Celerity is formal speed, often carrying a note of admirable efficiency, as in with great celerity. It is rare outside literary, legal, or deliberately elevated prose.",
+    "example": "The committee responded with surprising celerity to the emergency.",
+    "sentenceExplanation": "The committee acted much faster than anyone expected.",
+    "synonyms": [
+      "speed",
+      "swiftness",
+      "rapidity",
+      "alacrity",
+      "promptness"
+    ],
+    "antonyms": [
+      "slowness",
+      "delay",
+      "tardiness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in formal writing about swift official or military action.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0038",
+    "word": "celestial",
+    "pronunciation": "/sɪˈlestɪəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the sky or heavens.",
+    "bengaliMeaning": "আকাশসম্পর্কিত; স্বর্গীয়",
+    "detailedExplanation": "Celestial refers to stars, planets, and the heavens, often with poetic or religious overtones. It is the usual opposite of terrestrial in astronomy and theology.",
+    "example": "Ancient sailors navigated by observing celestial bodies at night.",
+    "sentenceExplanation": "Old mariners found their direction by watching stars and planets.",
+    "synonyms": [
+      "heavenly",
+      "astronomical",
+      "cosmic",
+      "ethereal"
+    ],
+    "antonyms": [
+      "terrestrial",
+      "earthly"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in astronomy, poetry, and religious language about the heavens.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0039",
+    "word": "censorious",
+    "pronunciation": "/senˈsɔːriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strongly inclined to criticise others.",
+    "bengaliMeaning": "দোষদর্শী; কঠোর সমালোচনাপ্রবণ",
+    "detailedExplanation": "Censorious describes a habit of fault-finding, often moralistic and quick to condemn. It is distinct from censor, to suppress material, and censure, to blame formally.",
+    "example": "His censorious tone made even mild disagreement feel like a sin.",
+    "sentenceExplanation": "His habit of condemning everything turned small disputes into moral offences.",
+    "synonyms": [
+      "critical",
+      "fault-finding",
+      "condemnatory",
+      "disapproving",
+      "harsh"
+    ],
+    "antonyms": [
+      "tolerant",
+      "approving",
+      "lenient"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used to criticise moralising commentators, reviewers, and critics.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0040",
+    "word": "censure",
+    "pronunciation": "/ˈsenʃə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To criticise or condemn someone formally.",
+    "bengaliMeaning": "আনুষ্ঠানিকভাবে নিন্দা করা",
+    "detailedExplanation": "Censure is official blame, as by a parliament, board, or professional body, and it usually stops short of punishment. It also works as a noun naming that formal rebuke.",
+    "example": "The board censured the director for failing to disclose the payments.",
+    "sentenceExplanation": "The directors officially condemned him for hiding the money transfers.",
+    "synonyms": [
+      "condemn",
+      "reprimand",
+      "rebuke",
+      "denounce",
+      "admonish"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "endorse"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Common in political and institutional reporting on formal discipline.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0041",
+    "word": "ceremonial",
+    "pronunciation": "/ˌserɪˈməʊniəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to formal public rituals.",
+    "bengaliMeaning": "আনুষ্ঠানিক; রীতিসম্পর্কিত",
+    "detailedExplanation": "Ceremonial describes the ritual side of an event rather than its practical purpose, as in ceremonial robes or a ceremonial role. It often implies that real power lies elsewhere.",
+    "example": "The president's duties are largely ceremonial in that system.",
+    "sentenceExplanation": "In that political system the president mainly performs formal rituals.",
+    "synonyms": [
+      "formal",
+      "ritual",
+      "solemn",
+      "stately",
+      "liturgical"
+    ],
+    "antonyms": [
+      "informal",
+      "casual"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used about state occasions, religious rites, and figurehead offices.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0042",
+    "word": "cessation",
+    "pronunciation": "/seˈseɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of stopping, often permanently.",
+    "bengaliMeaning": "বন্ধ হওয়া; সমাপ্তি",
+    "detailedExplanation": "Cessation is formal and often absolute, as in a cessation of hostilities, which ends fighting rather than merely pausing it. It is frequent in treaties and medical writing.",
+    "example": "Both sides agreed to an immediate cessation of hostilities.",
+    "sentenceExplanation": "The two sides agreed to stop fighting at once.",
+    "synonyms": [
+      "halt",
+      "end",
+      "stoppage",
+      "discontinuation",
+      "suspension"
+    ],
+    "antonyms": [
+      "start",
+      "continuation",
+      "resumption"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in diplomacy, law, and clinical descriptions of symptoms.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0043",
+    "word": "cession",
+    "pronunciation": "/ˈseʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The formal handing over of territory or rights.",
+    "bengaliMeaning": "অঞ্চল বা অধিকার হস্তান্তর",
+    "detailedExplanation": "Cession is the noun of cede and appears mainly in treaties and legal documents about land or sovereign rights. It is easily confused with session, which means a meeting.",
+    "example": "The treaty required the cession of several coastal provinces.",
+    "sentenceExplanation": "The agreement forced the country to hand over coastal land.",
+    "synonyms": [
+      "surrender",
+      "transfer",
+      "relinquishment",
+      "handover"
+    ],
+    "antonyms": [
+      "retention",
+      "annexation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Confined to diplomatic history, treaties, and legal writing.",
+    "greRelevance": "Low",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0044",
+    "word": "certitude",
+    "pronunciation": "/ˈsɜːtɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Complete confidence that something is true.",
+    "bengaliMeaning": "নিশ্চিত বিশ্বাস; দৃঢ় প্রত্যয়",
+    "detailedExplanation": "Certitude is inner certainty, often contrasted with evidence, since people can feel certitude without proof. It is stronger and more formal than confidence.",
+    "example": "He spoke with a certitude that no amount of evidence could shake.",
+    "sentenceExplanation": "His belief was so fixed that facts could not change it.",
+    "synonyms": [
+      "certainty",
+      "conviction",
+      "assurance",
+      "confidence"
+    ],
+    "antonyms": [
+      "doubt",
+      "uncertainty",
+      "hesitation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in philosophy, psychology, and writing about belief.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0045",
+    "word": "censor",
+    "pronunciation": "/ˈsensə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To examine and remove parts of material before it is published.",
+    "bengaliMeaning": "নিয়ন্ত্রণ করা; অংশ বাদ দেওয়া",
+    "detailedExplanation": "To censor is to suppress content judged offensive, dangerous, or inconvenient. The person who does it is a censor, and the practice is censorship.",
+    "example": "Officials censored the report before allowing journalists to read it.",
+    "sentenceExplanation": "Authorities removed parts of the report before reporters saw it.",
+    "synonyms": [
+      "suppress",
+      "expurgate",
+      "redact",
+      "sanitize",
+      "ban"
+    ],
+    "antonyms": [
+      "publish",
+      "release",
+      "expose"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in media, politics, and debates about free expression.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0046",
+    "word": "chagrin",
+    "pronunciation": "/ˈʃæɡrɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Annoyance caused by failure or embarrassment.",
+    "bengaliMeaning": "ব্যর্থতায় বিরক্তি ও লজ্জা",
+    "detailedExplanation": "Chagrin blends disappointment with humiliation and is often introduced by to his or her chagrin. It is a quieter, more inward feeling than anger.",
+    "example": "To her chagrin, the prize went to a far less experienced rival.",
+    "sentenceExplanation": "She was embarrassed and upset that a less skilled person won.",
+    "synonyms": [
+      "annoyance",
+      "embarrassment",
+      "mortification",
+      "vexation",
+      "dismay"
+    ],
+    "antonyms": [
+      "delight",
+      "satisfaction"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in memoirs and narrative prose about small humiliations.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0047",
+    "word": "charisma",
+    "pronunciation": "/kəˈrɪzmə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Personal charm that attracts and inspires others.",
+    "bengaliMeaning": "ব্যক্তিত্বের আকর্ষণ; করিশ্মা",
+    "detailedExplanation": "Charisma is magnetic appeal that makes people follow or admire someone, and it is often used of political and religious leaders. It suggests an almost involuntary pull rather than earned respect.",
+    "example": "The young senator's charisma drew crowds that no policy could.",
+    "sentenceExplanation": "People were attracted by his personality more than by his ideas.",
+    "synonyms": [
+      "charm",
+      "magnetism",
+      "allure",
+      "appeal",
+      "presence"
+    ],
+    "antonyms": [
+      "dullness",
+      "repellence"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Common in politics, profiles, and analysis of leadership.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0048",
+    "word": "charlatan",
+    "pronunciation": "/ˈʃɑːlətən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who falsely claims special knowledge or skill.",
+    "bengaliMeaning": "প্রতারক; ভুয়া বিশেষজ্ঞ",
+    "detailedExplanation": "A charlatan deceives by pretending expertise, like a fake doctor, guru, or financial adviser. The word implies deliberate fraud rather than mere incompetence.",
+    "example": "The so-called healer was exposed as a charlatan within weeks.",
+    "sentenceExplanation": "The man pretending to cure people was soon shown to be a fraud.",
+    "synonyms": [
+      "fraud",
+      "impostor",
+      "quack",
+      "mountebank",
+      "swindler"
+    ],
+    "antonyms": [
+      "expert",
+      "authority"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in investigations and satire about fake experts and con artists.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0049",
+    "word": "chary",
+    "pronunciation": "/ˈtʃeəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cautious about doing something or trusting someone.",
+    "bengaliMeaning": "সতর্ক; সন্দেহপ্রবণ",
+    "detailedExplanation": "Chary means wary and sparing, and it usually takes of, as in chary of promises or chary of publicity. The tone is slightly literary.",
+    "example": "Investors remain chary of putting money into such a volatile market.",
+    "sentenceExplanation": "Investors are still unwilling to risk money in that unstable market.",
+    "synonyms": [
+      "wary",
+      "cautious",
+      "guarded",
+      "reluctant",
+      "circumspect"
+    ],
+    "antonyms": [
+      "eager",
+      "trusting",
+      "reckless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in financial and political commentary about reluctance.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0050",
+    "word": "chasm",
+    "pronunciation": "/ˈkæzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A deep gap, literally in the earth or figuratively between people.",
+    "bengaliMeaning": "গভীর ফাটল; বিস্তর ব্যবধান",
+    "detailedExplanation": "A chasm is a wide, deep opening in rock, and figuratively an unbridgeable difference in views, wealth, or understanding. The figurative sense is now more common in journalism.",
+    "example": "A widening chasm separates the party's leadership from its voters.",
+    "sentenceExplanation": "The party leaders are becoming more and more distant from ordinary supporters.",
+    "synonyms": [
+      "gulf",
+      "abyss",
+      "rift",
+      "gap",
+      "divide"
+    ],
+    "antonyms": [
+      "bridge",
+      "closeness"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in geography and in political or social commentary.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0051",
+    "word": "chasten",
+    "pronunciation": "/ˈtʃeɪsən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone more humble or restrained through criticism.",
+    "bengaliMeaning": "শায়েস্তা করা; বিনয়ী করে তোলা",
+    "detailedExplanation": "To chasten is to correct by humbling, often through a defeat or rebuke that curbs arrogance. It is related to chastise but gentler and more about the inner effect.",
+    "example": "The failed launch chastened the team and taught them caution.",
+    "sentenceExplanation": "The unsuccessful launch humbled the team and made them careful.",
+    "synonyms": [
+      "humble",
+      "subdue",
+      "discipline",
+      "curb",
+      "mortify"
+    ],
+    "antonyms": [
+      "embolden",
+      "encourage"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in narrative and political writing about humbling setbacks.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0052",
+    "word": "chastise",
+    "pronunciation": "/tʃæˈstaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To scold or punish someone severely.",
+    "bengaliMeaning": "কঠোর ভর্ৎসনা বা শাস্তি দেওয়া",
+    "detailedExplanation": "Chastise covers both verbal scolding and physical punishment, though modern use is mostly strong criticism. It is stronger than correct and often implies moral authority.",
+    "example": "The coach chastised the players for their careless passing.",
+    "sentenceExplanation": "The coach sharply criticised the team for sloppy play.",
+    "synonyms": [
+      "scold",
+      "reprimand",
+      "rebuke",
+      "berate",
+      "punish"
+    ],
+    "antonyms": [
+      "praise",
+      "reward",
+      "commend"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for discipline in sport, school, and family settings.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0053",
+    "word": "chauvinism",
+    "pronunciation": "/ˈʃəʊvɪnɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive belief that one's own group or country is superior.",
+    "bengaliMeaning": "অন্ধ দেশপ্রেম; নিজের দল বা লিঙ্গের শ্রেষ্ঠত্ববাদ",
+    "detailedExplanation": "Chauvinism began as exaggerated patriotism and now also covers male chauvinism and other group supremacies. It is always pejorative, implying blind and aggressive loyalty.",
+    "example": "The novel satirises the chauvinism of the era's newspaper editors.",
+    "sentenceExplanation": "The book mocks the blind national pride of old newspapermen.",
+    "synonyms": [
+      "jingoism",
+      "bigotry",
+      "sexism",
+      "nationalism",
+      "prejudice"
+    ],
+    "antonyms": [
+      "impartiality",
+      "tolerance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in political and social criticism of aggressive group loyalty.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0054",
+    "word": "chicanery",
+    "pronunciation": "/ʃɪˈkeɪnəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The use of clever but dishonest tricks.",
+    "bengaliMeaning": "চালাকি; প্রতারণামূলক কৌশল",
+    "detailedExplanation": "Chicanery is trickery in law, politics, or business, often manipulation that looks technical but is deceptive. It suggests cleverness used without scruple.",
+    "example": "The investigation uncovered years of accounting chicanery at the failing firm.",
+    "sentenceExplanation": "The inquiry revealed long-standing dishonest bookkeeping tricks at the struggling company.",
+    "synonyms": [
+      "trickery",
+      "deception",
+      "subterfuge",
+      "fraud",
+      "duplicity"
+    ],
+    "antonyms": [
+      "honesty",
+      "candor",
+      "fair dealing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in legal, financial, and political reporting on shady dealings.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0055",
+    "word": "chide",
+    "pronunciation": "/tʃaɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To criticise someone mildly for a fault.",
+    "bengaliMeaning": "মৃদু ভর্ৎসনা করা",
+    "detailedExplanation": "Chide is gentler than scold: a quiet reproof, often affectionate or parental. It usually targets a small lapse rather than serious wrongdoing.",
+    "example": "She chided him gently for forgetting their anniversary again.",
+    "sentenceExplanation": "She mildly scolded him for missing their special day once more.",
+    "synonyms": [
+      "scold",
+      "reprimand",
+      "reprove",
+      "admonish",
+      "rebuke"
+    ],
+    "antonyms": [
+      "praise",
+      "commend"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in personal narrative and light journalistic criticism.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0056",
+    "word": "chimerical",
+    "pronunciation": "/kaɪˈmerɪkəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Existing only in the imagination; wildly unrealistic.",
+    "bengaliMeaning": "কল্পনাপ্রসূত; অলীক",
+    "detailedExplanation": "The word comes from the Chimera, a mythical beast made of mismatched parts. A chimerical plan is fantastical and unworkable, not merely ambitious.",
+    "example": "His chimerical scheme to power the city with tides never attracted funding.",
+    "sentenceExplanation": "His impossible plan to use sea tides for electricity found no backers.",
+    "synonyms": [
+      "fanciful",
+      "illusory",
+      "fantastical",
+      "visionary",
+      "unrealistic"
+    ],
+    "antonyms": [
+      "realistic",
+      "practical",
+      "feasible"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in criticism of utopian schemes and imaginary projects.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0057",
+    "word": "choleric",
+    "pronunciation": "/ˈkɒlərɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Easily angered and irritable.",
+    "bengaliMeaning": "রাগী; খিটখিটে মেজাজের",
+    "detailedExplanation": "Choleric was one of the four humours, and choleric people were thought to be hot-tempered. It is now a literary word for an irascible, quick-to-anger temperament.",
+    "example": "The choleric editor threw the manuscript across the room.",
+    "sentenceExplanation": "The quick-tempered editor angrily tossed the draft away.",
+    "synonyms": [
+      "irascible",
+      "testy",
+      "irritable",
+      "hot-tempered",
+      "peevish"
+    ],
+    "antonyms": [
+      "placid",
+      "calm",
+      "even-tempered"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in character description and period-style prose.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0058",
+    "word": "chronic",
+    "pronunciation": "/ˈkrɒnɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Continuing for a long time and hard to cure or end.",
+    "bengaliMeaning": "দীর্ঘস্থায়ী; দীর্ঘমেয়াদি",
+    "detailedExplanation": "Chronic describes persistent problems or illnesses, in contrast with acute, which are short and sharp. It also covers habitual faults, as in a chronic liar.",
+    "example": "The city faces a chronic shortage of affordable housing.",
+    "sentenceExplanation": "The city has suffered a long-lasting lack of cheap homes.",
+    "synonyms": [
+      "persistent",
+      "long-standing",
+      "enduring",
+      "habitual",
+      "continuing"
+    ],
+    "antonyms": [
+      "acute",
+      "temporary",
+      "brief"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Standard in medicine, policy, and descriptions of lasting problems.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0059",
+    "word": "chronicle",
+    "pronunciation": "/ˈkrɒnɪkəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To record events in the order they happened.",
+    "bengaliMeaning": "ধারাবাহিকভাবে লিপিবদ্ধ করা",
+    "detailedExplanation": "To chronicle is to narrate history factually and in sequence, and as a noun a chronicle is such a record. The emphasis is on faithful order rather than interpretation.",
+    "example": "The diary chronicles five years of life in the occupied city.",
+    "sentenceExplanation": "The journal records five years of daily life under occupation.",
+    "synonyms": [
+      "record",
+      "recount",
+      "narrate",
+      "document",
+      "relate"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in history writing, reviews, and documentary narration.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0060",
+    "word": "chronology",
+    "pronunciation": "/krəˈnɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The order in which events happened, or a study of that order.",
+    "bengaliMeaning": "কালানুক্রম; ঘটনার সময়ক্রম",
+    "detailedExplanation": "Chronology is both the sequence of events and the scholarly work of dating them. The common phrase chronological order signals arrangement from earliest to latest.",
+    "example": "The report's chronology of the crash left several hours unexplained.",
+    "sentenceExplanation": "The timeline in the report failed to account for part of the night.",
+    "synonyms": [
+      "sequence",
+      "timeline",
+      "order",
+      "succession"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in history, investigation reports, and project planning.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0061",
+    "word": "churlish",
+    "pronunciation": "/ˈtʃɜːlɪʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Rude and surly in a way that shows bad manners.",
+    "bengaliMeaning": "রুক্ষ ও অভদ্র",
+    "detailedExplanation": "Churlish describes boorish rudeness, especially ingratitude, as in it would be churlish to complain. Historically it meant peasant-like, and that contempt for low manners survives.",
+    "example": "It seemed churlish to refuse such a generous offer.",
+    "sentenceExplanation": "Turning down such a kind offer would have seemed rude.",
+    "synonyms": [
+      "rude",
+      "surly",
+      "boorish",
+      "ill-mannered",
+      "uncivil"
+    ],
+    "antonyms": [
+      "gracious",
+      "courteous",
+      "polite"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used to criticise ungrateful or graceless behaviour in social settings.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0062",
+    "word": "cherubic",
+    "pronunciation": "/tʃeˈruːbɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Looking sweet and innocent, like a plump child.",
+    "bengaliMeaning": "দেবদূতের মতো নিষ্পাপ ও কোমল",
+    "detailedExplanation": "Cherubic describes round, innocent faces, and it is often used ironically when the person is anything but innocent. The image comes from paintings of plump angelic cherubs.",
+    "example": "Behind that cherubic smile lies a remarkably ruthless negotiator.",
+    "sentenceExplanation": "The innocent-looking face hides a very hard bargainer.",
+    "synonyms": [
+      "angelic",
+      "innocent",
+      "seraphic",
+      "sweet",
+      "baby-faced"
+    ],
+    "antonyms": [
+      "diabolical",
+      "sinister"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in portraits and profiles, frequently with ironic intent.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0063",
+    "word": "chivalrous",
+    "pronunciation": "/ˈʃɪvəlrəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Courteous and honourable, especially towards those weaker.",
+    "bengaliMeaning": "বীরত্বপূর্ণ ও ভদ্র",
+    "detailedExplanation": "Chivalrous comes from medieval knighthood and now praises gallant, respectful conduct. It can sound slightly old-fashioned, and sometimes hints at patronising gallantry.",
+    "example": "He was chivalrous enough to offer his seat to the elderly passenger.",
+    "sentenceExplanation": "He politely gave up his place to the older traveller.",
+    "synonyms": [
+      "gallant",
+      "courteous",
+      "honourable",
+      "noble",
+      "gentlemanly"
+    ],
+    "antonyms": [
+      "rude",
+      "boorish",
+      "cowardly"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in character description and historical or romantic prose.",
+    "greRelevance": "Low",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0064",
+    "word": "cherish",
+    "pronunciation": "/ˈtʃerɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To value and care for something deeply.",
+    "bengaliMeaning": "লালন করা; গভীরভাবে মূল্য দেওয়া",
+    "detailedExplanation": "To cherish is to hold something dear and protect it, whether a memory, a hope, or a person. It is warmer and more personal than value or appreciate.",
+    "example": "She still cherishes the letters her grandmother wrote during the war.",
+    "sentenceExplanation": "She continues to treasure the wartime letters from her grandmother.",
+    "synonyms": [
+      "treasure",
+      "value",
+      "prize",
+      "hold dear",
+      "nurture"
+    ],
+    "antonyms": [
+      "neglect",
+      "despise",
+      "discard"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used about memories, relationships, beliefs, and personal possessions.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0065",
+    "word": "circumlocution",
+    "pronunciation": "/ˌsɜːkəmləˈkjuːʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The use of many words to avoid saying something directly.",
+    "bengaliMeaning": "ঘুরিয়ে বলা; বাহুল্যবাক্য",
+    "detailedExplanation": "Circumlocution is wordy evasion, speaking around a topic to hide or soften it. Bureaucratic and political writing is its usual target in criticism.",
+    "example": "The memo's circumlocution hid the fact that no one had been hired.",
+    "sentenceExplanation": "The note used many vague words to conceal that no appointments were made.",
+    "synonyms": [
+      "wordiness",
+      "evasion",
+      "indirectness",
+      "verbosity",
+      "periphrasis"
+    ],
+    "antonyms": [
+      "directness",
+      "concision",
+      "bluntness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in style criticism, law, and analysis of political language.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0066",
+    "word": "circumspect",
+    "pronunciation": "/ˈsɜːkəmspekt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Careful to consider risks before acting.",
+    "bengaliMeaning": "সতর্ক ও বিচক্ষণ",
+    "detailedExplanation": "Circumspect literally means looking around, and it praises thoughtful caution rather than fear. It is common for officials, investors, and anyone weighing consequences.",
+    "example": "Diplomats were circumspect in public while negotiating privately.",
+    "sentenceExplanation": "Officials spoke carefully in the open while bargaining behind the scenes.",
+    "synonyms": [
+      "cautious",
+      "prudent",
+      "wary",
+      "careful",
+      "guarded"
+    ],
+    "antonyms": [
+      "reckless",
+      "rash",
+      "impulsive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in political, legal, and financial writing about careful conduct.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0067",
+    "word": "circumvent",
+    "pronunciation": "/ˌsɜːkəmˈvent/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To find a way around a rule or problem.",
+    "bengaliMeaning": "পাশ কাটানো; ফাঁকি দিয়ে এড়ানো",
+    "detailedExplanation": "To circumvent is to bypass an obstacle, often cleverly and sometimes improperly, as in circumvent the law or circumvent restrictions. The word implies ingenuity rather than open defiance.",
+    "example": "The firm set up overseas offices to circumvent the new tax rules.",
+    "sentenceExplanation": "The company created foreign branches to avoid the updated tax laws.",
+    "synonyms": [
+      "bypass",
+      "evade",
+      "sidestep",
+      "get around",
+      "dodge"
+    ],
+    "antonyms": [
+      "obey",
+      "comply",
+      "confront"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in law, business, and technology for clever avoidance.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0068",
+    "word": "circuitous",
+    "pronunciation": "/səˈkjuːɪtəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Long and indirect rather than straight.",
+    "bengaliMeaning": "ঘুরপথে; অপ্রত্যক্ষ",
+    "detailedExplanation": "Circuitous describes routes or reasoning that wander before reaching the point. It often carries mild criticism of inefficiency or evasion.",
+    "example": "His circuitous explanation left the committee more confused than before.",
+    "sentenceExplanation": "His roundabout account made the group even less clear about the matter.",
+    "synonyms": [
+      "indirect",
+      "roundabout",
+      "winding",
+      "meandering",
+      "tortuous"
+    ],
+    "antonyms": [
+      "direct",
+      "straight",
+      "straightforward"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for roads, arguments, and bureaucratic procedures.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0069",
+    "word": "citadel",
+    "pronunciation": "/ˈsɪtədəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A strong fortress protecting a city.",
+    "bengaliMeaning": "দুর্গ; সুরক্ষিত দুর্গনগর",
+    "detailedExplanation": "A citadel is the fortified core of a city, and figuratively a stronghold of power or belief, as in a citadel of privilege. The military sense dominates in history writing.",
+    "example": "The old citadel still dominates the skyline above the harbour.",
+    "sentenceExplanation": "The ancient fortress remains the most visible building over the port.",
+    "synonyms": [
+      "fortress",
+      "stronghold",
+      "bastion",
+      "keep",
+      "bulwark"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in history, travel writing, and figurative political description.",
+    "greRelevance": "Low",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0070",
+    "word": "cite",
+    "pronunciation": "/saɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To mention something as proof or an example.",
+    "bengaliMeaning": "উদ্ধৃত করা; দৃষ্টান্ত হিসেবে উল্লেখ করা",
+    "detailedExplanation": "To cite is to refer to a source or example in support of an argument, and in law it means to summon someone to court. Academic citation is the most familiar use.",
+    "example": "The author cites three studies to support her claim about memory.",
+    "sentenceExplanation": "The writer refers to three research papers as evidence for her point.",
+    "synonyms": [
+      "quote",
+      "reference",
+      "mention",
+      "adduce",
+      "instance"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Essential in academic writing, legal argument, and formal reports.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0071",
+    "word": "civil",
+    "pronunciation": "/ˈsɪvəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Polite and respectful in behaviour.",
+    "bengaliMeaning": "ভদ্র; সৌজন্যপূর্ণ",
+    "detailedExplanation": "Civil means courteous in a minimal sense: not warm, but not rude. It also describes matters of citizens and non-military affairs, as in civil law or civil war.",
+    "example": "The debate remained civil despite the sharp differences between them.",
+    "sentenceExplanation": "The discussion stayed polite even though the two sides disagreed strongly.",
+    "synonyms": [
+      "polite",
+      "courteous",
+      "respectful",
+      "cordial",
+      "mannerly"
+    ],
+    "antonyms": [
+      "rude",
+      "uncivil",
+      "discourteous"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in public debate, law, and descriptions of basic courtesy.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0072",
+    "word": "civility",
+    "pronunciation": "/sɪˈvɪləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Polite behaviour and speech towards others.",
+    "bengaliMeaning": "সৌজন্য; ভদ্রতা",
+    "detailedExplanation": "Civility is the everyday courtesy that makes shared public life possible, and its decline is a common theme in political commentary. It is thinner than friendship but more than tolerance.",
+    "example": "The mayor appealed for civility during the heated town-hall meeting.",
+    "sentenceExplanation": "The mayor asked people to stay polite at the tense public gathering.",
+    "synonyms": [
+      "politeness",
+      "courtesy",
+      "respect",
+      "decorum",
+      "manners"
+    ],
+    "antonyms": [
+      "rudeness",
+      "incivility",
+      "disrespect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in politics, workplace guidance, and social commentary.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0073",
+    "word": "cipher",
+    "pronunciation": "/ˈsaɪfə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A code, or a person of no importance.",
+    "bengaliMeaning": "সংকেতলিপি; তুচ্ছ ব্যক্তি",
+    "detailedExplanation": "Cipher means both a secret code and a nonentity, as in a mere cipher. Context decides which sense, and the second is common in literary and political description.",
+    "example": "In the final chapter the hero realises he has been a cipher all along.",
+    "sentenceExplanation": "At the end the main character sees that he never mattered to anyone.",
+    "synonyms": [
+      "code",
+      "cryptogram",
+      "nobody",
+      "nonentity"
+    ],
+    "antonyms": [
+      "celebrity",
+      "somebody"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in cryptography and in criticism of powerless figureheads.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0074",
+    "word": "circumscribe",
+    "pronunciation": "/ˈsɜːkəmskraɪb/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To limit the range or extent of something.",
+    "bengaliMeaning": "সীমাবদ্ধ করা; পরিধি নির্ধারণ করা",
+    "detailedExplanation": "To circumscribe is to draw a boundary around powers, choices, or freedom. It is more formal than limit and appears often in legal and constitutional writing.",
+    "example": "The new charter circumscribes the mayor's power to spend public funds.",
+    "sentenceExplanation": "The updated rules restrict how the mayor may use public money.",
+    "synonyms": [
+      "limit",
+      "restrict",
+      "confine",
+      "constrain",
+      "bound"
+    ],
+    "antonyms": [
+      "extend",
+      "expand",
+      "liberate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in law, politics, and formal discussion of authority.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0075",
+    "word": "citation",
+    "pronunciation": "/saɪˈteɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A reference to a source, or an official summons.",
+    "bengaliMeaning": "উদ্ধৃতি; তথ্যসূত্র",
+    "detailedExplanation": "In academic writing a citation credits a source, while in law it is a summons or a quoted precedent. Both senses involve pointing formally to an authority.",
+    "example": "Every claim in the essay needs a citation to a reliable source.",
+    "sentenceExplanation": "Each statement in the paper must point to trustworthy evidence.",
+    "synonyms": [
+      "reference",
+      "quote",
+      "source",
+      "mention",
+      "summons"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Standard in scholarship, publishing, and legal procedure.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0076",
+    "word": "civic",
+    "pronunciation": "/ˈsɪvɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a city and the duties of its citizens.",
+    "bengaliMeaning": "নাগরিক; পৌর",
+    "detailedExplanation": "Civic concerns public life, as in civic pride, civic duty, and civic institutions. It is distinct from civil, which concerns politeness or legal status.",
+    "example": "Voting is usually presented as a basic civic duty.",
+    "sentenceExplanation": "Casting a ballot is commonly described as a citizen's simple responsibility.",
+    "synonyms": [
+      "municipal",
+      "public",
+      "community",
+      "citizenly"
+    ],
+    "antonyms": [
+      "private",
+      "personal"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in local government, education, and community affairs.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0077",
+    "word": "clamor",
+    "pronunciation": "/ˈklæmə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A loud, confused noise, especially of many voices.",
+    "bengaliMeaning": "উচ্চ ও বিশৃঙ্খল শব্দ; চিৎকার",
+    "detailedExplanation": "Clamor is noisy demand or protest, and figuratively insistent public pressure, as in a clamor for reform. The sound is confused and urgent rather than merely loud.",
+    "example": "A clamor of voices rose from the crowd outside the courthouse.",
+    "sentenceExplanation": "Loud, jumbled shouting came from the people gathered by the court.",
+    "synonyms": [
+      "din",
+      "uproar",
+      "outcry",
+      "racket",
+      "hue and cry"
+    ],
+    "antonyms": [
+      "silence",
+      "quiet"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in political reporting and descriptions of crowds.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0078",
+    "word": "clandestine",
+    "pronunciation": "/klænˈdestɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Kept secret because it is illicit.",
+    "bengaliMeaning": "গোপন; চোরাগোপ্তা",
+    "detailedExplanation": "Clandestine describes secret activity that would be disapproved of, such as meetings, deals, or affairs. It is more sinister than private because wrongdoing is implied.",
+    "example": "The journalists documented a clandestine network of illegal donors.",
+    "sentenceExplanation": "Reporters revealed a hidden system of unlawful financial supporters.",
+    "synonyms": [
+      "secret",
+      "covert",
+      "surreptitious",
+      "furtive",
+      "underground"
+    ],
+    "antonyms": [
+      "open",
+      "overt",
+      "public"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in investigations, spy fiction, and legal reporting.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0079",
+    "word": "clarify",
+    "pronunciation": "/ˈklærɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something easier to understand.",
+    "bengaliMeaning": "স্পষ্ট করা; পরিষ্কার ব্যাখ্যা দেওয়া",
+    "detailedExplanation": "To clarify is to remove confusion from an idea, statement, or liquid. In academic and professional settings it is a polite way to ask for more detail.",
+    "example": "Could you clarify what you mean by reasonable cost?",
+    "sentenceExplanation": "Could you explain more exactly what counts as an acceptable price?",
+    "synonyms": [
+      "explain",
+      "elucidate",
+      "illuminate",
+      "simplify",
+      "spell out"
+    ],
+    "antonyms": [
+      "confuse",
+      "obscure",
+      "muddle"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Common in meetings, academic writing, and customer communication.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0080",
+    "word": "clarity",
+    "pronunciation": "/ˈklærəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being clear and easy to understand.",
+    "bengaliMeaning": "স্পষ্টতা; স্বচ্ছতা",
+    "detailedExplanation": "Clarity applies to thought, writing, and images, and it is a chief virtue in academic prose. The word also covers literal transparency, as of water or glass.",
+    "example": "The professor's clarity made a difficult theory seem almost simple.",
+    "sentenceExplanation": "The teacher explained so plainly that the hard idea felt easy.",
+    "synonyms": [
+      "lucidity",
+      "transparency",
+      "precision",
+      "coherence",
+      "plainness"
+    ],
+    "antonyms": [
+      "obscurity",
+      "confusion",
+      "vagueness"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in feedback on writing, teaching, and visual description.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0081",
+    "word": "clique",
+    "pronunciation": "/kliːk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small group that excludes outsiders.",
+    "bengaliMeaning": "উপদল; সংকীর্ণ গোষ্ঠী",
+    "detailedExplanation": "A clique is a tight social circle whose members favour one another and shut others out. The word is usually critical, suggesting favouritism and insularity.",
+    "example": "A small clique controlled the club's decisions for years.",
+    "sentenceExplanation": "A closed circle of members ran the organisation for a long time.",
+    "synonyms": [
+      "coterie",
+      "faction",
+      "circle",
+      "set",
+      "in-group"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used about schools, workplaces, and internal politics.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0082",
+    "word": "cloister",
+    "pronunciation": "/ˈklɔɪstə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To seclude oneself from the world.",
+    "bengaliMeaning": "নিরিবিলি আশ্রয়ে সীমাবদ্ধ থাকা",
+    "detailedExplanation": "As a noun a cloister is a covered walk in a monastery, and as a verb it means to shut oneself away, often for study or devotion. The tone is slightly literary.",
+    "example": "He cloistered himself in the library for a month before the exam.",
+    "sentenceExplanation": "He shut himself away among the books for four weeks of preparation.",
+    "synonyms": [
+      "seclude",
+      "isolate",
+      "sequester",
+      "shut away",
+      "confine"
+    ],
+    "antonyms": [
+      "expose",
+      "socialize"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for retreats, intense study, and monastic life.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0083",
+    "word": "cloy",
+    "pronunciation": "/klɔɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To become sickening through too much sweetness or sentiment.",
+    "bengaliMeaning": "অতিমাত্রায় মিষ্টি বা আবেগে বিতৃষ্ণা জন্মানো",
+    "detailedExplanation": "Cloy usually appears as the adjective cloying, describing excessively sweet food, flattery, or sentimentality that disgusts through repetition. The idea is surfeit rather than intensity alone.",
+    "example": "Too much praise can cloy even the most confident performer.",
+    "sentenceExplanation": "Constant flattery can eventually make even a self-assured artist tired of it.",
+    "synonyms": [
+      "sate",
+      "satiate",
+      "glut",
+      "surfeit",
+      "nauseate"
+    ],
+    "antonyms": [
+      "whet",
+      "tantalize"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in food writing and criticism of over-sweet or sentimental art.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0084",
+    "word": "clairvoyant",
+    "pronunciation": "/kleəˈvɔɪənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Able to see future events or hidden things.",
+    "bengaliMeaning": "অতীন্দ্রিয় দৃষ্টিসম্পন্ন",
+    "detailedExplanation": "Clairvoyant literally means clear-seeing and refers to supposed psychic perception. Figuratively it describes unusually sharp foresight about what is coming.",
+    "example": "Her clairvoyant reading of the market saved the fund millions.",
+    "sentenceExplanation": "Her remarkably accurate forecast of market moves protected the fund's money.",
+    "synonyms": [
+      "prophetic",
+      "prescient",
+      "visionary",
+      "psychic",
+      "far-seeing"
+    ],
+    "antonyms": [
+      "blind",
+      "oblivious"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used about psychic claims and, loosely, exceptional foresight.",
+    "greRelevance": "Low",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0085",
+    "word": "clemency",
+    "pronunciation": "/ˈklemənsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Mercy shown in punishing someone.",
+    "bengaliMeaning": "ক্ষমা; কোমলতা",
+    "detailedExplanation": "Clemency is official mercy: a governor grants clemency to a prisoner, or a treaty asks for clemency towards defeated enemies. It also describes mildness of weather.",
+    "example": "The governor granted clemency to prisoners convicted under the old law.",
+    "sentenceExplanation": "The state leader showed mercy to people sentenced by the earlier statute.",
+    "synonyms": [
+      "mercy",
+      "leniency",
+      "forgiveness",
+      "compassion",
+      "indulgence"
+    ],
+    "antonyms": [
+      "severity",
+      "harshness",
+      "cruelty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in legal, political, and religious contexts about mercy.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0086",
+    "word": "clement",
+    "pronunciation": "/ˈklemənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Mild and merciful, especially of weather.",
+    "bengaliMeaning": "কোমল; অনুকূল, বিশেষত আবহাওয়া",
+    "detailedExplanation": "Clement describes mild weather or a merciful judge, but its negative form inclement is far more common in everyday English. It is formal and slightly literary.",
+    "example": "The clement weather allowed the excavation to continue through December.",
+    "sentenceExplanation": "The mild conditions let the dig carry on into the winter month.",
+    "synonyms": [
+      "mild",
+      "temperate",
+      "merciful",
+      "lenient",
+      "fair"
+    ],
+    "antonyms": [
+      "harsh",
+      "severe",
+      "inclement"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in weather reports, travel writing, and formal mercy talk.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0087",
+    "word": "climactic",
+    "pronunciation": "/klaɪˈmæktɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Forming the most intense or decisive moment.",
+    "bengaliMeaning": "চরম মুহূর্তের; চূড়ান্ত",
+    "detailedExplanation": "Climactic relates to a climax and is common in reviews and narrative criticism. It is often confused with climatic, which concerns climate.",
+    "example": "The climactic scene of the novel takes place in a flooded cathedral.",
+    "sentenceExplanation": "The book's most tense moment happens inside a water-filled church.",
+    "synonyms": [
+      "culminating",
+      "decisive",
+      "peak",
+      "pivotal",
+      "crowning"
+    ],
+    "antonyms": [
+      "anticlimactic",
+      "trivial"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in film, book, and sports writing about decisive moments.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0088",
+    "word": "clinical",
+    "pronunciation": "/ˈklɪnɪkəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Coldly objective and without emotion.",
+    "bengaliMeaning": "নির্বিকার; আবেগহীন",
+    "detailedExplanation": "Clinical literally means medical, and figuratively it describes a detached, precise manner that can seem cold. A clinical assessment is accurate but unsentimental.",
+    "example": "Her clinical description of the disaster unsettled the readers.",
+    "sentenceExplanation": "The detached way she described the tragedy made readers uncomfortable.",
+    "synonyms": [
+      "detached",
+      "objective",
+      "dispassionate",
+      "impersonal",
+      "analytical"
+    ],
+    "antonyms": [
+      "emotional",
+      "passionate",
+      "subjective"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in medicine, research, and criticism of unfeeling analysis.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0089",
+    "word": "clout",
+    "pronunciation": "/klaʊt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Power or influence, especially in politics or business.",
+    "bengaliMeaning": "প্রভাব; ক্ষমতা",
+    "detailedExplanation": "Clout is informal but common in journalism for the ability to make things happen. It also means a blow, a sense preserved in the phrase clout someone round the ear.",
+    "example": "The union's financial clout forced the company back to the table.",
+    "sentenceExplanation": "The union's money and influence made the firm negotiate again.",
+    "synonyms": [
+      "influence",
+      "power",
+      "leverage",
+      "weight",
+      "authority"
+    ],
+    "antonyms": [
+      "weakness",
+      "impotence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Frequent in political and business reporting on leverage.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0090",
+    "word": "cleave",
+    "pronunciation": "/kliːv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To split something apart with force.",
+    "bengaliMeaning": "ফাটানো; বিদীর্ণ করা",
+    "detailedExplanation": "Cleave is a contronym: cleave to means cling, while cleave alone means split. Context decides the sense, and the splitting meaning suits physical or figurative division.",
+    "example": "The axe cleaved the frozen log in a single stroke.",
+    "sentenceExplanation": "One swing of the tool split the icy piece of wood.",
+    "synonyms": [
+      "split",
+      "sever",
+      "sunder",
+      "hew",
+      "divide"
+    ],
+    "antonyms": [
+      "join",
+      "unite",
+      "fuse"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in physical description and dramatic accounts of division.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0091",
+    "word": "classify",
+    "pronunciation": "/ˈklæsɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To arrange things into groups by shared features.",
+    "bengaliMeaning": "শ্রেণিবদ্ধ করা",
+    "detailedExplanation": "To classify is to sort by type, and in government use it also means to declare information secret. The academic sense is fundamental to science and library work.",
+    "example": "Researchers classify the fossils according to age and structure.",
+    "sentenceExplanation": "Scientists group the ancient remains by how old and how shaped they are.",
+    "synonyms": [
+      "categorize",
+      "sort",
+      "group",
+      "arrange",
+      "designate"
+    ],
+    "antonyms": [
+      "confuse",
+      "mix"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in science, administration, and information management.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0092",
+    "word": "clumsy",
+    "pronunciation": "/ˈklʌmzi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Awkward in movement or in handling things.",
+    "bengaliMeaning": "আনাড়ি; চলাফেরায় অদক্ষ",
+    "detailedExplanation": "Clumsy covers physical awkwardness and also tactless or badly constructed writing and plans. The noun clumsiness keeps both senses.",
+    "example": "His clumsy apology made the situation worse than the original mistake.",
+    "sentenceExplanation": "His badly judged attempt to say sorry caused more harm than the first error.",
+    "synonyms": [
+      "awkward",
+      "ungainly",
+      "inept",
+      "bungling",
+      "graceless"
+    ],
+    "antonyms": [
+      "graceful",
+      "deft",
+      "skilful"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for movement, social behaviour, and poorly made things.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0093",
+    "word": "clutter",
+    "pronunciation": "/ˈklʌtə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A disordered collection of things filling a space.",
+    "bengaliMeaning": "অগোছালো জঞ্জাল",
+    "detailedExplanation": "Clutter is mess that gets in the way, whether physical or mental, as in mental clutter. As a verb it means to fill a place untidily.",
+    "example": "She cleared the clutter from her desk before starting the report.",
+    "sentenceExplanation": "She removed the jumbled pile of things from her table before working.",
+    "synonyms": [
+      "mess",
+      "jumble",
+      "disorder",
+      "litter",
+      "disarray"
+    ],
+    "antonyms": [
+      "order",
+      "tidiness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used about homes, workspaces, and overloaded writing or design.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0094",
+    "word": "cadaverous",
+    "pronunciation": "/kəˈdævərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely pale and thin, like a corpse.",
+    "bengaliMeaning": "শবের মতো ফ্যাকাশে ও শীর্ণ",
+    "detailedExplanation": "Cadaverous describes a deathly appearance: gaunt, grey, and hollow. It is stronger and more literary than pale or thin.",
+    "example": "The prisoner emerged with a cadaverous face and shaking hands.",
+    "sentenceExplanation": "The captive came out looking ghostly thin and trembling.",
+    "synonyms": [
+      "gaunt",
+      "haggard",
+      "ghastly",
+      "emaciated",
+      "skeletal"
+    ],
+    "antonyms": [
+      "ruddy",
+      "plump",
+      "healthy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in literary description of illness, hunger, or fear.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0095",
+    "word": "calcify",
+    "pronunciation": "/ˈkælsɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To harden into bone or become rigid and unchanging.",
+    "bengaliMeaning": "শক্ত হয়ে যাওয়া; অনমনীয় হয়ে পড়া",
+    "detailedExplanation": "Calcify literally describes tissue hardening with calcium, and figuratively it means beliefs or institutions becoming fixed and unresponsive. The figurative sense is common in political writing.",
+    "example": "Decades of unchallenged power had calcified the party's thinking.",
+    "sentenceExplanation": "Years without opposition had made the party's ideas stiff and inflexible.",
+    "synonyms": [
+      "harden",
+      "ossify",
+      "petrify",
+      "rigidify",
+      "fossilize"
+    ],
+    "antonyms": [
+      "soften",
+      "adapt",
+      "liberalize"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in medicine and in criticism of rigid institutions.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0096",
+    "word": "calibrate",
+    "pronunciation": "/ˈkælɪbreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To adjust something precisely to a standard.",
+    "bengaliMeaning": "নির্ভুলভাবে মাপজোক করা; ক্রমাঙ্কন করা",
+    "detailedExplanation": "To calibrate is to set an instrument against a known standard, and figuratively to tune a response carefully, as in calibrate the message. Precision is the core idea.",
+    "example": "Engineers calibrated the sensors before the rocket's final test.",
+    "sentenceExplanation": "Technicians adjusted the measuring devices before the last launch check.",
+    "synonyms": [
+      "adjust",
+      "tune",
+      "standardize",
+      "fine-tune",
+      "measure"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Used in engineering, measurement, and careful political messaging.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0097",
+    "word": "calumny",
+    "pronunciation": "/ˈkæləmni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A false statement made to damage someone's reputation.",
+    "bengaliMeaning": "মিথ্যা অপবাদ",
+    "detailedExplanation": "Calumny is deliberate, damaging slander, often found in formal or legal prose. It is stronger than rumour because intent to harm is implied.",
+    "example": "The biography was withdrawn after its central claim was exposed as calumny.",
+    "sentenceExplanation": "The book was pulled once its main assertion proved to be a malicious lie.",
+    "synonyms": [
+      "slander",
+      "defamation",
+      "libel",
+      "smear",
+      "vilification"
+    ],
+    "antonyms": [
+      "praise",
+      "tribute",
+      "vindication"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in law, politics, and formal defences of reputation.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0098",
+    "word": "cant",
+    "pronunciation": "/kænt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Insincere talk about morality or beliefs.",
+    "bengaliMeaning": "ভণ্ডামিপূর্ণ নৈতিক বুলি",
+    "detailedExplanation": "Cant is the jargon of a group used hypocritically, or pious talk without conviction. It also has a technical sense of a tilted surface, but the moral sense dominates in criticism.",
+    "example": "The speech was full of cant about tradition and family values.",
+    "sentenceExplanation": "The address was packed with empty moral talk about old customs.",
+    "synonyms": [
+      "hypocrisy",
+      "pretence",
+      "platitude",
+      "jargon",
+      "humbug"
+    ],
+    "antonyms": [
+      "sincerity",
+      "honesty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in political and religious criticism of empty rhetoric.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0099",
+    "word": "cantankerous",
+    "pronunciation": "/kænˈtæŋkərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Bad-tempered and prone to arguing.",
+    "bengaliMeaning": "ঝগড়াটে; খিটখিটে",
+    "detailedExplanation": "Cantankerous describes a stubborn, old-fashioned irritability, often of elderly people or difficult colleagues. It suggests habitual quarrelling rather than a single outburst.",
+    "example": "The cantankerous landlord argued with every tenant about the smallest repairs.",
+    "sentenceExplanation": "The bad-tempered owner fought with all his renters over tiny fixes.",
+    "synonyms": [
+      "irritable",
+      "quarrelsome",
+      "grumpy",
+      "crotchety",
+      "testy"
+    ],
+    "antonyms": [
+      "amiable",
+      "easygoing",
+      "cheerful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in character sketches and humorous descriptions of difficult people.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0100",
+    "word": "capacious",
+    "pronunciation": "/kəˈpeɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having plenty of room to hold things.",
+    "bengaliMeaning": "প্রশস্ত; অনেক ধারণক্ষম",
+    "detailedExplanation": "Capacious describes generous capacity in bags, halls, or vehicles, and figuratively a capacious mind or memory. It praises roominess rather than mere size.",
+    "example": "Her capacious handbag somehow held a laptop and three books.",
+    "sentenceExplanation": "Her very roomy bag managed to contain a computer and several volumes.",
+    "synonyms": [
+      "roomy",
+      "spacious",
+      "ample",
+      "generous",
+      "commodious"
+    ],
+    "antonyms": [
+      "cramped",
+      "small",
+      "narrow"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in descriptions of containers, buildings, and broad intellects.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0101",
+    "word": "capsize",
+    "pronunciation": "/kæpˈsaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To turn a boat upside down in the water.",
+    "bengaliMeaning": "নৌকা উল্টে যাওয়া",
+    "detailedExplanation": "Capsize is used for boats overturning, usually by accident. Figuratively, plans or markets can capsize when conditions shift suddenly.",
+    "example": "The sudden gust capsized the small dinghy within seconds.",
+    "sentenceExplanation": "A quick blast of wind flipped the little boat almost at once.",
+    "synonyms": [
+      "overturn",
+      "upset",
+      "flip",
+      "invert",
+      "keel over"
+    ],
+    "antonyms": [
+      "right",
+      "stabilize"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in sailing, rescue reports, and figurative accounts of collapse.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0102",
+    "word": "cardinal",
+    "pronunciation": "/ˈkɑːdɪnəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Most important; fundamental.",
+    "bengaliMeaning": "প্রধান; মৌলিক",
+    "detailedExplanation": "Cardinal means chief among others, as in a cardinal rule or a cardinal sin. The word also names a church office and a number, but the adjective sense is the useful one here.",
+    "example": "Accuracy is a cardinal virtue in historical writing.",
+    "sentenceExplanation": "Getting the facts right is the most important quality in history.",
+    "synonyms": [
+      "fundamental",
+      "principal",
+      "chief",
+      "paramount",
+      "primary"
+    ],
+    "antonyms": [
+      "minor",
+      "secondary",
+      "trivial"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in rules, principles, and discussions of priority.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0103",
+    "word": "careen",
+    "pronunciation": "/kəˈriːn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move swiftly and unsteadily, often out of control.",
+    "bengaliMeaning": "দুলতে দুলতে দ্রুত ছুটে চলা",
+    "detailedExplanation": "Careen describes lurching, uncontrolled motion, whether of a vehicle or figuratively of a career or economy. It is sometimes confused with career, which means to move at full speed.",
+    "example": "The truck careened down the hill with its brakes smoking.",
+    "sentenceExplanation": "The lorry rushed wildly downhill as its brakes gave off smoke.",
+    "synonyms": [
+      "swerve",
+      "lurch",
+      "hurtle",
+      "veer",
+      "reel"
+    ],
+    "antonyms": [
+      "crawl",
+      "steady"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in accident reports and vivid narrative description.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0104",
+    "word": "cataclysm",
+    "pronunciation": "/ˈkætəklɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A violent upheaval causing great change or destruction.",
+    "bengaliMeaning": "মহাপ্রলয়; ভয়ংকর উত্থানপতন",
+    "detailedExplanation": "Cataclysm suggests a sudden, overwhelming event, geological or political, that reshapes everything in its path. It is grander and more violent than a mere crisis.",
+    "example": "The war was a cataclysm from which the old order never recovered.",
+    "sentenceExplanation": "The conflict was such a huge shock that the previous system collapsed for good.",
+    "synonyms": [
+      "catastrophe",
+      "upheaval",
+      "disaster",
+      "convulsion",
+      "calamity"
+    ],
+    "antonyms": [
+      "stability",
+      "calm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in history, geology, and rhetoric about sweeping change.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0105",
+    "word": "catapult",
+    "pronunciation": "/ˈkætəpʌlt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To launch or push something suddenly and with great force.",
+    "bengaliMeaning": "হঠাৎ প্রবল বেগে নিক্ষেপ করা",
+    "detailedExplanation": "Catapult literally means to fire from an ancient siege engine, and figuratively to thrust someone suddenly into prominence or trouble. The movement is abrupt and forceful.",
+    "example": "The viral video catapulted the unknown singer to national fame.",
+    "sentenceExplanation": "The widely shared clip suddenly made the obscure performer famous.",
+    "synonyms": [
+      "hurl",
+      "propel",
+      "launch",
+      "fling",
+      "shoot"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in sport, business, and media stories about sudden success.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0106",
+    "word": "causal",
+    "pronunciation": "/ˈkɔːzəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a cause producing an effect.",
+    "bengaliMeaning": "কারণসংক্রান্ত; কারণ-সম্পর্কিত",
+    "detailedExplanation": "Causal is a key term in argument: a causal claim asserts that one thing produces another, unlike a mere correlation. It appears constantly in research and policy writing.",
+    "example": "The study found a correlation but no clear causal link.",
+    "sentenceExplanation": "The research showed the two things moved together without proving one caused the other.",
+    "synonyms": [
+      "causative",
+      "productive",
+      "generative"
+    ],
+    "antonyms": [
+      "coincidental",
+      "unrelated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Central to research methods, philosophy, and evidence-based policy.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0107",
+    "word": "cautionary",
+    "pronunciation": "/ˈkɔːʃənəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Serving as a warning.",
+    "bengaliMeaning": "সতর্কতামূলক",
+    "detailedExplanation": "Cautionary describes stories or examples meant to warn, as in a cautionary tale. It is common in commentary, reviews, and lessons drawn from failure.",
+    "example": "The collapse of the startup became a cautionary tale for investors.",
+    "sentenceExplanation": "The firm's failure turned into a warning story for people who invest.",
+    "synonyms": [
+      "warning",
+      "admonitory",
+      "monitory",
+      "exemplary"
+    ],
+    "antonyms": [
+      "encouraging",
+      "reassuring"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in journalism, teaching, and moralising commentary.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0108",
+    "word": "caste",
+    "pronunciation": "/kɑːst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A fixed social class into which a person is born.",
+    "bengaliMeaning": "বর্ণ; জন্মভিত্তিক সামাজিক শ্রেণি",
+    "detailedExplanation": "Caste denotes hereditary social rank, especially in South Asia, and figuratively any rigid hierarchy. Membership is fixed at birth rather than earned.",
+    "example": "The novel exposes how caste still shapes marriage and work in the village.",
+    "sentenceExplanation": "The book shows how inherited social rank still controls jobs and weddings locally.",
+    "synonyms": [
+      "class",
+      "stratum",
+      "rank",
+      "order",
+      "station"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Used in sociology, South Asian history, and critiques of hierarchy.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0109",
+    "word": "carp",
+    "pronunciation": "/kɑːp/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To complain constantly about unimportant things.",
+    "bengaliMeaning": "খুঁটিনাটি নিয়ে সর্বদা অভিযোগ করা",
+    "detailedExplanation": "To carp is to nag or find petty faults, often in a persistent and tiresome way. It overlaps with cavil and quibble but stresses repeated grumbling.",
+    "example": "Critics carp about the film's length while ignoring its beauty.",
+    "sentenceExplanation": "Reviewers keep grumbling about how long the movie is instead of seeing its quality.",
+    "synonyms": [
+      "complain",
+      "quibble",
+      "cavil",
+      "nag",
+      "grumble"
+    ],
+    "antonyms": [
+      "praise",
+      "applaud"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in reviews and commentary about persistent petty criticism.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0110",
+    "word": "canon",
+    "pronunciation": "/ˈkænən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A body of works or rules accepted as authoritative.",
+    "bengaliMeaning": "স্বীকৃত রচনাসম্ভার বা নিয়মাবলি",
+    "detailedExplanation": "Canon is the officially accepted list, whether of literature, scripture, or principles. It is often debated because inclusion and exclusion carry cultural power.",
+    "example": "The course reshaped the canon by adding writers long left out.",
+    "sentenceExplanation": "The syllabus changed the accepted list of great authors to include neglected voices.",
+    "synonyms": [
+      "body",
+      "corpus",
+      "collection",
+      "standard",
+      "rule"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in literary studies, religion, and debates about cultural authority.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

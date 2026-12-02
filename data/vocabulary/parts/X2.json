@@ -1,0 +1,529 @@
+[
+  {
+    "id": "w-x-0006",
+    "word": "xenon",
+    "pronunciation": "/ˈziːnɒn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A colourless noble gas used in bright lamps and flash tubes.",
+    "bengaliMeaning": "জেনন গ্যাস",
+    "detailedExplanation": "Xenon is a heavy, unreactive gas found in tiny amounts in the atmosphere. It is used in high-intensity lamps, lasers, and ion thrusters for spacecraft.",
+    "example": "The headlamp was filled with xenon gas.",
+    "sentenceExplanation": "The bright lamp contained a rare inert gas.",
+    "synonyms": [
+      "gas",
+      "element",
+      "noble gas"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Chemistry, lighting, and spacecraft propulsion.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0007",
+    "word": "xylem",
+    "pronunciation": "/ˈzaɪləm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The plant tissue that carries water from roots to leaves.",
+    "bengaliMeaning": "উদ্ভিদের জলবাহী কলা",
+    "detailedExplanation": "Xylem is the woody tissue in vascular plants that transports water and dissolved minerals upward. It also provides structural support and forms most of the wood in trees.",
+    "example": "Damage to the xylem caused the leaves to wilt.",
+    "sentenceExplanation": "Injury to the water-carrying tissue made the leaves droop.",
+    "synonyms": [
+      "tissue",
+      "vascular tissue",
+      "wood"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, plant physiology, and forestry.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0008",
+    "word": "xylophone",
+    "pronunciation": "/ˈzaɪləfoʊn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A percussion instrument with wooden bars struck by mallets.",
+    "bengaliMeaning": "জাইলোফোন",
+    "detailedExplanation": "A xylophone consists of graduated wooden bars arranged like a keyboard and struck with small mallets to produce bright, ringing notes. It is common in orchestras and schools.",
+    "example": "The child played a simple tune on the xylophone.",
+    "sentenceExplanation": "The child performed a short melody on the wooden bar instrument.",
+    "synonyms": [
+      "marimba",
+      "glockenspiel",
+      "percussion"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Music education, orchestras, and instrument description.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0009",
+    "word": "xylitol",
+    "pronunciation": "/ˈzaɪlɪtɒl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sweet substance used as a low-calorie sugar substitute.",
+    "bengaliMeaning": "জাইলিটল; চিনির বিকল্প",
+    "detailedExplanation": "Xylitol is a sugar alcohol found in plants and used as a sweetener, especially in chewing gum because it helps prevent tooth decay. It is lower in calories than ordinary sugar.",
+    "example": "The gum is sweetened with xylitol instead of sugar.",
+    "sentenceExplanation": "The chewing gum uses a sugar substitute rather than ordinary sugar.",
+    "synonyms": [
+      "sweetener",
+      "sugar alcohol",
+      "substitute"
+    ],
+    "antonyms": [
+      "sugar"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nutrition, dentistry, and food manufacturing.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0010",
+    "word": "xeriscape",
+    "pronunciation": "/ˈzɪrɪskeɪp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To landscape using plants that need little water.",
+    "bengaliMeaning": "কম পানিতে টিকে থাকা গাছ দিয়ে বাগান করা",
+    "detailedExplanation": "To xeriscape is to design a garden with drought-tolerant plants and efficient irrigation, reducing the need for watering. The term is common in dry regions and water conservation.",
+    "example": "They chose to xeriscape the front yard to save water.",
+    "sentenceExplanation": "They decided to plant the front garden with low-water plants to save water.",
+    "synonyms": [
+      "landscape",
+      "conserve",
+      "plant"
+    ],
+    "antonyms": [
+      "irrigate",
+      "flood"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Gardening, water conservation, and dry climates.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0011",
+    "word": "xenolith",
+    "pronunciation": "/ˈzenəlɪθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A piece of rock trapped inside a different kind of rock.",
+    "bengaliMeaning": "ভিন্ন শিলার ভেতরে আটকে থাকা পাথর",
+    "detailedExplanation": "A xenolith is a foreign rock fragment enclosed by magma as it cools, providing clues about deeper geological layers. The word is used in geology and petrology.",
+    "example": "The lava contained a dark xenolith from the mantle.",
+    "sentenceExplanation": "The cooled lava held a dark piece of rock from deep below.",
+    "synonyms": [
+      "inclusion",
+      "fragment",
+      "rock"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Geology, volcanology, and rock formation.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0012",
+    "word": "xerography",
+    "pronunciation": "/zɪˈrɒɡrəfi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A dry copying process using static electricity and toner.",
+    "bengaliMeaning": "শুষ্ক মুদ্রণপ্রক্রিয়া",
+    "detailedExplanation": "Xerography is the technique behind most photocopiers: an electrostatic image attracts toner powder, which is then fused onto paper. The word means 'dry writing'.",
+    "example": "The office printer relies on xerography.",
+    "sentenceExplanation": "The office copying machine uses a dry electrostatic process.",
+    "synonyms": [
+      "photocopying",
+      "reproduction",
+      "printing"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Printing technology and office equipment.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0013",
+    "word": "xanthic",
+    "pronunciation": "/ˈzænθɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Yellow or yellowish in colour.",
+    "bengaliMeaning": "হলদেটে; পীতাভ",
+    "detailedExplanation": "Xanthic means yellow or tending toward yellow, used mainly in scientific descriptions of pigments, minerals, and plant colours. It comes from the Greek word for yellow.",
+    "example": "The mineral had a pale xanthic tint.",
+    "sentenceExplanation": "The mineral had a light yellow colour.",
+    "synonyms": [
+      "yellow",
+      "golden",
+      "yellowish"
+    ],
+    "antonyms": [
+      "colourless",
+      "blue"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Chemistry, mineralogy, and colour description.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0014",
+    "word": "xanthophyll",
+    "pronunciation": "/ˈzænθəfɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A yellow pigment found in leaves and algae.",
+    "bengaliMeaning": "পাতার হলুদ রঞ্জক",
+    "detailedExplanation": "Xanthophyll is a yellow carotenoid pigment involved in photosynthesis. It becomes visible in autumn when green chlorophyll breaks down, giving leaves their golden colour.",
+    "example": "The autumn leaves were rich in xanthophyll.",
+    "sentenceExplanation": "The falling leaves contained a yellow plant pigment.",
+    "synonyms": [
+      "pigment",
+      "carotenoid",
+      "colouring"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, food science, and autumn colour.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0015",
+    "word": "xenial",
+    "pronunciation": "/ˈziːniəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to hospitality or friendly relations between host and guest.",
+    "bengaliMeaning": "অতিথিপরায়ণ; আতিথেয়তাসংক্রান্ত",
+    "detailedExplanation": "Xenial describes the duties and warmth owed between host and guest, especially in classical and anthropological writing. It is rare and formal.",
+    "example": "The village maintained a xenial tradition of welcoming travellers.",
+    "sentenceExplanation": "The village kept a tradition of warmly receiving travellers.",
+    "synonyms": [
+      "hospitable",
+      "welcoming",
+      "friendly"
+    ],
+    "antonyms": [
+      "hostile",
+      "inhospitable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Anthropology, classical studies, and formal description.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0016",
+    "word": "xenogenesis",
+    "pronunciation": "/ˌzenəˈdʒenəsɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The production of offspring that differ markedly from their parents.",
+    "bengaliMeaning": "পিতা-মাতার থেকে ভিন্ন সন্তান উৎপাদন",
+    "detailedExplanation": "Xenogenesis is a biological term for reproduction in which the offspring do not resemble the parents, or for the alternation of generations. It is used in genetics and evolutionary biology.",
+    "example": "The study described xenogenesis in certain parasitic species.",
+    "sentenceExplanation": "The research described offspring that do not resemble their parents in some parasites.",
+    "synonyms": [
+      "reproduction",
+      "heterogony",
+      "generation"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Genetics, parasitology, and evolutionary theory.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0017",
+    "word": "xiphoid",
+    "pronunciation": "/ˈzɪfɔɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shaped like a sword; relating to the lower breastbone.",
+    "bengaliMeaning": "তলোয়ারাকৃতি; বক্ষাস্থির নিচের অংশ",
+    "detailedExplanation": "Xiphoid means sword-shaped and is used in anatomy for the small cartilaginous process at the lower end of the sternum. It appears in medical descriptions of the chest.",
+    "example": "The doctor pressed gently on the xiphoid area.",
+    "sentenceExplanation": "The doctor touched the lower breastbone area lightly.",
+    "synonyms": [
+      "sword-shaped",
+      "pointed",
+      "tapered"
+    ],
+    "antonyms": [
+      "blunt",
+      "rounded"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Anatomy, medicine, and biological description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0018",
+    "word": "xylography",
+    "pronunciation": "/zaɪˈlɒɡrəfi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The art of printing or engraving on wood.",
+    "bengaliMeaning": "কাঠে খোদাই ও মুদ্রণশিল্প",
+    "detailedExplanation": "Xylography is the technique of carving an image into a wooden block, inking it, and pressing it onto paper. It is one of the earliest forms of printmaking.",
+    "example": "The exhibition traced the history of xylography in Asia.",
+    "sentenceExplanation": "The show traced the history of woodblock printing in Asia.",
+    "synonyms": [
+      "engraving",
+      "printmaking",
+      "woodcut"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Art history, printmaking, and book production.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0019",
+    "word": "xeroderma",
+    "pronunciation": "/ˌzɪərəˈdɜːrmə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A condition of abnormally dry skin.",
+    "bengaliMeaning": "অতিরিক্ত শুষ্ক ত্বকের রোগ",
+    "detailedExplanation": "Xeroderma is a medical term for dry, rough skin, which can result from ageing, climate, or genetic disorders. A severe inherited form makes skin highly sensitive to sunlight.",
+    "example": "The cream is used to treat mild xeroderma.",
+    "sentenceExplanation": "The lotion is used for a mild condition of very dry skin.",
+    "synonyms": [
+      "dryness",
+      "dermatitis",
+      "skin disorder"
+    ],
+    "antonyms": [
+      "moisture",
+      "oiliness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dermatology, skincare, and medical description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0020",
+    "word": "xenophobic",
+    "pronunciation": "/ˌzenəˈfoʊbɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Hostile or fearful toward people from other countries.",
+    "bengaliMeaning": "বিদেশিভীতিপ্রবণ; বৈদেশিকবিদ্বেষী",
+    "detailedExplanation": "Xenophobic describes attitudes, speech, or policies that fear or reject foreigners and outsiders. It is a critical political term rather than a neutral description.",
+    "example": "The party was criticized for its xenophobic rhetoric.",
+    "sentenceExplanation": "The party was blamed for language hostile to foreigners.",
+    "synonyms": [
+      "prejudiced",
+      "nationalistic",
+      "bigoted",
+      "intolerant"
+    ],
+    "antonyms": [
+      "tolerant",
+      "welcoming",
+      "cosmopolitan"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, immigration debates, and social criticism.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0021",
+    "word": "xystus",
+    "pronunciation": "/ˈzɪstəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A covered garden walkway in ancient Greek and Roman architecture.",
+    "bengaliMeaning": "প্রাচীন গ্রিস-রোমের ছাউনিযুক্ত বাগানপথ",
+    "detailedExplanation": "A xystus was a long, shaded portico or garden terrace used for exercise and conversation in classical villas. The term appears in architectural history.",
+    "example": "The villa's xystus overlooked a formal garden.",
+    "sentenceExplanation": "The house's shaded walkway looked out over a formal garden.",
+    "synonyms": [
+      "portico",
+      "terrace",
+      "colonnade"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Architectural history and classical villas.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0022",
+    "word": "xebec",
+    "pronunciation": "/ˈziːbek/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small three-masted sailing ship used in the Mediterranean.",
+    "bengaliMeaning": "ভূমধ্যসাগরের পালতোলা জাহাজ",
+    "detailedExplanation": "A xebec was a fast, narrow sailing vessel with lateen sails, used for trade and piracy along the Mediterranean and North African coast. It is a historical nautical term.",
+    "example": "The xebec anchored in the sheltered bay.",
+    "sentenceExplanation": "The small Mediterranean sailing ship stopped in the protected bay.",
+    "synonyms": [
+      "ship",
+      "vessel",
+      "sailboat"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Maritime history, naval fiction, and the Mediterranean.",
+    "greRelevance": "Low",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0023",
+    "word": "xylophagous",
+    "pronunciation": "/zaɪˈlɒfəɡəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Feeding on wood, as certain insects or molluscs do.",
+    "bengaliMeaning": "কাঠ খেয়ে বাঁচে এমন",
+    "detailedExplanation": "Xylophagous describes organisms that eat wood, including termites, shipworms, and some beetles. The word is used in biology and pest control.",
+    "example": "The xylophagous larvae damaged the wooden beams.",
+    "sentenceExplanation": "The wood-eating young insects destroyed the wooden beams.",
+    "synonyms": [
+      "wood-eating",
+      "wood-boring",
+      "termite-like"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Entomology, marine biology, and pest control.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0024",
+    "word": "xerothermic",
+    "pronunciation": "/ˌzɪəroʊˈθɜːrmɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Characterized by dry heat, especially of a climate or period.",
+    "bengaliMeaning": "শুষ্ক ও উষ্ণ",
+    "detailedExplanation": "Xerothermic describes conditions that are both dry and hot, often used of climates or geological periods that favour certain plants and animals. It is a technical ecological term.",
+    "example": "The region has a xerothermic climate with scarce rainfall.",
+    "sentenceExplanation": "The area has a hot, dry climate with very little rain.",
+    "synonyms": [
+      "arid",
+      "hot",
+      "parched"
+    ],
+    "antonyms": [
+      "humid",
+      "cool",
+      "wet"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Ecology, climatology, and biogeography.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-x-0025",
+    "word": "xoanon",
+    "pronunciation": "/ˈzoʊənɒn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A primitive wooden image of a deity in ancient Greece.",
+    "bengaliMeaning": "প্রাচীন গ্রিসের কাঠের দেবমূর্তি",
+    "detailedExplanation": "A xoanon was a simple, often rough wooden statue worshipped in early Greek religion. The term is used in archaeology and art history for archaic cult images.",
+    "example": "The museum displayed a small xoanon from the island.",
+    "sentenceExplanation": "The museum showed a little wooden god figure from the island.",
+    "synonyms": [
+      "idol",
+      "statue",
+      "image"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Archaeology, ancient religion, and art history.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

@@ -1,0 +1,721 @@
+[
+  {
+    "id": "w-e-0101",
+    "word": "exacerbate",
+    "pronunciation": "/ɪɡˈzæsərbeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make a bad situation worse.",
+    "bengaliMeaning": "অবস্থা আরও খারাপ করা",
+    "detailedExplanation": "To exacerbate is to intensify something already troublesome, such as an illness, conflict, or shortage. It implies adding fuel to an existing problem rather than creating a new one.",
+    "example": "Cutting the budget would exacerbate the housing crisis.",
+    "sentenceExplanation": "Reducing the budget would make the housing crisis worse.",
+    "synonyms": [
+      "worsen",
+      "aggravate",
+      "intensify",
+      "inflame"
+    ],
+    "antonyms": [
+      "alleviate",
+      "ease"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, politics, and worsening problems.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0102",
+    "word": "exacting",
+    "pronunciation": "/ɪɡˈzæktɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Demanding great care, effort, or precision.",
+    "bengaliMeaning": "কঠোর দাবিদার; অত্যন্ত সতর্কতা দাবি করে এমন",
+    "detailedExplanation": "Exacting describes a task, person, or standard that requires close attention and high effort, leaving little room for error. It is stricter than merely difficult.",
+    "example": "Restoring the painting was exacting work.",
+    "sentenceExplanation": "Repairing the painting required great care and effort.",
+    "synonyms": [
+      "demanding",
+      "rigorous",
+      "strict",
+      "painstaking"
+    ],
+    "antonyms": [
+      "lenient",
+      "easygoing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Craft, standards, and demanding work.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0103",
+    "word": "exalt",
+    "pronunciation": "/ɪɡˈzɔːlt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To praise highly or raise in rank or dignity.",
+    "bengaliMeaning": "উচ্চ প্রশংসা করা; সমুন্নত করা",
+    "detailedExplanation": "To exalt is to lift someone or something in status or to praise them enthusiastically. The word has a formal, almost religious tone and implies elevated honour.",
+    "example": "The biography tends to exalt its subject uncritically.",
+    "sentenceExplanation": "The biography tends to praise its subject without criticism.",
+    "synonyms": [
+      "glorify",
+      "praise",
+      "elevate",
+      "extol"
+    ],
+    "antonyms": [
+      "debase",
+      "humiliate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Praise, religion, and historical writing.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0104",
+    "word": "exasperate",
+    "pronunciation": "/ɪɡˈzæspəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To irritate someone intensely.",
+    "bengaliMeaning": "অত্যন্ত বিরক্ত করা",
+    "detailedExplanation": "To exasperate is to annoy someone to the point of frustration or anger, often through repeated provocation. It is stronger than mild irritation.",
+    "example": "The constant delays began to exasperate the passengers.",
+    "sentenceExplanation": "The endless delays started to make the passengers very angry.",
+    "synonyms": [
+      "irritate",
+      "infuriate",
+      "frustrate",
+      "provoke"
+    ],
+    "antonyms": [
+      "soothe",
+      "please"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Frustration, conflict, and repeated annoyance.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0105",
+    "word": "excavate",
+    "pronunciation": "/ˈekskəveɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To dig out earth or uncover something buried.",
+    "bengaliMeaning": "খনন করা; মাটি খুঁড়ে বের করা",
+    "detailedExplanation": "To excavate is to remove earth to create a hole or to uncover buried remains. Archaeologists excavate sites, and builders excavate foundations.",
+    "example": "The team will excavate the site next summer.",
+    "sentenceExplanation": "The team will dig out the site next summer.",
+    "synonyms": [
+      "dig",
+      "unearth",
+      "hollow",
+      "burrow"
+    ],
+    "antonyms": [
+      "fill",
+      "bury"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Archaeology, construction, and mining.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0106",
+    "word": "exceed",
+    "pronunciation": "/ɪkˈsiːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To go beyond a limit or be greater than something.",
+    "bengaliMeaning": "অতিক্রম করা; ছাড়িয়ে যাওয়া",
+    "detailedExplanation": "To exceed is to be greater than a number, limit, or expectation, or to go beyond what is allowed. It is common in rules, statistics, and budgets.",
+    "example": "The cost must not exceed the agreed budget.",
+    "sentenceExplanation": "The cost must not go beyond the agreed budget.",
+    "synonyms": [
+      "surpass",
+      "outstrip",
+      "transcend",
+      "overtake"
+    ],
+    "antonyms": [
+      "fall short",
+      "lag"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Budgets, limits, and comparisons.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0107",
+    "word": "excerpt",
+    "pronunciation": "/ˈeksɜːrpt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A short passage taken from a longer work.",
+    "bengaliMeaning": "উদ্ধৃত অংশ",
+    "detailedExplanation": "An excerpt is a selected portion of a book, speech, or recording, presented on its own. As a verb it means to take such a passage.",
+    "example": "The magazine printed an excerpt from her memoir.",
+    "sentenceExplanation": "The magazine published a short passage from her memoir.",
+    "synonyms": [
+      "extract",
+      "passage",
+      "quotation",
+      "selection"
+    ],
+    "antonyms": [
+      "whole"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Publishing, quotations, and previews.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0108",
+    "word": "excess",
+    "pronunciation": "/ɪkˈses/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "An amount more than necessary, or too much indulgence.",
+    "bengaliMeaning": "অতিরিক্ত; আধিক্য",
+    "detailedExplanation": "Excess is a quantity beyond what is needed or allowed, or behaviour lacking restraint. As an adjective it means extra or surplus.",
+    "example": "The airline charged for excess baggage.",
+    "sentenceExplanation": "The airline charged for luggage beyond the allowed amount.",
+    "synonyms": [
+      "surplus",
+      "surfeit",
+      "overabundance",
+      "glut"
+    ],
+    "antonyms": [
+      "shortage",
+      "deficit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Finance, consumption, and moderation.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0109",
+    "word": "exchequer",
+    "pronunciation": "/ɪksˈtʃekər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A government department managing public money.",
+    "bengaliMeaning": "সরকারের কোষাগার দপ্তর",
+    "detailedExplanation": "The exchequer is the treasury of a state, especially in Britain, responsible for collecting and spending public revenue. The word is also used informally for personal funds.",
+    "example": "The chancellor presented the exchequer figures to parliament.",
+    "sentenceExplanation": "The finance minister gave the treasury figures to parliament.",
+    "synonyms": [
+      "treasury",
+      "coffers",
+      "funds",
+      "finance"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Government finance and British politics.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0110",
+    "word": "excise",
+    "pronunciation": "/ˈeksaɪz/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A tax on goods produced or sold, or to cut out.",
+    "bengaliMeaning": "পণ্যের উপর কর; কেটে বাদ দেওয়া",
+    "detailedExplanation": "Excise is a tax levied on specific goods such as alcohol and fuel. As a verb, pronounced differently, it means to remove or cut out part of something.",
+    "example": "The government raised excise on tobacco.",
+    "sentenceExplanation": "The government increased the tax on tobacco.",
+    "synonyms": [
+      "tax",
+      "duty",
+      "levy",
+      "remove"
+    ],
+    "antonyms": [
+      "subsidy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Taxation, economics, and surgery.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0111",
+    "word": "exclaim",
+    "pronunciation": "/ɪkˈskleɪm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cry out suddenly in surprise or emotion.",
+    "bengaliMeaning": "আবেগে চিৎকার করে বলা",
+    "detailedExplanation": "To exclaim is to speak suddenly and loudly because of strong feeling, such as shock or delight. The word usually introduces direct speech in writing.",
+    "example": "She exclaimed in delight when she saw the gift.",
+    "sentenceExplanation": "She cried out happily when she saw the gift.",
+    "synonyms": [
+      "cry out",
+      "shout",
+      "blurt",
+      "declare"
+    ],
+    "antonyms": [
+      "whisper",
+      "murmur"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Dialogue, surprise, and strong emotion.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0112",
+    "word": "exclude",
+    "pronunciation": "/ɪkˈskluːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To keep someone or something out, or to leave out.",
+    "bengaliMeaning": "বহিষ্কার করা; বাদ দেওয়া",
+    "detailedExplanation": "To exclude is to prevent entry or participation, or to omit something from a group or list. It can be deliberate policy or a simple oversight.",
+    "example": "The club has no right to exclude members by religion.",
+    "sentenceExplanation": "The club has no right to keep people out because of religion.",
+    "synonyms": [
+      "bar",
+      "debar",
+      "omit",
+      "shut out"
+    ],
+    "antonyms": [
+      "include",
+      "admit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Membership, lists, and social policy.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0113",
+    "word": "excoriate",
+    "pronunciation": "/ɪkˈskɔːrieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To criticize severely, or to strip skin from.",
+    "bengaliMeaning": "তীব্র সমালোচনা করা; চামড়া ছিলে ফেলা",
+    "detailedExplanation": "To excoriate is to condemn harshly in public, or literally to remove skin by abrasion. The figurative criticism sense is far more common in modern writing.",
+    "example": "The report excoriated the hospital for unsafe care.",
+    "sentenceExplanation": "The report strongly criticized the hospital for unsafe care.",
+    "synonyms": [
+      "condemn",
+      "denounce",
+      "flay",
+      "castigate"
+    ],
+    "antonyms": [
+      "praise",
+      "commend"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism, journalism, and medicine.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0114",
+    "word": "excrement",
+    "pronunciation": "/ˈekskrɪmənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Waste matter expelled from the body.",
+    "bengaliMeaning": "মল; বিষ্ঠা",
+    "detailedExplanation": "Excrement is solid bodily waste, a formal or scientific word for faeces. It is used in medicine, agriculture, and sanitation discussions.",
+    "example": "The farm uses animal excrement as fertilizer.",
+    "sentenceExplanation": "The farm uses animal waste as fertilizer.",
+    "synonyms": [
+      "faeces",
+      "dung",
+      "waste",
+      "droppings"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, farming, and sanitation.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0115",
+    "word": "excruciating",
+    "pronunciation": "/ɪkˈskruːʃieɪtɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely painful or intensely distressing.",
+    "bengaliMeaning": "অসহ্য যন্ত্রণাদায়ক",
+    "detailedExplanation": "Excruciating describes pain or discomfort that is almost unbearable, or an experience that is painfully awkward. It is one of the strongest pain descriptors.",
+    "example": "He felt excruciating pain in his back.",
+    "sentenceExplanation": "He felt unbearable pain in his back.",
+    "synonyms": [
+      "agonizing",
+      "unbearable",
+      "severe",
+      "torturous"
+    ],
+    "antonyms": [
+      "mild",
+      "soothing"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Pain, injury, and deeply awkward situations.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0116",
+    "word": "exculpate",
+    "pronunciation": "/ˈekskʌlpeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To clear someone of blame or guilt.",
+    "bengaliMeaning": "দোষমুক্ত করা",
+    "detailedExplanation": "To exculpate is to show that a person is not responsible for wrongdoing, often with evidence. It is the opposite of incriminate and appears in legal writing.",
+    "example": "New footage helped exculpate the accused driver.",
+    "sentenceExplanation": "New video helped clear the accused driver of blame.",
+    "synonyms": [
+      "absolve",
+      "acquit",
+      "clear",
+      "vindicate"
+    ],
+    "antonyms": [
+      "incriminate",
+      "blame"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, investigations, and exoneration.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0117",
+    "word": "execrable",
+    "pronunciation": "/ˈeksɪkrəbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely bad or disgusting.",
+    "bengaliMeaning": "অত্যন্ত নিকৃষ্ট; ঘৃণ্য",
+    "detailedExplanation": "Execrable describes something so poor or vile that it deserves condemnation, such as execrable behaviour or an execrable performance. It is stronger than 'bad'.",
+    "example": "The food was execrable and the service worse.",
+    "sentenceExplanation": "The food was extremely bad and the service was worse.",
+    "synonyms": [
+      "abominable",
+      "wretched",
+      "vile",
+      "appalling"
+    ],
+    "antonyms": [
+      "excellent",
+      "admirable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Harsh criticism of quality or conduct.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0118",
+    "word": "exemplar",
+    "pronunciation": "/ɪɡˈzemplɑːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A perfect example or model of something.",
+    "bengaliMeaning": "আদর্শ উদাহরণ",
+    "detailedExplanation": "An exemplar is a person or thing that serves as an ideal model of a quality or type. The word is formal and often used in education and ethics.",
+    "example": "The teacher held her essay up as an exemplar.",
+    "sentenceExplanation": "The teacher presented her essay as an ideal example.",
+    "synonyms": [
+      "model",
+      "paragon",
+      "epitome",
+      "example"
+    ],
+    "antonyms": [
+      "failure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Education, ethics, and model examples.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0119",
+    "word": "exempt",
+    "pronunciation": "/ɪɡˈzempt/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Free from an obligation or rule that applies to others.",
+    "bengaliMeaning": "মুক্ত; অব্যাহতিপ্রাপ্ত",
+    "detailedExplanation": "Exempt means not subject to a duty, tax, or rule, and as a verb it means to grant such freedom. It implies a recognized exception rather than mere avoidance.",
+    "example": "Small charities are exempt from the new charge.",
+    "sentenceExplanation": "Small charities do not have to pay the new charge.",
+    "synonyms": [
+      "excluded",
+      "excused",
+      "immune",
+      "free"
+    ],
+    "antonyms": [
+      "liable",
+      "subject"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Tax, law, and rules of obligation.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0120",
+    "word": "exhale",
+    "pronunciation": "/eksˈheɪl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To breathe out air from the lungs.",
+    "bengaliMeaning": "শ্বাস ছাড়া",
+    "detailedExplanation": "To exhale is to expel air from the lungs, the opposite of inhale. The word appears in medicine, exercise, and relaxation instruction.",
+    "example": "Breathe in slowly, then exhale through the mouth.",
+    "sentenceExplanation": "Breathe in slowly, then breathe out through the mouth.",
+    "synonyms": [
+      "breathe out",
+      "expel",
+      "emit",
+      "puff"
+    ],
+    "antonyms": [
+      "inhale"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Breathing, exercise, and relaxation.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0121",
+    "word": "exhaustive",
+    "pronunciation": "/ɪɡˈzɔːstɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Complete and thorough, leaving nothing out.",
+    "bengaliMeaning": "সর্বাঙ্গীণ; সম্পূর্ণ",
+    "detailedExplanation": "Exhaustive describes a study, search, or list that covers every possible item or aspect. It implies great thoroughness rather than mere fatigue.",
+    "example": "The police conducted an exhaustive search of the area.",
+    "sentenceExplanation": "The police carried out a complete search of the area.",
+    "synonyms": [
+      "comprehensive",
+      "thorough",
+      "complete",
+      "detailed"
+    ],
+    "antonyms": [
+      "partial",
+      "superficial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Research, investigations, and detailed work.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0122",
+    "word": "exhilarate",
+    "pronunciation": "/ɪɡˈzɪləreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone feel very happy and energetic.",
+    "bengaliMeaning": "উত্তেজিত ও আনন্দিত করা",
+    "detailedExplanation": "To exhilarate is to fill someone with lively joy and vigour, often through an exciting experience. The feeling is intense and physical rather than calm contentment.",
+    "example": "The fast descent exhilarated the climbers.",
+    "sentenceExplanation": "The rapid descent made the climbers feel thrilled and alive.",
+    "synonyms": [
+      "thrill",
+      "elate",
+      "invigorate",
+      "energize"
+    ],
+    "antonyms": [
+      "depress",
+      "weary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sport, adventure, and intense joy.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0123",
+    "word": "exhort",
+    "pronunciation": "/ɪɡˈzɔːrt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To urge someone strongly to do something.",
+    "bengaliMeaning": "জোরালোভাবে অনুরোধ করা",
+    "detailedExplanation": "To exhort is to appeal urgently to someone to act in a certain way, often in moral or political language. It is stronger than advise but not coercive.",
+    "example": "The coach exhorted the team to keep pressing.",
+    "sentenceExplanation": "The coach urged the team strongly to keep pressing.",
+    "synonyms": [
+      "urge",
+      "encourage",
+      "implore",
+      "press"
+    ],
+    "antonyms": [
+      "dissuade",
+      "discourage"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Speeches, moral appeals, and leadership.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0124",
+    "word": "exhume",
+    "pronunciation": "/eksˈhjuːm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To dig up a buried body or something buried.",
+    "bengaliMeaning": "কবর থেকে মৃতদেহ তোলা",
+    "detailedExplanation": "To exhume is to remove a body from a grave, usually for legal or medical investigation, or figuratively to bring something buried back to light.",
+    "example": "Investigators decided to exhume the body.",
+    "sentenceExplanation": "Investigators decided to dig up the buried body.",
+    "synonyms": [
+      "disinter",
+      "unearth",
+      "dig up",
+      "unbury"
+    ],
+    "antonyms": [
+      "bury",
+      "inter"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Forensics, archaeology, and investigations.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-e-0125",
+    "word": "exigent",
+    "pronunciation": "/ˈeksɪdʒənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Urgent and requiring immediate action.",
+    "bengaliMeaning": "জরুরি; তাৎক্ষণিক পদক্ষেপ প্রয়োজন এমন",
+    "detailedExplanation": "Exigent describes circumstances that demand immediate attention or action, often because of pressure or crisis. The word is formal and common in official writing.",
+    "example": "The exigent need for shelter forced quick decisions.",
+    "sentenceExplanation": "The urgent need for shelter forced fast decisions.",
+    "synonyms": [
+      "urgent",
+      "pressing",
+      "critical",
+      "imperative"
+    ],
+    "antonyms": [
+      "trivial",
+      "leisurely"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crises, administration, and emergency planning.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

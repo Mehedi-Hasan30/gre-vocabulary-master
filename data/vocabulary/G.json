@@ -1,0 +1,3718 @@
+[
+  {
+    "id": "w-g-0101",
+    "word": "gabble",
+    "pronunciation": "/ˈɡæbəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To talk rapidly and indistinctly.",
+    "bengaliMeaning": "দ্রুত ও অস্পষ্টভাবে কথা বলা",
+    "detailedExplanation": "To gabble is to speak so quickly that words run together and become hard to follow, often from excitement or nervousness. The noun means such speech.",
+    "example": "The nervous witness began to gabble his answers.",
+    "sentenceExplanation": "The nervous witness started speaking too fast and unclearly.",
+    "synonyms": [
+      "jabber",
+      "babble",
+      "chatter",
+      "prattle"
+    ],
+    "antonyms": [
+      "articulate",
+      "enunciate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nervous speech, children, and unclear talk.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0041",
+    "word": "gadfly",
+    "pronunciation": "/ˈɡædflaɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who persistently annoys others with criticism or questions.",
+    "bengaliMeaning": "বিরক্তিকর সমালোচক; খোঁচা দেওয়া ব্যক্তি",
+    "detailedExplanation": "A gadfly provokes people into action by constant questioning. The word comes from the biting insect and is often used admiringly of social critics.",
+    "example": "The journalist acted as a gadfly against official complacency.",
+    "sentenceExplanation": "The reporter constantly challenged the authorities and refused to let them become self-satisfied.",
+    "synonyms": [
+      "critic",
+      "provocateur",
+      "troublemaker",
+      "agitator"
+    ],
+    "antonyms": [
+      "conformist",
+      "supporter",
+      "quietist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political journalism, reform movements, and social criticism.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0102",
+    "word": "gadget",
+    "pronunciation": "/ˈɡædʒɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small useful device or tool.",
+    "bengaliMeaning": "ছোট যন্ত্র; গ্যাজেট",
+    "detailedExplanation": "A gadget is a compact mechanical or electronic device designed for a practical purpose, often clever but not essential. The word can suggest novelty rather than necessity.",
+    "example": "He bought a gadget that peels fruit in seconds.",
+    "sentenceExplanation": "He bought a small device that peels fruit in seconds.",
+    "synonyms": [
+      "device",
+      "contraption",
+      "appliance",
+      "tool"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Technology, kitchen tools, and consumer goods.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0001",
+    "word": "gaffe",
+    "pronunciation": "/ɡæf/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An embarrassing mistake made in public.",
+    "bengaliMeaning": "প্রকাশ্য অপ্রীতিকর ভুল; বেমানান মন্তব্য",
+    "detailedExplanation": "A gaffe is a social or diplomatic slip that causes embarrassment, often because it reveals ignorance or insensitivity. It is usually minor in intention but costly in reputation.",
+    "example": "The minister's gaffe about unemployment dominated the news for a week.",
+    "sentenceExplanation": "The minister's embarrassing public mistake became the main story for several days.",
+    "synonyms": [
+      "blunder",
+      "faux pas",
+      "indiscretion",
+      "slip"
+    ],
+    "antonyms": [
+      "tact",
+      "diplomacy",
+      "correctness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, journalism, and social situations.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0042",
+    "word": "gaiety",
+    "pronunciation": "/ˈɡeɪəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A state of cheerful light-heartedness.",
+    "bengaliMeaning": "প্রফুল্লতা; আনন্দময় ভাব",
+    "detailedExplanation": "Gaiety is outward cheerfulness, often associated with celebrations and music. The word is literary and slightly old-fashioned.",
+    "example": "The gaiety of the festival lifted everyone's spirits.",
+    "sentenceExplanation": "The joyful atmosphere of the celebration made people feel happier.",
+    "synonyms": [
+      "cheerfulness",
+      "merriment",
+      "joviality",
+      "mirth"
+    ],
+    "antonyms": [
+      "gloom",
+      "sorrow",
+      "solemnity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Festivals, music, and literary descriptions of joy.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0037",
+    "word": "gainsay",
+    "pronunciation": "/ˌɡeɪnˈseɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To deny or contradict a statement.",
+    "bengaliMeaning": "অস্বীকার করা; বিরোধিতা করা",
+    "detailedExplanation": "Gainsay is a formal verb usually found in the phrase 'cannot be gainsaid', meaning a fact is undeniable. It implies direct opposition to a claim.",
+    "example": "The value of the discovery cannot be gainsaid, even by its critics.",
+    "sentenceExplanation": "Even people who criticise the discovery cannot deny that it is valuable.",
+    "synonyms": [
+      "deny",
+      "contradict",
+      "dispute",
+      "oppose"
+    ],
+    "antonyms": [
+      "affirm",
+      "confirm",
+      "concede"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal argument and legal or academic writing.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0103",
+    "word": "gala",
+    "pronunciation": "/ˈɡɑːlə/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A festive public event, often with performances.",
+    "bengaliMeaning": "উৎসব; আনন্দানুষ্ঠান",
+    "detailedExplanation": "A gala is a grand social occasion with entertainment, often held to celebrate or raise money. As an adjective it describes something festive or spectacular.",
+    "example": "The charity gala raised a record sum.",
+    "sentenceExplanation": "The charity celebration raised a record amount.",
+    "synonyms": [
+      "festival",
+      "celebration",
+      "fete",
+      "function"
+    ],
+    "antonyms": [
+      "funeral"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fundraising, celebrations, and social events.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0002",
+    "word": "gall",
+    "pronunciation": "/ɡɔːl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Bold rudeness; to annoy or humiliate someone.",
+    "bengaliMeaning": "ধৃষ্টতা; বিরক্ত করা",
+    "detailedExplanation": "Gall is both a bitter substance and a metaphor for bitter insolence. To 'have the gall' to do something is to act with shocking nerve.",
+    "example": "She had the gall to demand a refund after breaking the item herself.",
+    "sentenceExplanation": "She was shockingly bold in asking for her money back after causing the damage.",
+    "synonyms": [
+      "impudence",
+      "audacity",
+      "nerve",
+      "effrontery"
+    ],
+    "antonyms": [
+      "humility",
+      "politeness",
+      "deference"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal and literary criticism of bold rudeness.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0043",
+    "word": "gallant",
+    "pronunciation": "/ˈɡælənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Brave and courteous, especially towards women.",
+    "bengaliMeaning": "বীর ও ভদ্র; সাহসী",
+    "detailedExplanation": "A gallant person shows courage and polished courtesy, sometimes in a slightly old-fashioned way. The word can also describe a dashing appearance.",
+    "example": "He made a gallant attempt to defend the weaker students.",
+    "sentenceExplanation": "He tried bravely to protect the more vulnerable pupils.",
+    "synonyms": [
+      "valiant",
+      "chivalrous",
+      "courteous",
+      "heroic"
+    ],
+    "antonyms": [
+      "cowardly",
+      "rude",
+      "ignoble"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Historical narrative, romance, and praise for courage.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0044",
+    "word": "galling",
+    "pronunciation": "/ˈɡɔːlɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing annoyance and humiliation.",
+    "bengaliMeaning": "বিরক্তিকর ও অপমানজনক",
+    "detailedExplanation": "Something galling is irritating because it feels unfair or demeaning. The word often describes a defeat or dependency that wounds pride.",
+    "example": "It was galling to accept help from his rival.",
+    "sentenceExplanation": "Having to take assistance from his competitor made him feel humiliated and annoyed.",
+    "synonyms": [
+      "irritating",
+      "humiliating",
+      "vexing",
+      "grievous"
+    ],
+    "antonyms": [
+      "pleasing",
+      "gratifying",
+      "soothing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, sport, and descriptions of wounded pride.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0104",
+    "word": "gallop",
+    "pronunciation": "/ˈɡæləp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "The fastest pace of a horse, or to move very quickly.",
+    "bengaliMeaning": "ঘোড়ার দ্রুততম দৌড়",
+    "detailedExplanation": "To gallop is to run at a horse's fastest four-beat gait, or to move ahead rapidly. The noun names that pace or a fast ride.",
+    "example": "The rider let the horse gallop across the field.",
+    "sentenceExplanation": "The rider let the horse run at full speed across the field.",
+    "synonyms": [
+      "sprint",
+      "race",
+      "dash",
+      "canter"
+    ],
+    "antonyms": [
+      "walk",
+      "crawl"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Horse riding, speed, and rapid progress.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0105",
+    "word": "galore",
+    "pronunciation": "/ɡəˈlɔːr/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "In great numbers or abundance.",
+    "bengaliMeaning": "প্রচুর পরিমাণে",
+    "detailedExplanation": "Galore means plentiful, and is used after the noun it describes, as in 'bargains galore'. It has a lively, slightly old-fashioned or promotional tone.",
+    "example": "The market had fruit galore in late summer.",
+    "sentenceExplanation": "The market had plenty of fruit in late summer.",
+    "synonyms": [
+      "plentiful",
+      "abundant",
+      "copious",
+      "ample"
+    ],
+    "antonyms": [
+      "scarce"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Markets, promotions, and abundant supplies.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0003",
+    "word": "galvanize",
+    "pronunciation": "/ˈɡælvənaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To shock or excite someone into taking action.",
+    "bengaliMeaning": "উত্তেজিত করে কাজে উদ্বুদ্ধ করা",
+    "detailedExplanation": "The word comes from electricity and still carries the sense of a sudden jolt. A speech or crisis galvanizes a group when it turns passive concern into organised effort.",
+    "example": "The report galvanized residents into campaigning against the new road.",
+    "sentenceExplanation": "The report stirred residents so much that they began actively opposing the road.",
+    "synonyms": [
+      "energise",
+      "spur",
+      "provoke",
+      "stimulate"
+    ],
+    "antonyms": [
+      "deter",
+      "discourage",
+      "lull"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, activism, and leadership writing.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0004",
+    "word": "gambit",
+    "pronunciation": "/ˈɡæmbɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A calculated opening move or strategy, often with a risk.",
+    "bengaliMeaning": "কৌশলী পদক্ষেপ; চাল",
+    "detailedExplanation": "A gambit originally referred to a chess opening in which a piece is sacrificed for advantage. In general use it is any opening manoeuvre designed to gain position, sometimes at a cost.",
+    "example": "Offering early elections was a political gambit to regain momentum.",
+    "sentenceExplanation": "Calling an early vote was a calculated move to recover political advantage.",
+    "synonyms": [
+      "stratagem",
+      "ploy",
+      "manoeuvre",
+      "tactic"
+    ],
+    "antonyms": [
+      "blunder",
+      "improvisation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, business negotiation, and chess.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0045",
+    "word": "gambol",
+    "pronunciation": "/ˈɡæmbl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To run and jump about playfully.",
+    "bengaliMeaning": "লাফালাফি করা; ক্রীড়া করা",
+    "detailedExplanation": "To gambol is to skip about like a young animal. The word is literary and suggests innocent, energetic play.",
+    "example": "The lambs gambolled across the meadow.",
+    "sentenceExplanation": "The young sheep jumped and ran playfully over the field.",
+    "synonyms": [
+      "frolic",
+      "romp",
+      "caper",
+      "skip"
+    ],
+    "antonyms": [
+      "trudge",
+      "plod",
+      "mope"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nature writing, childhood, and pastoral description.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0106",
+    "word": "gangrene",
+    "pronunciation": "/ˈɡæŋɡriːn/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The death of body tissue caused by infection or lost blood supply.",
+    "bengaliMeaning": "পচনশীল ক্ষত; গ্যাংগ্রিন",
+    "detailedExplanation": "Gangrene is the decay of tissue when its blood supply is cut off or infection sets in. It is a serious medical condition that may require surgery.",
+    "example": "The wound turned black as gangrene set in.",
+    "sentenceExplanation": "The wound went black as the tissue began to die.",
+    "synonyms": [
+      "necrosis",
+      "decay",
+      "mortification",
+      "rot"
+    ],
+    "antonyms": [
+      "healing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, surgery, and wound care.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0046",
+    "word": "garble",
+    "pronunciation": "/ˈɡɑːbl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To distort a message so that it becomes unclear or false.",
+    "bengaliMeaning": "বিকৃত করা; অর্থ ঘোলা করা",
+    "detailedExplanation": "To garble information is to mix it up or reproduce it inaccurately. The word is common in discussions of reporting and translation.",
+    "example": "The rumour had been garbled in retelling.",
+    "sentenceExplanation": "The story had become distorted as it was passed from person to person.",
+    "synonyms": [
+      "distort",
+      "muddle",
+      "misrepresent",
+      "jumble"
+    ],
+    "antonyms": [
+      "clarify",
+      "report accurately",
+      "transmit"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, translation, and communication failure.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0047",
+    "word": "gargantuan",
+    "pronunciation": "/ɡɑːˈɡæntʃuən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Enormous in size or amount.",
+    "bengaliMeaning": "বিশাল; প্রকাণ্ড",
+    "detailedExplanation": "Gargantuan describes something huge, often comically or overwhelming so. The word comes from a giant in French satire.",
+    "example": "The project ran up a gargantuan bill.",
+    "sentenceExplanation": "The scheme accumulated an enormous amount of debt.",
+    "synonyms": [
+      "colossal",
+      "enormous",
+      "immense",
+      "prodigious"
+    ],
+    "antonyms": [
+      "tiny",
+      "minute",
+      "small"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Finance, construction, and descriptions of great scale.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0074",
+    "word": "gargoyle",
+    "pronunciation": "/ˈɡɑːɡɔɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A grotesque carved figure on a building, often a waterspout.",
+    "bengaliMeaning": "ভবনের গায়ে ভয়ংকর মূর্তি; জলনালির মুখ",
+    "detailedExplanation": "A gargoyle is a stone carving with a frightening face, originally designed to carry rainwater away. The word can describe any ugly, watchful figure.",
+    "example": "A gargoyle stared down from the cathedral roof.",
+    "sentenceExplanation": "A carved monster looked down from the top of the large church.",
+    "synonyms": [
+      "carving",
+      "statue",
+      "figurehead",
+      "ornament"
+    ],
+    "antonyms": [
+      "plain wall",
+      "blank surface",
+      "minimalism"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Architecture, heritage, and Gothic art.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0048",
+    "word": "garish",
+    "pronunciation": "/ˈɡeərɪʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Obtrusively bright and showy.",
+    "bengaliMeaning": "চোখে লাগা রকম উজ্জ্বল; অতিরঞ্জিত",
+    "detailedExplanation": "Garish colours or decoration are so bright that they look tasteless. The word is a criticism of visual excess.",
+    "example": "The hotel lobby was decorated in garish gold.",
+    "sentenceExplanation": "The entrance hall was covered in a showy, unpleasant shade of yellow.",
+    "synonyms": [
+      "gaudy",
+      "flashy",
+      "lurid",
+      "tawdry"
+    ],
+    "antonyms": [
+      "subtle",
+      "tasteful",
+      "muted"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Design criticism, fashion, and descriptions of bad taste.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0049",
+    "word": "garner",
+    "pronunciation": "/ˈɡɑːnə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To gather or collect something, especially support or information.",
+    "bengaliMeaning": "সংগ্রহ করা; সঞ্চয় করা",
+    "detailedExplanation": "To garner is to accumulate praise, votes, or facts over time. The word is formal and common in political and journalistic writing.",
+    "example": "The proposal garnered widespread support.",
+    "sentenceExplanation": "The suggestion received approval from many different people.",
+    "synonyms": [
+      "accumulate",
+      "collect",
+      "gather",
+      "amass"
+    ],
+    "antonyms": [
+      "scatter",
+      "lose",
+      "disperse"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, research, and formal descriptions of collecting.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0107",
+    "word": "garrison",
+    "pronunciation": "/ˈɡærɪsən/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Troops stationed in a town or fort, or to station them there.",
+    "bengaliMeaning": "সেনানিবাস; সৈন্য মোতায়েন",
+    "detailedExplanation": "A garrison is a body of soldiers defending a town or fortress, or the place where they are based. As a verb it means to station troops for defence.",
+    "example": "The garrison held out for three weeks.",
+    "sentenceExplanation": "The stationed troops held on for three weeks.",
+    "synonyms": [
+      "troops",
+      "soldiers",
+      "outpost",
+      "fortress"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, fortifications, and defence.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0005",
+    "word": "garrulous",
+    "pronunciation": "/ˈɡærələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Talking too much, especially about trivial matters.",
+    "bengaliMeaning": "বাচাল; অতিরিক্ত কথা বলা",
+    "detailedExplanation": "Garrulous describes a person who chatters on and on, often without much substance. It is a gentler criticism than 'verbose', which usually applies to writing.",
+    "example": "The garrulous guide delayed the tour by telling long personal stories.",
+    "sentenceExplanation": "The guide talked so much about himself that the tour fell behind schedule.",
+    "synonyms": [
+      "talkative",
+      "loquacious",
+      "voluble",
+      "chatty"
+    ],
+    "antonyms": [
+      "taciturn",
+      "reticent",
+      "laconic"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of personality and speech habits.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0006",
+    "word": "gauche",
+    "pronunciation": "/ɡəʊʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Awkward and lacking social grace.",
+    "bengaliMeaning": "অভদ্র; সামাজিকভাবে আনাড়ি",
+    "detailedExplanation": "Gauche describes behaviour that is clumsy or tactless in company, often because someone is unsure of social rules. It is milder than 'boorish' and can be sympathetic.",
+    "example": "His gauche attempt at a joke made the guests look away.",
+    "sentenceExplanation": "His awkward joke made everyone uncomfortable.",
+    "synonyms": [
+      "awkward",
+      "tactless",
+      "inelegant",
+      "unpolished"
+    ],
+    "antonyms": [
+      "graceful",
+      "tactful",
+      "sophisticated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social criticism and descriptions of inexperience.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0007",
+    "word": "gaudy",
+    "pronunciation": "/ˈɡɔːdi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Bright and showy in a tasteless way.",
+    "bengaliMeaning": "কুৎসিত রকমের চটকদার; রুচিহীনভাবে জমকালো",
+    "detailedExplanation": "Gaudy criticises decoration that is too bright or elaborate to be elegant. The word implies that the display is meant to impress but instead looks cheap.",
+    "example": "The hotel lobby was filled with gaudy plastic flowers.",
+    "sentenceExplanation": "The entrance was decorated with bright fake flowers that looked tasteless.",
+    "synonyms": [
+      "garish",
+      "tawdry",
+      "flashy",
+      "showy"
+    ],
+    "antonyms": [
+      "tasteful",
+      "elegant",
+      "subdued"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Design, fashion, and criticism of vulgar display.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0050",
+    "word": "gauge",
+    "pronunciation": "/ɡeɪdʒ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To measure or judge something; a measuring instrument.",
+    "bengaliMeaning": "মাপা; অনুমান করা",
+    "detailedExplanation": "To gauge is to estimate the size, amount, or mood of something. The word is common in business, engineering, and social observation.",
+    "example": "It was hard to gauge the mood of the crowd.",
+    "sentenceExplanation": "It was difficult to judge how the people in the crowd were feeling.",
+    "synonyms": [
+      "assess",
+      "measure",
+      "evaluate",
+      "estimate"
+    ],
+    "antonyms": [
+      "guess",
+      "ignore",
+      "miscalculate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, engineering, and social judgement.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0008",
+    "word": "gaunt",
+    "pronunciation": "/ɡɔːnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very thin and bony, often from hardship or illness.",
+    "bengaliMeaning": "শীর্ণ; হাড়সর্বস্ব",
+    "detailedExplanation": "Gaunt describes a face or body made stark by hunger, age, or worry. It is more literary and evocative than 'thin'.",
+    "example": "The gaunt faces of the refugees told the story of the long march.",
+    "sentenceExplanation": "The refugees looked extremely thin, showing how hard their journey had been.",
+    "synonyms": [
+      "emaciated",
+      "haggard",
+      "skeletal",
+      "wasted"
+    ],
+    "antonyms": [
+      "plump",
+      "robust",
+      "healthy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary, medical, and humanitarian description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0108",
+    "word": "gauntlet",
+    "pronunciation": "/ˈɡɔːntlət/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A heavy glove, or a challenge to fight or compete.",
+    "bengaliMeaning": "লোহার দস্তানা; চ্যালেঞ্জ",
+    "detailedExplanation": "A gauntlet is a protective armoured glove, or figuratively a challenge, as in 'throw down the gauntlet'. 'Run the gauntlet' means to face a series of attacks.",
+    "example": "The knight removed his steel gauntlet.",
+    "sentenceExplanation": "The knight took off his armored glove.",
+    "synonyms": [
+      "glove",
+      "challenge",
+      "defiance",
+      "ordeal"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medieval warfare, challenge, and ordeal.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0038",
+    "word": "gawky",
+    "pronunciation": "/ˈɡɔːki/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Awkward and ungainly in movement or appearance.",
+    "bengaliMeaning": "অদক্ষ ও বিশ্রীভাবে লম্বা",
+    "detailedExplanation": "Gawky usually describes a tall young person who has not yet grown into their body. It is a mild, often affectionate criticism of physical awkwardness.",
+    "example": "The gawky teenager knocked over a chair on his way to the stage.",
+    "sentenceExplanation": "The tall, awkward boy accidentally upset the furniture as he walked forward.",
+    "synonyms": [
+      "awkward",
+      "ungainly",
+      "lanky",
+      "clumsy"
+    ],
+    "antonyms": [
+      "graceful",
+      "poised",
+      "coordinated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of adolescence and physical grace.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0109",
+    "word": "gazette",
+    "pronunciation": "/ɡəˈzet/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An official journal or newspaper, or to announce officially.",
+    "bengaliMeaning": "সরকারি পত্রিকা; ঘোষণা করা",
+    "detailedExplanation": "A gazette is a publication, especially an official one listing appointments, promotions, or legal notices. As a verb it means to announce something in such a journal.",
+    "example": "The appointment was published in the official gazette.",
+    "sentenceExplanation": "The appointment was printed in the official journal.",
+    "synonyms": [
+      "journal",
+      "newspaper",
+      "bulletin",
+      "announce"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Government notices, journalism, and official records.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0075",
+    "word": "gelid",
+    "pronunciation": "/ˈdʒelɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely cold or icy.",
+    "bengaliMeaning": "হিমশীতল; বরফের মতো ঠান্ডা",
+    "detailedExplanation": "Gelid describes a freezing temperature or a cold, unfriendly manner. The word is literary and stronger than 'chilly'.",
+    "example": "A gelid wind swept across the plain.",
+    "sentenceExplanation": "An icy blast of air moved over the flat land.",
+    "synonyms": [
+      "frigid",
+      "icy",
+      "freezing",
+      "glacial"
+    ],
+    "antonyms": [
+      "warm",
+      "balmy",
+      "heated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Weather writing, poetry, and descriptions of coldness.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0051",
+    "word": "genealogy",
+    "pronunciation": "/ˌdʒiːniˈælədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The study or record of family descent.",
+    "bengaliMeaning": "বংশতালিকা; বংশপরিচয়বিদ্যা",
+    "detailedExplanation": "Genealogy traces ancestors and family lines. The word can also describe the historical development of an idea or species.",
+    "example": "She traced her genealogy back four centuries.",
+    "sentenceExplanation": "She followed the history of her family back through four hundred years.",
+    "synonyms": [
+      "lineage",
+      "ancestry",
+      "descent",
+      "family tree"
+    ],
+    "antonyms": [
+      "anonymity",
+      "rootlessness",
+      "oblivion"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "History, family research, and cultural heritage.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0009",
+    "word": "generic",
+    "pronunciation": "/dʒəˈnerɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shared by a whole group; lacking distinctive features.",
+    "bengaliMeaning": "সাধারণ; নির্দিষ্ট বৈশিষ্ট্যহীন",
+    "detailedExplanation": "Generic can be neutral, as with a generic drug that has the same active ingredient, or critical, as with generic writing that feels mass-produced. Context decides the tone.",
+    "example": "The feedback was so generic that it could have applied to any student.",
+    "sentenceExplanation": "The comments were not specific enough to be useful to that particular student.",
+    "synonyms": [
+      "general",
+      "common",
+      "unspecific",
+      "standard"
+    ],
+    "antonyms": [
+      "specific",
+      "distinctive",
+      "unique"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Product descriptions, criticism of writing, and biology.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0110",
+    "word": "generosity",
+    "pronunciation": "/ˌdʒenəˈrɒsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Willingness to give freely or be kind.",
+    "bengaliMeaning": "উদারতা",
+    "detailedExplanation": "Generosity is the quality of giving time, money, or help freely and without expecting return. It also covers a generous spirit in judging others.",
+    "example": "Her generosity paid for the whole trip.",
+    "sentenceExplanation": "Her willingness to give paid for the entire trip.",
+    "synonyms": [
+      "liberality",
+      "bounty",
+      "kindness",
+      "charity"
+    ],
+    "antonyms": [
+      "stinginess",
+      "selfishness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Charity, kindness, and personal character.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0010",
+    "word": "genesis",
+    "pronunciation": "/ˈdʒenəsɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The origin or beginning of something.",
+    "bengaliMeaning": "উৎপত্তি; সূচনা",
+    "detailedExplanation": "Genesis is a formal word for the point at which something comes into being, from an idea to a species. It often appears in historical and scientific explanations.",
+    "example": "The book traces the genesis of the modern welfare state.",
+    "sentenceExplanation": "The book explains how the welfare state first began and developed.",
+    "synonyms": [
+      "origin",
+      "inception",
+      "beginning",
+      "source"
+    ],
+    "antonyms": [
+      "end",
+      "conclusion",
+      "demise"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "History, science, and formal explanations of origins.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0011",
+    "word": "genial",
+    "pronunciation": "/ˈdʒiːniəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Friendly, cheerful, and pleasant in manner.",
+    "bengaliMeaning": "হাসিখুশি ও আন্তরিক",
+    "detailedExplanation": "Genial describes warmth that puts others at ease, often in a host, colleague, or atmosphere. It suggests steady good nature rather than intense excitement.",
+    "example": "The genial librarian helped every visitor find the right shelf.",
+    "sentenceExplanation": "The friendly librarian made sure each person found what they needed.",
+    "synonyms": [
+      "affable",
+      "cordial",
+      "amiable",
+      "warm"
+    ],
+    "antonyms": [
+      "surly",
+      "cold",
+      "unfriendly"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of people, hospitality, and social atmosphere.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0111",
+    "word": "genocide",
+    "pronunciation": "/ˈdʒenəsaɪd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The deliberate killing of a whole people or ethnic group.",
+    "bengaliMeaning": "গণহত্যা",
+    "detailedExplanation": "Genocide is the systematic destruction of a national, ethnic, racial, or religious group. The term is legal and carries the gravest moral condemnation.",
+    "example": "The tribunal was asked to rule on the genocide charge.",
+    "sentenceExplanation": "The court was asked to decide on the charge of mass killing of a people.",
+    "synonyms": [
+      "massacre",
+      "atrocity",
+      "extermination",
+      "holocaust"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Human rights, international law, and history.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0052",
+    "word": "genre",
+    "pronunciation": "/ˈʒɒnrə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A category of artistic work with shared features.",
+    "bengaliMeaning": "শিল্পধারা; ধরন",
+    "detailedExplanation": "A genre is a recognised type of literature, music, or film, such as detective fiction or opera. The word is central to criticism and marketing.",
+    "example": "The novel blends the detective genre with satire.",
+    "sentenceExplanation": "The book combines the style of crime fiction with mocking humour.",
+    "synonyms": [
+      "category",
+      "type",
+      "class",
+      "form"
+    ],
+    "antonyms": [
+      "exception",
+      "hybrid",
+      "original"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literature, film, music, and cultural criticism.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0039",
+    "word": "genteel",
+    "pronunciation": "/dʒenˈtiːl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Polite, refined, and associated with respectable social class.",
+    "bengaliMeaning": "ভদ্র ও অভিজাত; শিষ্টাচারসম্মত",
+    "detailedExplanation": "Genteel describes manners or tastes that aim at refinement, sometimes with a hint of pretension. It can be a genuine compliment or a gentle mockery of social climbing.",
+    "example": "The family maintained a genteel poverty, keeping up appearances on very little money.",
+    "sentenceExplanation": "They were poor but tried to look respectable and well-mannered.",
+    "synonyms": [
+      "refined",
+      "polite",
+      "cultured",
+      "respectable"
+    ],
+    "antonyms": [
+      "vulgar",
+      "coarse",
+      "unrefined"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social description, literature, and class commentary.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0112",
+    "word": "gentility",
+    "pronunciation": "/dʒenˈtɪləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Refined manners or high social class.",
+    "bengaliMeaning": "ভদ্রতা; অভিজাত শ্রেণি",
+    "detailedExplanation": "Gentility is the quality of being refined and well-bred, or the upper class as a group. The word can sound old-fashioned and sometimes ironic.",
+    "example": "The old house suggested faded gentility.",
+    "sentenceExplanation": "The old house hinted at a refined but declining upper-class life.",
+    "synonyms": [
+      "refinement",
+      "breeding",
+      "politeness",
+      "aristocracy"
+    ],
+    "antonyms": [
+      "vulgarity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social class, manners, and historical description.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0053",
+    "word": "gentrify",
+    "pronunciation": "/ˈdʒentrɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To renovate a poor area so that wealthier people move in.",
+    "bengaliMeaning": "অভিজাতকরণ করা; ধনী শ্রেণির জন্য এলাকা বদলানো",
+    "detailedExplanation": "To gentrify a neighbourhood is to improve housing and amenities in ways that displace poorer residents. The word is often critical in urban studies.",
+    "example": "The old docks were gentrified into luxury flats.",
+    "sentenceExplanation": "The former harbour area was redeveloped into expensive apartments for richer residents.",
+    "synonyms": [
+      "upscale",
+      "redevelop",
+      "modernise",
+      "displace"
+    ],
+    "antonyms": [
+      "impoverish",
+      "neglect",
+      "decline"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Urban planning, housing policy, and social geography.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0094",
+    "word": "genuflect",
+    "pronunciation": "/ˈdʒenjuflekt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To kneel or bow in reverence.",
+    "bengaliMeaning": "শ্রদ্ধায় হাঁটু গেড়ে বসা",
+    "detailedExplanation": "To genuflect is to bend the knee as a sign of worship or deep respect. The word can be used mockingly about excessive deference.",
+    "example": "The congregation genuflected before the altar.",
+    "sentenceExplanation": "The worshippers knelt down in front of the holy table.",
+    "synonyms": [
+      "kneel",
+      "bow",
+      "curtsy",
+      "prostrate"
+    ],
+    "antonyms": [
+      "stand",
+      "defy",
+      "disrespect"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, ceremony, and satire of deference.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0012",
+    "word": "germane",
+    "pronunciation": "/dʒɜːˈmeɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Directly relevant to the subject being discussed.",
+    "bengaliMeaning": "প্রাসঙ্গিক; সংশ্লিষ্ট",
+    "detailedExplanation": "A germane point belongs to the matter at hand and helps advance it. The word is common in academic and legal writing, where irrelevance is a serious fault.",
+    "example": "The lawyer objected that the question was not germane to the case.",
+    "sentenceExplanation": "The lawyer argued that the question had no direct connection to the trial.",
+    "synonyms": [
+      "relevant",
+      "pertinent",
+      "apposite",
+      "applicable"
+    ],
+    "antonyms": [
+      "irrelevant",
+      "unrelated",
+      "extraneous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academic, legal, and formal debate.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0095",
+    "word": "germinal",
+    "pronunciation": "/ˈdʒɜːmɪnl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "At an early stage of development; relating to germs.",
+    "bengaliMeaning": "প্রাথমিক বিকাশের পর্যায়ে; বীজসংক্রান্ত",
+    "detailedExplanation": "A germinal idea is newly formed and full of potential. In biology the word relates to seeds, embryos, or germs.",
+    "example": "The germinal plan later became a national movement.",
+    "sentenceExplanation": "The early-stage proposal eventually grew into a campaign across the country.",
+    "synonyms": [
+      "embryonic",
+      "nascent",
+      "initial",
+      "developing"
+    ],
+    "antonyms": [
+      "mature",
+      "developed",
+      "final"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biology, intellectual history, and project description.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0013",
+    "word": "germinate",
+    "pronunciation": "/ˈdʒɜːmɪneɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To begin to grow, as a seed does; to develop from an early stage.",
+    "bengaliMeaning": "অঙ্কুরিত হওয়া; বিকাশ শুরু করা",
+    "detailedExplanation": "Seeds germinate when conditions allow growth, and ideas germinate when they begin to take shape. The metaphor stresses slow, organic development.",
+    "example": "The idea germinated during a long train journey.",
+    "sentenceExplanation": "The idea began to develop while the speaker was travelling by train.",
+    "synonyms": [
+      "sprout",
+      "bud",
+      "develop",
+      "emerge"
+    ],
+    "antonyms": [
+      "wither",
+      "die",
+      "stagnate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Botany and figurative talk about new ideas.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0014",
+    "word": "gerrymander",
+    "pronunciation": "/ˈdʒerimændə/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To manipulate electoral boundaries for political advantage.",
+    "bengaliMeaning": "নির্বাচনী এলাকার সীমানা কৌশলগতভাবে পুনর্বিন্যাস করা",
+    "detailedExplanation": "Gerrymandering draws district lines to favour one party or group. The word is a political criticism and assumes that the manipulation is unfair rather than merely technical.",
+    "example": "The court ruled that the district map had been gerrymandered to dilute minority votes.",
+    "sentenceExplanation": "The judges decided the boundaries had been redrawn to weaken certain voters' influence.",
+    "synonyms": [
+      "manipulate",
+      "redistrict",
+      "rig",
+      "boundary-rig"
+    ],
+    "antonyms": [
+      "fair districting",
+      "impartial mapping"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Elections, law, and political analysis.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0076",
+    "word": "gestalt",
+    "pronunciation": "/ɡəˈʃtælt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An organised whole whose parts cannot be understood separately.",
+    "bengaliMeaning": "সামগ্রিক রূপ; অখণ্ড সত্তা",
+    "detailedExplanation": "A gestalt is a pattern or whole that is more than the sum of its parts. The word comes from psychology and is used in design and criticism.",
+    "example": "The painting works as a gestalt rather than a collection of details.",
+    "sentenceExplanation": "The picture succeeds as a unified whole instead of as separate elements.",
+    "synonyms": [
+      "whole",
+      "configuration",
+      "pattern",
+      "totality"
+    ],
+    "antonyms": [
+      "fragment",
+      "part",
+      "disunity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Psychology, design, and holistic analysis.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0015",
+    "word": "gestate",
+    "pronunciation": "/dʒeˈsteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To develop gradually inside the body or the mind.",
+    "bengaliMeaning": "গর্ভে ধারণ করা; মনে ধীরে বিকশিত করা",
+    "detailedExplanation": "Gestate literally means to carry a fetus, and figuratively to let an idea mature over time. The word implies a period of hidden development before something emerges.",
+    "example": "The director gestated the script for years before filming began.",
+    "sentenceExplanation": "The director developed the story slowly over several years before making the film.",
+    "synonyms": [
+      "incubate",
+      "develop",
+      "mature",
+      "brew"
+    ],
+    "antonyms": [
+      "abandon",
+      "discard",
+      "rush"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biology and creative or strategic development.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0054",
+    "word": "gesticulate",
+    "pronunciation": "/dʒeˈstɪkjuleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To use dramatic gestures while speaking.",
+    "bengaliMeaning": "হাত-পা নেড়ে কথা বলা; ইশারা করা",
+    "detailedExplanation": "To gesticulate is to move the hands and arms expressively, often because words alone seem insufficient. The word can suggest agitation or theatricality.",
+    "example": "He gesticulated wildly as he described the accident.",
+    "sentenceExplanation": "He moved his arms about energetically while telling the story of the crash.",
+    "synonyms": [
+      "gesture",
+      "signal",
+      "wave",
+      "motion"
+    ],
+    "antonyms": [
+      "stillness",
+      "restraint",
+      "immobility"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Public speaking, storytelling, and descriptions of body language.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0113",
+    "word": "geyser",
+    "pronunciation": "/ˈɡaɪzər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hot spring that shoots water and steam into the air.",
+    "bengaliMeaning": "উষ্ণ প্রস্রবণ; গিজার",
+    "detailedExplanation": "A geyser is a natural hot spring that intermittently erupts, sending a column of water and steam upward. The word comes from a famous Icelandic spring.",
+    "example": "The geyser erupted every twenty minutes.",
+    "sentenceExplanation": "The hot spring shot water into the air every twenty minutes.",
+    "synonyms": [
+      "spring",
+      "fountain",
+      "spout",
+      "thermal spring"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Geology, travel, and geothermal features.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0077",
+    "word": "ghastly",
+    "pronunciation": "/ˈɡɑːstli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Horrifying, or extremely unpleasant.",
+    "bengaliMeaning": "ভয়ানক; ভয়ংকর",
+    "detailedExplanation": "Ghastly describes something deathly or shocking, and informally anything very bad. The word is stronger than 'unpleasant'.",
+    "example": "The accident left a ghastly mark on the road.",
+    "sentenceExplanation": "The crash left a horrifying stain on the surface of the street.",
+    "synonyms": [
+      "horrific",
+      "dreadful",
+      "appalling",
+      "grisly"
+    ],
+    "antonyms": [
+      "pleasant",
+      "lovely",
+      "delightful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, disaster, and informal criticism.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0055",
+    "word": "gibberish",
+    "pronunciation": "/ˈdʒɪbərɪʃ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Words that are meaningless or impossible to understand.",
+    "bengaliMeaning": "অর্থহীন কথা; বাজে ভাষা",
+    "detailedExplanation": "Gibberish is speech or writing that sounds like language but carries no sense. The word is often used to dismiss jargon or panic-stricken talk.",
+    "example": "The instructions were complete gibberish.",
+    "sentenceExplanation": "The directions were entirely meaningless and impossible to follow.",
+    "synonyms": [
+      "nonsense",
+      "babble",
+      "drivel",
+      "mumbo-jumbo"
+    ],
+    "antonyms": [
+      "sense",
+      "clarity",
+      "meaning"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Language criticism, technology, and descriptions of confusion.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0016",
+    "word": "gibe",
+    "pronunciation": "/dʒaɪb/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A mocking remark intended to hurt or belittle.",
+    "bengaliMeaning": "ব্যঙ্গোক্তি; ঠাট্টা করে খোঁচা",
+    "detailedExplanation": "A gibe is a sharp, often public taunt. It differs from friendly banter because the intent is to wound or score a point.",
+    "example": "The comedian's gibe about the mayor drew both laughter and anger.",
+    "sentenceExplanation": "The comedian's mocking joke about the mayor amused some people and offended others.",
+    "synonyms": [
+      "taunt",
+      "jeer",
+      "sneer",
+      "barb"
+    ],
+    "antonyms": [
+      "compliment",
+      "praise",
+      "tribute"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Public debate, comedy, and personal conflict.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0056",
+    "word": "giddy",
+    "pronunciation": "/ˈɡɪdi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Dizzy, or excitedly frivolous.",
+    "bengaliMeaning": "মাথা ঘোরা; উত্তেজিত ও হালকা মেজাজের",
+    "detailedExplanation": "Giddy can describe physical dizziness or a light-headed excitement that prevents serious thought. The word often criticises silly exuberance.",
+    "example": "The height made her feel giddy.",
+    "sentenceExplanation": "Being so far above the ground made her head spin.",
+    "synonyms": [
+      "dizzy",
+      "light-headed",
+      "faint",
+      "flighty"
+    ],
+    "antonyms": [
+      "steady",
+      "sober",
+      "grounded"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, heights, and descriptions of frivolous excitement.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0114",
+    "word": "gigantic",
+    "pronunciation": "/dʒaɪˈɡæntɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely large in size or scale.",
+    "bengaliMeaning": "বিশাল; দৈত্যাকার",
+    "detailedExplanation": "Gigantic describes something of enormous size, far beyond ordinary scale. It is stronger than 'big' and often used for dramatic emphasis.",
+    "example": "A gigantic wave struck the harbour wall.",
+    "sentenceExplanation": "An enormous wave hit the harbour wall.",
+    "synonyms": [
+      "huge",
+      "colossal",
+      "enormous",
+      "immense"
+    ],
+    "antonyms": [
+      "tiny",
+      "minute"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Size, scale, and dramatic description.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0115",
+    "word": "gild",
+    "pronunciation": "/ɡɪld/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cover with gold, or to make something seem better than it is.",
+    "bengaliMeaning": "সোনার প্রলেপ দেওয়া; চাকচিক্যময় করা",
+    "detailedExplanation": "To gild is to coat an object with a thin layer of gold. Figuratively, it means to give a deceptive shine to something ordinary, as in 'gild the lily'.",
+    "example": "The frame was gilded by a specialist craftworker.",
+    "sentenceExplanation": "The frame was covered with gold by a skilled craftworker.",
+    "synonyms": [
+      "gold-plate",
+      "adorn",
+      "embellish",
+      "gloss"
+    ],
+    "antonyms": [
+      "tarnish"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Craft, decoration, and deceptive polish.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0017",
+    "word": "gilded",
+    "pronunciation": "/ˈɡɪldɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Covered with a thin layer of gold; superficially attractive but hollow.",
+    "bengaliMeaning": "সোনার প্রলেপ দেওয়া; বাইরে চাকচিক্যময়",
+    "detailedExplanation": "Gilded means literally gold-covered, and figuratively outwardly splendid while concealing something inferior. The phrase 'gilded cage' captures the idea of luxury that restricts freedom.",
+    "example": "The gilded promises of the campaign faded once the votes were counted.",
+    "sentenceExplanation": "The campaign's attractive promises were forgotten after the election.",
+    "synonyms": [
+      "gold-plated",
+      "ornate",
+      "glittering",
+      "superficial"
+    ],
+    "antonyms": [
+      "plain",
+      "solid",
+      "genuine"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of wealth, art, and deceptive appearances.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0057",
+    "word": "gimmick",
+    "pronunciation": "/ˈɡɪmɪk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A trick or device used to attract attention.",
+    "bengaliMeaning": "আকর্ষণের কৌশল; চটকদার ফন্দি",
+    "detailedExplanation": "A gimmick is a superficial feature meant to sell or publicise something. The word implies that the appeal is clever but not substantial.",
+    "example": "The free gift was just a marketing gimmick.",
+    "sentenceExplanation": "The complimentary item was merely a sales trick to attract customers.",
+    "synonyms": [
+      "trick",
+      "stunt",
+      "ploy",
+      "device"
+    ],
+    "antonyms": [
+      "substance",
+      "genuine feature",
+      "principle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Marketing, politics, and product criticism.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0116",
+    "word": "gird",
+    "pronunciation": "/ɡɜːrd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To encircle, or to prepare oneself for action.",
+    "bengaliMeaning": "ঘিরে ধরা; প্রস্তুত হওয়া",
+    "detailedExplanation": "To gird is to bind or surround something with a belt, or figuratively to prepare for effort or danger. The phrase 'gird one's loins' means to get ready for a challenge.",
+    "example": "The city girded itself for the coming storm.",
+    "sentenceExplanation": "The city prepared itself for the approaching storm.",
+    "synonyms": [
+      "encircle",
+      "bind",
+      "brace",
+      "prepare"
+    ],
+    "antonyms": [
+      "relax"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Preparation, fortification, and literary style.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0117",
+    "word": "girth",
+    "pronunciation": "/ɡɜːrθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The distance around something thick, or a strap around a horse.",
+    "bengaliMeaning": "পরিধি; ঘোড়ার পেটের বেল্ট",
+    "detailedExplanation": "Girth is the measurement around a bulky object, such as a tree trunk or a person's waist. It also means the strap that secures a saddle.",
+    "example": "The oak's girth suggested it was centuries old.",
+    "sentenceExplanation": "The oak's circumference suggested it was centuries old.",
+    "synonyms": [
+      "circumference",
+      "bulk",
+      "width",
+      "belt"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Trees, body shape, and horse tack.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0058",
+    "word": "gist",
+    "pronunciation": "/dʒɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The essential meaning of a text or argument.",
+    "bengaliMeaning": "মূল কথা; সারমর্ম",
+    "detailedExplanation": "The gist is the central point, stripped of detail. The word is common in summaries and explanations.",
+    "example": "I missed the talk but grasped the gist.",
+    "sentenceExplanation": "I did not hear the whole speech but understood its main point.",
+    "synonyms": [
+      "essence",
+      "substance",
+      "core",
+      "summary"
+    ],
+    "antonyms": [
+      "detail",
+      "periphery",
+      "trivia"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Summaries, meetings, and academic discussion.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0018",
+    "word": "glacial",
+    "pronunciation": "/ˈɡleɪʃl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely cold; moving or proceeding very slowly.",
+    "bengaliMeaning": "হিমশীতল; অত্যন্ত ধীর",
+    "detailedExplanation": "Glacial literally relates to ice and figuratively to coldness of manner or extreme slowness. 'Glacial progress' is a common phrase in politics and bureaucracy.",
+    "example": "Negotiations proceeded at a glacial pace for most of the year.",
+    "sentenceExplanation": "The talks moved extremely slowly for almost the whole year.",
+    "synonyms": [
+      "icy",
+      "frigid",
+      "slow",
+      "frozen"
+    ],
+    "antonyms": [
+      "rapid",
+      "warm",
+      "accelerated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Climate writing, descriptions of manner, and slow processes.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0096",
+    "word": "glamorize",
+    "pronunciation": "/ˈɡlæməraɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something seem more attractive or exciting than it is.",
+    "bengaliMeaning": "আকর্ষণীয় করে তোলা; মহিমান্বিত করা",
+    "detailedExplanation": "To glamorize is to present something in an alluring way, often hiding its dangers. The word is common in criticism of media portrayals.",
+    "example": "The film was accused of glamorizing crime.",
+    "sentenceExplanation": "Critics said the movie made lawbreaking look exciting and desirable.",
+    "synonyms": [
+      "idealise",
+      "romanticise",
+      "glorify",
+      "embellish"
+    ],
+    "antonyms": [
+      "demystify",
+      "condemn",
+      "debunk"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Media criticism, advertising, and cultural debate.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0097",
+    "word": "glaring",
+    "pronunciation": "/ˈɡleərɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely obvious, or unpleasantly bright.",
+    "bengaliMeaning": "স্পষ্টতই দৃশ্যমান; চোখ ধাঁধানো",
+    "detailedExplanation": "A glaring error is so obvious that it cannot be missed. The word can also describe harsh light that hurts the eyes.",
+    "example": "The report contained a glaring omission.",
+    "sentenceExplanation": "The document left out something so important that the gap was obvious.",
+    "synonyms": [
+      "obvious",
+      "conspicuous",
+      "blatant",
+      "dazzling"
+    ],
+    "antonyms": [
+      "subtle",
+      "concealed",
+      "dim"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Editing, criticism, and descriptions of bright light.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0118",
+    "word": "gleam",
+    "pronunciation": "/ɡliːm/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A faint or brief shine, or to shine softly.",
+    "bengaliMeaning": "মৃদু দীপ্তি",
+    "detailedExplanation": "A gleam is a small, subdued light or a brief flash of an emotion, and as a verb it means to shine faintly. It suggests something partly hidden.",
+    "example": "A gleam of light showed under the door.",
+    "sentenceExplanation": "A faint shine of light appeared under the door.",
+    "synonyms": [
+      "glint",
+      "shimmer",
+      "flicker",
+      "glow"
+    ],
+    "antonyms": [
+      "darkness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Light, emotion, and subtle description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0019",
+    "word": "glean",
+    "pronunciation": "/ɡliːn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To gather information gradually from various sources.",
+    "bengaliMeaning": "ধীরে ধীরে তথ্য সংগ্রহ করা",
+    "detailedExplanation": "To glean is to collect small pieces, originally grain left after harvest. It implies patient assembly from scattered evidence rather than a single clear statement.",
+    "example": "Reporters gleaned details from neighbours and old photographs.",
+    "sentenceExplanation": "Journalists slowly gathered small pieces of information from local people and pictures.",
+    "synonyms": [
+      "gather",
+      "collect",
+      "extract",
+      "learn"
+    ],
+    "antonyms": [
+      "scatter",
+      "lose",
+      "overlook"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Research, journalism, and investigation.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0119",
+    "word": "glee",
+    "pronunciation": "/ɡliː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great delight, often at someone else's misfortune.",
+    "bengaliMeaning": "আনন্দ; পরানন্দ",
+    "detailedExplanation": "Glee is lively joy, sometimes with a spiteful edge when enjoyed at another's failure. The word suggests open, almost childlike pleasure.",
+    "example": "The children shouted with glee at the snowfall.",
+    "sentenceExplanation": "The children shouted with delight at the snowfall.",
+    "synonyms": [
+      "delight",
+      "joy",
+      "merriment",
+      "jubilation"
+    ],
+    "antonyms": [
+      "sorrow",
+      "gloom"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Celebration, childhood, and spiteful enjoyment.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0020",
+    "word": "glib",
+    "pronunciation": "/ɡlɪb/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Fluent and confident, but insincere or superficial.",
+    "bengaliMeaning": "চটপটে কিন্তু ভাসাভাসা কথা বলা; আন্তরিকতাহীন",
+    "detailedExplanation": "A glib answer comes easily and sounds smooth, yet often avoids the real difficulty. The word criticises fluency that substitutes for thought.",
+    "example": "The spokesperson's glib reassurances convinced nobody who had read the report.",
+    "sentenceExplanation": "The official's smooth assurances failed to persuade people who knew the facts.",
+    "synonyms": [
+      "slick",
+      "superficial",
+      "facile",
+      "insincere"
+    ],
+    "antonyms": [
+      "thoughtful",
+      "sincere",
+      "halting"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of speeches, answers, and public relations.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0059",
+    "word": "glimmer",
+    "pronunciation": "/ˈɡlɪmə/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A faint, unsteady light or a slight sign of something.",
+    "bengaliMeaning": "ক্ষীণ আলো; সামান্য ইঙ্গিত",
+    "detailedExplanation": "A glimmer is a weak light, and figuratively a small trace of hope or understanding. The word always suggests something slight rather than strong.",
+    "example": "A glimmer of hope remained after the rescue.",
+    "sentenceExplanation": "There was still a faint possibility of a good outcome following the rescue.",
+    "synonyms": [
+      "flicker",
+      "gleam",
+      "hint",
+      "trace"
+    ],
+    "antonyms": [
+      "blaze",
+      "certainty",
+      "darkness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Hope, light, and descriptions of faint signs.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0120",
+    "word": "glimpse",
+    "pronunciation": "/ɡlɪmps/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A brief look at something, or to see it briefly.",
+    "bengaliMeaning": "এক ঝলক দেখা",
+    "detailedExplanation": "A glimpse is a quick, partial view, and as a verb it means to catch such a sight. Figuratively, it can mean a brief understanding of something.",
+    "example": "She caught a glimpse of the singer through the crowd.",
+    "sentenceExplanation": "She briefly saw the singer through the crowd.",
+    "synonyms": [
+      "glance",
+      "peek",
+      "sighting",
+      "flash"
+    ],
+    "antonyms": [
+      "stare"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Observation, crowds, and fleeting views.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0121",
+    "word": "glisten",
+    "pronunciation": "/ˈɡlɪsən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To shine with a wet or oily sparkle.",
+    "bengaliMeaning": "ভেজা অবস্থায় চকচক করা",
+    "detailedExplanation": "To glisten is to reflect light from a damp surface, as dew on grass or sweat on skin. It implies moisture rather than a hard, dry shine.",
+    "example": "The leaves glisten after the rain.",
+    "sentenceExplanation": "The leaves shine with moisture after the rain.",
+    "synonyms": [
+      "sparkle",
+      "shimmer",
+      "gleam",
+      "glitter"
+    ],
+    "antonyms": [
+      "dull"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Rain, sweat, and wet surfaces.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0122",
+    "word": "glitter",
+    "pronunciation": "/ˈɡlɪtər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To sparkle with many small flashes, or such sparkle.",
+    "bengaliMeaning": "ঝিকমিক করা",
+    "detailedExplanation": "To glitter is to shine with bright, flickering points of light, as jewels or frost do. The noun means that sparkle or the decorative material producing it.",
+    "example": "The chandelier glittered above the guests.",
+    "sentenceExplanation": "The chandelier sparkled above the guests.",
+    "synonyms": [
+      "sparkle",
+      "twinkle",
+      "shimmer",
+      "flash"
+    ],
+    "antonyms": [
+      "dullness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Jewels, lights, and festive decoration.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0060",
+    "word": "gloat",
+    "pronunciation": "/ɡləʊt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To show smug satisfaction at another's misfortune.",
+    "bengaliMeaning": "পরের দুর্দশায় আনন্দ পাওয়া",
+    "detailedExplanation": "To gloat is to enjoy someone else's failure in an unkind, visible way. The word is always disapproving.",
+    "example": "The winning side gloated over the defeat.",
+    "sentenceExplanation": "The victors showed unpleasant satisfaction at the other team's loss.",
+    "synonyms": [
+      "revel",
+      "crow",
+      "boast",
+      "exult"
+    ],
+    "antonyms": [
+      "sympathise",
+      "commiserate",
+      "console"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, politics, and criticism of unkind triumph.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0123",
+    "word": "gloom",
+    "pronunciation": "/ɡluːm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Darkness, or a feeling of sadness and hopelessness.",
+    "bengaliMeaning": "অন্ধকার; বিষণ্নতা",
+    "detailedExplanation": "Gloom is partial darkness, or a mood of despondency and pessimism. The word often links physical shadow with emotional heaviness.",
+    "example": "A deep gloom settled over the empty house.",
+    "sentenceExplanation": "A heavy darkness and sadness settled over the empty house.",
+    "synonyms": [
+      "darkness",
+      "gloominess",
+      "melancholy",
+      "despondency"
+    ],
+    "antonyms": [
+      "light",
+      "cheerfulness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, mood, and atmospheric description.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0124",
+    "word": "glorify",
+    "pronunciation": "/ˈɡlɔːrɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To praise highly or make something seem more splendid.",
+    "bengaliMeaning": "গৌরবান্বিত করা; মহিমান্বিত করা",
+    "detailedExplanation": "To glorify is to honour and praise, or to present something as better or nobler than it is. The word can warn against romanticizing harmful behaviour.",
+    "example": "The film seems to glorify reckless driving.",
+    "sentenceExplanation": "The movie seems to make reckless driving look admirable.",
+    "synonyms": [
+      "exalt",
+      "magnify",
+      "celebrate",
+      "idealize"
+    ],
+    "antonyms": [
+      "condemn",
+      "belittle"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Praise, media criticism, and religion.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0125",
+    "word": "glossary",
+    "pronunciation": "/ˈɡlɒsəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A list of terms with their meanings, usually at the end of a book.",
+    "bengaliMeaning": "পরিভাষা তালিকা",
+    "detailedExplanation": "A glossary is an alphabetical list of specialised words and definitions, often appended to a textbook or report. It helps readers understand technical vocabulary.",
+    "example": "The glossary explains the legal terms used in the report.",
+    "sentenceExplanation": "The word list explains the legal terms used in the report.",
+    "synonyms": [
+      "word list",
+      "lexicon",
+      "dictionary",
+      "index"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Books, education, and technical writing.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0098",
+    "word": "glossy",
+    "pronunciation": "/ˈɡlɒsi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Smooth and shiny, often superficially attractive.",
+    "bengaliMeaning": "চকচকে; মসৃণ ও উজ্জ্বল",
+    "detailedExplanation": "Glossy surfaces reflect light smoothly, and glossy magazines look polished and expensive. The word can imply that the appearance is superficial.",
+    "example": "The brochure was printed on glossy paper.",
+    "sentenceExplanation": "The promotional booklet was produced on smooth, shiny material.",
+    "synonyms": [
+      "shiny",
+      "polished",
+      "sleek",
+      "lustrous"
+    ],
+    "antonyms": [
+      "matte",
+      "dull",
+      "rough"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Publishing, photography, and product description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0061",
+    "word": "glower",
+    "pronunciation": "/ˈɡlaʊə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stare angrily.",
+    "bengaliMeaning": "রাগী দৃষ্টিতে তাকানো",
+    "detailedExplanation": "To glower is to look at someone with dark, threatening displeasure. The word describes the expression rather than the words spoken.",
+    "example": "The guard glowered at the noisy visitors.",
+    "sentenceExplanation": "The security officer stared angrily at the loud group of tourists.",
+    "synonyms": [
+      "scowl",
+      "frown",
+      "glare",
+      "lower"
+    ],
+    "antonyms": [
+      "smile",
+      "beam",
+      "grin"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of anger, confrontation, and body language.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0078",
+    "word": "glum",
+    "pronunciation": "/ɡlʌm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Silently gloomy and depressed.",
+    "bengaliMeaning": "বিষণ্ণ; মুষড়ে পড়া",
+    "detailedExplanation": "A glum person looks unhappy and withdrawn. The word is gentler than 'despairing' and often describes a temporary mood.",
+    "example": "The team looked glum after the loss.",
+    "sentenceExplanation": "The players appeared miserable and silent following their defeat.",
+    "synonyms": [
+      "gloomy",
+      "morose",
+      "sullen",
+      "dejected"
+    ],
+    "antonyms": [
+      "cheerful",
+      "sunny",
+      "upbeat"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, work, and everyday descriptions of mood.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0021",
+    "word": "glut",
+    "pronunciation": "/ɡlʌt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An excessive supply of something; to overfill a market.",
+    "bengaliMeaning": "অতিরিক্ত সরবরাহ; বাজার ভরিয়ে দেওয়া",
+    "detailedExplanation": "A glut occurs when supply far exceeds demand, driving prices down. The word is common in economics and can also describe an overload of information or options.",
+    "example": "A glut of cheap imports forced several local factories to close.",
+    "sentenceExplanation": "Too many low-cost goods from abroad made it impossible for local factories to compete.",
+    "synonyms": [
+      "surplus",
+      "excess",
+      "oversupply",
+      "surfeit"
+    ],
+    "antonyms": [
+      "shortage",
+      "scarcity",
+      "dearth"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Economics, agriculture, and descriptions of excess.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0099",
+    "word": "glutinous",
+    "pronunciation": "/ˈɡluːtɪnəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sticky and glue-like.",
+    "bengaliMeaning": "আঠালো; সান্দ্র",
+    "detailedExplanation": "A glutinous substance is thick and adhesive, like cooked rice or sap. The word is used in cooking and material description.",
+    "example": "The glutinous rice stuck together in clumps.",
+    "sentenceExplanation": "The sticky grains clumped together in small masses.",
+    "synonyms": [
+      "sticky",
+      "viscous",
+      "adhesive",
+      "gummy"
+    ],
+    "antonyms": [
+      "dry",
+      "crumbly",
+      "loose"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Cooking, chemistry, and texture description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0079",
+    "word": "gluttony",
+    "pronunciation": "/ˈɡlʌtəni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive eating or greedy indulgence.",
+    "bengaliMeaning": "অতিভোজন; লোভ",
+    "detailedExplanation": "Gluttony is overindulgence in food or, by extension, in anything pleasurable. The word carries a moral judgement and is one of the traditional deadly sins.",
+    "example": "The feast descended into gluttony.",
+    "sentenceExplanation": "The large meal turned into excessive and uncontrolled eating.",
+    "synonyms": [
+      "greed",
+      "overindulgence",
+      "excess",
+      "voracity"
+    ],
+    "antonyms": [
+      "abstinence",
+      "moderation",
+      "temperance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food writing, religion, and moral criticism.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0080",
+    "word": "gnarled",
+    "pronunciation": "/nɑːld/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Knobbly and twisted, especially of old trees or hands.",
+    "bengaliMeaning": "গ্রন্থিল ও বাঁকা; জীর্ণ",
+    "detailedExplanation": "Gnarled wood or skin is rough and full of knots, often from age. The word suggests character as well as decay.",
+    "example": "The gnarled oak had stood for centuries.",
+    "sentenceExplanation": "The twisted old tree had been there for hundreds of years.",
+    "synonyms": [
+      "knotted",
+      "twisted",
+      "rugged",
+      "weathered"
+    ],
+    "antonyms": [
+      "smooth",
+      "straight",
+      "unblemished"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nature writing, descriptions of age, and landscape.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0022",
+    "word": "gnaw",
+    "pronunciation": "/nɔː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To bite or chew persistently; to wear away gradually.",
+    "bengaliMeaning": "কুটকুট করে কামড়ানো; ধীরে ধীরে ক্ষয় করা",
+    "detailedExplanation": "Animals gnaw at bones, and worries gnaw at the mind. The word suggests persistent, repetitive erosion rather than a single blow.",
+    "example": "Doubt gnawed at her throughout the trial.",
+    "sentenceExplanation": "She was troubled by uncertainty continuously during the trial.",
+    "synonyms": [
+      "chew",
+      "nibble",
+      "erode",
+      "torment"
+    ],
+    "antonyms": [
+      "soothe",
+      "satisfy",
+      "strengthen"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary description of animals and persistent anxiety.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0023",
+    "word": "goad",
+    "pronunciation": "/ɡəʊd/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To provoke or urge someone into action.",
+    "bengaliMeaning": "প্ররোচিত করা; খোঁচা দিয়ে তাড়া করা",
+    "detailedExplanation": "A goad is a stick used to drive animals, and the verb means to prod someone, often irritatingly, until they act. It can be hostile or merely persistent.",
+    "example": "The crowd goaded him into accepting the challenge.",
+    "sentenceExplanation": "The crowd kept provoking him until he agreed to the contest.",
+    "synonyms": [
+      "prod",
+      "spur",
+      "provoke",
+      "incite"
+    ],
+    "antonyms": [
+      "discourage",
+      "deter",
+      "calm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Conflict, motivation, and descriptions of pressure.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0081",
+    "word": "gobbledygook",
+    "pronunciation": "/ˈɡɒbldiɡʊk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Language that is meaningless or excessively technical.",
+    "bengaliMeaning": "দুর্বোধ্য ভাষা; অর্থহীন পরিভাষা",
+    "detailedExplanation": "Gobbledygook is pompous official or technical language that ordinary people cannot understand. The word is informal and critical.",
+    "example": "The contract was full of legal gobbledygook.",
+    "sentenceExplanation": "The agreement was written in confusing legal language that most people could not follow.",
+    "synonyms": [
+      "jargon",
+      "nonsense",
+      "mumbo-jumbo",
+      "bureaucratese"
+    ],
+    "antonyms": [
+      "plain English",
+      "clarity",
+      "simplicity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Bureaucracy, law, and criticism of jargon.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0082",
+    "word": "gorge",
+    "pronunciation": "/ɡɔːdʒ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To eat greedily; a narrow valley with steep sides.",
+    "bengaliMeaning": "গোগ্রাসে গেলা; সংকীর্ণ গিরিখাত",
+    "detailedExplanation": "To gorge is to stuff oneself with food, while a gorge is a deep, narrow pass. The two senses share an image of a narrow opening being filled.",
+    "example": "The children gorged on cake at the party.",
+    "sentenceExplanation": "The young people ate far too much sweet food at the celebration.",
+    "synonyms": [
+      "stuff",
+      "devour",
+      "glut",
+      "canyon"
+    ],
+    "antonyms": [
+      "fast",
+      "starve",
+      "abstain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food, geography, and descriptions of overeating.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0083",
+    "word": "gory",
+    "pronunciation": "/ˈɡɔːri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Involving a lot of blood and violence.",
+    "bengaliMeaning": "রক্তাক্ত; রক্তমাখা",
+    "detailedExplanation": "A gory scene is explicitly bloody and violent. The word is common in crime reporting and criticism of sensational entertainment.",
+    "example": "The film was criticised for its gory violence.",
+    "sentenceExplanation": "The movie was condemned for showing so much bloodshed.",
+    "synonyms": [
+      "bloody",
+      "gruesome",
+      "sanguinary",
+      "graphic"
+    ],
+    "antonyms": [
+      "bloodless",
+      "gentle",
+      "sanitised"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, horror films, and violence reporting.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0040",
+    "word": "gossamer",
+    "pronunciation": "/ˈɡɒsəmə/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A fine, filmy substance like spider silk; delicate and insubstantial.",
+    "bengaliMeaning": "মাকড়সার মতো সূক্ষ্ম সুতো; অতি সূক্ষ্ম",
+    "detailedExplanation": "Gossamer is literally the thread of a spider's web and figuratively anything so light and thin that it seems barely there. It is a favourite word in poetry for fragility.",
+    "example": "A gossamer layer of frost covered the grass at dawn.",
+    "sentenceExplanation": "A very thin, delicate layer of ice had formed on the grass.",
+    "synonyms": [
+      "filmy",
+      "delicate",
+      "sheer",
+      "ethereal"
+    ],
+    "antonyms": [
+      "coarse",
+      "solid",
+      "heavy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Poetry and descriptive writing about delicate textures.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0024",
+    "word": "gouge",
+    "pronunciation": "/ɡaʊdʒ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To cut or scoop out; to overcharge someone unfairly.",
+    "bengaliMeaning": "খোদাই করা; অতিরিক্ত দাম নেওয়া",
+    "detailedExplanation": "The literal sense is to carve a hole, while the commercial sense is to extract an unfair price. The second use is common in consumer complaints and economics.",
+    "example": "Some sellers gouged customers during the fuel shortage.",
+    "sentenceExplanation": "Some traders charged unfairly high prices when fuel was scarce.",
+    "synonyms": [
+      "overcharge",
+      "scoop",
+      "carve",
+      "exploit"
+    ],
+    "antonyms": [
+      "undercharge",
+      "fill",
+      "protect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Consumer affairs, economics, and physical carving.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0062",
+    "word": "gourmand",
+    "pronunciation": "/ˈɡʊəmənd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who enjoys eating large quantities of good food.",
+    "bengaliMeaning": "খাদ্যরসিক; প্রচুর খেতে ভালোবাসে এমন",
+    "detailedExplanation": "A gourmand loves food and eats heartily, sometimes more than is elegant. The word differs from 'gourmet', which stresses refined taste.",
+    "example": "The gourmand ordered three desserts.",
+    "sentenceExplanation": "The food lover asked for three sweet dishes at the end of the meal.",
+    "synonyms": [
+      "glutton",
+      "epicure",
+      "food lover",
+      "gastronome"
+    ],
+    "antonyms": [
+      "ascetic",
+      "abstainer",
+      "dieter"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Food writing, restaurant reviews, and lifestyle description.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0084",
+    "word": "gourmet",
+    "pronunciation": "/ˈɡʊəmeɪ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person with refined taste in food, or food of high quality.",
+    "bengaliMeaning": "খাদ্যবিশেষজ্ঞ; উৎকৃষ্ট খাদ্য",
+    "detailedExplanation": "A gourmet appreciates fine food and drink with discrimination. The word is more complimentary than 'gourmand' and stresses quality over quantity.",
+    "example": "The shop sells gourmet coffee.",
+    "sentenceExplanation": "The store offers high-quality coffee for people with refined taste.",
+    "synonyms": [
+      "epicure",
+      "connoisseur",
+      "gastronome",
+      "foodie"
+    ],
+    "antonyms": [
+      "glutton",
+      "philistine",
+      "abstainer"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food writing, restaurants, and lifestyle journalism.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0085",
+    "word": "grandeur",
+    "pronunciation": "/ˈɡrændʒə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Impressive scale, beauty, or dignity.",
+    "bengaliMeaning": "বিশালতা ও মহিমা",
+    "detailedExplanation": "Grandeur is the quality of being large, splendid, and dignified. The word is often used of landscapes, architecture, and ceremonial occasions.",
+    "example": "The grandeur of the mountains silenced the group.",
+    "sentenceExplanation": "The impressive scale and beauty of the peaks made everyone stop talking.",
+    "synonyms": [
+      "magnificence",
+      "splendour",
+      "majesty",
+      "stateliness"
+    ],
+    "antonyms": [
+      "meanness",
+      "drabness",
+      "insignificance"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Travel writing, architecture, and ceremonial description.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0025",
+    "word": "grandiloquent",
+    "pronunciation": "/ɡrænˈdɪləkwənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Using pompous, elaborate language to impress.",
+    "bengaliMeaning": "আড়ম্বরপূর্ণ ভাষা ব্যবহারকারী",
+    "detailedExplanation": "Grandiloquent speech is inflated and self-consciously impressive, often at the expense of clarity. It is close to 'bombastic' but stresses the grand scale of the vocabulary.",
+    "example": "The grandiloquent announcement said little that a single sentence could not.",
+    "sentenceExplanation": "The elaborate statement contained very little real information.",
+    "synonyms": [
+      "bombastic",
+      "pompous",
+      "magniloquent",
+      "turgid"
+    ],
+    "antonyms": [
+      "plain",
+      "concise",
+      "understated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of political rhetoric and ornate prose.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0063",
+    "word": "grandiose",
+    "pronunciation": "/ˈɡrændiəʊs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessively ambitious or pretentious in scale.",
+    "bengaliMeaning": "অতিরিক্ত বৃহৎ ও আড়ম্বরপূর্ণ",
+    "detailedExplanation": "A grandiose plan is impressive in appearance but often unrealistic or self-important. The word criticises ambition that outruns judgement.",
+    "example": "The mayor proposed a grandiose scheme for a new city.",
+    "sentenceExplanation": "The civic leader suggested an overambitious plan to build a whole new urban area.",
+    "synonyms": [
+      "ambitious",
+      "pretentious",
+      "extravagant",
+      "high-flown"
+    ],
+    "antonyms": [
+      "modest",
+      "realistic",
+      "understated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, architecture, and criticism of overambition.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0064",
+    "word": "grapple",
+    "pronunciation": "/ˈɡræpl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To struggle with a problem or fight at close quarters.",
+    "bengaliMeaning": "কুস্তি করা; সমস্যার সঙ্গে লড়াই করা",
+    "detailedExplanation": "To grapple with an issue is to wrestle with it intellectually or practically. The word suggests active, difficult engagement rather than avoidance.",
+    "example": "The committee grappled with the funding crisis.",
+    "sentenceExplanation": "The group struggled to deal with the serious shortage of money.",
+    "synonyms": [
+      "wrestle",
+      "struggle",
+      "tackle",
+      "contend"
+    ],
+    "antonyms": [
+      "avoid",
+      "ignore",
+      "evade"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Policy debate, academic work, and conflict description.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0065",
+    "word": "gratify",
+    "pronunciation": "/ˈɡrætɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To please or satisfy a desire.",
+    "bengaliMeaning": "সন্তুষ্ট করা; তৃপ্ত করা",
+    "detailedExplanation": "To gratify is to give pleasure by fulfilling a wish. The word can be neutral or critical when indulgence is unwise.",
+    "example": "He was gratified by the response to his book.",
+    "sentenceExplanation": "The reaction to his writing gave him great satisfaction.",
+    "synonyms": [
+      "satisfy",
+      "please",
+      "indulge",
+      "delight"
+    ],
+    "antonyms": [
+      "frustrate",
+      "disappoint",
+      "deny"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Praise, consumer desire, and emotional satisfaction.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0086",
+    "word": "gratis",
+    "pronunciation": "/ˈɡrætɪs/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "Free of charge.",
+    "bengaliMeaning": "বিনামূল্যে",
+    "detailedExplanation": "Something provided gratis costs nothing to the recipient. The word is formal and often appears in offers and invitations.",
+    "example": "The tickets were supplied gratis by the sponsor.",
+    "sentenceExplanation": "The financial backer provided the entry passes at no cost.",
+    "synonyms": [
+      "free",
+      "complimentary",
+      "without charge",
+      "on the house"
+    ],
+    "antonyms": [
+      "paid",
+      "chargeable",
+      "costly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Offers, events, and formal commercial language.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0026",
+    "word": "gratuitous",
+    "pronunciation": "/ɡrəˈtjuːɪtəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Given or done without good reason; unnecessary.",
+    "bengaliMeaning": "অকারণ; বিনা কারণে করা",
+    "detailedExplanation": "Gratuitous describes something added where it is not needed, often with a critical edge. 'Gratuitous violence' in a film, for example, is violence that serves no artistic purpose.",
+    "example": "The film was criticised for gratuitous scenes that added nothing to the story.",
+    "sentenceExplanation": "Critics said the film included shocking material that had no purpose in the plot.",
+    "synonyms": [
+      "unnecessary",
+      "needless",
+      "unwarranted",
+      "uncalled-for"
+    ],
+    "antonyms": [
+      "necessary",
+      "justified",
+      "essential"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Arts criticism, law, and moral commentary.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0087",
+    "word": "graven",
+    "pronunciation": "/ˈɡreɪvn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Carved or cut into a hard surface.",
+    "bengaliMeaning": "খোদাই করা",
+    "detailedExplanation": "Graven images or words are carved into stone, wood, or metal. The word is literary and strongly associated with religious commandments.",
+    "example": "The graven inscription had weathered badly.",
+    "sentenceExplanation": "The words cut into the stone had been damaged by the weather.",
+    "synonyms": [
+      "carved",
+      "engraved",
+      "inscribed",
+      "sculpted"
+    ],
+    "antonyms": [
+      "painted",
+      "printed",
+      "plain"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religious texts, monuments, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0100",
+    "word": "greenhorn",
+    "pronunciation": "/ˈɡriːnhɔːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who is new and inexperienced.",
+    "bengaliMeaning": "অনভিজ্ঞ নবাগত",
+    "detailedExplanation": "A greenhorn is a beginner who lacks knowledge or confidence. The word is informal and can be affectionate or dismissive.",
+    "example": "The greenhorn was given the simplest tasks.",
+    "sentenceExplanation": "The inexperienced newcomer was assigned the easiest jobs.",
+    "synonyms": [
+      "novice",
+      "beginner",
+      "rookie",
+      "learner"
+    ],
+    "antonyms": [
+      "veteran",
+      "expert",
+      "professional"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Workplace induction, sport, and informal description.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0027",
+    "word": "gregarious",
+    "pronunciation": "/ɡrɪˈɡeəriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Fond of company; sociable.",
+    "bengaliMeaning": "মিশুক; দলবদ্ধ থাকতে ভালোবাসে এমন",
+    "detailedExplanation": "Gregarious people seek out groups and conversation. The word can also describe animals that live in herds or flocks, and it is generally neutral or positive.",
+    "example": "Her gregarious nature made her the natural host of every reunion.",
+    "sentenceExplanation": "Because she loved being with people, she always organised the gatherings.",
+    "synonyms": [
+      "sociable",
+      "outgoing",
+      "convivial",
+      "companionable"
+    ],
+    "antonyms": [
+      "solitary",
+      "reclusive",
+      "aloof"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Personality description and animal behaviour.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0028",
+    "word": "grievance",
+    "pronunciation": "/ˈɡriːvəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A complaint about unfair treatment.",
+    "bengaliMeaning": "অভিযোগ; অন্যায়ের অনুযোগ",
+    "detailedExplanation": "A grievance is a specific sense of injustice, often formalised in workplace or legal procedures. It may be real or perceived, but the word treats it as something the person believes deeply.",
+    "example": "The union filed a grievance over the sudden change in shift patterns.",
+    "sentenceExplanation": "The union made a formal complaint about the unexpected change to working hours.",
+    "synonyms": [
+      "complaint",
+      "objection",
+      "resentment",
+      "gripe"
+    ],
+    "antonyms": [
+      "satisfaction",
+      "contentment",
+      "approval"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Employment law, politics, and personal conflict.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0066",
+    "word": "grievous",
+    "pronunciation": "/ˈɡriːvəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very serious or causing great pain.",
+    "bengaliMeaning": "গুরুতর; মর্মান্তিক",
+    "detailedExplanation": "A grievous error or injury is severe and distressing. The word is formal and often used in legal and moral condemnation.",
+    "example": "The report exposed grievous failures in care.",
+    "sentenceExplanation": "The document revealed very serious shortcomings in the provision of care.",
+    "synonyms": [
+      "severe",
+      "grave",
+      "dire",
+      "deplorable"
+    ],
+    "antonyms": [
+      "minor",
+      "trivial",
+      "slight"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, human rights, and formal condemnation.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0029",
+    "word": "grimace",
+    "pronunciation": "/ˈɡrɪməs/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A facial expression of pain, disgust, or effort.",
+    "bengaliMeaning": "ব্যথা বা বিরক্তিতে মুখ বিকৃত করা",
+    "detailedExplanation": "A grimace twists the face involuntarily, usually in response to something unpleasant. It is distinct from a smile because the expression signals discomfort rather than pleasure.",
+    "example": "He gave a grimace as the cold water hit his back.",
+    "sentenceExplanation": "His face twisted because the water felt shockingly cold.",
+    "synonyms": [
+      "wince",
+      "scowl",
+      "frown",
+      "screw up one's face"
+    ],
+    "antonyms": [
+      "smile",
+      "grin",
+      "relax"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of physical sensation and emotional reaction.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0088",
+    "word": "gripe",
+    "pronunciation": "/ɡraɪp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To complain persistently about minor things.",
+    "bengaliMeaning": "অভিযোগ করা; খিটখিটে মন্তব্য করা",
+    "detailedExplanation": "To gripe is to grumble about small annoyances. The word is informal and often suggests that the complaint is not very serious.",
+    "example": "The staff griped about the new rota.",
+    "sentenceExplanation": "The employees complained repeatedly about the revised work schedule.",
+    "synonyms": [
+      "complain",
+      "grumble",
+      "moan",
+      "whinge"
+    ],
+    "antonyms": [
+      "accept",
+      "praise",
+      "rejoice"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Workplace conversation and informal complaint.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0067",
+    "word": "grisly",
+    "pronunciation": "/ˈɡrɪzli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Horrifying and gruesome, especially involving death.",
+    "bengaliMeaning": "ভয়ংকর; রক্তহিম করা",
+    "detailedExplanation": "A grisly scene is repellent because it involves bloodshed or mutilation. The word is common in crime reporting and horror description.",
+    "example": "Police described the scene as grisly.",
+    "sentenceExplanation": "Officers said the place was horrifying because of the violence that had occurred there.",
+    "synonyms": [
+      "gruesome",
+      "macabre",
+      "ghastly",
+      "horrific"
+    ],
+    "antonyms": [
+      "pleasant",
+      "wholesome",
+      "innocuous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime reporting, horror fiction, and forensic description.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0089",
+    "word": "grit",
+    "pronunciation": "/ɡrɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Courage and persistence; small hard particles.",
+    "bengaliMeaning": "দৃঢ়তা; সাহস; বালুকণা",
+    "detailedExplanation": "Grit is the determination to keep going through hardship. Literally, it is the coarse sand or stone found on roads and beaches.",
+    "example": "Her grit carried the team through the final set.",
+    "sentenceExplanation": "Her determination helped the side endure the last part of the match.",
+    "synonyms": [
+      "resilience",
+      "tenacity",
+      "courage",
+      "sand"
+    ],
+    "antonyms": [
+      "cowardice",
+      "weakness",
+      "surrender"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, character praise, and descriptions of texture.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0068",
+    "word": "grotesque",
+    "pronunciation": "/ɡrəʊˈtesk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Ugly, unnatural, and absurdly distorted.",
+    "bengaliMeaning": "বিকৃত; কুৎসিত ও অদ্ভুত",
+    "detailedExplanation": "Grotesque describes something that combines ugliness with unnatural exaggeration. The word can also criticise injustice that is monstrous in scale.",
+    "example": "The masks were deliberately grotesque.",
+    "sentenceExplanation": "The face coverings were made to look hideously distorted on purpose.",
+    "synonyms": [
+      "hideous",
+      "monstrous",
+      "distorted",
+      "freakish"
+    ],
+    "antonyms": [
+      "beautiful",
+      "natural",
+      "harmonious"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art criticism, horror, and moral outrage.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0090",
+    "word": "grouse",
+    "pronunciation": "/ɡraʊs/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To complain; a game bird.",
+    "bengaliMeaning": "অভিযোগ করা; এক ধরনের পাখি",
+    "detailedExplanation": "To grouse is to grumble, especially in a low-level, persistent way. The noun is also a bird found on moors and in northern regions.",
+    "example": "The farmers groused about the new regulations.",
+    "sentenceExplanation": "The agricultural workers complained steadily about the updated rules.",
+    "synonyms": [
+      "complain",
+      "grumble",
+      "gripe",
+      "moan"
+    ],
+    "antonyms": [
+      "approve",
+      "accept",
+      "applaud"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal complaint, rural life, and hunting.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0030",
+    "word": "grovel",
+    "pronunciation": "/ˈɡrɒvl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To behave with excessive humility in order to gain forgiveness or favour.",
+    "bengaliMeaning": "অতি নতজানু হওয়া; তোষামোদ করা",
+    "detailedExplanation": "To grovel is to lower oneself physically or socially, often in a way that looks undignified. The word implies desperation and a loss of self-respect.",
+    "example": "After the scandal, the executive grovelled in front of the board.",
+    "sentenceExplanation": "The executive behaved with extreme humility before the board to save his position.",
+    "synonyms": [
+      "kowtow",
+      "fawn",
+      "cringe",
+      "beg"
+    ],
+    "antonyms": [
+      "defy",
+      "stand firm",
+      "assert"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Criticism of servile behaviour in politics and work.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0031",
+    "word": "grudging",
+    "pronunciation": "/ˈɡrʌdʒɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Given or done reluctantly and without warmth.",
+    "bengaliMeaning": "অনিচ্ছাসত্ত্বেও দেওয়া; বাধ্য হয়ে স্বীকৃত",
+    "detailedExplanation": "Grudging approval is real but resentful. The word often appears in phrases such as 'grudging respect', where the speaker admits a quality while disliking the person.",
+    "example": "Even his critics gave him grudging credit for the rescue.",
+    "sentenceExplanation": "People who disliked him still admitted, unwillingly, that he had saved the situation.",
+    "synonyms": [
+      "reluctant",
+      "unwilling",
+      "resentful",
+      "half-hearted"
+    ],
+    "antonyms": [
+      "enthusiastic",
+      "generous",
+      "willing"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of reluctant praise or agreement.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0069",
+    "word": "grueling",
+    "pronunciation": "/ˈɡruːəlɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely tiring and demanding.",
+    "bengaliMeaning": "অত্যন্ত ক্লান্তিকর",
+    "detailedExplanation": "A grueling task or schedule exhausts people through prolonged effort. The word is common in sport, work, and travel writing.",
+    "example": "The team faced a grueling training schedule.",
+    "sentenceExplanation": "The squad had to follow a training programme that was exhausting and severe.",
+    "synonyms": [
+      "exhausting",
+      "arduous",
+      "punishing",
+      "strenuous"
+    ],
+    "antonyms": [
+      "easy",
+      "restful",
+      "light"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, work, and descriptions of prolonged effort.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0070",
+    "word": "gruff",
+    "pronunciation": "/ɡrʌf/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Rough and abrupt in manner or voice.",
+    "bengaliMeaning": "রুক্ষ; কর্কশ",
+    "detailedExplanation": "A gruff person speaks bluntly and may seem unfriendly, though the manner can hide kindness. The word often describes a low, harsh voice.",
+    "example": "His gruff reply discouraged further questions.",
+    "sentenceExplanation": "The rough way he answered made people stop asking anything else.",
+    "synonyms": [
+      "brusque",
+      "curt",
+      "hoarse",
+      "surly"
+    ],
+    "antonyms": [
+      "gentle",
+      "polite",
+      "smooth"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of voice, manner, and first impressions.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0091",
+    "word": "grumble",
+    "pronunciation": "/ˈɡrʌmbl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To complain in a low, discontented voice.",
+    "bengaliMeaning": "বিরক্তি প্রকাশ করা; গজগজ করা",
+    "detailedExplanation": "To grumble is to mutter dissatisfaction rather than protest openly. The word often describes ongoing, low-level complaint.",
+    "example": "The passengers grumbled about the delay.",
+    "sentenceExplanation": "The travellers complained quietly and continuously about the hold-up.",
+    "synonyms": [
+      "complain",
+      "gripe",
+      "moan",
+      "mutter"
+    ],
+    "antonyms": [
+      "praise",
+      "accept",
+      "celebrate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, work, and everyday dissatisfaction.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0071",
+    "word": "guffaw",
+    "pronunciation": "/ɡʌˈfɔː/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A loud, hearty laugh.",
+    "bengaliMeaning": "উচ্চস্বরে অট্টহাসি",
+    "detailedExplanation": "A guffaw is an unrestrained, noisy laugh, often at something crude or surprising. The word is informal but vivid.",
+    "example": "The joke drew a guffaw from the whole table.",
+    "sentenceExplanation": "The funny remark made everyone sitting together laugh loudly.",
+    "synonyms": [
+      "laugh",
+      "chortle",
+      "belly laugh",
+      "roar"
+    ],
+    "antonyms": [
+      "giggle",
+      "snigger",
+      "silence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Comedy, conversation, and descriptions of laughter.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0032",
+    "word": "guile",
+    "pronunciation": "/ɡaɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Clever deceit used to manipulate or achieve a goal.",
+    "bengaliMeaning": "ছলনা; কৌশলী প্রতারণা",
+    "detailedExplanation": "Guile is cunning intelligence applied to deception. It can be used admiringly in fiction for a trickster, but in ordinary moral judgment it is a form of dishonesty.",
+    "example": "The spy relied on guile rather than force to enter the building.",
+    "sentenceExplanation": "The spy used clever deception instead of violence to get inside.",
+    "synonyms": [
+      "cunning",
+      "deceit",
+      "craft",
+      "duplicity"
+    ],
+    "antonyms": [
+      "honesty",
+      "candour",
+      "straightforwardness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, espionage, and moral commentary.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0092",
+    "word": "guise",
+    "pronunciation": "/ɡaɪz/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An outward appearance or pretended form.",
+    "bengaliMeaning": "ছদ্মবেশ; বাহ্যিক রূপ",
+    "detailedExplanation": "A guise is a way of appearing, often used to conceal true identity or purpose. The word is common in phrases like 'in the guise of'.",
+    "example": "The policy was introduced under the guise of reform.",
+    "sentenceExplanation": "The measure was presented as an improvement while actually serving another purpose.",
+    "synonyms": [
+      "appearance",
+      "disguise",
+      "pretence",
+      "form"
+    ],
+    "antonyms": [
+      "reality",
+      "identity",
+      "candour"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, deception, and literary description.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0033",
+    "word": "gullible",
+    "pronunciation": "/ˈɡʌləbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Easily tricked because one is too trusting.",
+    "bengaliMeaning": "সহজে প্রতারিত হয় এমন; সরলপ্রাণ",
+    "detailedExplanation": "A gullible person accepts claims without enough scepticism. The word is critical but often carries a note of pity, since the fault is excessive trust rather than malice.",
+    "example": "Scammers target gullible buyers with offers that seem too good to be true.",
+    "sentenceExplanation": "Fraudsters look for trusting people who believe unrealistic promises.",
+    "synonyms": [
+      "credulous",
+      "naive",
+      "trusting",
+      "easily deceived"
+    ],
+    "antonyms": [
+      "sceptical",
+      "astute",
+      "wary"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Consumer warnings and criticism of naivety.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0034",
+    "word": "gumption",
+    "pronunciation": "/ˈɡʌmpʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Practical initiative and courage to act.",
+    "bengaliMeaning": "সাহস ও উদ্যোগ; কর্মক্ষম বুদ্ধি",
+    "detailedExplanation": "Gumption combines resourcefulness with nerve. It is an informal but admiring word for someone who sees what needs doing and does it without waiting for permission.",
+    "example": "It took gumption to challenge the manager's decision in front of the whole team.",
+    "sentenceExplanation": "Challenging the manager openly required courage and initiative.",
+    "synonyms": [
+      "initiative",
+      "nerve",
+      "resourcefulness",
+      "enterprise"
+    ],
+    "antonyms": [
+      "timidity",
+      "apathy",
+      "indecision"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal praise for practical courage at work.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0072",
+    "word": "gush",
+    "pronunciation": "/ɡʌʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To flow out forcefully or to speak with excessive enthusiasm.",
+    "bengaliMeaning": "উৎসের মতো বের হওয়া; অতিরিক্ত আবেগে বলা",
+    "detailedExplanation": "Liquid gushes from a broken pipe, and a person gushes with praise or excitement. The figurative sense often implies overstatement.",
+    "example": "She gushed about the new restaurant.",
+    "sentenceExplanation": "She spoke with exaggerated enthusiasm about the recently opened eatery.",
+    "synonyms": [
+      "pour",
+      "stream",
+      "enthuse",
+      "rave"
+    ],
+    "antonyms": [
+      "trickle",
+      "restrain",
+      "criticise"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Water, conversation, and reviews of experiences.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0035",
+    "word": "gustatory",
+    "pronunciation": "/ˈɡʌstətəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the sense of taste.",
+    "bengaliMeaning": "স্বাদের সঙ্গে সম্পর্কিত",
+    "difficulty": "Advanced",
+    "detailedExplanation": "Gustatory is a technical adjective used in biology and food writing for anything connected with tasting. It pairs with 'olfactory' for smell and 'auditory' for hearing.",
+    "example": "The study measured the gustatory response to different concentrations of salt.",
+    "sentenceExplanation": "The research recorded how the sense of taste reacted to varying amounts of salt.",
+    "synonyms": [
+      "taste-related",
+      "sapid",
+      "flavour-related"
+    ],
+    "antonyms": [
+      "non-taste",
+      "flavourless"
+    ],
+    "usageContext": "Biology, food science, and sensory studies.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0093",
+    "word": "gusto",
+    "pronunciation": "/ˈɡʌstəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great enthusiasm and enjoyment.",
+    "bengaliMeaning": "উদ্দীপনা; আনন্দের সঙ্গে",
+    "detailedExplanation": "To do something with gusto is to do it energetically and with obvious pleasure. The word is always positive.",
+    "example": "She sang the chorus with gusto.",
+    "sentenceExplanation": "She performed the repeated part of the song with lively enjoyment.",
+    "synonyms": [
+      "enthusiasm",
+      "zest",
+      "relish",
+      "verve"
+    ],
+    "antonyms": [
+      "apathy",
+      "reluctance",
+      "indifference"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Performance, food, and praise for energetic enjoyment.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0036",
+    "word": "guttural",
+    "pronunciation": "/ˈɡʌtərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Produced deep in the throat; harsh-sounding.",
+    "bengaliMeaning": "গলা থেকে গভীর ও কর্কশ শব্দ",
+    "detailedExplanation": "Guttural sounds are formed at the back of the mouth and often feel rough or animal-like to listeners. The word can describe a language, a voice, or an inarticulate cry.",
+    "example": "He answered in a low guttural voice that was hard to understand.",
+    "sentenceExplanation": "His reply came out deep and rough, making the words unclear.",
+    "synonyms": [
+      "throaty",
+      "husky",
+      "rasping",
+      "deep"
+    ],
+    "antonyms": [
+      "clear",
+      "melodious",
+      "high-pitched"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Phonetics and descriptive writing about voices.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0073",
+    "word": "gyrate",
+    "pronunciation": "/dʒaɪˈreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move in a circle or spiral.",
+    "bengaliMeaning": "ঘুরপাক খাওয়া; বৃত্তাকারে ঘোরা",
+    "detailedExplanation": "To gyrate is to rotate or swing around a central point, often repeatedly. The word is used in dance, physics, and descriptions of unstable motion.",
+    "example": "The dancers gyrated to the drumbeat.",
+    "sentenceExplanation": "The performers moved their bodies in circles in time with the drums.",
+    "synonyms": [
+      "rotate",
+      "spin",
+      "twirl",
+      "whirl"
+    ],
+    "antonyms": [
+      "still",
+      "halt",
+      "steady"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dance, physics, and descriptions of spinning motion.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

@@ -1,0 +1,851 @@
+[
+  {
+    "id": "w-p-0111",
+    "word": "poach",
+    "pronunciation": "/poʊtʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cook gently in liquid, or to hunt animals illegally.",
+    "bengaliMeaning": "হালকা আঁচে জলে সিদ্ধ করা; অবৈধ শিকার করা",
+    "detailedExplanation": "To poach is to simmer food such as eggs or fish in gently bubbling liquid, or to take game or fish illegally from protected land. The two senses are unrelated in origin.",
+    "example": "She likes to poach eggs for breakfast.",
+    "sentenceExplanation": "She likes to cook eggs gently in simmering water for breakfast.",
+    "synonyms": [
+      "simmer",
+      "steep",
+      "hunt",
+      "steal"
+    ],
+    "antonyms": [
+      "roast",
+      "grill"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Cooking methods, wildlife law, and conservation.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0112",
+    "word": "poignant",
+    "pronunciation": "/ˈpɔɪnjənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deeply moving, often with sadness.",
+    "bengaliMeaning": "হৃদয়স্পর্শী; মর্মস্পর্শী",
+    "detailedExplanation": "Poignant describes something that evokes strong sadness or tenderness, such as a memory, film, or farewell. It implies emotional sharpness rather than mere sentiment.",
+    "example": "The photograph is a poignant reminder of the war.",
+    "sentenceExplanation": "The photograph is a deeply moving reminder of the war.",
+    "synonyms": [
+      "moving",
+      "touching",
+      "heartfelt",
+      "evocative"
+    ],
+    "antonyms": [
+      "bland",
+      "unmoving"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, memory, and emotional writing.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0113",
+    "word": "polemic",
+    "pronunciation": "/pəˈlemɪk/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A strong written or spoken attack on an opinion.",
+    "bengaliMeaning": "তীব্র বিতর্কমূলক সমালোচনা",
+    "detailedExplanation": "A polemic is an aggressive argument against a belief or person, often published to provoke debate. The word suggests combativeness rather than balanced analysis.",
+    "example": "The book is a polemic against standardized testing.",
+    "sentenceExplanation": "The book is a fierce attack on standardized testing.",
+    "synonyms": [
+      "diatribe",
+      "invective",
+      "attack",
+      "critique"
+    ],
+    "antonyms": [
+      "tribute",
+      "praise"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, politics, and intellectual debate.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0114",
+    "word": "ponderous",
+    "pronunciation": "/ˈpɒndərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Slow and heavy, or dull and laborious.",
+    "bengaliMeaning": "ভারী ও ধীর; ক্লান্তিকর",
+    "detailedExplanation": "Ponderous describes something physically heavy and awkward, or writing and speech that plods along without liveliness. It usually carries criticism of clumsiness.",
+    "example": "The report was written in a ponderous style.",
+    "sentenceExplanation": "The report was written in a slow, dull style.",
+    "synonyms": [
+      "heavy",
+      "cumbersome",
+      "laborious",
+      "tedious"
+    ],
+    "antonyms": [
+      "light",
+      "brisk"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Writing style, physical weight, and criticism.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0115",
+    "word": "portend",
+    "pronunciation": "/pɔːrˈtend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To be a sign that something, often bad, will happen.",
+    "bengaliMeaning": "পূর্বাভাস দেওয়া; অশুভ সংকেত হওয়া",
+    "detailedExplanation": "To portend is to serve as a warning or indication of a future event, usually an ominous one. It is common in formal and literary writing.",
+    "example": "Dark clouds portend a heavy storm.",
+    "sentenceExplanation": "Dark clouds are a sign that a heavy storm is coming.",
+    "synonyms": [
+      "foretell",
+      "presage",
+      "augur",
+      "foreshadow"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Weather, omens, and prediction.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0116",
+    "word": "portent",
+    "pronunciation": "/ˈpɔːrtent/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sign or warning of something important to come.",
+    "bengaliMeaning": "পূর্বলক্ষণ; অশুভ সংকেত",
+    "detailedExplanation": "A portent is an omen, especially one suggesting disaster or great change. It can also mean something marvellous or extraordinary in older usage.",
+    "example": "The eclipse was seen as a portent of disaster.",
+    "sentenceExplanation": "The eclipse was viewed as a sign of coming disaster.",
+    "synonyms": [
+      "omen",
+      "sign",
+      "augury",
+      "warning"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Superstition, literature, and historical writing.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0117",
+    "word": "posterity",
+    "pronunciation": "/pɒˈsterəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Future generations of people.",
+    "bengaliMeaning": "ভবিষ্যৎ প্রজন্ম",
+    "detailedExplanation": "Posterity means all the people who will live after us, often invoked when considering long-term consequences or legacy. It is a formal and somewhat rhetorical word.",
+    "example": "The archive was preserved for posterity.",
+    "sentenceExplanation": "The archive was kept for future generations.",
+    "synonyms": [
+      "descendants",
+      "successors",
+      "future",
+      "offspring"
+    ],
+    "antonyms": [
+      "ancestors"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legacy, history, and long-term planning.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0118",
+    "word": "posthumous",
+    "pronunciation": "/ˈpɒstʃəməs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Happening or published after a person's death.",
+    "bengaliMeaning": "মরণোত্তর",
+    "detailedExplanation": "Posthumous describes an award, book, or child born or released after the related person has died. It is common in biographies, publishing, and military honours.",
+    "example": "He received a posthumous award for bravery.",
+    "sentenceExplanation": "He received an award for bravery after his death.",
+    "synonyms": [
+      "after-death",
+      "postmortem",
+      "delayed",
+      "late"
+    ],
+    "antonyms": [
+      "lifetime"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Awards, publishing, and biography.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0119",
+    "word": "postulate",
+    "pronunciation": "/ˈpɒstʃəleɪt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To suggest something as a basis for reasoning, or such a suggestion.",
+    "bengaliMeaning": "স্বীকার্য হিসেবে ধরে নেওয়া",
+    "detailedExplanation": "To postulate is to put forward an idea as a starting point for argument or investigation, even if unproven. The noun means such an assumption.",
+    "example": "The theory postulates that the universe is expanding.",
+    "sentenceExplanation": "The theory assumes as a starting point that the universe is expanding.",
+    "synonyms": [
+      "propose",
+      "assume",
+      "hypothesize",
+      "posit"
+    ],
+    "antonyms": [
+      "prove",
+      "disprove"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, philosophy, and argument.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0120",
+    "word": "pragmatic",
+    "pronunciation": "/præɡˈmætɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Dealing with matters practically rather than theoretically.",
+    "bengaliMeaning": "ব্যবহারিক; বাস্তববাদী",
+    "detailedExplanation": "Pragmatic describes an approach that focuses on what works in practice rather than on ideals or theory. It is often a compliment in politics and management.",
+    "example": "The mayor took a pragmatic approach to the housing shortage.",
+    "sentenceExplanation": "The mayor took a practical approach to the housing shortage.",
+    "synonyms": [
+      "practical",
+      "realistic",
+      "sensible",
+      "businesslike"
+    ],
+    "antonyms": [
+      "idealistic",
+      "impractical"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, management, and practical decisions.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0121",
+    "word": "precarious",
+    "pronunciation": "/prɪˈkeriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unstable and likely to fail or cause harm.",
+    "bengaliMeaning": "অনিশ্চিত; বিপজ্জনকভাবে অস্থির",
+    "detailedExplanation": "Precarious describes a situation or position that is insecure and easily upset, such as precarious employment or a precarious ledge. It implies risk rather than mere difficulty.",
+    "example": "The family's income was precarious after the factory closed.",
+    "sentenceExplanation": "The family's income was insecure after the factory closed.",
+    "synonyms": [
+      "unstable",
+      "insecure",
+      "risky",
+      "shaky"
+    ],
+    "antonyms": [
+      "secure",
+      "stable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Employment, safety, and unstable situations.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0122",
+    "word": "precedent",
+    "pronunciation": "/ˈpresɪdənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An earlier action or decision used as an example or rule.",
+    "bengaliMeaning": "নজির; পূর্বদৃষ্টান্ত",
+    "detailedExplanation": "A precedent is a previous case or decision that guides how similar matters are handled later, especially in law. It can also mean a custom that others are expected to follow.",
+    "example": "The ruling set a precedent for future cases.",
+    "sentenceExplanation": "The decision established an example for future cases.",
+    "synonyms": [
+      "example",
+      "model",
+      "standard",
+      "instance"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Law, policy, and organizational practice.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0123",
+    "word": "precept",
+    "pronunciation": "/ˈpriːsept/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A rule or principle guiding conduct.",
+    "bengaliMeaning": "নীতিবাক্য; আচরণের নিয়ম",
+    "detailedExplanation": "A precept is a general rule of behaviour or thought, often moral or religious. It is more formal than 'rule' and usually part of a tradition or teaching.",
+    "example": "The school was founded on the precept of kindness.",
+    "sentenceExplanation": "The school was founded on the principle of kindness.",
+    "synonyms": [
+      "principle",
+      "rule",
+      "tenet",
+      "maxim"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ethics, education, and religious teaching.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0124",
+    "word": "precipice",
+    "pronunciation": "/ˈpresɪpɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very steep cliff, or a situation of great danger.",
+    "bengaliMeaning": "খাড়া পাহাড়ের কিনারা; বিপদের দ্বার",
+    "detailedExplanation": "A precipice is a high, vertical rock face, and figuratively a point of extreme danger. The word often implies a single step could lead to disaster.",
+    "example": "The path ran along the edge of a precipice.",
+    "sentenceExplanation": "The path went along the edge of a steep cliff.",
+    "synonyms": [
+      "cliff",
+      "crag",
+      "bluff",
+      "edge"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Mountains, danger, and dramatic description.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0125",
+    "word": "precipitate",
+    "pronunciation": "/prɪˈsɪpɪteɪt/",
+    "partOfSpeech": [
+      "verb",
+      "adjective"
+    ],
+    "englishMeaning": "To cause something to happen suddenly, or done hastily.",
+    "bengaliMeaning": "হঠাৎ ঘটিয়ে ফেলা; ত্বরিত",
+    "detailedExplanation": "To precipitate is to bring about an event quickly or prematurely, and as an adjective it means hasty or rash. In chemistry it means to form a solid from a solution.",
+    "example": "The scandal precipitated the minister's resignation.",
+    "sentenceExplanation": "The scandal caused the minister to resign suddenly.",
+    "synonyms": [
+      "hasten",
+      "trigger",
+      "rash",
+      "abrupt"
+    ],
+    "antonyms": [
+      "delay",
+      "gradual"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, chemistry, and hasty decisions.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0126",
+    "word": "preclude",
+    "pronunciation": "/prɪˈkluːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To prevent something from happening or being possible.",
+    "bengaliMeaning": "প্রতিরোধ করা; অসম্ভব করে তোলা",
+    "detailedExplanation": "To preclude is to make an outcome impossible in advance, often by a rule or circumstance. It is stronger than discourage and implies a closed door.",
+    "example": "A prior conviction may preclude employment in the sector.",
+    "sentenceExplanation": "A previous conviction may prevent employment in the sector.",
+    "synonyms": [
+      "prevent",
+      "exclude",
+      "rule out",
+      "forestall"
+    ],
+    "antonyms": [
+      "allow",
+      "permit"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, policy, and logical possibility.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0127",
+    "word": "precocious",
+    "pronunciation": "/prɪˈkoʊʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing advanced abilities at an unusually early age.",
+    "bengaliMeaning": "অকালপক্ব; অল্প বয়সে অসাধারণ",
+    "detailedExplanation": "Precocious describes a child or talent that develops earlier than usual, especially intellectually. It can be admiring or slightly critical of adult-like behaviour.",
+    "example": "The precocious child read novels at six.",
+    "sentenceExplanation": "The unusually advanced child read novels at six.",
+    "synonyms": [
+      "advanced",
+      "gifted",
+      "forward",
+      "mature"
+    ],
+    "antonyms": [
+      "backward",
+      "retarded"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Education, childhood, and talent.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0128",
+    "word": "predatory",
+    "pronunciation": "/ˈpredətɔːri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Hunting and killing other animals, or exploiting others.",
+    "bengaliMeaning": "শিকারী; শোষণকারী",
+    "detailedExplanation": "Predatory describes animals that hunt for food, or people and businesses that exploit the vulnerable. The figurative sense is strongly critical.",
+    "example": "The firm was accused of predatory pricing.",
+    "sentenceExplanation": "The company was accused of pricing that unfairly crushed rivals.",
+    "synonyms": [
+      "rapacious",
+      "exploitative",
+      "hunting",
+      "plundering"
+    ],
+    "antonyms": [
+      "protective",
+      "generous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Ecology, business ethics, and exploitation.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0129",
+    "word": "predicament",
+    "pronunciation": "/prɪˈdɪkəmənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A difficult or embarrassing situation.",
+    "bengaliMeaning": "বিপদজনক অবস্থা; সমস্যা",
+    "detailedExplanation": "A predicament is a troublesome situation that is hard to escape, often with no easy choice. It implies being trapped by circumstances rather than merely inconvenienced.",
+    "example": "The lost hikers were in a serious predicament.",
+    "sentenceExplanation": "The lost hikers were in a very difficult situation.",
+    "synonyms": [
+      "dilemma",
+      "plight",
+      "quandary",
+      "difficulty"
+    ],
+    "antonyms": [
+      "solution"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Problems, decisions, and difficult circumstances.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0130",
+    "word": "predilection",
+    "pronunciation": "/ˌpredəˈlekʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A natural preference for something.",
+    "bengaliMeaning": "পূর্বপ্রীতি; ঝোঁক",
+    "detailedExplanation": "A predilection is a strong liking or tendency toward a particular thing, often formed before conscious choice. It is more specific than general fondness.",
+    "example": "He has a predilection for detective novels.",
+    "sentenceExplanation": "He has a strong preference for detective novels.",
+    "synonyms": [
+      "preference",
+      "liking",
+      "fondness",
+      "partiality"
+    ],
+    "antonyms": [
+      "aversion",
+      "dislike"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Taste, habits, and personal character.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0131",
+    "word": "preeminent",
+    "pronunciation": "/priˈemɪnənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Surpassing all others in a quality or field.",
+    "bengaliMeaning": "সর্বশ্রেষ্ঠ; অগ্রগণ্য",
+    "detailedExplanation": "Preeminent describes someone or something that stands above all others in importance, skill, or reputation. It is a strong term of ranking.",
+    "example": "She is the preeminent scholar of the period.",
+    "sentenceExplanation": "She is the leading scholar of the period.",
+    "synonyms": [
+      "outstanding",
+      "foremost",
+      "supreme",
+      "dominant"
+    ],
+    "antonyms": [
+      "inferior",
+      "minor"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reputation, scholarship, and rankings.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0132",
+    "word": "premonition",
+    "pronunciation": "/ˌpriːməˈnɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A feeling that something, often bad, is about to happen.",
+    "bengaliMeaning": "পূর্বানুভূতি; অশুভ আশঙ্কা",
+    "detailedExplanation": "A premonition is an intuitive sense of a future event, especially misfortune, without clear evidence. It may be dismissed as superstition or taken seriously.",
+    "example": "She had a premonition that the flight would be delayed.",
+    "sentenceExplanation": "She had a feeling that the flight would be delayed.",
+    "synonyms": [
+      "foreboding",
+      "presentiment",
+      "intuition",
+      "hunch"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Intuition, superstition, and suspense.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0133",
+    "word": "preponderance",
+    "pronunciation": "/prɪˈpɒndərəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The greater part or larger number of something.",
+    "bengaliMeaning": "আধিক্য; সংখ্যাগরিষ্ঠতা",
+    "detailedExplanation": "Preponderance is the quality of being larger in amount, number, or importance than the alternatives. In law, it refers to the weight of evidence.",
+    "example": "The preponderance of evidence supported the claim.",
+    "sentenceExplanation": "The greater weight of evidence supported the claim.",
+    "synonyms": [
+      "majority",
+      "predominance",
+      "bulk",
+      "superiority"
+    ],
+    "antonyms": [
+      "minority"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, statistics, and argument.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0134",
+    "word": "preposterous",
+    "pronunciation": "/prɪˈpɒstərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Completely absurd or contrary to reason.",
+    "bengaliMeaning": "হাস্যকর; অবাস্তব",
+    "detailedExplanation": "Preposterous describes an idea or claim so unreasonable that it seems ridiculous. It is stronger than unlikely and often expresses indignation.",
+    "example": "The idea that one pill could cure everything is preposterous.",
+    "sentenceExplanation": "The idea that one pill could cure everything is absurd.",
+    "synonyms": [
+      "absurd",
+      "ridiculous",
+      "outrageous",
+      "ludicrous"
+    ],
+    "antonyms": [
+      "sensible",
+      "reasonable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dismissing absurd claims and proposals.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0135",
+    "word": "prerogative",
+    "pronunciation": "/prɪˈrɒɡətɪv/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A right or privilege belonging to a particular person or group.",
+    "bengaliMeaning": "বিশেষ অধিকার",
+    "detailedExplanation": "A prerogative is an exclusive right, often attached to an office or rank, such as a royal prerogative. The word implies entitlement rather than general permission.",
+    "example": "It is the manager's prerogative to set the schedule.",
+    "sentenceExplanation": "It is the manager's exclusive right to set the schedule.",
+    "synonyms": [
+      "right",
+      "privilege",
+      "entitlement",
+      "authority"
+    ],
+    "antonyms": [
+      "duty",
+      "obligation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, politics, and workplace authority.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0136",
+    "word": "prescient",
+    "pronunciation": "/ˈpresiənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Knowing or anticipating events before they happen.",
+    "bengaliMeaning": "পূর্বজ্ঞানসম্পন্ন",
+    "detailedExplanation": "Prescient describes a person or remark that shows foresight about future developments. It is usually approving and implies unusual insight rather than luck.",
+    "example": "Her prescient warning about the market proved correct.",
+    "sentenceExplanation": "Her warning about the market, which showed foresight, proved correct.",
+    "synonyms": [
+      "farsighted",
+      "prophetic",
+      "visionary",
+      "insightful"
+    ],
+    "antonyms": [
+      "shortsighted"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Prediction, strategy, and hindsight.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0137",
+    "word": "presumptuous",
+    "pronunciation": "/prɪˈzʌmptʃuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Failing to observe proper limits; overconfident.",
+    "bengaliMeaning": "ধৃষ্ট; সীমা লঙ্ঘনকারী",
+    "detailedExplanation": "Presumptuous describes someone who takes liberties or assumes more authority than they have. It carries criticism of rudeness or arrogance.",
+    "example": "It would be presumptuous to speak for the whole group.",
+    "sentenceExplanation": "It would be overstepping to speak for the whole group.",
+    "synonyms": [
+      "forward",
+      "arrogant",
+      "overconfident",
+      "impertinent"
+    ],
+    "antonyms": [
+      "modest",
+      "deferential"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Etiquette, authority, and social boundaries.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0138",
+    "word": "pretentious",
+    "pronunciation": "/prɪˈtenʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Trying to appear more important or cultured than one is.",
+    "bengaliMeaning": "আত্মগর্বী; ভানকারী",
+    "detailedExplanation": "Pretentious describes people, art, or language that claim a sophistication or importance they do not possess. The word is strongly critical of showiness.",
+    "example": "The restaurant's pretentious menu confused the diners.",
+    "sentenceExplanation": "The restaurant's showy menu confused the diners.",
+    "synonyms": [
+      "affected",
+      "pompous",
+      "showy",
+      "ostentatious"
+    ],
+    "antonyms": [
+      "modest",
+      "unassuming"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of style, taste, and status-seeking.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0139",
+    "word": "pretext",
+    "pronunciation": "/ˈpriːtekst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A false reason given to hide the real motive.",
+    "bengaliMeaning": "অজুহাত; ছলনা",
+    "detailedExplanation": "A pretext is an excuse or cover story used to justify an action whose true purpose is different. It implies deliberate deception.",
+    "example": "They closed the road under the pretext of repairs.",
+    "sentenceExplanation": "They closed the road using repairs as a false excuse.",
+    "synonyms": [
+      "excuse",
+      "pretense",
+      "cover",
+      "ruse"
+    ],
+    "antonyms": [
+      "reason"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Deception, politics, and justification.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0140",
+    "word": "prevail",
+    "pronunciation": "/prɪˈveɪl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To prove superior, or to be widespread and common.",
+    "bengaliMeaning": "জয়ী হওয়া; ব্যাপক হওয়া",
+    "detailedExplanation": "To prevail is to win out over opposition or to exist widely in a place or time. The word implies lasting strength rather than a narrow victory.",
+    "example": "Common sense will prevail in the end.",
+    "sentenceExplanation": "Good judgment will win in the end.",
+    "synonyms": [
+      "triumph",
+      "predominate",
+      "persist",
+      "succeed"
+    ],
+    "antonyms": [
+      "fail",
+      "lose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Conflict, values, and social conditions.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

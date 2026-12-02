@@ -1,0 +1,4987 @@
+[
+  {
+    "id": "w-a-0126",
+    "word": "abacus",
+    "pronunciation": "/ˈæbəkəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A frame with beads used for counting and arithmetic.",
+    "bengaliMeaning": "গণনার জন্য গুটিযুক্ত কাঠামো",
+    "detailedExplanation": "An abacus is a manual calculating tool with sliding beads on rods, used for centuries before written arithmetic. It remains common in some schools for teaching place value.",
+    "example": "The child learned to add on an abacus.",
+    "sentenceExplanation": "The child learned to count using a bead frame.",
+    "synonyms": [
+      "counting frame",
+      "calculator",
+      "device"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Mathematics education, history, and mental arithmetic.",
+    "greRelevance": "Low",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0127",
+    "word": "abashed",
+    "pronunciation": "/əˈbæʃt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Embarrassed or ashamed because of a mistake or exposure.",
+    "bengaliMeaning": "লজ্জিত ও বিব্রত",
+    "detailedExplanation": "Abashed describes the discomfort of being caught out or made to feel foolish. It is usually temporary and caused by a specific incident.",
+    "example": "He looked abashed when the teacher corrected him.",
+    "sentenceExplanation": "He seemed embarrassed when the teacher pointed out his error.",
+    "synonyms": [
+      "embarrassed",
+      "ashamed",
+      "sheepish",
+      "humiliated"
+    ],
+    "antonyms": [
+      "confident",
+      "unabashed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Social embarrassment and public mistakes.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0001",
+    "word": "abate",
+    "pronunciation": "/əˈbeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To become less strong, intense, or widespread over time.",
+    "bengaliMeaning": "কমে যাওয়া; তীব্রতা হ্রাস পাওয়া",
+    "detailedExplanation": "Abate means a force or feeling gradually loses strength, as with storms, pain, noise, or anger. It suggests a slow calming rather than an instant stop, and it is more formal than 'decrease'.",
+    "example": "The fierce wind finally began to abate near dawn.",
+    "sentenceExplanation": "The strong wind slowly became weaker close to morning.",
+    "synonyms": [
+      "subside",
+      "diminish",
+      "lessen",
+      "wane",
+      "ease"
+    ],
+    "antonyms": [
+      "intensify",
+      "increase",
+      "escalate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for storms, pain, noise, anger, or tension that slowly grow weaker.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/abate"
+    ]
+  },
+  {
+    "id": "w-a-0128",
+    "word": "abdicate",
+    "pronunciation": "/ˈæbdɪkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give up a throne, office, or responsibility.",
+    "bengaliMeaning": "সিংহাসন বা দায়িত্ব ত্যাগ করা",
+    "detailedExplanation": "To abdicate is to renounce a position of power, especially a throne, formally and voluntarily. Figuratively, it means to shirk a duty or responsibility.",
+    "example": "The king chose to abdicate in favor of his son.",
+    "sentenceExplanation": "The king decided to give up the throne to his son.",
+    "synonyms": [
+      "renounce",
+      "relinquish",
+      "resign",
+      "surrender"
+    ],
+    "antonyms": [
+      "claim",
+      "assume",
+      "retain"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Monarchy, politics, and formal responsibility.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0129",
+    "word": "abduct",
+    "pronunciation": "/æbˈdʌkt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take someone away illegally by force or deception.",
+    "bengaliMeaning": "অপহরণ করা",
+    "detailedExplanation": "To abduct is to seize and carry off a person, often for ransom or coercion. It is a serious crime distinct from lawful custody or arrest.",
+    "example": "The gang planned to abduct the businessman.",
+    "sentenceExplanation": "The gang intended to seize the businessman and carry him away.",
+    "synonyms": [
+      "kidnap",
+      "seize",
+      "capture",
+      "snatch"
+    ],
+    "antonyms": [
+      "release",
+      "return"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, policing, and security.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0002",
+    "word": "aberrant",
+    "pronunciation": "/əˈbɛrənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Departing from what is normal, expected, or acceptable.",
+    "bengaliMeaning": "স্বাভাবিক বা প্রত্যাশিত পথ থেকে বিচ্যুত",
+    "detailedExplanation": "Aberrant describes behavior or results that stray noticeably from an accepted norm. It is stronger and more technical than 'unusual', often hinting at something troubling or statistically rare.",
+    "example": "The scientist could not explain the aberrant readings from the sensor.",
+    "sentenceExplanation": "The researcher was puzzled by measurements that did not fit the pattern.",
+    "synonyms": [
+      "deviant",
+      "abnormal",
+      "atypical",
+      "irregular"
+    ],
+    "antonyms": [
+      "normal",
+      "typical",
+      "conventional"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in academic, medical, and social writing about behavior or data that breaks a norm.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0130",
+    "word": "abet",
+    "pronunciation": "/əˈbet/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To encourage or assist someone in doing something wrong.",
+    "bengaliMeaning": "অপরাধে উৎসাহ বা সহায়তা করা",
+    "detailedExplanation": "To abet is to help or encourage an act, especially a crime, without necessarily carrying it out oneself. It appears in the legal phrase 'aid and abet'.",
+    "example": "He was accused of helping to abet the fraud.",
+    "sentenceExplanation": "He was charged with assisting the fraud.",
+    "synonyms": [
+      "assist",
+      "encourage",
+      "incite",
+      "support"
+    ],
+    "antonyms": [
+      "discourage",
+      "prevent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, crime, and moral responsibility.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0131",
+    "word": "abeyance",
+    "pronunciation": "/əˈbeɪəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A state of temporary suspension or inactivity.",
+    "bengaliMeaning": "স্থগিত অবস্থা",
+    "detailedExplanation": "In abeyance means suspended for the time being, with the expectation of later resumption. The word is formal and common in legal and administrative contexts.",
+    "example": "The project was held in abeyance until funding arrived.",
+    "sentenceExplanation": "The project was paused until money became available.",
+    "synonyms": [
+      "suspension",
+      "dormancy",
+      "pending",
+      "latency"
+    ],
+    "antonyms": [
+      "activity",
+      "resumption"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, administration, and postponed plans.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0003",
+    "word": "abhor",
+    "pronunciation": "/əbˈhɔːr/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To hate something deeply and with strong moral disgust.",
+    "bengaliMeaning": "ঘৃণা করা; অত্যন্ত অপছন্দ করা",
+    "detailedExplanation": "Abhor expresses intense, often moral revulsion, stronger than simply disliking something. It commonly appears with abstract objects such as cruelty, violence, or waste.",
+    "example": "She abhors any form of cruelty toward animals.",
+    "sentenceExplanation": "She feels deep moral disgust at cruelty to animals.",
+    "synonyms": [
+      "detest",
+      "loathe",
+      "despise",
+      "hate"
+    ],
+    "antonyms": [
+      "love",
+      "admire",
+      "cherish"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal writing about strong moral dislike, often of cruelty, dishonesty, or waste.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0132",
+    "word": "abiding",
+    "pronunciation": "/əˈbaɪdɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lasting for a long time and not changing.",
+    "bengaliMeaning": "স্থায়ী; দীর্ঘস্থায়ী",
+    "detailedExplanation": "Abiding describes a feeling, belief, or quality that endures, such as abiding love or an abiding interest. It suggests steady persistence rather than intensity.",
+    "example": "She has an abiding interest in ancient history.",
+    "sentenceExplanation": "She has a lasting interest in ancient history.",
+    "synonyms": [
+      "enduring",
+      "lasting",
+      "persistent",
+      "permanent"
+    ],
+    "antonyms": [
+      "fleeting",
+      "temporary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Emotions, beliefs, and long-term interests.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0004",
+    "word": "abject",
+    "pronunciation": "/ˈæbdʒekt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely bad, miserable, or without dignity.",
+    "bengaliMeaning": "অত্যন্ত শোচনীয়; হীন ও করুণ",
+    "detailedExplanation": "Abject describes a condition of complete misery or humiliation, as in abject poverty or abject failure. It is far stronger than 'poor' or 'bad' and stresses a lack of dignity or hope.",
+    "example": "The refugees lived in abject poverty for several years.",
+    "sentenceExplanation": "The refugees endured extreme, humiliating poverty.",
+    "synonyms": [
+      "wretched",
+      "miserable",
+      "degraded",
+      "pitiful"
+    ],
+    "antonyms": [
+      "dignified",
+      "prosperous",
+      "noble"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used before nouns such as poverty, failure, misery, or surrender to stress total degradation.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0005",
+    "word": "abjure",
+    "pronunciation": "/əbˈdʒʊər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To formally renounce a belief, claim, or way of life.",
+    "bengaliMeaning": "আনুষ্ঠানিকভাবে পরিত্যাগ করা",
+    "detailedExplanation": "Abjure means to reject something solemnly and publicly, often under oath or pressure. It is more formal than 'give up' and usually concerns beliefs, allegiances, or earlier statements.",
+    "example": "Under questioning, the witness chose to abjure his earlier testimony.",
+    "sentenceExplanation": "The witness publicly rejected the statement he had made before.",
+    "synonyms": [
+      "renounce",
+      "repudiate",
+      "forswear",
+      "recant"
+    ],
+    "antonyms": [
+      "affirm",
+      "embrace",
+      "uphold"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal or legal contexts involving solemn rejection of a belief or previous claim.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0133",
+    "word": "ablaze",
+    "pronunciation": "/əˈbleɪz/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Burning fiercely, or glowing with color or emotion.",
+    "bengaliMeaning": "জ্বলন্ত; আলোকিত",
+    "detailedExplanation": "Ablaze means on fire or shining brightly, and figuratively filled with strong emotion or activity. It often appears in dramatic description.",
+    "example": "The barn was ablaze before the fire crew arrived.",
+    "sentenceExplanation": "The barn was burning strongly before the firefighters came.",
+    "synonyms": [
+      "burning",
+      "flaming",
+      "glowing",
+      "alight"
+    ],
+    "antonyms": [
+      "extinguished",
+      "dark"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fire, vivid light, and emotional intensity.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0134",
+    "word": "ablution",
+    "pronunciation": "/əˈbluːʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of washing oneself, often as a religious ritual.",
+    "bengaliMeaning": "অঙ্গপ্রক্ষালন; ধর্মীয় স্নান",
+    "detailedExplanation": "Ablution is the washing of the body or parts of it, especially as a purification ritual in many religions. The word is formal and often plural.",
+    "example": "The worshippers performed their ablution before prayer.",
+    "sentenceExplanation": "The worshippers washed themselves before praying.",
+    "synonyms": [
+      "washing",
+      "cleansing",
+      "purification",
+      "bathing"
+    ],
+    "antonyms": [
+      "pollution"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, ritual purity, and formal description.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0135",
+    "word": "abnegate",
+    "pronunciation": "/ˈæbnɪɡeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To renounce or give up something, especially a right or pleasure.",
+    "bengaliMeaning": "ত্যাগ করা; অস্বীকার করা",
+    "detailedExplanation": "To abnegate is to reject or surrender something valuable, often for a principle or discipline. It implies deliberate self-denial rather than mere loss.",
+    "example": "The monk chose to abnegate worldly comforts.",
+    "sentenceExplanation": "The monk decided to give up ordinary comforts.",
+    "synonyms": [
+      "renounce",
+      "surrender",
+      "forgo",
+      "relinquish"
+    ],
+    "antonyms": [
+      "claim",
+      "indulge"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, philosophy, and self-denial.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0136",
+    "word": "abnormal",
+    "pronunciation": "/æbˈnɔːrməl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Different from what is usual or expected, often in a worrying way.",
+    "bengaliMeaning": "অস্বাভাবিক",
+    "detailedExplanation": "Abnormal describes something that deviates from the normal pattern, especially in medicine or behavior. It can be neutral or suggest a problem, depending on context.",
+    "example": "The scan showed an abnormal growth.",
+    "sentenceExplanation": "The scan revealed a growth that was not normal.",
+    "synonyms": [
+      "irregular",
+      "atypical",
+      "unusual",
+      "anomalous"
+    ],
+    "antonyms": [
+      "normal",
+      "typical",
+      "regular"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, statistics, and behavior.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0137",
+    "word": "abode",
+    "pronunciation": "/əˈboʊd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place where someone lives; a home.",
+    "bengaliMeaning": "বাসস্থান; আবাস",
+    "detailedExplanation": "Abode is a formal or literary word for a home or dwelling. It survives in legal phrases such as 'of no fixed abode'.",
+    "example": "They made their abode in a quiet coastal village.",
+    "sentenceExplanation": "They settled in a quiet village by the coast.",
+    "synonyms": [
+      "home",
+      "residence",
+      "dwelling",
+      "house"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing, law, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0006",
+    "word": "abolish",
+    "pronunciation": "/əˈbɒlɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To officially end a law, system, or practice.",
+    "bengaliMeaning": "বিলুপ্ত করা; রহিত করা",
+    "detailedExplanation": "Abolish means to put a formal end to an institution or rule, usually by authority. Unlike 'stop', it implies a deliberate official decision that removes something permanently.",
+    "example": "The country voted to abolish the outdated tax last year.",
+    "sentenceExplanation": "Citizens chose to end the old tax officially.",
+    "synonyms": [
+      "eliminate",
+      "repeal",
+      "annul",
+      "end"
+    ],
+    "antonyms": [
+      "establish",
+      "institute",
+      "retain"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for laws, taxes, slavery, institutions, and long-standing practices ended by authority.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/abolish"
+    ]
+  },
+  {
+    "id": "w-a-0138",
+    "word": "abolition",
+    "pronunciation": "/ˌæbəˈlɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The ending of a law, system, or practice.",
+    "bengaliMeaning": "বিলোপ; বাতিলকরণ",
+    "detailedExplanation": "Abolition is the formal cancellation of an institution or practice, most famously the ending of slavery. The word implies a deliberate legal or political act.",
+    "example": "The abolition of the tax was welcomed by traders.",
+    "sentenceExplanation": "The ending of the tax pleased business people.",
+    "synonyms": [
+      "elimination",
+      "repeal",
+      "cancellation",
+      "annulment"
+    ],
+    "antonyms": [
+      "establishment",
+      "introduction"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "History, law, and political reform.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0007",
+    "word": "abominable",
+    "pronunciation": "/əˈbɒmɪnəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "So bad or cruel that it causes strong disgust.",
+    "bengaliMeaning": "ঘৃণ্য; অত্যন্ত নিন্দনীয়",
+    "detailedExplanation": "Abominable describes acts or conditions that provoke moral horror, such as cruelty or terrible treatment. It is stronger than 'unpleasant' and often carries outrage.",
+    "example": "The report exposed abominable conditions in the factory.",
+    "sentenceExplanation": "The report revealed shocking and disgusting working conditions.",
+    "synonyms": [
+      "detestable",
+      "loathsome",
+      "despicable",
+      "atrocious"
+    ],
+    "antonyms": [
+      "admirable",
+      "praiseworthy",
+      "delightful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for cruel acts, terrible conditions, or behavior that deserves moral condemnation.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0139",
+    "word": "aboriginal",
+    "pronunciation": "/ˌæbəˈrɪdʒənəl/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Belonging to the original inhabitants of a region.",
+    "bengaliMeaning": "আদিবাসী; মূল বাসিন্দা",
+    "detailedExplanation": "Aboriginal describes peoples, cultures, or species native to a land from the earliest times. Capitalized, it refers specifically to the Indigenous peoples of Australia.",
+    "example": "The museum preserves aboriginal art from the region.",
+    "sentenceExplanation": "The museum keeps the art of the area's first peoples.",
+    "synonyms": [
+      "indigenous",
+      "native",
+      "original",
+      "first"
+    ],
+    "antonyms": [
+      "settler",
+      "imported"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Anthropology, Indigenous cultures, and history.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0008",
+    "word": "abortive",
+    "pronunciation": "/əˈbɔːtɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Failing to produce the intended result; unsuccessful.",
+    "bengaliMeaning": "ব্যর্থ; ফলহীন",
+    "detailedExplanation": "Abortive describes an attempt that ends before achieving anything, often after starting with hope. It is used for plans, rebellions, or efforts and stresses failure rather than mere incompleteness.",
+    "example": "Their abortive attempt to climb the mountain ended in a storm.",
+    "sentenceExplanation": "The climbing attempt failed when a storm arrived.",
+    "synonyms": [
+      "unsuccessful",
+      "fruitless",
+      "failed",
+      "vain"
+    ],
+    "antonyms": [
+      "successful",
+      "fruitful",
+      "effective"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about failed plans, attempts, negotiations, or uprisings.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/abortive"
+    ]
+  },
+  {
+    "id": "w-a-0140",
+    "word": "abound",
+    "pronunciation": "/əˈbaʊnd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To exist in large numbers or amounts.",
+    "bengaliMeaning": "প্রচুর পরিমাণে থাকা",
+    "detailedExplanation": "To abound is to be plentiful or widespread, often followed by 'in' or 'with'. It suggests richness and abundance rather than mere presence.",
+    "example": "Wildflowers abound in the meadow each spring.",
+    "sentenceExplanation": "Many wildflowers grow in the meadow every spring.",
+    "synonyms": [
+      "teem",
+      "flourish",
+      "proliferate",
+      "swarm"
+    ],
+    "antonyms": [
+      "lack",
+      "scarce"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Nature, opportunities, and abundant resources.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0141",
+    "word": "abrasion",
+    "pronunciation": "/əˈbreɪʒən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Damage caused by scraping or rubbing, or a scraped area.",
+    "bengaliMeaning": "ঘষা লেগে ক্ষয় বা ঘা",
+    "detailedExplanation": "An abrasion is a superficial scrape or the process of wearing something down by friction. It is used in medicine for skin injuries and in geology for rock erosion.",
+    "example": "The fall left a painful abrasion on his knee.",
+    "sentenceExplanation": "The fall caused a scraped wound on his knee.",
+    "synonyms": [
+      "scrape",
+      "graze",
+      "wear",
+      "friction"
+    ],
+    "antonyms": [
+      "smoothness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, geology, and surface damage.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0009",
+    "word": "abrasive",
+    "pronunciation": "/əˈbreɪsɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Harsh in manner and likely to offend people.",
+    "bengaliMeaning": "রুক্ষ ও কঠোর; অন্যের মনে আঘাত করে এমন",
+    "detailedExplanation": "Abrasive literally means rough enough to scrape, but it usually describes a person's blunt, harsh style that irritates others. It differs from 'assertive' because the focus is on the unpleasant effect on listeners.",
+    "example": "His abrasive comments alienated most of the team.",
+    "sentenceExplanation": "His harsh remarks pushed most teammates away.",
+    "synonyms": [
+      "harsh",
+      "caustic",
+      "gruff",
+      "prickly"
+    ],
+    "antonyms": [
+      "gentle",
+      "tactful",
+      "amiable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Common for personalities, remarks, and styles that are blunt and hard to tolerate.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0142",
+    "word": "abreast",
+    "pronunciation": "/əˈbrest/",
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "englishMeaning": "Side by side, or informed about current developments.",
+    "bengaliMeaning": "পাশাপাশি; হালনাগাদ",
+    "detailedExplanation": "Abreast means positioned side by side, as in walking abreast, or keeping up with information, as in staying abreast of the news. The two senses are both common.",
+    "example": "The cyclists rode abreast along the quiet road.",
+    "sentenceExplanation": "The cyclists rode side by side along the quiet road.",
+    "synonyms": [
+      "alongside",
+      "level",
+      "informed",
+      "current"
+    ],
+    "antonyms": [
+      "behind",
+      "uninformed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Movement, teamwork, and keeping informed.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0010",
+    "word": "abridge",
+    "pronunciation": "/əˈbrɪdʒ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To shorten a text or speech while keeping its main points.",
+    "bengaliMeaning": "সংক্ষেপ করা; মূল বিষয় রেখে ছোট করা",
+    "detailedExplanation": "Abridge means to condense written or spoken material, often for a wider audience, as in an abridged edition. It differs from 'summarize' in suggesting an edited version of the original rather than a new account.",
+    "example": "The publisher decided to abridge the novel for younger readers.",
+    "sentenceExplanation": "The company shortened the novel so young readers could enjoy it.",
+    "synonyms": [
+      "shorten",
+      "condense",
+      "trim",
+      "curtail"
+    ],
+    "antonyms": [
+      "expand",
+      "extend",
+      "lengthen"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for books, speeches, and documents made shorter for publication or study.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0011",
+    "word": "abrogate",
+    "pronunciation": "/ˈæbrəɡeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cancel or repeal a law, rule, or formal agreement.",
+    "bengaliMeaning": "বাতিল করা; রহিত করা",
+    "detailedExplanation": "Abrogate is a formal legal term for officially cancelling a law, treaty, or right. It is narrower than 'abolish' because it usually targets an established rule or agreement rather than an institution.",
+    "example": "The new government moved to abrogate the treaty.",
+    "sentenceExplanation": "The government took steps to cancel the international agreement.",
+    "synonyms": [
+      "repeal",
+      "revoke",
+      "annul",
+      "rescind"
+    ],
+    "antonyms": [
+      "enact",
+      "ratify",
+      "uphold"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legal and political writing about laws, treaties, and formal rights being cancelled.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0021",
+    "word": "abrupt",
+    "pronunciation": "/əˈbrʌpt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sudden and unexpected, often in an unpleasant way.",
+    "bengaliMeaning": "আকস্মিক; হঠাৎ ও অপ্রত্যাশিত",
+    "detailedExplanation": "Abrupt describes a change or ending that happens with little warning. It can also describe a person's blunt manner, suggesting a lack of smoothness or courtesy.",
+    "example": "The meeting came to an abrupt end after the argument.",
+    "sentenceExplanation": "The meeting stopped suddenly because of the disagreement.",
+    "synonyms": [
+      "sudden",
+      "unexpected",
+      "precipitous",
+      "curt"
+    ],
+    "antonyms": [
+      "gradual",
+      "anticipated",
+      "smooth"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for sudden changes, endings, or blunt speech that feels rude.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0143",
+    "word": "abscess",
+    "pronunciation": "/ˈæbses/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A painful collection of pus in the body.",
+    "bengaliMeaning": "পুঁজভরা ফোড়া",
+    "detailedExplanation": "An abscess is a localized infection that forms a swollen, pus-filled cavity, often needing drainage or antibiotics. It is a standard medical term.",
+    "example": "The dentist drained the abscess in his gum.",
+    "sentenceExplanation": "The dentist removed the pus from the swollen area in his gum.",
+    "synonyms": [
+      "boil",
+      "infection",
+      "swelling",
+      "sore"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, dentistry, and infection.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0012",
+    "word": "abscond",
+    "pronunciation": "/əbˈskɒnd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To leave secretly, especially to avoid arrest or punishment.",
+    "bengaliMeaning": "পলায়ন করা; গোপনে পালিয়ে যাওয়া",
+    "detailedExplanation": "Abscond means to flee quietly, often with money or while avoiding legal trouble. It implies guilt or urgency and is more specific than 'escape', which can involve open force.",
+    "example": "The accountant absconded with most of the company's savings overnight.",
+    "sentenceExplanation": "The accountant secretly ran away with the company's money.",
+    "synonyms": [
+      "flee",
+      "escape",
+      "bolt",
+      "decamp"
+    ],
+    "antonyms": [
+      "remain",
+      "surrender",
+      "stay"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in legal and news reports about people fleeing with money or to avoid arrest.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/abscond"
+    ]
+  },
+  {
+    "id": "w-a-0144",
+    "word": "absence",
+    "pronunciation": "/ˈæbsəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The state of being away or not existing.",
+    "bengaliMeaning": "অনুপস্থিতি; অভাব",
+    "detailedExplanation": "Absence is the condition of being not present, or the lack of something. It can refer to a person missing from a place or a quality that is not there.",
+    "example": "His absence from the meeting was noticed.",
+    "sentenceExplanation": "People noticed that he was not at the meeting.",
+    "synonyms": [
+      "lack",
+      "nonattendance",
+      "omission",
+      "void"
+    ],
+    "antonyms": [
+      "presence",
+      "attendance"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Work, school, and descriptions of lack.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0145",
+    "word": "absolute",
+    "pronunciation": "/ˈæbsəluːt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Complete and total, or not limited by anything.",
+    "bengaliMeaning": "সম্পূর্ণ; নিরঙ্কুশ",
+    "detailedExplanation": "Absolute means total and unrestricted, as in absolute power or absolute certainty. In grammar it can describe a phrase independent of the main clause.",
+    "example": "The ruler demanded absolute obedience from his subjects.",
+    "sentenceExplanation": "The ruler demanded complete obedience from his people.",
+    "synonyms": [
+      "total",
+      "complete",
+      "unlimited",
+      "utter"
+    ],
+    "antonyms": [
+      "partial",
+      "limited",
+      "conditional"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Power, certainty, and grammar.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0146",
+    "word": "absolution",
+    "pronunciation": "/ˌæbsəˈluːʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Formal forgiveness of sins or release from guilt.",
+    "bengaliMeaning": "পাপমোচন; ক্ষমা",
+    "detailedExplanation": "Absolution is the declaration of forgiveness, especially in a religious context, or a formal release from blame. It implies authoritative pardon rather than personal forgetting.",
+    "example": "The priest granted absolution after confession.",
+    "sentenceExplanation": "The priest declared forgiveness after the confession.",
+    "synonyms": [
+      "forgiveness",
+      "pardon",
+      "remission",
+      "clemency"
+    ],
+    "antonyms": [
+      "condemnation",
+      "punishment"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, law, and moral guilt.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0013",
+    "word": "absolve",
+    "pronunciation": "/əbˈzɒlv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To declare someone free from blame, guilt, or a duty.",
+    "bengaliMeaning": "দোষমুক্ত করা; ক্ষমা করা",
+    "detailedExplanation": "Absolve means to release someone from guilt or responsibility, often in a moral or religious sense. It differs from 'forgive' because it can also mean freeing a person from an obligation.",
+    "example": "The inquiry absolved the pilot of any wrongdoing.",
+    "sentenceExplanation": "The investigation cleared the pilot of blame.",
+    "synonyms": [
+      "exonerate",
+      "clear",
+      "acquit",
+      "pardon"
+    ],
+    "antonyms": [
+      "condemn",
+      "blame",
+      "convict"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in legal, moral, and religious contexts for removing blame or duty.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/absolve"
+    ]
+  },
+  {
+    "id": "w-a-0147",
+    "word": "absorb",
+    "pronunciation": "/əbˈzɔːrb/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take in liquid, energy, or information, or to engross attention.",
+    "bengaliMeaning": "শোষণ করা; মগ্ন করা",
+    "detailedExplanation": "To absorb is to soak up a substance, take in knowledge, or hold someone's full attention. The physical and mental senses share the idea of taking something in completely.",
+    "example": "The dry soil absorbed the rain quickly.",
+    "sentenceExplanation": "The dry ground soaked up the rain quickly.",
+    "synonyms": [
+      "soak up",
+      "assimilate",
+      "engross",
+      "imbibe"
+    ],
+    "antonyms": [
+      "release",
+      "repel"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, learning, and focused attention.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0014",
+    "word": "abstain",
+    "pronunciation": "/əbˈsteɪn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To choose not to do or take something, often for health or principle.",
+    "bengaliMeaning": "বিরত থাকা; এড়িয়ে চলা",
+    "detailedExplanation": "Abstain means deliberately holding back from something, such as alcohol, meat, or a vote. It stresses a conscious choice, while 'avoid' can be accidental or practical.",
+    "example": "She chose to abstain from alcohol during the treatment.",
+    "sentenceExplanation": "She deliberately did not drink alcohol while receiving medical care.",
+    "synonyms": [
+      "refrain",
+      "forbear",
+      "desist",
+      "decline"
+    ],
+    "antonyms": [
+      "indulge",
+      "partake",
+      "consume"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Common for votes, alcohol, certain foods, and other deliberate self-restraint.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0015",
+    "word": "abstemious",
+    "pronunciation": "/əbˈstiːmiəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Habitually moderate in eating and drinking.",
+    "bengaliMeaning": "সংযমী; খাদ্য ও পানীয়তে মিতাচারী",
+    "detailedExplanation": "Abstemious describes a person who is deliberately restrained, especially with food and alcohol. It is narrower than 'temperate' and often suggests an austere, disciplined lifestyle rather than mere moderation.",
+    "example": "His abstemious habits kept him healthy into old age.",
+    "sentenceExplanation": "His restrained eating and drinking helped him stay healthy as he aged.",
+    "synonyms": [
+      "temperate",
+      "moderate",
+      "restrained",
+      "sparing"
+    ],
+    "antonyms": [
+      "gluttonous",
+      "indulgent",
+      "excessive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal description of people who eat and drink very moderately, often for discipline or health.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0148",
+    "word": "abstention",
+    "pronunciation": "/əbˈstenʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of choosing not to do or take part in something.",
+    "bengaliMeaning": "বিরত থাকা; ভোট না দেওয়া",
+    "detailedExplanation": "Abstention is the deliberate refusal to participate, especially in a vote, or the avoidance of alcohol. It implies a conscious choice rather than inability.",
+    "example": "There were three abstentions in the committee vote.",
+    "sentenceExplanation": "Three members chose not to vote in the committee.",
+    "synonyms": [
+      "refusal",
+      "nonparticipation",
+      "avoidance",
+      "restraint"
+    ],
+    "antonyms": [
+      "participation",
+      "indulgence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Voting, alcohol, and self-restraint.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0149",
+    "word": "abstinence",
+    "pronunciation": "/ˈæbstɪnəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The practice of avoiding something enjoyable, especially alcohol or sex.",
+    "bengaliMeaning": "সংযম; বিরত থাকা",
+    "detailedExplanation": "Abstinence is voluntary self-denial from an indulgence, often for health, religious, or moral reasons. It usually refers to a sustained practice rather than a single act.",
+    "example": "He practiced abstinence from alcohol for a year.",
+    "sentenceExplanation": "He avoided alcohol for a whole year.",
+    "synonyms": [
+      "restraint",
+      "temperance",
+      "sobriety",
+      "self-denial"
+    ],
+    "antonyms": [
+      "indulgence",
+      "excess"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, religion, and personal discipline.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0016",
+    "word": "abstract",
+    "pronunciation": "/ˈæbstrækt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Existing as an idea rather than a physical thing.",
+    "bengaliMeaning": "বিমূর্ত; ধারণাগত",
+    "detailedExplanation": "Abstract describes qualities, ideas, or systems that cannot be touched, such as justice or freedom. It contrasts with 'concrete', which refers to things we can see or handle.",
+    "example": "Freedom is an abstract idea that people define differently.",
+    "sentenceExplanation": "Freedom is a concept rather than a physical object, so its meaning varies.",
+    "synonyms": [
+      "theoretical",
+      "conceptual",
+      "intangible",
+      "notional"
+    ],
+    "antonyms": [
+      "concrete",
+      "physical",
+      "tangible"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in academic writing about ideas, art, and reasoning that are not physical.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0017",
+    "word": "abstruse",
+    "pronunciation": "/əbˈstruːs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Difficult to understand because of its complexity.",
+    "bengaliMeaning": "দুর্জ্ঞেয়; কঠিন ও জটিল",
+    "detailedExplanation": "Abstruse describes ideas or writing that are hard to grasp because they are dense or technical. It is close to 'obscure' but stresses intellectual difficulty rather than hidden meaning.",
+    "example": "The professor's abstruse lecture left most students confused.",
+    "sentenceExplanation": "The complex lecture was too difficult for most students to follow.",
+    "synonyms": [
+      "obscure",
+      "esoteric",
+      "recondite",
+      "cryptic"
+    ],
+    "antonyms": [
+      "simple",
+      "clear",
+      "accessible"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for dense theories, technical prose, and arguments that demand expert knowledge.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0018",
+    "word": "absurd",
+    "pronunciation": "/əbˈsɜːd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "So unreasonable or illogical that it seems ridiculous.",
+    "bengaliMeaning": "অযৌক্তিক; হাস্যকরভাবে অসঙ্গত",
+    "detailedExplanation": "Absurd points to something that defies logic or common sense, often in a way that is laughable. It is stronger than 'strange' and usually implies a clear contradiction.",
+    "example": "It is absurd to expect perfect results without any practice.",
+    "sentenceExplanation": "Expecting excellent results with no practice makes no sense.",
+    "synonyms": [
+      "ridiculous",
+      "preposterous",
+      "ludicrous",
+      "nonsensical"
+    ],
+    "antonyms": [
+      "reasonable",
+      "sensible",
+      "logical"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday and academic use for ideas or situations that defy logic.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/absurd"
+    ]
+  },
+  {
+    "id": "w-a-0150",
+    "word": "abundance",
+    "pronunciation": "/əˈbʌndəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very large quantity of something.",
+    "bengaliMeaning": "প্রাচুর্য; আধিক্য",
+    "detailedExplanation": "Abundance is a plentiful supply, more than enough for need. It can describe material wealth, natural resources, or an overflowing feeling.",
+    "example": "The region has an abundance of fresh water.",
+    "sentenceExplanation": "The area has a very large supply of fresh water.",
+    "synonyms": [
+      "plenty",
+      "profusion",
+      "wealth",
+      "plenitude"
+    ],
+    "antonyms": [
+      "scarcity",
+      "lack"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Resources, nature, and descriptions of plenty.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0019",
+    "word": "abundant",
+    "pronunciation": "/əˈbʌndənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Existing in large quantities; more than enough.",
+    "bengaliMeaning": "প্রচুর; যথেষ্টের বেশি",
+    "detailedExplanation": "Abundant means there is plenty of something, often more than needed. It is neutral or positive, unlike 'excessive', which suggests too much.",
+    "example": "The region has abundant rainfall and rich soil.",
+    "sentenceExplanation": "The area receives a lot of rain and has fertile ground.",
+    "synonyms": [
+      "plentiful",
+      "ample",
+      "copious",
+      "profuse"
+    ],
+    "antonyms": [
+      "scarce",
+      "sparse",
+      "meager"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for natural resources, evidence, opportunities, and anything present in large amounts.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0151",
+    "word": "abuse",
+    "pronunciation": "/əˈbjuːz/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To use wrongly or treat cruelly, or such treatment.",
+    "bengaliMeaning": "অপব্যবহার; নির্যাতন",
+    "detailedExplanation": "To abuse is to misuse power or substances, or to treat a person or animal cruelly. The noun covers both improper use and physical or emotional harm.",
+    "example": "The report exposed abuse of power by officials.",
+    "sentenceExplanation": "The report revealed officials using their power wrongly.",
+    "synonyms": [
+      "misuse",
+      "maltreat",
+      "exploit",
+      "harm"
+    ],
+    "antonyms": [
+      "protect",
+      "respect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, ethics, and personal relationships.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0152",
+    "word": "abut",
+    "pronunciation": "/əˈbʌt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To touch or border something at an edge.",
+    "bengaliMeaning": "সীমান্তে লাগোয়া",
+    "detailedExplanation": "To abut is to meet or border another property or area, used especially in land and architecture. It implies direct contact along a boundary.",
+    "example": "Their garden abuts the old railway line.",
+    "sentenceExplanation": "Their garden borders the old railway line.",
+    "synonyms": [
+      "border",
+      "adjoin",
+      "touch",
+      "meet"
+    ],
+    "antonyms": [
+      "separate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Property, geography, and architecture.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0020",
+    "word": "abysmal",
+    "pronunciation": "/əˈbɪzməl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely bad or of very low quality.",
+    "bengaliMeaning": "অত্যন্ত খারাপ; নিম্নমানের",
+    "detailedExplanation": "Abysmal describes performance or conditions that are shockingly poor, as in abysmal failure or abysmal pay. It is much stronger than 'poor' and suggests a depth of badness.",
+    "example": "The team's abysmal defense cost them the match.",
+    "sentenceExplanation": "The team defended so badly that they lost the game.",
+    "synonyms": [
+      "dreadful",
+      "atrocious",
+      "appalling",
+      "terrible"
+    ],
+    "antonyms": [
+      "excellent",
+      "superb",
+      "outstanding"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for very poor performance, conditions, or results, often in criticism.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/abysmal"
+    ]
+  },
+  {
+    "id": "w-a-0153",
+    "word": "abyss",
+    "pronunciation": "/əˈbɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very deep chasm, or a seemingly endless bad situation.",
+    "bengaliMeaning": "অতল গহ্বর; গভীর বিপদ",
+    "detailedExplanation": "An abyss is a deep, seemingly bottomless space, such as a gorge or ocean trench. Figuratively, it means a profound gap or a situation of hopeless depth.",
+    "example": "The path ended at the edge of a dark abyss.",
+    "sentenceExplanation": "The trail stopped at the rim of a deep, dark chasm.",
+    "synonyms": [
+      "chasm",
+      "gulf",
+      "void",
+      "depth"
+    ],
+    "antonyms": [
+      "peak",
+      "summit"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Geography, metaphor, and emotional despair.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0154",
+    "word": "academic",
+    "pronunciation": "/ˌækəˈdemɪk/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Relating to education and scholarship, or a university teacher.",
+    "bengaliMeaning": "শিক্ষা ও গবেষণাসংক্রান্ত; শিক্ষক",
+    "detailedExplanation": "Academic describes formal study, research, or school life, and as a noun it means a university teacher or researcher. It can also mean theoretical rather than practical.",
+    "example": "She published several academic papers on climate.",
+    "sentenceExplanation": "She published several scholarly papers on climate.",
+    "synonyms": [
+      "scholarly",
+      "educational",
+      "theoretical",
+      "professorial"
+    ],
+    "antonyms": [
+      "practical",
+      "vocational"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Universities, research, and education.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0022",
+    "word": "accede",
+    "pronunciation": "/əkˈsiːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To agree to a request or demand, often reluctantly.",
+    "bengaliMeaning": "সম্মত হওয়া; মেনে নেওয়া",
+    "detailedExplanation": "Accede means to give in to pressure or formally accept a proposal. It often implies reluctance, unlike 'agree', which can be wholehearted.",
+    "example": "The manager finally acceded to the workers' demands.",
+    "sentenceExplanation": "The manager at last accepted what the workers were asking for.",
+    "synonyms": [
+      "agree",
+      "consent",
+      "assent",
+      "yield"
+    ],
+    "antonyms": [
+      "refuse",
+      "reject",
+      "resist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal contexts involving requests, demands, treaties, or thrones.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/accede"
+    ]
+  },
+  {
+    "id": "w-a-0023",
+    "word": "accelerate",
+    "pronunciation": "/əkˈseləreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something happen faster or move more quickly.",
+    "bengaliMeaning": "গতিবেগ বাড়ানো; ত্বরান্বিত করা",
+    "detailedExplanation": "Accelerate means to increase speed or rate, whether of a vehicle or a process. It is the direct opposite of 'decelerate' and is common in science and business writing.",
+    "example": "New funding will accelerate the pace of the research.",
+    "sentenceExplanation": "Extra money will help the research proceed more quickly.",
+    "synonyms": [
+      "speed up",
+      "hasten",
+      "quicken",
+      "expedite"
+    ],
+    "antonyms": [
+      "slow",
+      "decelerate",
+      "retard"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for vehicles, growth, processes, and schedules that gain speed.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0155",
+    "word": "accent",
+    "pronunciation": "/ˈæksent/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A way of pronouncing words, or emphasis on a syllable.",
+    "bengaliMeaning": "উচ্চারণভঙ্গি; ঝোঁক",
+    "detailedExplanation": "An accent is a distinctive way of speaking associated with a region or group, or the stress placed on a syllable. As a verb it means to emphasize.",
+    "example": "She spoke English with a slight French accent.",
+    "sentenceExplanation": "She spoke English with a trace of French pronunciation.",
+    "synonyms": [
+      "pronunciation",
+      "stress",
+      "emphasis",
+      "inflection"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Language learning, speech, and regional pronunciation.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0156",
+    "word": "access",
+    "pronunciation": "/ˈækses/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The right or means to enter or use something.",
+    "bengaliMeaning": "প্রবেশাধিকার; ব্যবহারের সুযোগ",
+    "detailedExplanation": "Access is the ability or permission to reach, use, or obtain something, and as a verb it means to open or retrieve data. It is central to computing and public services.",
+    "example": "Students have free access to the library.",
+    "sentenceExplanation": "Students can use the library without charge.",
+    "synonyms": [
+      "entry",
+      "admission",
+      "availability",
+      "approach"
+    ],
+    "antonyms": [
+      "denial",
+      "exclusion"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Technology, buildings, and public services.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0024",
+    "word": "accessible",
+    "pronunciation": "/əkˈsesəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Easy to reach, enter, or understand.",
+    "bengaliMeaning": "সহজলভ্য; প্রবেশযোগ্য",
+    "detailedExplanation": "Accessible can describe a place that is easy to reach or a text that is easy to understand. It suggests openness, while 'available' only means something exists for use.",
+    "example": "The museum is accessible to visitors with wheelchairs.",
+    "sentenceExplanation": "People using wheelchairs can easily enter and move around the museum.",
+    "synonyms": [
+      "reachable",
+      "approachable",
+      "available",
+      "understandable"
+    ],
+    "antonyms": [
+      "inaccessible",
+      "remote",
+      "obscure"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for buildings, information, writing, and services open to everyone.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0157",
+    "word": "accessory",
+    "pronunciation": "/əkˈsesəri/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "An additional item that complements something, or a person who helps commit a crime.",
+    "bengaliMeaning": "সহায়ক সামগ্রী; অপরাধে সহায়তাকারী",
+    "detailedExplanation": "An accessory is a supplementary item such as a bag or scarf, or a person who assists in a crime without being the principal. The legal sense is serious.",
+    "example": "A scarf is a useful accessory in cold weather.",
+    "sentenceExplanation": "A scarf is a helpful extra item in cold weather.",
+    "synonyms": [
+      "addition",
+      "extra",
+      "accomplice",
+      "attachment"
+    ],
+    "antonyms": [
+      "essential"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fashion, equipment, and criminal law.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0158",
+    "word": "acclaim",
+    "pronunciation": "/əˈkleɪm/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To praise enthusiastically, or enthusiastic praise.",
+    "bengaliMeaning": "ভূয়সী প্রশংসা করা",
+    "detailedExplanation": "To acclaim is to welcome or praise with strong approval, often publicly. The noun means widespread praise, especially for a performance or achievement.",
+    "example": "The novel was acclaimed by critics worldwide.",
+    "sentenceExplanation": "Critics around the world praised the novel enthusiastically.",
+    "synonyms": [
+      "praise",
+      "applaud",
+      "celebrate",
+      "hail"
+    ],
+    "antonyms": [
+      "criticize",
+      "condemn"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews, awards, and public recognition.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0025",
+    "word": "accolade",
+    "pronunciation": "/ˈækəleɪd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An expression of praise or an award for achievement.",
+    "bengaliMeaning": "প্রশংসা; সম্মানসূচক পুরস্কার",
+    "detailedExplanation": "An accolade is formal recognition of success, such as an award or public tribute. It is more specific than 'praise' because it often comes from an institution or a respected group.",
+    "example": "The director received an accolade for her first film.",
+    "sentenceExplanation": "The director was honored with an award for her debut movie.",
+    "synonyms": [
+      "honor",
+      "tribute",
+      "award",
+      "commendation"
+    ],
+    "antonyms": [
+      "criticism",
+      "condemnation",
+      "rebuke"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for awards, honors, and public praise in professional or artistic fields.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/accolade"
+    ]
+  },
+  {
+    "id": "w-a-0026",
+    "word": "accommodate",
+    "pronunciation": "/əˈkɒmədeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To provide space or adjust something to meet a need.",
+    "bengaliMeaning": "স্থান দেওয়া; প্রয়োজনের সঙ্গে খাপ খাওয়ানো",
+    "detailedExplanation": "Accommodate means to make room for someone or to adjust in order to fit a need. It is broader than 'house' because it also covers changes made to satisfy different requirements.",
+    "example": "The hall can accommodate up to three hundred guests.",
+    "sentenceExplanation": "The hall has enough room for as many as three hundred guests.",
+    "synonyms": [
+      "hold",
+      "house",
+      "fit",
+      "adapt"
+    ],
+    "antonyms": [
+      "reject",
+      "exclude",
+      "evict"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for buildings that hold people, schedules that adjust, and needs that are met.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/accommodate"
+    ]
+  },
+  {
+    "id": "w-a-0159",
+    "word": "accompany",
+    "pronunciation": "/əˈkʌmpəni/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To go somewhere with someone, or to play music supporting a singer.",
+    "bengaliMeaning": "সঙ্গে যাওয়া; সঙ্গীত সহায়তা করা",
+    "detailedExplanation": "To accompany is to travel with someone or to be present alongside something. In music, it means to play an instrumental part supporting a soloist.",
+    "example": "A nurse will accompany the patient to the ward.",
+    "sentenceExplanation": "A nurse will go with the patient to the ward.",
+    "synonyms": [
+      "escort",
+      "join",
+      "attend",
+      "back"
+    ],
+    "antonyms": [
+      "abandon",
+      "leave"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Travel, care, and musical performance.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0160",
+    "word": "accomplice",
+    "pronunciation": "/əˈkʌmplɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who helps another commit a crime.",
+    "bengaliMeaning": "অপরাধে সহযোগী",
+    "detailedExplanation": "An accomplice assists or encourages someone in committing an offence, whether present at the scene or not. The word is legal and implies shared culpability.",
+    "example": "The driver was charged as an accomplice to the robbery.",
+    "sentenceExplanation": "The driver was charged with helping in the robbery.",
+    "synonyms": [
+      "accessory",
+      "partner",
+      "confederate",
+      "abettor"
+    ],
+    "antonyms": [
+      "victim"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime, trials, and legal responsibility.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0161",
+    "word": "accord",
+    "pronunciation": "/əˈkɔːrd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An agreement, or to give or grant something.",
+    "bengaliMeaning": "চুক্তি; মঞ্জুর করা",
+    "detailedExplanation": "An accord is a formal agreement between parties, and as a verb it means to grant or to be consistent with something. It appears in diplomacy and formal writing.",
+    "example": "The two countries signed a peace accord.",
+    "sentenceExplanation": "The two nations signed a peace agreement.",
+    "synonyms": [
+      "agreement",
+      "treaty",
+      "grant",
+      "harmony"
+    ],
+    "antonyms": [
+      "disagreement",
+      "conflict"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Diplomacy, agreements, and formal grants.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0027",
+    "word": "accost",
+    "pronunciation": "/əˈkɒst/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To approach someone boldly and speak to them, often unpleasantly.",
+    "bengaliMeaning": "সাহসপূর্বক কাছে গিয়ে কথা বলা; জোর করে ধরে কথা বলা",
+    "detailedExplanation": "Accost means to confront or address someone abruptly, usually a stranger and often in a threatening way. It differs from 'greet', which is friendly and expected.",
+    "example": "A stranger accosted him outside the station at night.",
+    "sentenceExplanation": "An unknown person approached him aggressively near the station after dark.",
+    "synonyms": [
+      "confront",
+      "waylay",
+      "approach",
+      "hail"
+    ],
+    "antonyms": [
+      "avoid",
+      "ignore",
+      "shun"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used when someone is stopped or confronted unexpectedly, often with discomfort or menace.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/accost"
+    ]
+  },
+  {
+    "id": "w-a-0162",
+    "word": "accoutre",
+    "pronunciation": "/əˈkuːtər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To equip or dress someone with special equipment.",
+    "bengaliMeaning": "সজ্জিত করা; প্রয়োজনীয় সরঞ্জাম দেওয়া",
+    "detailedExplanation": "To accoutre is to outfit someone with clothing or equipment for a particular activity, especially military gear. The word is formal and often used in the passive.",
+    "example": "The soldiers were accoutred for mountain warfare.",
+    "sentenceExplanation": "The soldiers were equipped for fighting in the mountains.",
+    "synonyms": [
+      "equip",
+      "outfit",
+      "supply",
+      "gear"
+    ],
+    "antonyms": [
+      "strip",
+      "deprive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, exploration, and formal description.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0163",
+    "word": "accredit",
+    "pronunciation": "/əˈkredɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To officially recognize or certify an institution or person.",
+    "bengaliMeaning": "স্বীকৃতি দেওয়া; অনুমোদন করা",
+    "detailedExplanation": "To accredit is to grant official approval or recognition, especially to a school, program, or representative. It implies meeting established standards.",
+    "example": "The board agreed to accredit the new nursing program.",
+    "sentenceExplanation": "The board agreed to officially approve the new nursing course.",
+    "synonyms": [
+      "certify",
+      "authorize",
+      "recognize",
+      "license"
+    ],
+    "antonyms": [
+      "discredit",
+      "reject"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Education, diplomacy, and professional standards.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0164",
+    "word": "accretion",
+    "pronunciation": "/əˈkriːʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Gradual growth or accumulation of something.",
+    "bengaliMeaning": "ধীরে ধীরে বৃদ্ধি বা সঞ্চয়",
+    "detailedExplanation": "Accretion is the slow addition of layers or amounts over time, used in geology for land buildup and in finance for gradual accumulation. It contrasts with sudden change.",
+    "example": "The delta grew by the accretion of river sediment.",
+    "sentenceExplanation": "The delta expanded through the slow buildup of river mud.",
+    "synonyms": [
+      "accumulation",
+      "growth",
+      "buildup",
+      "addition"
+    ],
+    "antonyms": [
+      "erosion",
+      "depletion"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Geology, finance, and gradual growth.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0165",
+    "word": "accrue",
+    "pronunciation": "/əˈkruː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To accumulate or increase over time, especially money or benefits.",
+    "bengaliMeaning": "সময়ের সঙ্গে সঞ্চিত হওয়া",
+    "detailedExplanation": "To accrue is to grow or accumulate gradually, most often used of interest, benefits, or debts. It implies an ongoing process rather than a single addition.",
+    "example": "Interest will accrue on the loan each month.",
+    "sentenceExplanation": "The loan will gradually add interest every month.",
+    "synonyms": [
+      "accumulate",
+      "build up",
+      "gather",
+      "increase"
+    ],
+    "antonyms": [
+      "diminish",
+      "decrease"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Finance, law, and gradual accumulation.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0028",
+    "word": "accumulate",
+    "pronunciation": "/əˈkjuːmjəleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To gather or increase gradually over time.",
+    "bengaliMeaning": "সঞ্চয় করা; ক্রমে জমা হওয়া",
+    "detailedExplanation": "Accumulate means to build up in quantity, often slowly and steadily. It applies to objects, evidence, wealth, or feelings and stresses growth through addition.",
+    "example": "Dust had accumulated on the shelves during the holiday.",
+    "sentenceExplanation": "Dust had slowly gathered on the shelves while no one was there.",
+    "synonyms": [
+      "amass",
+      "gather",
+      "pile up",
+      "build up"
+    ],
+    "antonyms": [
+      "disperse",
+      "scatter",
+      "reduce"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for gradual build-up of things, evidence, debt, or emotions.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/accumulate"
+    ]
+  },
+  {
+    "id": "w-a-0029",
+    "word": "accurate",
+    "pronunciation": "/ˈækjərət/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Correct and exact in every detail.",
+    "bengaliMeaning": "সঠিক; নির্ভুল",
+    "detailedExplanation": "Accurate means closely matching the truth or a standard, with little or no error. It differs from 'precise', which stresses fine detail rather than overall correctness.",
+    "example": "The report gave an accurate account of the accident.",
+    "sentenceExplanation": "The report described the accident correctly and in detail.",
+    "synonyms": [
+      "correct",
+      "exact",
+      "faithful",
+      "right"
+    ],
+    "antonyms": [
+      "inaccurate",
+      "wrong",
+      "mistaken"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for information, measurements, descriptions, and accounts that are correct.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0030",
+    "word": "acerbic",
+    "pronunciation": "/əˈsɜːbɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sharp and bitter in tone, especially in humor or criticism.",
+    "bengaliMeaning": "কটু; তীব্র ও বিদ্রূপাত্মক",
+    "detailedExplanation": "Acerbic describes wit or remarks that are cutting and sour rather than warm. It is sharper than 'sarcastic' and often suggests intellectual bite.",
+    "example": "Her acerbic review mocked the film's shallow plot.",
+    "sentenceExplanation": "Her sharply critical review made fun of the movie's weak story.",
+    "synonyms": [
+      "caustic",
+      "mordant",
+      "biting",
+      "sardonic"
+    ],
+    "antonyms": [
+      "mild",
+      "gentle",
+      "complimentary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for witty but harsh comments, reviews, and styles of humor.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0031",
+    "word": "acknowledge",
+    "pronunciation": "/əkˈnɒlɪdʒ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To admit or recognize that something is true or exists.",
+    "bengaliMeaning": "স্বীকার করা; স্বীকৃতি দেওয়া",
+    "detailedExplanation": "Acknowledge means to accept the truth of something or to show that you have noticed it. It can be reluctant, unlike 'announce', which is simply to make known.",
+    "example": "She acknowledged that the delay was her responsibility.",
+    "sentenceExplanation": "She admitted that she was to blame for the delay.",
+    "synonyms": [
+      "admit",
+      "recognize",
+      "concede",
+      "accept"
+    ],
+    "antonyms": [
+      "deny",
+      "ignore",
+      "disavow"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for admitting facts, recognizing contributions, and confirming receipt.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/acknowledge"
+    ]
+  },
+  {
+    "id": "w-a-0032",
+    "word": "acquiesce",
+    "pronunciation": "/ˌækwiˈes/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To accept something reluctantly without protest.",
+    "bengaliMeaning": "নিরুপায়ে মেনে নেওয়া; বিনা প্রতিবাদে সম্মতি দেওয়া",
+    "detailedExplanation": "Acquiesce means to go along with something you may not like, usually because you feel you have no choice. It is quieter and more passive than 'agree'.",
+    "example": "The board acquiesced to the mayor's budget plan.",
+    "sentenceExplanation": "The board accepted the mayor's plan without openly objecting.",
+    "synonyms": [
+      "comply",
+      "submit",
+      "concede",
+      "yield"
+    ],
+    "antonyms": [
+      "resist",
+      "object",
+      "protest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about silent or reluctant acceptance of decisions and demands.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0033",
+    "word": "acquire",
+    "pronunciation": "/əˈkwaɪər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To obtain or gain something, often through effort.",
+    "bengaliMeaning": "অর্জন করা; সংগ্রহ করা",
+    "detailedExplanation": "Acquire means to come to possess something, whether by buying, earning, or learning. It is more formal than 'get' and often implies a process over time.",
+    "example": "Children acquire language skills through daily interaction with others.",
+    "sentenceExplanation": "Young people gain language ability by interacting with people every day.",
+    "synonyms": [
+      "obtain",
+      "gain",
+      "procure",
+      "secure"
+    ],
+    "antonyms": [
+      "lose",
+      "forfeit",
+      "surrender"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for skills, knowledge, property, and possessions gained over time.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/acquire"
+    ]
+  },
+  {
+    "id": "w-a-0034",
+    "word": "acquisitive",
+    "pronunciation": "/əˈkwɪzɪtɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Eager to own more things, especially wealth or property.",
+    "bengaliMeaning": "লোভী; সম্পদ সংগ্রহের প্রবণতাযুক্ত",
+    "detailedExplanation": "Acquisitive describes a strong drive to accumulate possessions or money, often with a hint of criticism. It is narrower than 'greedy' because it specifically concerns acquiring things.",
+    "example": "The acquisitive executive cared more about bonuses than people.",
+    "sentenceExplanation": "The executive was more interested in gaining money than in helping others.",
+    "synonyms": [
+      "greedy",
+      "covetous",
+      "possessive",
+      "mercenary"
+    ],
+    "antonyms": [
+      "generous",
+      "selfless",
+      "indifferent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used critically about people or societies obsessed with gaining wealth and goods.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0035",
+    "word": "acrid",
+    "pronunciation": "/ˈækrɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having a sharp, bitter smell or taste that stings.",
+    "bengaliMeaning": "কটু গন্ধযুক্ত; ঝাঁঝালো",
+    "detailedExplanation": "Acrid describes smoke, chemicals, or tastes that are unpleasantly sharp and lingering. It is more specific than 'bitter' because it usually involves a smell that irritates the nose or throat.",
+    "example": "Acrid smoke filled the kitchen after the pan burned.",
+    "sentenceExplanation": "Sharp, stinging smoke spread through the kitchen when the pan burned.",
+    "synonyms": [
+      "pungent",
+      "harsh",
+      "sharp",
+      "caustic"
+    ],
+    "antonyms": [
+      "fragrant",
+      "sweet",
+      "mild"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for smoke, chemicals, and strong smells that irritate the senses.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0036",
+    "word": "acrimonious",
+    "pronunciation": "/ˌækrɪˈməʊniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Full of anger and bitterness, especially in an argument.",
+    "bengaliMeaning": "তিক্ত; বিদ্বেষপূর্ণ",
+    "detailedExplanation": "Acrimonious describes disputes marked by sharp hostility and lingering resentment. It is stronger than 'heated' because it emphasizes bitter feelings between the parties.",
+    "example": "The divorce became an acrimonious battle over money.",
+    "sentenceExplanation": "The divorce turned into a bitter fight about finances.",
+    "synonyms": [
+      "bitter",
+      "hostile",
+      "rancorous",
+      "vitriolic"
+    ],
+    "antonyms": [
+      "amicable",
+      "cordial",
+      "harmonious"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for negotiations, debates, divorces, and disputes filled with resentment.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0037",
+    "word": "acumen",
+    "pronunciation": "/ˈækjʊmən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The ability to make good judgments and quick decisions.",
+    "bengaliMeaning": "তীক্ষ্ণ বুদ্ধি; বিচক্ষণতা",
+    "detailedExplanation": "Acumen means sharp practical intelligence in a particular field, such as business or politics. It is more specific than 'intelligence' because it stresses sound judgment under real conditions.",
+    "example": "Her business acumen turned the small shop into a chain.",
+    "sentenceExplanation": "Her sharp judgment in business helped the small store grow into many branches.",
+    "synonyms": [
+      "shrewdness",
+      "insight",
+      "judgment",
+      "sagacity"
+    ],
+    "antonyms": [
+      "naivety",
+      "ineptitude",
+      "foolishness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Often paired with business, political, or financial to praise practical judgment.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0038",
+    "word": "acute",
+    "pronunciation": "/əˈkjuːt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very serious, sharp, or intense.",
+    "bengaliMeaning": "তীব্র; প্রখর",
+    "detailedExplanation": "Acute describes something severe or sharply felt, such as pain, awareness, or a crisis. In medicine it means short-term but serious, contrasting with 'chronic'.",
+    "example": "The region faces an acute shortage of clean water.",
+    "sentenceExplanation": "The area has a very serious lack of safe water.",
+    "synonyms": [
+      "severe",
+      "intense",
+      "sharp",
+      "critical"
+    ],
+    "antonyms": [
+      "mild",
+      "slight",
+      "chronic"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for serious problems, sharp senses, and medical conditions that are severe but short.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/acute"
+    ]
+  },
+  {
+    "id": "w-a-0039",
+    "word": "adamant",
+    "pronunciation": "/ˈædəmənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Refusing to change one's mind; firmly determined.",
+    "bengaliMeaning": "অটল; অপরিবর্তনীয় মনোভাবাপন্ন",
+    "detailedExplanation": "Adamant means completely unwilling to be persuaded, often despite pressure or reason. It is stronger than 'firm' and can suggest stubbornness.",
+    "example": "She was adamant that the deadline could not move.",
+    "sentenceExplanation": "She refused absolutely to change the deadline.",
+    "synonyms": [
+      "unyielding",
+      "inflexible",
+      "resolute",
+      "firm"
+    ],
+    "antonyms": [
+      "flexible",
+      "yielding",
+      "indecisive"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used when someone holds a position firmly against persuasion.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0040",
+    "word": "adapt",
+    "pronunciation": "/əˈdæpt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To change in order to fit new conditions.",
+    "bengaliMeaning": "খাপ খাওয়ানো; অভিযোজিত হওয়া",
+    "detailedExplanation": "Adapt means to adjust oneself or something else to suit a new environment or purpose. It is broader than 'acclimate', which usually concerns climate or gradual physical adjustment.",
+    "example": "Small businesses had to adapt quickly to online sales.",
+    "sentenceExplanation": "Small companies needed to change fast to sell over the internet.",
+    "synonyms": [
+      "adjust",
+      "modify",
+      "acclimate",
+      "tailor"
+    ],
+    "antonyms": [
+      "resist",
+      "stagnate",
+      "rigidify"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for people, animals, systems, and plans that change to fit new conditions.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/adapt"
+    ]
+  },
+  {
+    "id": "w-a-0041",
+    "word": "adept",
+    "pronunciation": "/əˈdept/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very skilled or proficient at something.",
+    "bengaliMeaning": "দক্ষ; পটু",
+    "detailedExplanation": "Adept means highly capable at a specific task, often through practice. It is close to 'skilled' but usually implies ease and confidence in performance.",
+    "example": "She is adept at turning complex data into clear charts.",
+    "sentenceExplanation": "She is very good at making difficult information easy to see.",
+    "synonyms": [
+      "skilled",
+      "proficient",
+      "expert",
+      "deft"
+    ],
+    "antonyms": [
+      "inept",
+      "clumsy",
+      "unskilled"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for people who perform a particular task with skill and ease.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0042",
+    "word": "adequate",
+    "pronunciation": "/ˈædɪkwət/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Enough for a particular purpose, but not more than needed.",
+    "bengaliMeaning": "যথেষ্ট; পর্যাপ্ত",
+    "detailedExplanation": "Adequate means something meets a requirement without being generous or impressive. It often carries a faint sense of bare sufficiency, unlike 'ample'.",
+    "example": "The shelter provided adequate food and clean bedding.",
+    "sentenceExplanation": "The shelter supplied enough food and clean beds.",
+    "synonyms": [
+      "sufficient",
+      "enough",
+      "acceptable",
+      "satisfactory"
+    ],
+    "antonyms": [
+      "insufficient",
+      "inadequate",
+      "lacking"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used when judging whether supplies, effort, or quality meet a basic standard.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0043",
+    "word": "adhere",
+    "pronunciation": "/ədˈhɪər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stick firmly to something or follow a rule closely.",
+    "bengaliMeaning": "লেগে থাকা; মেনে চলা",
+    "detailedExplanation": "Adhere can mean physically sticking to a surface or faithfully following a rule or belief. The second sense is common in formal writing about standards and principles.",
+    "example": "All members must adhere to the club's safety rules.",
+    "sentenceExplanation": "Every member has to follow the club's safety regulations closely.",
+    "synonyms": [
+      "comply",
+      "follow",
+      "stick",
+      "cling"
+    ],
+    "antonyms": [
+      "ignore",
+      "violate",
+      "detach"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for rules, guidelines, beliefs, and surfaces that hold together.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0044",
+    "word": "adjacent",
+    "pronunciation": "/əˈdʒeɪsnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Next to or very near something else.",
+    "bengaliMeaning": "সংলগ্ন; পাশাপাশি",
+    "detailedExplanation": "Adjacent means lying next to or sharing a border with something. It is more formal than 'nearby' and usually implies direct contact or immediate proximity.",
+    "example": "The library stands adjacent to the main science building.",
+    "sentenceExplanation": "The library is right next to the main science building.",
+    "synonyms": [
+      "neighboring",
+      "adjoining",
+      "bordering",
+      "next"
+    ],
+    "antonyms": [
+      "distant",
+      "remote",
+      "separate"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for buildings, rooms, fields, and places that share a border.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0045",
+    "word": "admonish",
+    "pronunciation": "/ədˈmɒnɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To warn or scold someone gently but firmly.",
+    "bengaliMeaning": "সতর্ক করা; ভর্ৎসনা করা",
+    "detailedExplanation": "Admonish means to caution or reprimand someone about their behavior, often with concern rather than anger. It is milder than 'condemn' and more personal than 'warn'.",
+    "example": "The teacher admonished the class for arriving late.",
+    "sentenceExplanation": "The teacher firmly told the students off for being late.",
+    "synonyms": [
+      "reprove",
+      "caution",
+      "rebuke",
+      "warn"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "applaud"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used when a teacher, parent, or official gently corrects behavior.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/admonish"
+    ]
+  },
+  {
+    "id": "w-a-0046",
+    "word": "adroit",
+    "pronunciation": "/əˈdrɔɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Clever and skillful, especially in handling difficult situations.",
+    "bengaliMeaning": "দক্ষ; চতুর ও কুশলী",
+    "detailedExplanation": "Adroit means showing neat skill, often in social or mental maneuvering rather than physical work. It is close to 'deft' but often implies tact as well as ability.",
+    "example": "Her adroit handling of the crisis impressed the board.",
+    "sentenceExplanation": "The board was impressed by how skillfully she managed the emergency.",
+    "synonyms": [
+      "deft",
+      "skillful",
+      "dexterous",
+      "nimble"
+    ],
+    "antonyms": [
+      "clumsy",
+      "inept",
+      "awkward"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for skillful handling of people, problems, or delicate situations.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0047",
+    "word": "adulation",
+    "pronunciation": "/ˌædjuˈleɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive praise or admiration, often insincere.",
+    "bengaliMeaning": "অতিরিক্ত প্রশংসা; তোষামোদ",
+    "detailedExplanation": "Adulation is praise so lavish that it can seem uncritical or self-serving. It differs from 'respect' because it often hints at flattery rather than genuine esteem.",
+    "example": "The young singer grew tired of constant adulation.",
+    "sentenceExplanation": "The singer became weary of endless, exaggerated praise.",
+    "synonyms": [
+      "flattery",
+      "worship",
+      "praise",
+      "idolatry"
+    ],
+    "antonyms": [
+      "criticism",
+      "scorn",
+      "condemnation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used critically for excessive public praise, especially of celebrities or leaders.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0048",
+    "word": "adulterate",
+    "pronunciation": "/əˈdʌltəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something poorer or impure by adding another substance.",
+    "bengaliMeaning": "ভেজাল মেশানো; অপবিত্র করা",
+    "detailedExplanation": "Adulterate means to weaken or contaminate a product by mixing in something cheaper or unwanted. It is typically used for food, drinks, and medicines, and implies dishonesty.",
+    "example": "The traders were fined for adulterating the cooking oil.",
+    "sentenceExplanation": "The sellers were punished for mixing cheap substances into the cooking oil.",
+    "synonyms": [
+      "contaminate",
+      "dilute",
+      "debase",
+      "taint"
+    ],
+    "antonyms": [
+      "purify",
+      "refine",
+      "strengthen"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for food, drink, fuel, and medicines that are illegally or dishonestly mixed.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0049",
+    "word": "advent",
+    "pronunciation": "/ˈædvent/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The arrival or beginning of something important.",
+    "bengaliMeaning": "আগমন; সূচনা",
+    "detailedExplanation": "Advent refers to the coming of a significant event, invention, or era. It is more formal and momentous than 'start' and often marks a major change.",
+    "example": "The advent of cheap printing transformed public education.",
+    "sentenceExplanation": "The arrival of low-cost printing changed education for ordinary people.",
+    "synonyms": [
+      "arrival",
+      "onset",
+      "coming",
+      "emergence"
+    ],
+    "antonyms": [
+      "departure",
+      "end",
+      "disappearance"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for the arrival of technologies, eras, and major social changes.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0050",
+    "word": "adversary",
+    "pronunciation": "/ˈædvəsəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An opponent or enemy in a conflict or contest.",
+    "bengaliMeaning": "প্রতিপক্ষ; শত্রু",
+    "detailedExplanation": "Adversary is a formal word for someone who opposes you, whether in a debate, sport, or war. It is less emotional than 'enemy' and can describe a respectable rival.",
+    "example": "She treated her political adversary with unexpected respect.",
+    "sentenceExplanation": "She showed surprising respect toward the rival politician who opposed her.",
+    "synonyms": [
+      "opponent",
+      "rival",
+      "foe",
+      "antagonist"
+    ],
+    "antonyms": [
+      "ally",
+      "friend",
+      "supporter"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in politics, law, sport, and formal writing about opponents.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0051",
+    "word": "adverse",
+    "pronunciation": "/ˈædvɜːs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unfavorable or harmful to someone's interests.",
+    "bengaliMeaning": "প্রতিকূল; বিরূপ",
+    "detailedExplanation": "Adverse describes conditions or effects that work against success, such as adverse weather or adverse reactions. It is often confused with 'averse', which describes a person's dislike.",
+    "example": "The trial was delayed by adverse weather conditions.",
+    "sentenceExplanation": "Bad weather held up the court case.",
+    "synonyms": [
+      "unfavorable",
+      "hostile",
+      "detrimental",
+      "harmful"
+    ],
+    "antonyms": [
+      "favorable",
+      "beneficial",
+      "helpful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for conditions, effects, and reactions that cause difficulty or harm.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0052",
+    "word": "advocate",
+    "pronunciation": "/ˈædvəkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To publicly support or recommend a cause or policy.",
+    "bengaliMeaning": "সমর্থন করা; পক্ষে ওকালতি করা",
+    "detailedExplanation": "Advocate means to speak or write in favor of something, often in public debate. It is stronger and more purposeful than 'support' because it involves active promotion.",
+    "example": "The doctor advocates regular exercise for heart health.",
+    "sentenceExplanation": "The doctor publicly recommends frequent exercise to protect the heart.",
+    "synonyms": [
+      "champion",
+      "promote",
+      "support",
+      "endorse"
+    ],
+    "antonyms": [
+      "oppose",
+      "discourage",
+      "denounce"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in public debate, law, medicine, and campaigns for policies or causes.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/advocate"
+    ]
+  },
+  {
+    "id": "w-a-0053",
+    "word": "aesthetic",
+    "pronunciation": "/iːsˈθetɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Concerned with beauty or the appreciation of art.",
+    "bengaliMeaning": "নান্দনিক; সৌন্দর্যবিষয়ক",
+    "detailedExplanation": "Aesthetic describes judgments or values related to beauty and artistic taste. It is broader than 'artistic' because it also covers how ordinary objects and spaces look and feel.",
+    "example": "The building was praised for its aesthetic harmony.",
+    "sentenceExplanation": "People admired how beautiful and balanced the building looked.",
+    "synonyms": [
+      "artistic",
+      "tasteful",
+      "beautiful",
+      "decorative"
+    ],
+    "antonyms": [
+      "ugly",
+      "unattractive",
+      "plain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in art, design, and philosophy when discussing beauty and style.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/aesthetic"
+    ]
+  },
+  {
+    "id": "w-a-0054",
+    "word": "affable",
+    "pronunciation": "/ˈæfəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Friendly, relaxed, and easy to talk to.",
+    "bengaliMeaning": "মিশুক; বন্ধুত্বপূর্ণ ও সহজে কথা বলার মতো",
+    "detailedExplanation": "Affable describes a warm, approachable manner that puts others at ease. It is close to 'amiable' but stresses ease of conversation rather than general kindness.",
+    "example": "The new manager was affable and quickly won trust.",
+    "sentenceExplanation": "The new manager was easy to talk to and soon earned people's confidence.",
+    "synonyms": [
+      "genial",
+      "cordial",
+      "amiable",
+      "approachable"
+    ],
+    "antonyms": [
+      "aloof",
+      "surly",
+      "unfriendly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for people whose friendly manner makes conversation comfortable.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0055",
+    "word": "affected",
+    "pronunciation": "/əˈfektɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Artificial or pretentious in manner or speech.",
+    "bengaliMeaning": "কৃত্রিম; ভানপূর্ণ",
+    "detailedExplanation": "Affected describes behavior that seems put on to impress others, such as a fake accent or exaggerated sophistication. It is a criticism, unlike 'refined', which is genuine.",
+    "example": "His affected accent vanished once he relaxed with friends.",
+    "sentenceExplanation": "The fake way he spoke disappeared when he felt comfortable.",
+    "synonyms": [
+      "pretentious",
+      "artificial",
+      "insincere",
+      "mannered"
+    ],
+    "antonyms": [
+      "natural",
+      "genuine",
+      "unaffected"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used critically for speech or manners that seem fake or designed to impress.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0056",
+    "word": "affinity",
+    "pronunciation": "/əˈfɪnəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A natural liking for or connection with something.",
+    "bengaliMeaning": "স্বাভাবিক আকর্ষণ; ঘনিষ্ঠতা",
+    "detailedExplanation": "Affinity is a natural attraction or similarity between people, ideas, or things. It can describe fondness, as for music, or a structural likeness between concepts.",
+    "example": "She felt an instant affinity with the mountain village.",
+    "sentenceExplanation": "She immediately felt a natural connection to the village in the mountains.",
+    "synonyms": [
+      "rapport",
+      "fondness",
+      "kinship",
+      "attraction"
+    ],
+    "antonyms": [
+      "aversion",
+      "dislike",
+      "distance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for natural connections between people, interests, or ideas.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0057",
+    "word": "afflict",
+    "pronunciation": "/əˈflɪkt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cause pain, suffering, or trouble over time.",
+    "bengaliMeaning": "যন্ত্রণা দেওয়া; কষ্টে ফেলা",
+    "detailedExplanation": "Afflict means to trouble someone or something persistently, often with illness or hardship. It is usually passive, as in 'be afflicted by', and suggests ongoing distress.",
+    "example": "The village was afflicted by drought for three years.",
+    "sentenceExplanation": "The village suffered from a long period without rain.",
+    "synonyms": [
+      "torment",
+      "plague",
+      "burden",
+      "distress"
+    ],
+    "antonyms": [
+      "relieve",
+      "comfort",
+      "heal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for illnesses, disasters, and problems that cause lasting suffering.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/afflict"
+    ]
+  },
+  {
+    "id": "w-a-0058",
+    "word": "affluent",
+    "pronunciation": "/ˈæfluənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having a lot of money and a comfortable life.",
+    "bengaliMeaning": "ধনী; সম্পদশালী",
+    "detailedExplanation": "Affluent describes people or areas with substantial wealth and comfort. It is more formal than 'rich' and often suggests a settled, privileged lifestyle.",
+    "example": "The family moved to an affluent suburb of the city.",
+    "sentenceExplanation": "The family relocated to a wealthy neighborhood outside the city center.",
+    "synonyms": [
+      "wealthy",
+      "prosperous",
+      "well-off",
+      "rich"
+    ],
+    "antonyms": [
+      "poor",
+      "impoverished",
+      "destitute"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for wealthy people, neighborhoods, and societies.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/affluent"
+    ]
+  },
+  {
+    "id": "w-a-0059",
+    "word": "affront",
+    "pronunciation": "/əˈfrʌnt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An action or remark that openly insults someone.",
+    "bengaliMeaning": "অপমান; প্রকাশ্য অবমাননা",
+    "detailedExplanation": "An affront is a deliberate insult or disrespectful act that wounds someone's dignity. It is stronger than a 'slight' because it is more direct and public.",
+    "example": "Ignoring the invitation was seen as an affront.",
+    "sentenceExplanation": "People took the failure to answer the invitation as a deliberate insult.",
+    "synonyms": [
+      "insult",
+      "offense",
+      "slight",
+      "indignity"
+    ],
+    "antonyms": [
+      "compliment",
+      "honor",
+      "tribute"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used when words or actions openly disrespect a person or group.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0060",
+    "word": "aggrandize",
+    "pronunciation": "/əˈɡrændaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To increase one's own power, wealth, or importance.",
+    "bengaliMeaning": "ক্ষমতা বা প্রতিপত্তি বাড়ানো",
+    "detailedExplanation": "Aggrandize means to enlarge your own status or influence, often at others' expense. It usually carries disapproval, suggesting vanity or greed rather than legitimate growth.",
+    "example": "The minister used public funds to aggrandize himself.",
+    "sentenceExplanation": "The minister spent public money to boost his own power and image.",
+    "synonyms": [
+      "magnify",
+      "exalt",
+      "inflate",
+      "empower"
+    ],
+    "antonyms": [
+      "diminish",
+      "humble",
+      "belittle"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used critically about leaders or groups seeking more power and prestige.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0061",
+    "word": "aggregate",
+    "pronunciation": "/ˈæɡrɪɡət/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A total formed by combining several separate amounts.",
+    "bengaliMeaning": "সমষ্টি; মোট যোগফল",
+    "detailedExplanation": "Aggregate refers to a whole made by adding parts together, as in an aggregate score. It is more technical than 'total' and is common in statistics and economics.",
+    "example": "The aggregate of all donations exceeded one million dollars.",
+    "sentenceExplanation": "The combined total of all gifts was over a million dollars.",
+    "synonyms": [
+      "total",
+      "sum",
+      "whole",
+      "combination"
+    ],
+    "antonyms": [
+      "individual",
+      "part",
+      "portion"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in statistics, economics, and sport for combined totals.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0062",
+    "word": "aggressive",
+    "pronunciation": "/əˈɡresɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Ready to attack or act forcefully and boldly.",
+    "bengaliMeaning": "আক্রমণাত্মক; প্রবলভাবে সক্রিয়",
+    "detailedExplanation": "Aggressive describes forceful action that may be hostile or simply very determined. In business it can mean bold and competitive, while in behavior it often signals readiness to fight.",
+    "example": "The company pursued an aggressive strategy of opening new stores.",
+    "sentenceExplanation": "The company followed a bold plan to open many new shops.",
+    "synonyms": [
+      "forceful",
+      "hostile",
+      "assertive",
+      "combative"
+    ],
+    "antonyms": [
+      "passive",
+      "peaceful",
+      "timid"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for behavior, marketing, and strategies that push hard for results.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0063",
+    "word": "agile",
+    "pronunciation": "/ˈædʒaɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Able to move quickly and easily.",
+    "bengaliMeaning": "চটপটে; দ্রুত ও সহজে চলতে সক্ষম",
+    "detailedExplanation": "Agile describes physical quickness or, in business, the ability to adapt fast. It is more positive than 'restless' and stresses controlled flexibility.",
+    "example": "The dancer remained agile well into her sixties.",
+    "sentenceExplanation": "The dancer could still move quickly and gracefully after turning sixty.",
+    "synonyms": [
+      "nimble",
+      "lithe",
+      "spry",
+      "supple"
+    ],
+    "antonyms": [
+      "clumsy",
+      "stiff",
+      "sluggish"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for bodies, minds, and organizations that move or adapt quickly.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0064",
+    "word": "agitate",
+    "pronunciation": "/ˈædʒɪteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone anxious or to campaign strongly for change.",
+    "bengaliMeaning": "উত্তেজিত করা; আন্দোলন করা",
+    "detailedExplanation": "Agitate can mean to disturb someone's calm or to stir up public support for a cause. The political sense is common and implies persistent campaigning.",
+    "example": "The group agitated for cleaner air in the city.",
+    "sentenceExplanation": "The group campaigned persistently for better air quality in the city.",
+    "synonyms": [
+      "campaign",
+      "stir",
+      "disturb",
+      "rouse"
+    ],
+    "antonyms": [
+      "calm",
+      "soothe",
+      "pacify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for political campaigning and for actions that make people uneasy.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0065",
+    "word": "alacrity",
+    "pronunciation": "/əˈlækrəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Cheerful willingness and quickness in responding.",
+    "bengaliMeaning": "উৎসাহী তৎপরতা; সানন্দ প্রস্তুতি",
+    "detailedExplanation": "Alacrity combines eagerness with speed, suggesting someone acts promptly and gladly. It is warmer than 'willingness' because it includes visible enthusiasm.",
+    "example": "She accepted the difficult assignment with surprising alacrity.",
+    "sentenceExplanation": "She took on the hard task quickly and with clear enthusiasm.",
+    "synonyms": [
+      "eagerness",
+      "readiness",
+      "promptness",
+      "zeal"
+    ],
+    "antonyms": [
+      "reluctance",
+      "hesitation",
+      "apathy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about prompt, cheerful cooperation or response.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0066",
+    "word": "alienate",
+    "pronunciation": "/ˈeɪliəneɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone feel isolated or unfriendly toward you.",
+    "bengaliMeaning": "বিচ্ছিন্ন করা; দূরে সরিয়ে দেওয়া",
+    "detailedExplanation": "Alienate means to push people away or make them feel they no longer belong. It often describes the effect of harsh policies or careless words on a group.",
+    "example": "The harsh new policy alienated many longtime supporters of the party.",
+    "sentenceExplanation": "The severe policy made many old supporters feel pushed away.",
+    "synonyms": [
+      "estrange",
+      "isolate",
+      "distance",
+      "disaffect"
+    ],
+    "antonyms": [
+      "unite",
+      "reconcile",
+      "attract"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used when actions or policies make people feel excluded or hostile.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0067",
+    "word": "allay",
+    "pronunciation": "/əˈleɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To reduce fear, worry, or strong emotion.",
+    "bengaliMeaning": "প্রশমিত করা; ভয় বা দুশ্চিন্তা কমানো",
+    "detailedExplanation": "Allay means to calm a feeling such as fear or suspicion, often by reassurance. It is gentler than 'suppress' and usually concerns emotions rather than physical things.",
+    "example": "The doctor's calm voice helped allay her fears.",
+    "sentenceExplanation": "The doctor's steady voice made her feel less afraid.",
+    "synonyms": [
+      "assuage",
+      "ease",
+      "soothe",
+      "relieve"
+    ],
+    "antonyms": [
+      "provoke",
+      "intensify",
+      "aggravate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for calming fears, doubts, concerns, and tension.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0068",
+    "word": "allege",
+    "pronunciation": "/əˈledʒ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To claim something is true without proof.",
+    "bengaliMeaning": "অভিযোগ করা; প্রমাণ ছাড়া দাবি করা",
+    "detailedExplanation": "Allege means to state something as fact while acknowledging it is not yet proved, common in legal reporting. It is more cautious than 'claim' because it signals unverified accusation.",
+    "example": "The report alleges that the firm hid the losses.",
+    "sentenceExplanation": "The report says, without proof yet, that the company concealed its losses.",
+    "synonyms": [
+      "claim",
+      "assert",
+      "charge",
+      "contend"
+    ],
+    "antonyms": [
+      "deny",
+      "refute",
+      "disprove"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Very common in news and legal writing about unproven accusations.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0069",
+    "word": "allegiance",
+    "pronunciation": "/əˈliːdʒəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Loyalty or commitment to a person, group, or country.",
+    "bengaliMeaning": "আনুগত্য; বিশ্বস্ততা",
+    "detailedExplanation": "Allegiance is formal loyalty, often pledged to a nation, leader, or cause. It is stronger and more public than 'support' and usually implies duty.",
+    "example": "Soldiers swear allegiance to the constitution, not to a leader.",
+    "sentenceExplanation": "Military members promise loyalty to the country's founding law rather than to one person.",
+    "synonyms": [
+      "loyalty",
+      "fidelity",
+      "devotion",
+      "commitment"
+    ],
+    "antonyms": [
+      "treason",
+      "betrayal",
+      "disloyalty"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for patriotic, political, and formal pledges of loyalty.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/allegiance"
+    ]
+  },
+  {
+    "id": "w-a-0070",
+    "word": "alleviate",
+    "pronunciation": "/əˈliːvieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make pain, suffering, or a problem less severe.",
+    "bengaliMeaning": "উপশম করা; কষ্ট লাঘব করা",
+    "detailedExplanation": "Alleviate means to ease something painful or difficult without necessarily removing its cause. It is close to 'relieve' but often used for large-scale problems such as poverty or traffic.",
+    "example": "The new clinic will alleviate pressure on the main hospital.",
+    "sentenceExplanation": "The new clinic will reduce the strain on the bigger hospital.",
+    "synonyms": [
+      "ease",
+      "relieve",
+      "mitigate",
+      "lessen"
+    ],
+    "antonyms": [
+      "worsen",
+      "aggravate",
+      "intensify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for reducing pain, poverty, pressure, and other burdens.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/alleviate"
+    ]
+  },
+  {
+    "id": "w-a-0071",
+    "word": "allocate",
+    "pronunciation": "/ˈæləkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To distribute resources for a particular purpose.",
+    "bengaliMeaning": "বরাদ্দ করা; নির্দিষ্ট কাজে বণ্টন করা",
+    "detailedExplanation": "Allocate means to set aside money, time, or effort for a specific use. It is more purposeful than 'share' because it involves a decision about distribution.",
+    "example": "The council allocated more funds to public transport.",
+    "sentenceExplanation": "The local government set aside additional money for buses and trains.",
+    "synonyms": [
+      "assign",
+      "allot",
+      "distribute",
+      "apportion"
+    ],
+    "antonyms": [
+      "withhold",
+      "misallocate",
+      "retain"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in budgeting, planning, and management of resources.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/allocate"
+    ]
+  },
+  {
+    "id": "w-a-0072",
+    "word": "allude",
+    "pronunciation": "/əˈluːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To refer to something indirectly rather than naming it.",
+    "bengaliMeaning": "পরোক্ষভাবে ইঙ্গিত করা",
+    "detailedExplanation": "Allude means to hint at something without stating it plainly. It differs from 'mention', which is direct, and often requires the listener to infer the reference.",
+    "example": "The speaker alluded to recent scandals without naming anyone.",
+    "sentenceExplanation": "The speaker hinted at recent scandals but did not say who was involved.",
+    "synonyms": [
+      "hint",
+      "imply",
+      "suggest",
+      "intimate"
+    ],
+    "antonyms": [
+      "state",
+      "specify",
+      "declare"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in speeches and writing that hint at ideas or events indirectly.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/allude"
+    ]
+  },
+  {
+    "id": "w-a-0073",
+    "word": "aloof",
+    "pronunciation": "/əˈluːf/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Distant and unfriendly in manner; not involved.",
+    "bengaliMeaning": "দূরত্ব বজায় রাখা; নিরাসক্ত ও অসংলগ্ন",
+    "detailedExplanation": "Aloof describes someone who keeps an emotional or social distance. It can suggest dignified reserve or cold indifference, depending on context.",
+    "example": "He remained aloof throughout the heated discussion among his colleagues.",
+    "sentenceExplanation": "He stayed emotionally distant while his coworkers argued intensely.",
+    "synonyms": [
+      "detached",
+      "remote",
+      "distant",
+      "standoffish"
+    ],
+    "antonyms": [
+      "friendly",
+      "involved",
+      "warm"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for people who seem emotionally or socially distant.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/aloof"
+    ]
+  },
+  {
+    "id": "w-a-0074",
+    "word": "altercation",
+    "pronunciation": "/ˌɔːltəˈkeɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A noisy argument or fight.",
+    "bengaliMeaning": "ঝগড়া; বিতর্ক",
+    "detailedExplanation": "An altercation is a heated, often public dispute that may turn physical. It is more concrete than 'disagreement' and usually involves raised voices.",
+    "example": "A brief altercation broke out in the parking lot.",
+    "sentenceExplanation": "A short, noisy argument started in the area where cars park.",
+    "synonyms": [
+      "quarrel",
+      "dispute",
+      "scuffle",
+      "clash"
+    ],
+    "antonyms": [
+      "agreement",
+      "harmony",
+      "accord"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in news and legal reports for public arguments or fights.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0075",
+    "word": "altruistic",
+    "pronunciation": "/ˌæltruˈɪstɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing selfless concern for the well-being of others.",
+    "bengaliMeaning": "পরার্থপর; নিঃস্বার্থ",
+    "detailedExplanation": "Altruistic describes actions done for others' benefit without expecting reward. It is the opposite of selfish and often used in ethics and biology.",
+    "example": "Her altruistic decision to donate a kidney saved a stranger.",
+    "sentenceExplanation": "She gave a kidney to someone she did not know, acting selflessly.",
+    "synonyms": [
+      "selfless",
+      "unselfish",
+      "charitable",
+      "generous"
+    ],
+    "antonyms": [
+      "selfish",
+      "egoistic",
+      "greedy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in ethics, biology, and descriptions of selfless behavior.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0076",
+    "word": "amalgamate",
+    "pronunciation": "/əˈmælɡəmeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To combine two or more things into one.",
+    "bengaliMeaning": "একত্রিত করা; মিলিত করা",
+    "detailedExplanation": "Amalgamate means to merge organizations, ideas, or groups into a single whole. It is more formal than 'mix' and often used for companies or committees.",
+    "example": "The two small banks amalgamated to cut costs.",
+    "sentenceExplanation": "The two small banks joined together to reduce expenses.",
+    "synonyms": [
+      "merge",
+      "combine",
+      "fuse",
+      "unite"
+    ],
+    "antonyms": [
+      "separate",
+      "divide",
+      "split"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for companies, groups, and ideas that are merged formally.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/amalgamate"
+    ]
+  },
+  {
+    "id": "w-a-0077",
+    "word": "amass",
+    "pronunciation": "/əˈmæs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To gather a large amount of something over time.",
+    "bengaliMeaning": "সঞ্চয় করা; প্রচুর পরিমাণে জমা করা",
+    "detailedExplanation": "Amass means to collect or accumulate a great quantity, often wealth or evidence. It suggests deliberate effort and a growing pile.",
+    "example": "He amassed a large fortune through years of patient investing.",
+    "sentenceExplanation": "He built up a lot of wealth by investing carefully for many years.",
+    "synonyms": [
+      "accumulate",
+      "gather",
+      "stockpile",
+      "collect"
+    ],
+    "antonyms": [
+      "disperse",
+      "spend",
+      "squander"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for wealth, evidence, collections, and large quantities built up over time.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/amass"
+    ]
+  },
+  {
+    "id": "w-a-0078",
+    "word": "ambiguous",
+    "pronunciation": "/æmˈbɪɡjuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Open to more than one interpretation; unclear.",
+    "bengaliMeaning": "দ্ব্যর্থক; অস্পষ্ট",
+    "detailedExplanation": "Ambiguous describes language or situations that can be understood in more than one way. It differs from 'vague', which lacks detail rather than having multiple meanings.",
+    "example": "The contract's ambiguous wording caused a long dispute.",
+    "sentenceExplanation": "The unclear language of the agreement led to a lengthy argument.",
+    "synonyms": [
+      "equivocal",
+      "unclear",
+      "cryptic",
+      "indeterminate"
+    ],
+    "antonyms": [
+      "clear",
+      "unambiguous",
+      "explicit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for wording, instructions, results, and situations with more than one meaning.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/ambiguous"
+    ]
+  },
+  {
+    "id": "w-a-0079",
+    "word": "ambivalent",
+    "pronunciation": "/æmˈbɪvələnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having mixed or conflicting feelings about something.",
+    "bengaliMeaning": "দ্বিধাগ্রস্ত; পরস্পরবিরোধী অনুভূতি",
+    "detailedExplanation": "Ambivalent means holding two opposing feelings at once, such as liking and disliking something. It is not the same as 'indifferent', which means having no strong feeling at all.",
+    "example": "She felt ambivalent about leaving the town where she grew up.",
+    "sentenceExplanation": "She had mixed feelings about moving away from her childhood home.",
+    "synonyms": [
+      "conflicted",
+      "undecided",
+      "torn",
+      "equivocal"
+    ],
+    "antonyms": [
+      "certain",
+      "decisive",
+      "unambiguous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in psychology and everyday writing for mixed feelings about choices.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/ambivalent"
+    ]
+  },
+  {
+    "id": "w-a-0080",
+    "word": "ameliorate",
+    "pronunciation": "/əˈmiːliəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make a bad or difficult situation better.",
+    "bengaliMeaning": "উন্নত করা; পরিস্থিতির উন্নতি সাধন করা",
+    "detailedExplanation": "Ameliorate means to improve conditions that are unsatisfactory, such as poverty or disease. It is more formal than 'improve' and usually targets specific social or medical problems.",
+    "example": "The charity works to ameliorate conditions in refugee camps.",
+    "sentenceExplanation": "The organization tries to improve life in camps for displaced people.",
+    "synonyms": [
+      "improve",
+      "better",
+      "mitigate",
+      "enhance"
+    ],
+    "antonyms": [
+      "worsen",
+      "aggravate",
+      "deteriorate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about improving difficult social, economic, or health conditions.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0081",
+    "word": "amenable",
+    "pronunciation": "/əˈmiːnəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Willing to agree or be influenced by others.",
+    "bengaliMeaning": "সম্মতিপ্রবণ; সহজে রাজি হওয়া",
+    "detailedExplanation": "Amenable describes someone open to suggestion or a situation that can be handled in a certain way. It is milder than 'obedient' and often suggests reasonableness.",
+    "example": "The committee was amenable to changing the schedule.",
+    "sentenceExplanation": "The committee was willing to consider a different timetable.",
+    "synonyms": [
+      "receptive",
+      "open",
+      "compliant",
+      "agreeable"
+    ],
+    "antonyms": [
+      "resistant",
+      "inflexible",
+      "uncooperative"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for people or groups willing to consider suggestions and changes.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0082",
+    "word": "amend",
+    "pronunciation": "/əˈmend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To change a text or law in order to improve it.",
+    "bengaliMeaning": "সংশোধন করা; সংশোধনী আনা",
+    "detailedExplanation": "Amend means to make small changes that correct or improve something, especially laws and documents. It is narrower than 'revise' because it usually implies formal alteration.",
+    "example": "Lawmakers voted to amend the outdated housing regulations last week.",
+    "sentenceExplanation": "The people who make laws chose to change the old housing rules.",
+    "synonyms": [
+      "revise",
+      "modify",
+      "alter",
+      "correct"
+    ],
+    "antonyms": [
+      "preserve",
+      "retain",
+      "leave"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for laws, constitutions, contracts, and written documents.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0083",
+    "word": "amiable",
+    "pronunciation": "/ˈeɪmiəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Pleasant and friendly in personality.",
+    "bengaliMeaning": "সৌজন্যময়; বন্ধুত্বপূর্ণ",
+    "detailedExplanation": "Amiable describes a person with a warm, likable nature. It is close to 'affable' but focuses more on temperament than on ease of conversation.",
+    "example": "The amiable host made every guest feel welcome.",
+    "sentenceExplanation": "The friendly host helped all the visitors feel at home.",
+    "synonyms": [
+      "friendly",
+      "genial",
+      "congenial",
+      "warm"
+    ],
+    "antonyms": [
+      "unfriendly",
+      "hostile",
+      "surly"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for people with a pleasant, easygoing nature.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0084",
+    "word": "amicable",
+    "pronunciation": "/ˈæmɪkəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Characterized by friendliness and lack of hostility.",
+    "bengaliMeaning": "বন্ধুত্বপূর্ণ; সৌহার্দ্যপূর্ণ",
+    "detailedExplanation": "Amicable describes agreements, partings, or relationships that remain friendly despite difficulty. It is often used for divorces and negotiations that avoid bitterness.",
+    "example": "The two companies reached an amicable settlement after months of talks.",
+    "sentenceExplanation": "The companies agreed peacefully after long discussions.",
+    "synonyms": [
+      "friendly",
+      "cordial",
+      "harmonious",
+      "peaceable"
+    ],
+    "antonyms": [
+      "hostile",
+      "bitter",
+      "acrimonious"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for settlements, separations, and relationships that stay friendly.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0085",
+    "word": "amorphous",
+    "pronunciation": "/əˈmɔːfəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Without a clear shape or structure.",
+    "bengaliMeaning": "আকৃতিহীন; অনির্দিষ্ট গঠন",
+    "detailedExplanation": "Amorphous describes things lacking definite form, whether physical objects or vague plans. It often implies disorganization and is the opposite of 'structured'.",
+    "example": "The plan remained amorphous and impossible to evaluate.",
+    "sentenceExplanation": "The plan had no clear shape, so no one could judge it.",
+    "synonyms": [
+      "shapeless",
+      "formless",
+      "vague",
+      "unstructured"
+    ],
+    "antonyms": [
+      "structured",
+      "defined",
+      "organized"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for shapes, organizations, and ideas that lack clear structure.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0086",
+    "word": "amplify",
+    "pronunciation": "/ˈæmplɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something louder, stronger, or more noticeable.",
+    "bengaliMeaning": "বিবর্ধিত করা; বাড়িয়ে তোলা",
+    "detailedExplanation": "Amplify means to increase the strength or effect of something, especially sound or an idea. It is broader than 'louden' because it also covers intensifying arguments or feelings.",
+    "example": "Social media can amplify small complaints into major disputes.",
+    "sentenceExplanation": "Online platforms can make minor complaints grow into big conflicts.",
+    "synonyms": [
+      "magnify",
+      "intensify",
+      "boost",
+      "heighten"
+    ],
+    "antonyms": [
+      "reduce",
+      "weaken",
+      "soften"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for sound, signals, effects, and arguments that grow stronger.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0087",
+    "word": "anachronism",
+    "pronunciation": "/əˈnækrənɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something that belongs to a different period and seems out of place.",
+    "bengaliMeaning": "কালবিরোধ; সময়ের সঙ্গে অসংগত বস্তু বা প্রথা",
+    "detailedExplanation": "An anachronism is an object, phrase, or custom that is misplaced in time, such as a wristwatch in an ancient story. It can also describe something outdated in modern life.",
+    "example": "The film was criticized for an anachronism in a Roman scene.",
+    "sentenceExplanation": "Critics noted that an object from a later era appeared in the ancient Roman scene.",
+    "synonyms": [
+      "misplacement",
+      "incongruity",
+      "throwback",
+      "relic"
+    ],
+    "antonyms": [
+      "modernity",
+      "timeliness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in history, literature, and criticism for things out of their proper era.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0088",
+    "word": "analogous",
+    "pronunciation": "/əˈnæləɡəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Similar in some ways, usually to allow comparison.",
+    "bengaliMeaning": "সাদৃশ্যপূর্ণ; তুলনীয়",
+    "detailedExplanation": "Analogous means alike in a way that permits a useful comparison, though not identical. It is common in academic writing when explaining one thing through another.",
+    "example": "The heart is often described as analogous to a pump.",
+    "sentenceExplanation": "People compare the heart to a pump because both move fluid.",
+    "synonyms": [
+      "comparable",
+      "similar",
+      "parallel",
+      "akin"
+    ],
+    "antonyms": [
+      "different",
+      "dissimilar",
+      "unrelated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in explanations and arguments that draw comparisons between systems.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/analogous"
+    ]
+  },
+  {
+    "id": "w-a-0089",
+    "word": "anathema",
+    "pronunciation": "/əˈnæθəmə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something or someone that is intensely disliked or rejected.",
+    "bengaliMeaning": "ঘৃণিত বস্তু; অভিশপ্ত ও বর্জনীয়",
+    "detailedExplanation": "Anathema is a strong formal term for something utterly unacceptable or detested. It often appears in the phrase 'anathema to', meaning deeply opposed to a group's values.",
+    "example": "For the party's old guard, any reform was anathema.",
+    "sentenceExplanation": "The party's traditional members hated the idea of change.",
+    "synonyms": [
+      "abomination",
+      "curse",
+      "taboo",
+      "detestation"
+    ],
+    "antonyms": [
+      "blessing",
+      "delight",
+      "beloved"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about ideas or practices that a group strongly rejects.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/anathema"
+    ]
+  },
+  {
+    "id": "w-a-0090",
+    "word": "anecdote",
+    "pronunciation": "/ˈænɪkdəʊt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A short personal story used to illustrate a point.",
+    "bengaliMeaning": "সংক্ষিপ্ত ঘটনা; ব্যক্তিগত উপাখ্যান",
+    "detailedExplanation": "An anecdote is a brief, often amusing account of a real incident. It differs from 'evidence' because it illustrates rather than proves, and from a 'story' because it is usually short and true.",
+    "example": "The lecturer opened with an anecdote about his first job.",
+    "sentenceExplanation": "The teacher began by telling a short personal story about his early work.",
+    "synonyms": [
+      "story",
+      "tale",
+      "reminiscence",
+      "account"
+    ],
+    "antonyms": [
+      "data",
+      "statistic",
+      "abstraction"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in speeches, essays, and conversation to make a point vivid.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0091",
+    "word": "animosity",
+    "pronunciation": "/ˌænɪˈmɒsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Strong hostility or dislike between people.",
+    "bengaliMeaning": "শত্রুতা; তীব্র বিদ্বেষ",
+    "detailedExplanation": "Animosity is active ill will that often grows from past conflict. It is stronger than 'dislike' and usually implies a history of tension.",
+    "example": "Years of bitter animosity made cooperation between the two groups impossible.",
+    "sentenceExplanation": "Long-standing hatred prevented the two groups from working together.",
+    "synonyms": [
+      "hostility",
+      "enmity",
+      "antagonism",
+      "rancor"
+    ],
+    "antonyms": [
+      "goodwill",
+      "friendship",
+      "amity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for enduring hostility between people, groups, or nations.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0092",
+    "word": "annex",
+    "pronunciation": "/əˈneks/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take control of territory and add it to one's own.",
+    "bengaliMeaning": "অধিগ্রহণ করে নিজের ভূখণ্ডে সংযুক্ত করা",
+    "detailedExplanation": "Annex means to seize another region and incorporate it, usually by force or political pressure. It is more specific than 'occupy' because it implies permanent incorporation.",
+    "example": "The empire annexed the neighboring province after the war.",
+    "sentenceExplanation": "The empire took the nearby region and made it part of its own land.",
+    "synonyms": [
+      "seize",
+      "appropriate",
+      "incorporate",
+      "take over"
+    ],
+    "antonyms": [
+      "cede",
+      "relinquish",
+      "surrender"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in history and politics for states taking over territory.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0093",
+    "word": "annotate",
+    "pronunciation": "/ˈænəteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To add notes or comments to a text or diagram.",
+    "bengaliMeaning": "টীকা লেখা; মন্তব্য যোগ করা",
+    "detailedExplanation": "Annotate means to mark up a document with explanations, questions, or references. It is more specific than 'comment' because the notes are attached directly to the text.",
+    "example": "Students were asked to annotate the poem before class.",
+    "sentenceExplanation": "Pupils had to add notes to the poem before the lesson.",
+    "synonyms": [
+      "comment",
+      "gloss",
+      "mark",
+      "explain"
+    ],
+    "antonyms": [
+      "ignore",
+      "delete"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in study, research, and editing when notes are added to texts.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0094",
+    "word": "anomalous",
+    "pronunciation": "/əˈnɒmələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Different from what is normal or expected.",
+    "bengaliMeaning": "ব্যতিক্রমী; অস্বাভাবিক",
+    "detailedExplanation": "Anomalous describes something that does not fit an established pattern, often in data or nature. It is more neutral than 'aberrant' and simply flags an exception.",
+    "example": "The satellite sent back anomalous signals for two days.",
+    "sentenceExplanation": "The satellite transmitted unusual signals over a two-day period.",
+    "synonyms": [
+      "irregular",
+      "abnormal",
+      "atypical",
+      "odd"
+    ],
+    "antonyms": [
+      "normal",
+      "typical",
+      "regular"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in science and analysis for results that break an expected pattern.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0095",
+    "word": "anomaly",
+    "pronunciation": "/əˈnɒməli/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something that differs from the usual pattern or rule.",
+    "bengaliMeaning": "ব্যতিক্রম; অস্বাভাবিক ঘটনা",
+    "detailedExplanation": "An anomaly is a single case that stands out from the norm, often prompting investigation. It is the noun form of anomalous and is common in science and statistics.",
+    "example": "The scientists investigated an anomaly in the temperature data.",
+    "sentenceExplanation": "The researchers looked into an unusual reading in the temperature records.",
+    "synonyms": [
+      "irregularity",
+      "deviation",
+      "exception",
+      "oddity"
+    ],
+    "antonyms": [
+      "norm",
+      "regularity",
+      "standard"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in science, statistics, and detective-style analysis of exceptions.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0096",
+    "word": "anonymous",
+    "pronunciation": "/əˈnɒnɪməs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having an unknown or concealed identity.",
+    "bengaliMeaning": "নামহীন; অজ্ঞাত পরিচয়",
+    "detailedExplanation": "Anonymous describes a person whose name is not known or a work with no credited author. It differs from 'nameless' in being neutral and often deliberate.",
+    "example": "The large donation came from an anonymous supporter of the school.",
+    "sentenceExplanation": "Someone who did not reveal their name gave money to the school.",
+    "synonyms": [
+      "unnamed",
+      "unidentified",
+      "nameless",
+      "incognito"
+    ],
+    "antonyms": [
+      "named",
+      "identified",
+      "known"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for gifts, sources, authors, and people who hide their identity.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0097",
+    "word": "antagonize",
+    "pronunciation": "/ænˈtæɡənaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone hostile or annoyed.",
+    "bengaliMeaning": "শত্রু করে তোলা; বিরক্ত করা",
+    "detailedExplanation": "Antagonize means to provoke opposition or anger in someone. It is stronger than 'annoy' and often implies creating an enemy.",
+    "example": "He antagonized his neighbors by playing loud music.",
+    "sentenceExplanation": "He made his neighbors angry by playing music very loudly.",
+    "synonyms": [
+      "provoke",
+      "offend",
+      "alienate",
+      "irritate"
+    ],
+    "antonyms": [
+      "placate",
+      "appease",
+      "charm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used when words or actions turn people against you.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0098",
+    "word": "antecedent",
+    "pronunciation": "/ˌæntɪˈsiːdnt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something that comes before and may cause or explain another thing.",
+    "bengaliMeaning": "পূর্ববর্তী ঘটনা; পূর্বগামী",
+    "detailedExplanation": "An antecedent is an earlier event, word, or condition that precedes something else. In grammar it is the noun a pronoun refers to; in logic it is the premise before a conclusion.",
+    "example": "Historians studied the social antecedents of the revolution.",
+    "sentenceExplanation": "Historians examined the earlier social conditions that led to the revolution.",
+    "synonyms": [
+      "precursor",
+      "forerunner",
+      "predecessor",
+      "cause"
+    ],
+    "antonyms": [
+      "consequence",
+      "result",
+      "successor"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in history, grammar, and logic for something that comes earlier.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0099",
+    "word": "antipathy",
+    "pronunciation": "/ænˈtɪpəθi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A deep and settled dislike of something.",
+    "bengaliMeaning": "তীব্র অপছন্দ; বিদ্বেষ",
+    "detailedExplanation": "Antipathy is a strong, enduring aversion, often based on temperament or experience. It is more settled than 'dislike' and can exist without open conflict.",
+    "example": "He felt a lifelong antipathy toward crowded places.",
+    "sentenceExplanation": "He had strongly disliked busy places for his whole life.",
+    "synonyms": [
+      "aversion",
+      "dislike",
+      "hostility",
+      "distaste"
+    ],
+    "antonyms": [
+      "sympathy",
+      "liking",
+      "affinity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for deep, lasting dislike of people, ideas, or situations.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/antipathy"
+    ]
+  },
+  {
+    "id": "w-a-0100",
+    "word": "antiquated",
+    "pronunciation": "/ˈæntɪkweɪtɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Old-fashioned and no longer useful or suitable.",
+    "bengaliMeaning": "সেকেলে; পুরোনো ও অচল",
+    "detailedExplanation": "Antiquated describes methods or objects that are outdated and often inefficient. It is more critical than 'old' because it implies they should be replaced.",
+    "example": "The factory still relies on antiquated machinery from the 1950s.",
+    "sentenceExplanation": "The factory continues to use very old machines that are out of date.",
+    "synonyms": [
+      "outdated",
+      "obsolete",
+      "archaic",
+      "old-fashioned"
+    ],
+    "antonyms": [
+      "modern",
+      "current",
+      "up-to-date"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used critically for technology, laws, and ideas that are past their time.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/antiquated"
+    ]
+  },
+  {
+    "id": "w-a-0101",
+    "word": "antithesis",
+    "pronunciation": "/ænˈtɪθəsɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The exact opposite of something.",
+    "bengaliMeaning": "বিপরীত; সম্পূর্ণ বিপরীত বস্তু",
+    "detailedExplanation": "Antithesis is the direct opposite of an idea or quality, often used for sharp contrast. It is stronger than 'contrast' because it names a true opposite.",
+    "example": "His calm style was the antithesis of her fiery speeches.",
+    "sentenceExplanation": "His quiet manner was the complete opposite of her passionate public speaking.",
+    "synonyms": [
+      "opposite",
+      "reverse",
+      "contrary",
+      "inverse"
+    ],
+    "antonyms": [
+      "equivalent",
+      "counterpart",
+      "same"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in analysis and rhetoric to highlight sharp opposites.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/antithesis"
+    ]
+  },
+  {
+    "id": "w-a-0102",
+    "word": "apathy",
+    "pronunciation": "/ˈæpəθi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A lack of interest, enthusiasm, or concern.",
+    "bengaliMeaning": "উদাসীনতা; আগ্রহহীনতা",
+    "detailedExplanation": "Apathy is a general absence of feeling or motivation, often toward civic or social matters. It differs from 'calm' because it implies indifference rather than peace.",
+    "example": "Voter apathy led to a very low turnout.",
+    "sentenceExplanation": "Few people voted because most did not care about the election.",
+    "synonyms": [
+      "indifference",
+      "disinterest",
+      "unconcern",
+      "detachment"
+    ],
+    "antonyms": [
+      "enthusiasm",
+      "concern",
+      "passion"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for public indifference to politics, problems, or suffering.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/apathy"
+    ]
+  },
+  {
+    "id": "w-a-0103",
+    "word": "aplomb",
+    "pronunciation": "/əˈplɒm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Calm confidence in a difficult situation.",
+    "bengaliMeaning": "শান্ত আত্মবিশ্বাস; কঠিন পরিস্থিতিতে দৃঢ়তা",
+    "detailedExplanation": "Aplomb is poise under pressure, especially in public or social settings. It suggests grace rather than mere confidence and is often admired.",
+    "example": "She handled the hostile questions with remarkable aplomb.",
+    "sentenceExplanation": "She dealt with the aggressive questions in a calm, confident way.",
+    "synonyms": [
+      "poise",
+      "composure",
+      "assurance",
+      "confidence"
+    ],
+    "antonyms": [
+      "panic",
+      "awkwardness",
+      "nervousness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used to praise calm confidence during public appearances or crises.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0104",
+    "word": "apocryphal",
+    "pronunciation": "/əˈpɒkrɪfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Widely repeated but probably not true.",
+    "bengaliMeaning": "অপ্রামাণিক; সন্দেহজনকভাবে প্রচলিত",
+    "detailedExplanation": "Apocryphal describes stories or quotes that circulate widely but lack reliable evidence. It is more specific than 'false' because it focuses on doubtful origin.",
+    "example": "The famous tale about the general is probably apocryphal.",
+    "sentenceExplanation": "The well-known story about the commander is likely not true.",
+    "synonyms": [
+      "unverified",
+      "doubtful",
+      "fictitious",
+      "legendary"
+    ],
+    "antonyms": [
+      "authentic",
+      "verified",
+      "documented"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for anecdotes, quotations, and legends of doubtful accuracy.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0105",
+    "word": "appease",
+    "pronunciation": "/əˈpiːz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To calm someone by giving in to their demands.",
+    "bengaliMeaning": "শান্ত করা; দাবি মিটিয়ে সন্তুষ্ট করা",
+    "detailedExplanation": "Appease means to pacify someone by conceding something, often at a cost. It can carry disapproval, suggesting weakness or a short-term fix.",
+    "example": "The government lowered taxes to appease angry voters.",
+    "sentenceExplanation": "The government cut taxes to calm the voters who were upset.",
+    "synonyms": [
+      "pacify",
+      "placate",
+      "mollify",
+      "conciliate"
+    ],
+    "antonyms": [
+      "provoke",
+      "antagonize",
+      "inflame"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in politics and conflict when concessions are made to calm others.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/appease"
+    ]
+  },
+  {
+    "id": "w-a-0106",
+    "word": "apprehensive",
+    "pronunciation": "/ˌæprɪˈhensɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Anxious that something bad may happen.",
+    "bengaliMeaning": "আশঙ্কিত; দুশ্চিন্তাগ্রস্ত",
+    "detailedExplanation": "Apprehensive means feeling uneasy about a future event. It is milder than 'terrified' and focuses on anticipation rather than present fear.",
+    "example": "She felt apprehensive about her first job interview.",
+    "sentenceExplanation": "She was nervous that the interview might go badly.",
+    "synonyms": [
+      "anxious",
+      "uneasy",
+      "nervous",
+      "worried"
+    ],
+    "antonyms": [
+      "confident",
+      "calm",
+      "reassured"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for nervous anticipation of events such as tests, meetings, or changes.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0107",
+    "word": "apprise",
+    "pronunciation": "/əˈpraɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To inform someone of something.",
+    "bengaliMeaning": "অবহিত করা; জানানো",
+    "detailedExplanation": "Apprise means to give someone information, often formally. It is close to 'inform' but usually appears in the phrase 'apprise someone of something'.",
+    "example": "Please apprise the director of any schedule changes.",
+    "sentenceExplanation": "Please tell the director about any changes to the timetable.",
+    "synonyms": [
+      "inform",
+      "notify",
+      "advise",
+      "brief"
+    ],
+    "antonyms": [
+      "conceal",
+      "withhold",
+      "mislead"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal or business writing about keeping someone informed.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0108",
+    "word": "approbation",
+    "pronunciation": "/ˌæprəˈbeɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Approval or praise, often official.",
+    "bengaliMeaning": "অনুমোদন; প্রশংসা",
+    "detailedExplanation": "Approbation is formal approval, especially from an authority or the public. It is warmer than 'permission' because it includes esteem.",
+    "example": "The plan won the approbation of the committee.",
+    "sentenceExplanation": "The committee gave its official approval to the plan.",
+    "synonyms": [
+      "approval",
+      "endorsement",
+      "sanction",
+      "commendation"
+    ],
+    "antonyms": [
+      "disapproval",
+      "condemnation",
+      "censure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about official or public approval.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0109",
+    "word": "appropriate",
+    "pronunciation": "/əˈprəʊprieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take something for one's own use, often without permission.",
+    "bengaliMeaning": "নিজের কাজে নিয়ে নেওয়া; বেদখল করা",
+    "detailedExplanation": "To appropriate is to claim or use something, sometimes improperly. It is more formal than 'take' and often appears in discussions of culture, funds, or property.",
+    "example": "The officials were accused of appropriating public funds.",
+    "sentenceExplanation": "People said the officials took public money for their own use.",
+    "synonyms": [
+      "seize",
+      "commandeer",
+      "claim",
+      "usurp"
+    ],
+    "antonyms": [
+      "return",
+      "relinquish",
+      "surrender"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in law, politics, and cultural criticism for taking resources or practices.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0110",
+    "word": "aptitude",
+    "pronunciation": "/ˈæptɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A natural ability to learn or do something well.",
+    "bengaliMeaning": "স্বাভাবিক দক্ষতা; যোগ্যতা",
+    "detailedExplanation": "Aptitude is an innate or early-developing talent for a skill. It differs from 'skill' because it refers to potential rather than trained ability.",
+    "example": "She showed an early aptitude for solving complex math problems.",
+    "sentenceExplanation": "She displayed a natural talent for difficult mathematics at a young age.",
+    "synonyms": [
+      "talent",
+      "gift",
+      "flair",
+      "capacity"
+    ],
+    "antonyms": [
+      "ineptitude",
+      "inability",
+      "clumsiness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in education and careers for natural talent or potential.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/aptitude"
+    ]
+  },
+  {
+    "id": "w-a-0111",
+    "word": "arbitrary",
+    "pronunciation": "/ˈɑːbɪtrəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Based on personal choice rather than reason or rules.",
+    "bengaliMeaning": "খামখেয়ালি; ইচ্ছামতো নির্ধারিত",
+    "detailedExplanation": "Arbitrary describes decisions that seem random or unfair because they lack clear justification. It is a strong criticism in law and policy.",
+    "example": "The arbitrary selection of winners damaged the contest's credibility.",
+    "sentenceExplanation": "Choosing winners without clear rules made people doubt the competition.",
+    "synonyms": [
+      "random",
+      "capricious",
+      "unjustified",
+      "whimsical"
+    ],
+    "antonyms": [
+      "reasoned",
+      "systematic",
+      "principled"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used critically for rules, decisions, and choices without clear basis.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0112",
+    "word": "arcane",
+    "pronunciation": "/ɑːˈkeɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Known or understood by only a few people.",
+    "bengaliMeaning": "গূঢ়; কেবল বিশেষজ্ঞদের বোধগম্য",
+    "detailedExplanation": "Arcane describes knowledge or language that is mysterious and restricted to insiders. It is close to 'esoteric' but often suggests unnecessary obscurity.",
+    "example": "The manual was full of arcane technical terms.",
+    "sentenceExplanation": "The guide contained many mysterious technical words few people understand.",
+    "synonyms": [
+      "esoteric",
+      "obscure",
+      "cryptic",
+      "recondite"
+    ],
+    "antonyms": [
+      "common",
+      "accessible",
+      "familiar"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for specialized knowledge, rituals, and jargon that exclude outsiders.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0113",
+    "word": "archaic",
+    "pronunciation": "/ɑːˈkeɪɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very old and no longer used in ordinary speech.",
+    "bengaliMeaning": "প্রাচীন; অচল ও পুরোনো",
+    "detailedExplanation": "Archaic describes words, customs, or systems that belong to an earlier period and are now rare. It is more neutral than 'obsolete' and common in language study.",
+    "example": "The poem uses archaic words that modern readers rarely see.",
+    "sentenceExplanation": "The poem contains old words that people today seldom encounter.",
+    "synonyms": [
+      "obsolete",
+      "outdated",
+      "ancient",
+      "antiquated"
+    ],
+    "antonyms": [
+      "modern",
+      "current",
+      "contemporary"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in language study and history for old forms no longer in common use.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/archaic"
+    ]
+  },
+  {
+    "id": "w-a-0114",
+    "word": "archetype",
+    "pronunciation": "/ˈɑːkitaɪp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The original model or typical example of something.",
+    "bengaliMeaning": "আদর্শ নমুনা; মূল প্রতিমূর্তি",
+    "detailedExplanation": "An archetype is a perfect or original pattern that later versions imitate. In literature it refers to recurring character types, and in general use it means a classic example.",
+    "example": "The wise mentor is a common archetype in adventure stories.",
+    "sentenceExplanation": "The knowledgeable guide is a familiar character type in tales of quests.",
+    "synonyms": [
+      "prototype",
+      "model",
+      "epitome",
+      "pattern"
+    ],
+    "antonyms": [
+      "copy",
+      "imitation",
+      "variant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in literary criticism and general description of classic models.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0115",
+    "word": "ardent",
+    "pronunciation": "/ˈɑːdnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing intense passion or enthusiasm.",
+    "bengaliMeaning": "প্রবল উৎসাহী; অগ্নিময় আবেগপূর্ণ",
+    "detailedExplanation": "Ardent describes strong, warm feeling, often for a cause, person, or activity. It is more positive and emotional than 'dedicated'.",
+    "example": "He was an ardent supporter of free speech.",
+    "sentenceExplanation": "He passionately backed the right to speak freely.",
+    "synonyms": [
+      "passionate",
+      "fervent",
+      "zealous",
+      "enthusiastic"
+    ],
+    "antonyms": [
+      "indifferent",
+      "apathetic",
+      "half-hearted"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for passionate supporters, fans, and beliefs.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0116",
+    "word": "arduous",
+    "pronunciation": "/ˈɑːdjuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Requiring great effort and endurance.",
+    "bengaliMeaning": "শ্রমসাধ্য; কষ্টকর ও দীর্ঘ",
+    "detailedExplanation": "Arduous describes tasks that are long and physically or mentally demanding. It is stronger than 'difficult' because it emphasizes sustained effort.",
+    "example": "The team completed the arduous climb in three days.",
+    "sentenceExplanation": "The group finished the exhausting climb within three days.",
+    "synonyms": [
+      "strenuous",
+      "grueling",
+      "laborious",
+      "demanding"
+    ],
+    "antonyms": [
+      "easy",
+      "effortless",
+      "simple"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for journeys, work, and processes that demand sustained effort.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/arduous"
+    ]
+  },
+  {
+    "id": "w-a-0117",
+    "word": "arid",
+    "pronunciation": "/ˈærɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very dry, with little rain and few plants.",
+    "bengaliMeaning": "শুষ্ক; বৃষ্টিহীন ও অনুর্বর",
+    "detailedExplanation": "Arid describes land or climates that are extremely dry. It can also describe writing or ideas that feel dull and lacking in warmth or imagination.",
+    "example": "Few crops can grow in such an arid region.",
+    "sentenceExplanation": "Not many plants can be cultivated in an area this dry.",
+    "synonyms": [
+      "dry",
+      "parched",
+      "barren",
+      "desiccated"
+    ],
+    "antonyms": [
+      "fertile",
+      "humid",
+      "lush"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for deserts, climates, and figuratively for dull, lifeless writing.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0118",
+    "word": "arrogant",
+    "pronunciation": "/ˈærəɡənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing an exaggerated sense of one's own importance.",
+    "bengaliMeaning": "অহংকারী; দাম্ভিক",
+    "detailedExplanation": "Arrogant describes people who believe they are superior and treat others with contempt. It is stronger than 'confident' because it includes disdain for others.",
+    "example": "His arrogant manner made collaboration nearly impossible.",
+    "sentenceExplanation": "His belief that he was better than everyone made teamwork very hard.",
+    "synonyms": [
+      "haughty",
+      "conceited",
+      "supercilious",
+      "proud"
+    ],
+    "antonyms": [
+      "humble",
+      "modest",
+      "unassuming"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used critically for people who act superior and dismissive.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0119",
+    "word": "articulate",
+    "pronunciation": "/ɑːˈtɪkjuleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To express ideas clearly in words.",
+    "bengaliMeaning": "স্পষ্টভাবে প্রকাশ করা; ব্যক্ত করা",
+    "detailedExplanation": "Articulate means to put thoughts into clear, effective language. It is more specific than 'say' because it stresses clarity and coherence.",
+    "example": "She articulated her concerns calmly during the meeting.",
+    "sentenceExplanation": "She expressed her worries clearly and without agitation at the meeting.",
+    "synonyms": [
+      "express",
+      "voice",
+      "enunciate",
+      "communicate"
+    ],
+    "antonyms": [
+      "mumble",
+      "confuse",
+      "obscure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for clear expression in speech, writing, and debate.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0120",
+    "word": "artifact",
+    "pronunciation": "/ˈɑːtɪfækt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An object made by people, especially one of historical interest.",
+    "bengaliMeaning": "মানবনির্মিত বস্তু; প্রত্নবস্তু",
+    "detailedExplanation": "An artifact is a physical item shaped by human hands, often studied by archaeologists. It differs from a natural object because it carries evidence of human work.",
+    "example": "The museum displayed artifacts from the ancient city.",
+    "sentenceExplanation": "The museum showed objects made by people who lived in the old city.",
+    "synonyms": [
+      "relic",
+      "antique",
+      "handicraft",
+      "remnant"
+    ],
+    "antonyms": [
+      "natural object",
+      "organism"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in archaeology, history, and museums for human-made objects.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/artifact"
+    ]
+  },
+  {
+    "id": "w-a-0121",
+    "word": "artifice",
+    "pronunciation": "/ˈɑːtɪfɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Clever trickery used to deceive or manipulate.",
+    "bengaliMeaning": "কৌশল; চাতুরী ও প্রতারণা",
+    "detailedExplanation": "Artifice is a clever device or trick, often intended to deceive. It differs from 'skill' because it carries a hint of cunning or artificiality.",
+    "example": "The deal collapsed once the artifice behind it was exposed.",
+    "sentenceExplanation": "The agreement failed when people discovered the deception behind it.",
+    "synonyms": [
+      "trickery",
+      "deception",
+      "cunning",
+      "subterfuge"
+    ],
+    "antonyms": [
+      "honesty",
+      "candor",
+      "sincerity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for cunning strategies, deceptive behavior, and artificial effects.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0122",
+    "word": "ascend",
+    "pronunciation": "/əˈsend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move upward or rise to a higher position.",
+    "bengaliMeaning": "উঠা; ঊর্ধ্বে আরোহণ করা",
+    "detailedExplanation": "Ascend means to go up physically or to rise in rank or status. It is more formal than 'climb' and often used for thrones, mountains, and social positions.",
+    "example": "The hikers began to ascend the steep path at sunrise.",
+    "sentenceExplanation": "The walkers started climbing the sharp trail when the sun came up.",
+    "synonyms": [
+      "climb",
+      "rise",
+      "mount",
+      "scale"
+    ],
+    "antonyms": [
+      "descend",
+      "fall",
+      "drop"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for physical climbing and for rising in status or power.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0123",
+    "word": "ascertain",
+    "pronunciation": "/ˌæsəˈteɪn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To find out something with certainty.",
+    "bengaliMeaning": "নিশ্চিতভাবে জানা; নির্ণয় করা",
+    "detailedExplanation": "Ascertain means to discover a fact through investigation or careful checking. It is more formal than 'find out' and stresses certainty.",
+    "example": "Investigators tried to ascertain the cause of the fire.",
+    "sentenceExplanation": "The people examining the incident attempted to determine exactly why the fire started.",
+    "synonyms": [
+      "determine",
+      "establish",
+      "discover",
+      "verify"
+    ],
+    "antonyms": [
+      "assume",
+      "guess",
+      "ignore"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in formal, legal, and scientific contexts for establishing facts.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/ascertain"
+    ]
+  },
+  {
+    "id": "w-a-0124",
+    "word": "ascetic",
+    "pronunciation": "/əˈsetɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Living a simple life without physical pleasures.",
+    "bengaliMeaning": "তপস্বী; কঠোর সংযমী",
+    "detailedExplanation": "Ascetic describes a lifestyle of severe self-discipline, often for religious or spiritual reasons. It is stronger than 'frugal' because it rejects comfort and pleasure, not just expense.",
+    "example": "The monk followed an ascetic routine of fasting and prayer.",
+    "sentenceExplanation": "The monk lived by a strict pattern of going without food and praying.",
+    "synonyms": [
+      "austere",
+      "spartan",
+      "abstinent",
+      "self-denying"
+    ],
+    "antonyms": [
+      "indulgent",
+      "luxurious",
+      "hedonistic"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for religious discipline and deliberately simple, comfort-free living.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0125",
+    "word": "ascribe",
+    "pronunciation": "/əˈskraɪb/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To attribute something to a particular cause or person.",
+    "bengaliMeaning": "আরোপ করা; কোনো কারণ বা ব্যক্তির প্রতি আরোপ করা",
+    "detailedExplanation": "Ascribe means to say that something is caused by or belongs to a particular source. It is common in academic writing about causes, qualities, and authorship.",
+    "example": "Historians ascribe the decline to poor leadership.",
+    "sentenceExplanation": "Historians say the fall was caused by weak leadership.",
+    "synonyms": [
+      "attribute",
+      "credit",
+      "assign",
+      "impute"
+    ],
+    "antonyms": [
+      "deny",
+      "disassociate",
+      "withhold"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in academic and formal writing to link effects with causes or works with authors.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

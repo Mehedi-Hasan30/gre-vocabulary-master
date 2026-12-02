@@ -1,0 +1,3166 @@
+[
+  {
+    "id": "w-p-0001",
+    "word": "pacify",
+    "pronunciation": "/ˈpæsɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone calm or bring peace to a troubled situation.",
+    "bengaliMeaning": "শান্ত করা",
+    "detailedExplanation": "Pacify means to calm a person or ease a tense situation, often by making concessions. It is stronger and more formal than 'calm down' and usually implies preventing further conflict.",
+    "example": "The teacher tried to pacify the angry students with a calm explanation.",
+    "sentenceExplanation": "The teacher calmed the angry students by explaining things calmly.",
+    "synonyms": [
+      "appease",
+      "soothe",
+      "calm",
+      "mollify"
+    ],
+    "antonyms": [
+      "enrage",
+      "provoke",
+      "agitate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Often used for angry people, crowds, or tense negotiations that need to be calmed.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0002",
+    "word": "painstaking",
+    "pronunciation": "/ˈpeɪnzteɪkɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done with great care and thorough attention to detail.",
+    "bengaliMeaning": "অত্যন্ত যত্নশীল ও নিখুঁত",
+    "detailedExplanation": "Painstaking describes work that takes careful effort, especially when small details matter. It praises diligence rather than speed and is often used for research, restoration, or record-keeping.",
+    "example": "Her painstaking research uncovered several facts that earlier historians had missed.",
+    "sentenceExplanation": "Her very careful research found facts that other historians had missed.",
+    "synonyms": [
+      "meticulous",
+      "thorough",
+      "diligent",
+      "scrupulous"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy",
+      "negligent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used to praise careful, detailed work in research, craft, editing, and administration.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0003",
+    "word": "palliate",
+    "pronunciation": "/ˈpælieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make a disease or problem seem less severe without removing its cause.",
+    "bengaliMeaning": "উপশম করা; লক্ষণ হালকা করা",
+    "detailedExplanation": "Palliate means to ease the symptoms or visible effects of something serious while leaving the underlying cause untouched. Doctors palliate pain, and politicians sometimes palliate a crisis instead of solving it.",
+    "example": "The drug can palliate the pain, but it cannot cure the disease.",
+    "sentenceExplanation": "The drug reduces the pain without removing the illness itself.",
+    "synonyms": [
+      "alleviate",
+      "mitigate",
+      "ease",
+      "soothe"
+    ],
+    "antonyms": [
+      "aggravate",
+      "worsen",
+      "intensify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in medicine for symptom relief and in politics for temporary fixes that avoid root causes.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0004",
+    "word": "palpable",
+    "pronunciation": "/ˈpælpəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "So strong or obvious that it can almost be felt.",
+    "bengaliMeaning": "স্পষ্টভাবে অনুভবযোগ্য",
+    "detailedExplanation": "Palpable literally refers to something touchable, but it is mostly used for emotions or qualities so intense they seem physical. Tension, fear, or excitement can be palpable in a room.",
+    "example": "The tension in the courtroom was palpable as the verdict was read.",
+    "sentenceExplanation": "Everyone in the courtroom could strongly feel the tension.",
+    "synonyms": [
+      "tangible",
+      "evident",
+      "obvious",
+      "perceptible"
+    ],
+    "antonyms": [
+      "intangible",
+      "imperceptible",
+      "faint"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Common in descriptions of atmosphere, emotion, and tension in stories and news reports.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0005",
+    "word": "panacea",
+    "pronunciation": "/ˌpænəˈsiːə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A single remedy believed to solve every problem or cure every disease.",
+    "bengaliMeaning": "সর্বরোগের ওষুধ; সব সমস্যার একক সমাধান",
+    "detailedExplanation": "A panacea is imagined as a universal cure, and the word is often used skeptically. Calling a policy a panacea suggests that its supporters expect far too much from one simple answer.",
+    "example": "Online learning is not a panacea for the problems facing rural schools.",
+    "sentenceExplanation": "Online learning cannot solve every problem that rural schools face.",
+    "synonyms": [
+      "cure-all",
+      "universal remedy",
+      "wonder drug"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Often used critically in policy, health, and education debates about simple promised fixes.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0006",
+    "word": "paradox",
+    "pronunciation": "/ˈpærədɒks/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A statement or situation that seems contradictory but may reveal a truth.",
+    "bengaliMeaning": "আপাতবিরোধী কিন্তু সত্যাশ্রয়ী বক্তব্য",
+    "detailedExplanation": "A paradox joins ideas that appear impossible together, such as the claim that the more you know, the less you feel you know. Unlike a plain contradiction, it invites the reader to look for a deeper sense in which it is true.",
+    "example": "It is a paradox that the wealthiest country struggles to fund basic healthcare.",
+    "sentenceExplanation": "It seems contradictory that such a rich country cannot pay for basic healthcare.",
+    "synonyms": [
+      "contradiction",
+      "absurdity",
+      "puzzle",
+      "riddle"
+    ],
+    "antonyms": [
+      "consistency",
+      "coherence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in philosophy, logic, and essays to highlight surprising tensions in an argument.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0007",
+    "word": "paragon",
+    "pronunciation": "/ˈpærəɡən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or thing regarded as a perfect model of a quality.",
+    "bengaliMeaning": "আদর্শ দৃষ্টান্ত; উৎকৃষ্ট উদাহরণ",
+    "detailedExplanation": "A paragon is the best possible example of a virtue or skill, held up for others to imitate. It carries strong praise and is usually followed by 'of', as in a paragon of honesty.",
+    "example": "The retired judge was widely seen as a paragon of integrity.",
+    "sentenceExplanation": "People saw the retired judge as a perfect example of honesty.",
+    "synonyms": [
+      "exemplar",
+      "model",
+      "epitome",
+      "ideal"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Formal praise for someone or something that perfectly represents a valued quality.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0008",
+    "word": "parochial",
+    "pronunciation": "/pəˈrəʊkiəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Limited to a narrow local outlook and uninterested in wider issues.",
+    "bengaliMeaning": "সংকীর্ণমনা; স্থানীয় গণ্ডিবদ্ধ",
+    "detailedExplanation": "Parochial originally referred to a church parish and still suggests a small closed world. It criticizes people or institutions that care only about local concerns and resist broader perspectives.",
+    "example": "His parochial view of politics ignored national and global pressures.",
+    "sentenceExplanation": "His narrow local view of politics missed larger national and global forces.",
+    "synonyms": [
+      "narrow-minded",
+      "insular",
+      "provincial",
+      "limited"
+    ],
+    "antonyms": [
+      "cosmopolitan",
+      "broad-minded",
+      "worldly"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used critically about local politics, education, and attitudes that ignore the wider world.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0009",
+    "word": "parsimonious",
+    "pronunciation": "/ˌpɑːsɪˈməʊniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely unwilling to spend money or use resources.",
+    "bengaliMeaning": "অতি কৃপণ; অত্যন্ত মিতব্যয়ী",
+    "detailedExplanation": "Parsimonious describes stinginess carried to an extreme, especially when generosity would be reasonable. It is harsher than 'frugal', which can be neutral or even approving.",
+    "example": "The parsimonious owner refused to replace the office's broken chairs.",
+    "sentenceExplanation": "The extremely stingy owner would not spend money on new chairs.",
+    "synonyms": [
+      "miserly",
+      "stingy",
+      "tight-fisted",
+      "niggardly"
+    ],
+    "antonyms": [
+      "generous",
+      "lavish",
+      "extravagant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used to criticize people, organizations, or budgets that are unreasonably unwilling to spend.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0010",
+    "word": "partisan",
+    "pronunciation": "/ˈpɑːtɪzæn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strongly biased toward one party, cause, or group.",
+    "bengaliMeaning": "দলীয় পক্ষপাতদুষ্ট; এক পক্ষের সমর্থক",
+    "detailedExplanation": "Partisan describes loyalty that overrides fair judgment, especially in politics. A partisan account presents only one side, while a partisan crowd cheers only its own team or party.",
+    "example": "The report was dismissed as partisan because it ignored the opposing evidence.",
+    "sentenceExplanation": "People rejected the report as one-sided since it left out the other side's evidence.",
+    "synonyms": [
+      "biased",
+      "one-sided",
+      "factional",
+      "prejudiced"
+    ],
+    "antonyms": [
+      "impartial",
+      "neutral",
+      "objective"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Common in political journalism and debates about media bias and divided loyalties.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0011",
+    "word": "paucity",
+    "pronunciation": "/ˈpɔːsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A shortage or smallness in the quantity of something needed.",
+    "bengaliMeaning": "স্বল্পতা; অভাব",
+    "detailedExplanation": "Paucity is a formal word for not having enough of something important, such as evidence, funds, or talent. It stresses scarcity relative to a need rather than a complete absence.",
+    "example": "The study was criticized for the paucity of evidence behind its claims.",
+    "sentenceExplanation": "Critics said the study had far too little evidence for its claims.",
+    "synonyms": [
+      "scarcity",
+      "shortage",
+      "dearth",
+      "lack"
+    ],
+    "antonyms": [
+      "abundance",
+      "plenty",
+      "surplus"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about missing evidence, resources, opportunities, or data.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0012",
+    "word": "palatable",
+    "pronunciation": "/ˈpælətəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Pleasant to taste, or easy to accept.",
+    "bengaliMeaning": "সুস্বাদু; সহজে গ্রহণযোগ্য",
+    "detailedExplanation": "Palatable begins with taste but is often used figuratively for ideas that people can accept. A palatable compromise is one that no group loves but most can swallow.",
+    "example": "The committee searched for a palatable compromise that both sides could accept.",
+    "sentenceExplanation": "The committee looked for a compromise that both sides could accept without anger.",
+    "synonyms": [
+      "tasty",
+      "agreeable",
+      "acceptable",
+      "appetizing"
+    ],
+    "antonyms": [
+      "unpalatable",
+      "distasteful",
+      "offensive"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for food and, more often, for policies or truths that must be made acceptable.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0013",
+    "word": "panegyric",
+    "pronunciation": "/ˌpænəˈdʒɪrɪk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A formal speech or piece of writing that praises someone highly.",
+    "bengaliMeaning": "প্রশংসাবাক্য; স্তুতিবাণী",
+    "detailedExplanation": "A panegyric is an elaborate public tribute, often delivered at a ceremony or in memory of a leader. It is warmer and more formal than ordinary praise, and can sometimes sound excessive.",
+    "example": "The senator delivered a long panegyric praising the retiring judge.",
+    "sentenceExplanation": "The senator gave a long formal speech in praise of the judge who was retiring.",
+    "synonyms": [
+      "eulogy",
+      "tribute",
+      "encomium",
+      "laudation"
+    ],
+    "antonyms": [
+      "diatribe",
+      "invective",
+      "criticism"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal speeches, obituaries, and ceremonial writing that honor a person's achievements.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0014",
+    "word": "paradigm",
+    "pronunciation": "/ˈpærədaɪm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A typical model or framework that shapes how something is understood.",
+    "bengaliMeaning": "দৃষ্টান্ত; মডেল বা কাঠামো",
+    "detailedExplanation": "A paradigm is more than an example; it is the basic pattern or set of assumptions within which people work. A paradigm shift means a fundamental change in that framework.",
+    "example": "The discovery forced scientists to revise the dominant paradigm in the field.",
+    "sentenceExplanation": "The discovery made scientists change the basic model they had been using.",
+    "synonyms": [
+      "model",
+      "framework",
+      "archetype",
+      "pattern"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Common in academic writing about theories, research traditions, and major shifts in thinking.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0015",
+    "word": "parody",
+    "pronunciation": "/ˈpærədi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An imitation that exaggerates features for comic effect.",
+    "bengaliMeaning": "ব্যঙ্গাত্মক অনুকরণ",
+    "detailedExplanation": "A parody copies a style or work closely enough to be recognized, then exaggerates it to make fun. Unlike plagiarism, it is openly imitative and aims at humor or criticism.",
+    "example": "The film is a clever parody of serious historical documentaries.",
+    "sentenceExplanation": "The film humorously copies the style of serious history documentaries.",
+    "synonyms": [
+      "satire",
+      "spoof",
+      "burlesque",
+      "caricature"
+    ],
+    "antonyms": [
+      "homage"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in literature, film, and music for comic or critical imitations of a recognizable style.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0016",
+    "word": "parry",
+    "pronunciation": "/ˈpæri/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To block or deflect something, especially a question or criticism.",
+    "bengaliMeaning": "প্রতিরোধ করা; প্রশ্ন এড়িয়ে যাওয়া",
+    "detailedExplanation": "Parry comes from fencing, where it means turning aside an opponent's blade. In ordinary use it describes dodging a question or attack without answering directly.",
+    "example": "The minister parried every question about the missing funds.",
+    "sentenceExplanation": "The minister avoided giving a direct answer to each question about the money.",
+    "synonyms": [
+      "deflect",
+      "block",
+      "evade",
+      "sidestep"
+    ],
+    "antonyms": [
+      "confront",
+      "accept"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for verbal evasion in interviews and debates, and literally in fencing and combat.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0017",
+    "word": "partial",
+    "pronunciation": "/ˈpɑːʃl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Existing only in part; not complete.",
+    "bengaliMeaning": "আংশিক",
+    "detailedExplanation": "Partial means covering or affecting only a piece of something, not the whole. It often appears in phrases like a partial solution or a partial explanation, where the missing part matters.",
+    "example": "The witness gave only a partial account of what happened that night.",
+    "sentenceExplanation": "The witness described only part of what happened.",
+    "synonyms": [
+      "incomplete",
+      "fragmentary",
+      "limited",
+      "unfinished"
+    ],
+    "antonyms": [
+      "complete",
+      "whole",
+      "entire"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday academic use for incomplete information, accounts, or solutions.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0018",
+    "word": "particular",
+    "pronunciation": "/pəˈtɪkjələ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Specific and distinct rather than general.",
+    "bengaliMeaning": "নির্দিষ্ট",
+    "detailedExplanation": "Particular points to one identifiable item or feature rather than a whole class. It is often used to narrow a statement, as in this particular case or one particular reason.",
+    "example": "The report focuses on one particular cause of the decline.",
+    "sentenceExplanation": "The report examines a single specific reason for the fall.",
+    "synonyms": [
+      "specific",
+      "precise",
+      "distinct",
+      "individual"
+    ],
+    "antonyms": [
+      "general",
+      "vague"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Common in academic writing when narrowing a claim to a specific case or detail.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0019",
+    "word": "patronize",
+    "pronunciation": "/ˈpætrənaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To treat someone as inferior by speaking or behaving condescendingly.",
+    "bengaliMeaning": "তুচ্ছ জ্ঞান করা",
+    "detailedExplanation": "To patronize someone is to act as if they are less intelligent or important, often while pretending to be helpful. The behavior insults the other person even when the words sound polite.",
+    "example": "He patronized the young intern by explaining the simplest office tasks.",
+    "sentenceExplanation": "He treated the young intern as if she were too slow to understand easy tasks.",
+    "synonyms": [
+      "condescend",
+      "talk down to",
+      "belittle",
+      "look down on"
+    ],
+    "antonyms": [
+      "respect",
+      "encourage"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used critically about condescending behavior at work, school, or in public life.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0020",
+    "word": "paean",
+    "pronunciation": "/ˈpiːən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A song or expression of enthusiastic praise.",
+    "bengaliMeaning": "প্রশংসাগীতি; স্তুতিগান",
+    "detailedExplanation": "A paean is a joyful tribute, originally a hymn of thanks to a god. Today it often describes writing or speech that celebrates a person, idea, or technology with great enthusiasm.",
+    "example": "The article reads like a paean to the city's independent bookshops.",
+    "sentenceExplanation": "The article enthusiastically praises the city's independent bookshops.",
+    "synonyms": [
+      "hymn",
+      "tribute",
+      "eulogy",
+      "anthem"
+    ],
+    "antonyms": [
+      "lament",
+      "criticism"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary and journalistic praise, often slightly ironic when the enthusiasm seems excessive.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0021",
+    "word": "palatial",
+    "pronunciation": "/pəˈleɪʃl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Resembling a palace in size and luxury.",
+    "bengaliMeaning": "রাজপ্রাসাদোপম",
+    "detailedExplanation": "Palatial describes homes or rooms that are impressively large and richly furnished. It suggests luxury on a grand scale, often more than comfort requires.",
+    "example": "They moved from a tiny flat into a palatial house in the suburbs.",
+    "sentenceExplanation": "They left a very small apartment for a huge, luxurious house.",
+    "synonyms": [
+      "luxurious",
+      "grand",
+      "opulent",
+      "stately"
+    ],
+    "antonyms": [
+      "modest",
+      "humble",
+      "cramped"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for grand houses, hotels, and offices that feel excessively luxurious.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0022",
+    "word": "pallid",
+    "pronunciation": "/ˈpælɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unnaturally pale, lacking healthy color.",
+    "bengaliMeaning": "ফ্যাকাশে; নিষ্প্রাণ",
+    "detailedExplanation": "Pallid describes a face or complexion drained of healthy color, often through illness or fear. It can also criticize writing or ideas as weak and without energy.",
+    "example": "After the long illness, his face looked pallid and thin.",
+    "sentenceExplanation": "His face appeared pale and thin after being sick for a long time.",
+    "synonyms": [
+      "pale",
+      "wan",
+      "ashen",
+      "colorless"
+    ],
+    "antonyms": [
+      "ruddy",
+      "flushed",
+      "vibrant"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for sick or frightened faces, and figuratively for dull, lifeless writing.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0023",
+    "word": "paramount",
+    "pronunciation": "/ˈpærəmaʊnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "More important than all others.",
+    "bengaliMeaning": "সর্বাধিক গুরুত্বপূর্ণ",
+    "detailedExplanation": "Paramount means ranking above every other concern, as in the statement that safety is paramount. It is common in formal rules, mission statements, and discussions of priorities.",
+    "example": "In the rescue operation, the safety of the trapped miners was paramount.",
+    "sentenceExplanation": "Keeping the trapped miners safe mattered more than anything else in the rescue.",
+    "synonyms": [
+      "supreme",
+      "foremost",
+      "chief",
+      "dominant"
+    ],
+    "antonyms": [
+      "minor",
+      "secondary",
+      "subordinate"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Formal statements about priorities in safety, law, business, and public policy.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0024",
+    "word": "pariah",
+    "pronunciation": "/pəˈraɪə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person rejected and avoided by society.",
+    "bengaliMeaning": "সমাজচ্যুত ব্যক্তি",
+    "detailedExplanation": "A pariah is treated as an outsider, often after a scandal or because of prejudice. The word can also describe a nation or company that others refuse to deal with.",
+    "example": "After the scandal, the once respected banker became a social pariah.",
+    "sentenceExplanation": "After the scandal, people avoided the banker who had once been respected.",
+    "synonyms": [
+      "outcast",
+      "exile",
+      "untouchable",
+      "reject"
+    ],
+    "antonyms": [
+      "insider"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for people, groups, or states that are shunned by the wider community.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0025",
+    "word": "parity",
+    "pronunciation": "/ˈpærəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The state of being equal in status, amount, or value.",
+    "bengaliMeaning": "সমতা",
+    "detailedExplanation": "Parity is formal equality between two sides, whether in pay, power, or value. It appears often in debates about gender pay gaps, currency exchange, and fair representation.",
+    "example": "The union demanded pay parity between the two branches of the company.",
+    "sentenceExplanation": "The union wanted workers in both branches to receive equal pay.",
+    "synonyms": [
+      "equality",
+      "equivalence",
+      "balance",
+      "sameness"
+    ],
+    "antonyms": [
+      "disparity",
+      "inequality",
+      "imbalance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in economics, law, and social policy for equal treatment or equal value.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0026",
+    "word": "parlance",
+    "pronunciation": "/ˈpɑːləns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The language or vocabulary used by a particular group.",
+    "bengaliMeaning": "বিশেষ গোষ্ঠীর ভাষা; চলিত পরিভাষা",
+    "detailedExplanation": "Parlance refers to the shared way of speaking within a profession or community. The phrase in common parlance means in ordinary everyday language.",
+    "example": "In legal parlance, the word party means someone involved in a case.",
+    "sentenceExplanation": "In the special language of law, party refers to a person involved in a case.",
+    "synonyms": [
+      "jargon",
+      "idiom",
+      "terminology",
+      "vernacular"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal writing about professional vocabulary and ordinary versus specialized language.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0027",
+    "word": "paroxysm",
+    "pronunciation": "/ˈpærəksɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sudden violent outburst of emotion or activity.",
+    "bengaliMeaning": "আবেগের আকস্মিক তীব্র বিস্ফোরণ",
+    "detailedExplanation": "A paroxysm is a sharp, uncontrolled fit, whether of coughing, laughter, rage, or violence. It suggests a brief but intense peak rather than a steady mood.",
+    "example": "A paroxysm of laughter swept through the audience during the skit.",
+    "sentenceExplanation": "The audience suddenly burst into uncontrollable laughter during the comedy sketch.",
+    "synonyms": [
+      "outburst",
+      "fit",
+      "spasm",
+      "convulsion"
+    ],
+    "antonyms": [
+      "calm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for sudden fits of emotion, illness, or violence in narrative and medical writing.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0028",
+    "word": "passable",
+    "pronunciation": "/ˈpɑːsəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Just good enough to be accepted.",
+    "bengaliMeaning": "মোটামুটি গ্রহণযোগ্য",
+    "detailedExplanation": "Passable describes something that meets a minimum standard without being impressive. It often carries faint praise, as when a meal is passable but nothing special.",
+    "example": "He speaks passable French, enough for travel but not for business.",
+    "sentenceExplanation": "His French is good enough for travel but not for work.",
+    "synonyms": [
+      "adequate",
+      "acceptable",
+      "tolerable",
+      "mediocre"
+    ],
+    "antonyms": [
+      "excellent",
+      "outstanding",
+      "unacceptable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Everyday and academic use for skills or quality that are merely adequate.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0029",
+    "word": "passive",
+    "pronunciation": "/ˈpæsɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Accepting things without active response or resistance.",
+    "bengaliMeaning": "নিষ্ক্রিয়",
+    "detailedExplanation": "Passive describes a person or attitude that receives events without acting or objecting. In grammar it names sentences where the subject is acted upon, as in the report was written.",
+    "example": "Voters cannot remain passive while local services are being cut.",
+    "sentenceExplanation": "Voters should not simply accept the loss of local services without acting.",
+    "synonyms": [
+      "inactive",
+      "submissive",
+      "inert",
+      "compliant"
+    ],
+    "antonyms": [
+      "active",
+      "assertive",
+      "aggressive"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for behavior, learning styles, and grammar, often with mild criticism.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0030",
+    "word": "pastoral",
+    "pronunciation": "/ˈpɑːstərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the countryside and simple rural life.",
+    "bengaliMeaning": "গ্রামীণ; পল্লীজীবনসংক্রান্ত",
+    "detailedExplanation": "Pastoral describes an idealized picture of country life, often with shepherds, fields, and calm. In art and literature it is a deliberate contrast to busy urban existence.",
+    "example": "The painting offers a pastoral scene of shepherds resting beside a stream.",
+    "sentenceExplanation": "The painting shows a peaceful country scene with shepherds resting by a stream.",
+    "synonyms": [
+      "rural",
+      "rustic",
+      "bucolic",
+      "idyllic"
+    ],
+    "antonyms": [
+      "urban",
+      "metropolitan"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in literature, art, and descriptions of peaceful countryside settings.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0031",
+    "word": "pathetic",
+    "pronunciation": "/pəˈθetɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Arousing pity, or so inadequate as to be contemptible.",
+    "bengaliMeaning": "করুণ; নিকৃষ্ট",
+    "detailedExplanation": "Pathetic can express genuine sympathy for someone suffering, but in modern use it more often means pitifully weak. Tone is crucial, since the word can sound cruel when aimed at a person.",
+    "example": "The team's pathetic defense allowed three goals in ten minutes.",
+    "sentenceExplanation": "The team defended so badly that it gave up three goals quickly.",
+    "synonyms": [
+      "pitiful",
+      "miserable",
+      "lamentable",
+      "sorry"
+    ],
+    "antonyms": [
+      "admirable",
+      "impressive"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday criticism of weak efforts, though it can also describe something genuinely moving.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0032",
+    "word": "patrimony",
+    "pronunciation": "/ˈpætrɪməni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Property or values inherited from one's father or ancestors.",
+    "bengaliMeaning": "পৈতৃক সম্পদ; উত্তরাধিকার",
+    "detailedExplanation": "Patrimony refers to an inheritance passed down through family lines, including land, money, or cultural traditions. It is more formal and narrower than heritage, which can belong to a whole society.",
+    "example": "He sold the family estate that had been part of his patrimony.",
+    "sentenceExplanation": "He sold the inherited family land that had come from his ancestors.",
+    "synonyms": [
+      "inheritance",
+      "heritage",
+      "legacy",
+      "birthright"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal and legal writing about inherited property, family wealth, and tradition.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0033",
+    "word": "pauper",
+    "pronunciation": "/ˈpɔːpə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very poor person with no means of support.",
+    "bengaliMeaning": "নিঃস্ব ব্যক্তি",
+    "detailedExplanation": "A pauper is someone entirely without money or resources, often dependent on charity. The word is old-fashioned and formal, and can sound harsh if used carelessly about real people.",
+    "example": "The novel follows a pauper who rises to become a wealthy merchant.",
+    "sentenceExplanation": "The story is about a very poor man who becomes a rich trader.",
+    "synonyms": [
+      "beggar",
+      "indigent",
+      "destitute person",
+      "have-not"
+    ],
+    "antonyms": [
+      "millionaire",
+      "wealthy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary, historical, and legal contexts describing extreme poverty.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0034",
+    "word": "patron",
+    "pronunciation": "/ˈpeɪtrən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who supports an artist or cause with money.",
+    "bengaliMeaning": "পৃষ্ঠপোষক",
+    "detailedExplanation": "A patron provides financial or moral support, especially to artists, writers, or institutions. The word can also mean a regular customer, but the supporting sense is the one tested in reading passages.",
+    "example": "A wealthy patron paid for the young sculptor's studio and materials.",
+    "sentenceExplanation": "A rich supporter paid for the young artist's workspace and supplies.",
+    "synonyms": [
+      "sponsor",
+      "benefactor",
+      "backer",
+      "supporter"
+    ],
+    "antonyms": [
+      "opponent",
+      "detractor"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in arts funding, charity, and historical accounts of artistic sponsorship.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0035",
+    "word": "parable",
+    "pronunciation": "/ˈpærəbl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A short story told to teach a moral lesson.",
+    "bengaliMeaning": "নীতিকথামূলক গল্প",
+    "detailedExplanation": "A parable is a brief narrative whose events point to a moral or spiritual truth. It is simpler than an allegory, where every detail carries a hidden symbolic meaning.",
+    "example": "The teacher used a parable about two farmers to explain patience.",
+    "sentenceExplanation": "The teacher told a short moral story about two farmers to teach patience.",
+    "synonyms": [
+      "fable",
+      "allegory",
+      "tale",
+      "moral story"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Religious teaching, literature, and speeches that use simple stories to make a point.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0036",
+    "word": "paralyze",
+    "pronunciation": "/ˈpærəlaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make unable to move or act.",
+    "bengaliMeaning": "অচল করে দেওয়া; পক্ষাঘাতগ্রস্ত করা",
+    "detailedExplanation": "Paralyze can describe actual loss of movement in the body or, figuratively, a system or person frozen by fear or confusion. The figurative use is common in news about strikes and crises.",
+    "example": "Heavy snow paralyzed the city's transport network for two days.",
+    "sentenceExplanation": "The heavy snow stopped the city's transport system completely for two days.",
+    "synonyms": [
+      "immobilize",
+      "cripple",
+      "freeze",
+      "disable"
+    ],
+    "antonyms": [
+      "energize",
+      "mobilize"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for physical paralysis and for systems stopped by fear, strikes, or bad weather.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0037",
+    "word": "peculiar",
+    "pronunciation": "/pɪˈkjuːliə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strange in a way that is noticeable or unsettling.",
+    "bengaliMeaning": "অদ্ভুত; অস্বাভাবিক",
+    "detailedExplanation": "Peculiar describes something odd enough to attract attention, often with a hint of suspicion. It is milder than bizarre and can apply to smells, habits, or behavior.",
+    "example": "A peculiar smell in the basement made the inspectors suspicious.",
+    "sentenceExplanation": "An odd smell in the basement caused the inspectors to become suspicious.",
+    "synonyms": [
+      "odd",
+      "strange",
+      "curious",
+      "unusual"
+    ],
+    "antonyms": [
+      "ordinary",
+      "normal",
+      "usual"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday descriptions of strange details, smells, or behavior that seem out of place.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0038",
+    "word": "pedagogical",
+    "pronunciation": "/ˌpedəˈɡɒdʒɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to teaching and the methods used in education.",
+    "bengaliMeaning": "শিক্ষণসংক্রান্ত",
+    "detailedExplanation": "Pedagogical describes the theory and practice of teaching, including classroom methods and the choices teachers make. It is a formal term found in education research and school policy.",
+    "example": "The review praised the textbook's pedagogical design but criticized its dull examples.",
+    "sentenceExplanation": "The review liked how the textbook was structured for teaching but found the examples boring.",
+    "synonyms": [
+      "educational",
+      "instructional",
+      "teaching",
+      "didactic"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Formal discussion of teaching methods, curriculum design, and teacher training.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0039",
+    "word": "pedantic",
+    "pronunciation": "/pɪˈdæntɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Overly concerned with minor details or formal rules.",
+    "bengaliMeaning": "অতিরিক্ত খুঁটিনাটি-সচেতন",
+    "detailedExplanation": "A pedantic person corrects small points or insists on technical accuracy in ways that annoy others. The word criticizes misplaced precision, not genuine expertise.",
+    "example": "His pedantic correction about the date derailed the entire meeting.",
+    "sentenceExplanation": "His unnecessary correction about the date stopped the meeting from moving forward.",
+    "synonyms": [
+      "fussy",
+      "nitpicking",
+      "bookish",
+      "pompous"
+    ],
+    "antonyms": [
+      "relaxed",
+      "broad-minded"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used to criticize people who focus on trivial accuracy instead of the main point.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0040",
+    "word": "pedestrian",
+    "pronunciation": "/pəˈdestriən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Dull and uninspired; lacking imagination.",
+    "bengaliMeaning": "নীরস; সাধারণ",
+    "detailedExplanation": "As an adjective, pedestrian means ordinary and lacking imagination, especially in writing or performance. It is a common word in reviews that find a work technically competent but boring.",
+    "example": "The plot was pedestrian, and critics predicted the film would be forgotten.",
+    "sentenceExplanation": "The story was dull and unimaginative, so critics expected the film to be forgotten.",
+    "synonyms": [
+      "dull",
+      "unimaginative",
+      "prosaic",
+      "banal"
+    ],
+    "antonyms": [
+      "imaginative",
+      "exciting"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in reviews and criticism for uninspired art, writing, or performance.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0041",
+    "word": "peerless",
+    "pronunciation": "/ˈpɪələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Better than all others of its kind.",
+    "bengaliMeaning": "অতুলনীয়",
+    "detailedExplanation": "Peerless means having no equal, and it is used as strong praise for skill or quality. It appears more in formal writing than in speech.",
+    "example": "Her peerless command of Arabic made her the ideal translator for the delegation.",
+    "sentenceExplanation": "Her unmatched skill in Arabic made her the best translator for the group.",
+    "synonyms": [
+      "incomparable",
+      "unmatched",
+      "unrivaled",
+      "supreme"
+    ],
+    "antonyms": [
+      "ordinary",
+      "inferior"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal praise for exceptional skill or quality that has no rival.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0042",
+    "word": "pejorative",
+    "pronunciation": "/pɪˈdʒɒrətɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Expressing disapproval or contempt.",
+    "bengaliMeaning": "অবমাননাকর",
+    "detailedExplanation": "A pejorative word or tone belittles its target, often through a label that carries a sneer. The term is common in discussions of language, politics, and insulting names.",
+    "example": "The label became pejorative once opponents began using it as an insult.",
+    "sentenceExplanation": "The name turned insulting after opponents started using it to show contempt.",
+    "synonyms": [
+      "derogatory",
+      "disparaging",
+      "belittling",
+      "insulting"
+    ],
+    "antonyms": [
+      "complimentary",
+      "flattering"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in linguistics and political writing about insulting or loaded language.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0043",
+    "word": "pellucid",
+    "pronunciation": "/pəˈluːsɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very clear and easy to understand.",
+    "bengaliMeaning": "স্বচ্ছ; সুস্পষ্ট",
+    "detailedExplanation": "Pellucid describes writing or speech that is transparently clear, with no confusion or hidden meaning. It can also describe literally clear water or glass.",
+    "example": "Her pellucid prose made a difficult legal ruling understandable to ordinary readers.",
+    "sentenceExplanation": "Her very clear writing helped ordinary readers understand a complicated court decision.",
+    "synonyms": [
+      "lucid",
+      "transparent",
+      "clear",
+      "limpid"
+    ],
+    "antonyms": [
+      "opaque",
+      "murky",
+      "obscure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and academic praise for exceptionally clear explanation or style.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0044",
+    "word": "penchant",
+    "pronunciation": "/ˈpenʃənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A strong liking for something or a tendency to do it.",
+    "bengaliMeaning": "প্রবল ঝোঁক; অনুরাগ",
+    "detailedExplanation": "A penchant is a habitual taste or inclination, often for something slightly risky or unusual. It is followed by for, as in a penchant for gambling.",
+    "example": "The director has a penchant for casting unknown actors in major roles.",
+    "sentenceExplanation": "The director strongly likes giving important parts to actors nobody knows.",
+    "synonyms": [
+      "fondness",
+      "liking",
+      "inclination",
+      "predilection"
+    ],
+    "antonyms": [
+      "aversion",
+      "dislike"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for strong personal tastes and habits, often in profiles and reviews.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0045",
+    "word": "penitent",
+    "pronunciation": "/ˈpenɪtənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Feeling sorry for wrongdoing and willing to make amends.",
+    "bengaliMeaning": "অনুতপ্ত",
+    "detailedExplanation": "Penitent describes sincere regret for a wrong, usually with a wish to repair the harm. It is more formal and inward than sorry and often appears in religious or legal contexts.",
+    "example": "The penitent thief returned the stolen money and apologized to the shopkeeper.",
+    "sentenceExplanation": "The thief felt real regret, gave back the money, and said sorry to the shopkeeper.",
+    "synonyms": [
+      "remorseful",
+      "contrite",
+      "repentant",
+      "sorry"
+    ],
+    "antonyms": [
+      "unrepentant",
+      "shameless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Religious, legal, and literary contexts involving guilt and apology.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0046",
+    "word": "pensive",
+    "pronunciation": "/ˈpensɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deeply thoughtful, often with a hint of sadness.",
+    "bengaliMeaning": "চিন্তামগ্ন",
+    "detailedExplanation": "Pensive describes someone quiet and absorbed in thought, usually with a serious or wistful mood. It suggests reflection rather than active problem-solving.",
+    "example": "She sat pensive by the window, replaying the conversation in her mind.",
+    "sentenceExplanation": "She sat quietly thinking, going over the conversation again in her head.",
+    "synonyms": [
+      "thoughtful",
+      "reflective",
+      "contemplative",
+      "wistful"
+    ],
+    "antonyms": [
+      "carefree",
+      "thoughtless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary descriptions of quiet, serious reflection and mood.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0047",
+    "word": "penurious",
+    "pronunciation": "/pəˈnjʊəriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely poor, or extremely unwilling to spend money.",
+    "bengaliMeaning": "নিঃস্ব; অতি কৃপণ",
+    "detailedExplanation": "Penurious can mean living in severe poverty or being miserly, depending on context. The second sense overlaps with parsimonious but is less common and more literary.",
+    "example": "The penurious family reused everything and rarely bought new clothes.",
+    "sentenceExplanation": "The very poor family reused all their belongings and seldom purchased new clothes.",
+    "synonyms": [
+      "impoverished",
+      "destitute",
+      "miserly",
+      "stingy"
+    ],
+    "antonyms": [
+      "wealthy",
+      "generous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal or literary descriptions of extreme poverty or excessive thrift.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0048",
+    "word": "perceptive",
+    "pronunciation": "/pəˈseptɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Quick to notice and understand things that others miss.",
+    "bengaliMeaning": "তীক্ষ্ণদৃষ্টিসম্পন্ন",
+    "detailedExplanation": "A perceptive person reads situations accurately, picking up on subtle cues and underlying feelings. The word praises insight rather than formal intelligence.",
+    "example": "Her perceptive questions revealed the weakness in the company's expansion plan.",
+    "sentenceExplanation": "Her insightful questions exposed a flaw in the company's plan to grow.",
+    "synonyms": [
+      "insightful",
+      "discerning",
+      "observant",
+      "astute"
+    ],
+    "antonyms": [
+      "obtuse",
+      "oblivious"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Praise for people who notice subtle details and understand situations quickly.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0049",
+    "word": "peremptory",
+    "pronunciation": "/pəˈremptəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Insisting on obedience and allowing no refusal or discussion.",
+    "bengaliMeaning": "অখণ্ডনীয় আদেশমূলক",
+    "detailedExplanation": "A peremptory command or tone is abrupt and expects immediate compliance. It can also describe a legal order that ends discussion rather than inviting argument.",
+    "example": "His peremptory order to leave the room silenced every objection.",
+    "sentenceExplanation": "His commanding order to leave the room stopped everyone from arguing.",
+    "synonyms": [
+      "imperious",
+      "dictatorial",
+      "commanding",
+      "brusque"
+    ],
+    "antonyms": [
+      "hesitant",
+      "deferential"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for arrogant commands in workplace, legal, and political settings.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0050",
+    "word": "perennial",
+    "pronunciation": "/pəˈreniəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lasting for a long time or recurring year after year.",
+    "bengaliMeaning": "চিরস্থায়ী; প্রতি বছর ফিরে আসা",
+    "detailedExplanation": "Perennial describes problems, plants, or interests that keep returning or endure. In gardening it names plants that live for several years, contrasting with annuals.",
+    "example": "Traffic congestion is a perennial complaint among residents of the city.",
+    "sentenceExplanation": "Residents have complained about traffic jams year after year.",
+    "synonyms": [
+      "enduring",
+      "recurring",
+      "persistent",
+      "perpetual"
+    ],
+    "antonyms": [
+      "fleeting",
+      "temporary"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for recurring problems, enduring themes, and long-lived plants.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0051",
+    "word": "perfidy",
+    "pronunciation": "/ˈpɜːfədi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Deliberate betrayal of trust or loyalty.",
+    "bengaliMeaning": "বিশ্বাসঘাতকতা",
+    "detailedExplanation": "Perfidy is treachery that breaks a solemn promise or alliance. It is stronger and more formal than betrayal and often implies deceit as well as disloyalty.",
+    "example": "The general's perfidy cost the alliance its most trusted commander.",
+    "sentenceExplanation": "The general's betrayal made the alliance lose the commander it trusted most.",
+    "synonyms": [
+      "treachery",
+      "betrayal",
+      "duplicity",
+      "disloyalty"
+    ],
+    "antonyms": [
+      "loyalty",
+      "fidelity",
+      "faithfulness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal and literary accounts of betrayal in politics, war, and personal trust.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0052",
+    "word": "perfunctory",
+    "pronunciation": "/pəˈfʌŋktəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done quickly with little care or interest.",
+    "bengaliMeaning": "দায়সারা",
+    "detailedExplanation": "A perfunctory action meets the minimum requirement without genuine attention. It often describes inspections, apologies, or greetings that are carried out only because they are expected.",
+    "example": "The guard gave the truck a perfunctory glance and waved it through.",
+    "sentenceExplanation": "The guard looked at the truck only briefly and carelessly let it pass.",
+    "synonyms": [
+      "cursory",
+      "hasty",
+      "superficial",
+      "token"
+    ],
+    "antonyms": [
+      "thorough",
+      "careful",
+      "diligent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used to criticize routine actions performed without real care or commitment.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0053",
+    "word": "peril",
+    "pronunciation": "/ˈperəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Serious danger or the risk of harm.",
+    "bengaliMeaning": "বিপদ; ঝুঁকি",
+    "detailedExplanation": "Peril is a formal or literary word for grave danger, often of death or disaster. It appears in phrases like in peril and at one's peril.",
+    "example": "The villagers were warned that the rising river put them in peril.",
+    "sentenceExplanation": "Officials warned the villagers that the rising river was dangerous for them.",
+    "synonyms": [
+      "danger",
+      "hazard",
+      "risk",
+      "jeopardy"
+    ],
+    "antonyms": [
+      "safety",
+      "security"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Formal warnings and dramatic accounts of serious danger.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0054",
+    "word": "peripatetic",
+    "pronunciation": "/ˌperɪpəˈtetɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Traveling from place to place, especially for work.",
+    "bengaliMeaning": "ভ্রমণশীল; একস্থান থেকে অন্যস্থানে ঘোরা",
+    "detailedExplanation": "Peripatetic describes a way of life or job that keeps moving between locations. It can sound neutral or slightly romantic, unlike homeless or unstable.",
+    "example": "As a peripatetic consultant, she spent more nights in hotels than at home.",
+    "sentenceExplanation": "Because her job kept moving her between places, she slept in hotels more than at home.",
+    "synonyms": [
+      "itinerant",
+      "nomadic",
+      "wandering",
+      "roving"
+    ],
+    "antonyms": [
+      "settled",
+      "stationary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of traveling professionals, nomadic groups, and restless lifestyles.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0055",
+    "word": "peripheral",
+    "pronunciation": "/pəˈrɪfərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the edge, or of minor importance.",
+    "bengaliMeaning": "প্রান্তিক; গৌণ",
+    "detailedExplanation": "Peripheral things sit at the outer boundary or matter less than the central issue. In anatomy and computing it refers to outer parts or attached devices, while in argument it means secondary.",
+    "example": "The report buried its main finding in a peripheral discussion of office costs.",
+    "sentenceExplanation": "The report hid its key conclusion inside a less important section about office expenses.",
+    "synonyms": [
+      "marginal",
+      "minor",
+      "secondary",
+      "outer"
+    ],
+    "antonyms": [
+      "central",
+      "core",
+      "essential"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in analysis and argument for secondary issues, and in technology for attached devices.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0056",
+    "word": "perish",
+    "pronunciation": "/ˈperɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To die or be destroyed, especially in a violent or sudden way.",
+    "bengaliMeaning": "মারা যাওয়া; ধ্বংস হওয়া",
+    "detailedExplanation": "Perish is a formal word for dying or being ruined, often used for groups in disasters. It also appears in the fixed phrase perish the thought, meaning I hope that never happens.",
+    "example": "Thousands of crops perished in the drought before any rain arrived.",
+    "sentenceExplanation": "The drought destroyed thousands of crops before rain finally came.",
+    "synonyms": [
+      "die",
+      "expire",
+      "vanish",
+      "decay"
+    ],
+    "antonyms": [
+      "survive",
+      "thrive"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Formal writing about disasters, extinction, and destruction, and in fixed expressions.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0057",
+    "word": "perjury",
+    "pronunciation": "/ˈpɜːdʒəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The crime of lying under oath in a court of law.",
+    "bengaliMeaning": "শপথভঙ্গ; মিথ্যা সাক্ষ্য দেওয়া",
+    "detailedExplanation": "Perjury is a specific legal offense: giving false testimony after swearing to tell the truth. It is more serious than ordinary lying because it damages the legal system.",
+    "example": "The witness was charged with perjury after her two statements contradicted each other.",
+    "sentenceExplanation": "The witness faced criminal charges for lying under oath because her statements did not match.",
+    "synonyms": [
+      "false testimony",
+      "lying under oath",
+      "false swearing"
+    ],
+    "antonyms": [
+      "truthfulness",
+      "honesty"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Legal reporting and courtroom drama involving false testimony.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0058",
+    "word": "permeate",
+    "pronunciation": "/ˈpɜːmieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To spread through every part of something.",
+    "bengaliMeaning": "সর্বত্র ছড়িয়ে পড়া; ব্যাপ্ত হওয়া",
+    "detailedExplanation": "Permeate describes a substance, smell, or feeling spreading into every corner of a space or group. It suggests thorough penetration rather than a light surface presence.",
+    "example": "The smell of fresh bread permeated the entire apartment building.",
+    "sentenceExplanation": "The scent of newly baked bread spread through every part of the building.",
+    "synonyms": [
+      "pervade",
+      "saturate",
+      "infuse",
+      "suffuse"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for smells, moisture, ideas, and moods that spread completely through something.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0059",
+    "word": "pernicious",
+    "pronunciation": "/pəˈnɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Harmful in a gradual way that is hard to notice.",
+    "bengaliMeaning": "ধীরে ধীরে ক্ষতিকর; সর্বনাশা",
+    "detailedExplanation": "Pernicious describes damage that works quietly and spreads, like a harmful rumor or a bad habit. It is stronger than unhealthy because it implies serious, often hidden, harm.",
+    "example": "The pernicious rumor spread for months before anyone checked the facts.",
+    "sentenceExplanation": "The harmful rumor circulated for months before people verified whether it was true.",
+    "synonyms": [
+      "harmful",
+      "destructive",
+      "insidious",
+      "deleterious"
+    ],
+    "antonyms": [
+      "beneficial",
+      "harmless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for hidden or slowly spreading harm in health, politics, and social commentary.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0060",
+    "word": "perpetual",
+    "pronunciation": "/pəˈpetʃuəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Never ending, or happening again and again.",
+    "bengaliMeaning": "চিরন্তন; অবিরাম",
+    "detailedExplanation": "Perpetual describes something that does not stop or that repeats endlessly. It can be neutral, as in perpetual motion, or critical, as in perpetual excuses.",
+    "example": "The office seemed to be in a state of perpetual reorganization.",
+    "sentenceExplanation": "The office appeared to be reorganizing itself again and again without end.",
+    "synonyms": [
+      "endless",
+      "constant",
+      "continual",
+      "unending"
+    ],
+    "antonyms": [
+      "temporary",
+      "intermittent"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for endless processes, repeated problems, and lasting conditions.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0061",
+    "word": "perplex",
+    "pronunciation": "/pəˈpleks/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To confuse someone completely.",
+    "bengaliMeaning": "হতবুদ্ধি করা",
+    "detailedExplanation": "To perplex is to puzzle someone so deeply that they cannot find an explanation. It is stronger than confuse and often describes problems or behavior that resist clear understanding.",
+    "example": "The sudden change in the company's policy perplexed even senior managers.",
+    "sentenceExplanation": "Even senior managers could not understand why the company's policy changed suddenly.",
+    "synonyms": [
+      "confuse",
+      "baffle",
+      "puzzle",
+      "bewilder"
+    ],
+    "antonyms": [
+      "clarify",
+      "enlighten"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used when a problem, decision, or behavior leaves people unable to understand it.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0062",
+    "word": "persecute",
+    "pronunciation": "/ˈpɜːsɪkjuːt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To treat someone cruelly because of their beliefs or identity.",
+    "bengaliMeaning": "নির্যাতন করা",
+    "detailedExplanation": "Persecute means to oppress people systematically for their religion, politics, ethnicity, or other identity. It is more serious than harass and usually implies ongoing, organized cruelty.",
+    "example": "The regime persecuted journalists who reported on corruption.",
+    "sentenceExplanation": "The government cruelly targeted journalists who wrote about corruption.",
+    "synonyms": [
+      "oppress",
+      "torment",
+      "harass",
+      "victimize"
+    ],
+    "antonyms": [
+      "protect",
+      "shelter"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in human rights reporting and historical accounts of systematic oppression.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0063",
+    "word": "perseverance",
+    "pronunciation": "/ˌpɜːsɪˈvɪərəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Continued effort to achieve something despite difficulty or delay.",
+    "bengaliMeaning": "অধ্যবসায়",
+    "detailedExplanation": "Perseverance is steady persistence in the face of obstacles, especially over a long period. It praises character and effort rather than talent or luck.",
+    "example": "Her perseverance through years of rejection finally earned her a publishing deal.",
+    "sentenceExplanation": "She kept trying despite years of rejection and at last got a book contract.",
+    "synonyms": [
+      "persistence",
+      "tenacity",
+      "diligence",
+      "determination"
+    ],
+    "antonyms": [
+      "laziness",
+      "surrender"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Praise for long-term effort in education, careers, and difficult personal goals.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0064",
+    "word": "persistent",
+    "pronunciation": "/pəˈsɪstənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Continuing firmly despite obstacles or opposition.",
+    "bengaliMeaning": "অবিরাম; অধ্যবসায়ী",
+    "detailedExplanation": "Persistent can praise someone who keeps trying, or describe something that refuses to go away, like a persistent cough. The tone depends on whether the continuation is admirable or annoying.",
+    "example": "Her persistent questioning eventually forced the agency to release the documents.",
+    "sentenceExplanation": "She kept asking questions until the agency finally made the documents public.",
+    "synonyms": [
+      "tenacious",
+      "dogged",
+      "relentless",
+      "enduring"
+    ],
+    "antonyms": [
+      "fleeting",
+      "yielding"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for determined people and for problems or symptoms that will not stop.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0065",
+    "word": "perspicacious",
+    "pronunciation": "/ˌpɜːspɪˈkeɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having a sharp understanding of things that are not obvious.",
+    "bengaliMeaning": "তীক্ষ্ণবুদ্ধিসম্পন্ন",
+    "detailedExplanation": "Perspicacious describes a mind that sees through confusion to the essential point. It is close to perceptive but more formal and suggests analytical depth.",
+    "example": "The perspicacious analyst predicted the market crash months before it happened.",
+    "sentenceExplanation": "The sharp-minded analyst forecast the market collapse months in advance.",
+    "synonyms": [
+      "astute",
+      "discerning",
+      "insightful",
+      "shrewd"
+    ],
+    "antonyms": [
+      "obtuse",
+      "naive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal praise for unusually sharp analysis in academia, business, and journalism.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0066",
+    "word": "pertinent",
+    "pronunciation": "/ˈpɜːtɪnənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Directly relevant to the matter being discussed.",
+    "bengaliMeaning": "প্রাসঙ্গিক",
+    "detailedExplanation": "Pertinent means connected to the point at hand in a way that matters. A pertinent question moves a discussion forward, while an irrelevant one wastes time.",
+    "example": "The lawyer asked several pertinent questions about the contract's unusual payment terms.",
+    "sentenceExplanation": "The lawyer asked relevant questions about the strange payment conditions in the contract.",
+    "synonyms": [
+      "relevant",
+      "applicable",
+      "germane",
+      "related"
+    ],
+    "antonyms": [
+      "irrelevant",
+      "unrelated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal discussion, law, and academic writing about relevant evidence or remarks.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0067",
+    "word": "perturb",
+    "pronunciation": "/pəˈtɜːb/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To disturb or worry someone, often slightly.",
+    "bengaliMeaning": "বিচলিত করা",
+    "detailedExplanation": "To perturb is to upset someone's calm or confidence, sometimes only mildly. In science it can also mean a small disturbance in a system or orbit.",
+    "example": "The unexpected delay did not perturb the experienced traveler at all.",
+    "sentenceExplanation": "The experienced traveler was not at all worried by the unexpected delay.",
+    "synonyms": [
+      "disturb",
+      "unsettle",
+      "agitate",
+      "trouble"
+    ],
+    "antonyms": [
+      "calm",
+      "soothe"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for emotional disturbance and, in science, for small changes in a system.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0068",
+    "word": "peruse",
+    "pronunciation": "/pəˈruːz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To read something carefully and thoroughly.",
+    "bengaliMeaning": "মনোযোগ দিয়ে পড়া",
+    "detailedExplanation": "Traditionally peruse means to read with care, though many speakers now use it loosely for browsing. In GRE reading, the careful sense is the one usually intended.",
+    "example": "She perused the contract for an hour before signing anything.",
+    "sentenceExplanation": "She read the contract carefully for an hour before she signed it.",
+    "synonyms": [
+      "scrutinize",
+      "study",
+      "examine",
+      "read"
+    ],
+    "antonyms": [
+      "skim",
+      "ignore"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about careful reading of documents, reports, and literature.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0069",
+    "word": "pervade",
+    "pronunciation": "/pəˈveɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To spread through and be present in every part of something.",
+    "bengaliMeaning": "ব্যাপ্ত হওয়া; সর্বত্র বিরাজ করা",
+    "detailedExplanation": "Pervade is close to permeate but often used for abstract things like fear, optimism, or corruption filling a group or era. It suggests a mood or influence present everywhere.",
+    "example": "A sense of distrust pervaded the negotiations after the earlier betrayal.",
+    "sentenceExplanation": "Distrust was present everywhere in the talks after the earlier betrayal.",
+    "synonyms": [
+      "permeate",
+      "suffuse",
+      "saturate",
+      "fill"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for moods, attitudes, and influences that fill a place, group, or period.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0070",
+    "word": "pessimistic",
+    "pronunciation": "/ˌpesɪˈmɪstɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Expecting bad outcomes or focusing on the negative.",
+    "bengaliMeaning": "হতাশাবাদী",
+    "detailedExplanation": "A pessimistic person expects things to go wrong and tends to emphasize risks. The word describes an outlook, not necessarily a proven prediction.",
+    "example": "Economists grew pessimistic after the third month of falling sales.",
+    "sentenceExplanation": "After sales dropped for three months, economists began expecting bad results.",
+    "synonyms": [
+      "negative",
+      "cynical",
+      "gloomy",
+      "despairing"
+    ],
+    "antonyms": [
+      "optimistic",
+      "hopeful"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday and journalistic descriptions of outlooks on the economy, health, or the future.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0071",
+    "word": "pestilence",
+    "pronunciation": "/ˈpestɪləns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A deadly infectious disease that spreads quickly.",
+    "bengaliMeaning": "মহামারী; মড়ক",
+    "detailedExplanation": "Pestilence is an old word for a devastating epidemic, often with a biblical or historical tone. It appears in accounts of plagues and in figurative warnings about moral or social decay.",
+    "example": "Historical records describe a pestilence that emptied entire villages.",
+    "sentenceExplanation": "Old documents tell of a deadly disease that left whole villages empty.",
+    "synonyms": [
+      "plague",
+      "epidemic",
+      "disease",
+      "scourge"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Historical, literary, and religious writing about epidemics and widespread disaster.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0072",
+    "word": "petty",
+    "pronunciation": "/ˈpeti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Of little importance; trivial.",
+    "bengaliMeaning": "তুচ্ছ",
+    "detailedExplanation": "Petty describes small concerns that should not matter much. It often criticizes people who turn a minor issue into a serious dispute or who use small power unkindly.",
+    "example": "The dispute began over a petty detail and soon became personal.",
+    "sentenceExplanation": "The argument started about a trivial detail and quickly turned into a personal fight.",
+    "synonyms": [
+      "trivial",
+      "minor",
+      "insignificant",
+      "trifling"
+    ],
+    "antonyms": [
+      "important",
+      "significant"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for trivial matters and for small-minded behavior in work and politics.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0073",
+    "word": "petulant",
+    "pronunciation": "/ˈpetjələnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Childishly sulky or bad-tempered when annoyed.",
+    "bengaliMeaning": "খিটখিটে; বিরক্ত",
+    "detailedExplanation": "Petulant describes an adult or child who reacts to frustration with sulking or irritation. It criticizes immaturity rather than real anger.",
+    "example": "The actor gave a petulant reply when asked about the film's poor reviews.",
+    "sentenceExplanation": "The actor answered in a sulky, childish way when questioned about the bad reviews.",
+    "synonyms": [
+      "sulky",
+      "irritable",
+      "peevish",
+      "moody"
+    ],
+    "antonyms": [
+      "cheerful",
+      "patient"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of childish irritation in adults, especially in public or professional settings.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0074",
+    "word": "peccadillo",
+    "pronunciation": "/ˌpekəˈdɪləʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small, minor fault or offense.",
+    "bengaliMeaning": "সামান্য ত্রুটি",
+    "detailedExplanation": "A peccadillo is a trivial wrongdoing, often one that is forgiven or overlooked. It is used to put a fault in proportion, sometimes to excuse behavior that others take seriously.",
+    "example": "The biography treats his youthful peccadilloes with gentle humor.",
+    "sentenceExplanation": "The life story describes his minor youthful faults in a kindly, amusing way.",
+    "synonyms": [
+      "minor fault",
+      "slip",
+      "indiscretion",
+      "lapse"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and conversational use for small personal faults that are easily forgiven.",
+    "greRelevance": "Low",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0075",
+    "word": "penance",
+    "pronunciation": "/ˈpenəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Voluntary self-punishment to show sorrow for wrongdoing.",
+    "bengaliMeaning": "প্রায়শ্চিত্ত",
+    "detailedExplanation": "Penance is an act of self-discipline or service performed to express regret and seek forgiveness. It is strongly associated with religious practice but can also describe any self-imposed repayment for a wrong.",
+    "example": "As penance for missing the meeting, he volunteered to write the minutes.",
+    "sentenceExplanation": "To make up for missing the meeting, he offered to write the official notes.",
+    "synonyms": [
+      "atonement",
+      "repentance",
+      "contrition",
+      "reparation"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Religious contexts and figurative descriptions of making amends for a fault.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0076",
+    "word": "pertinacious",
+    "pronunciation": "/ˌpɜːtɪˈneɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Stubbornly persistent in holding to a purpose or opinion.",
+    "bengaliMeaning": "একগুঁয়ে; অবিচল",
+    "detailedExplanation": "Pertinacious describes determination that refuses to let go, sometimes admirably and sometimes annoyingly. It is stronger and more formal than persistent and often hints at stubbornness.",
+    "example": "Her pertinacious lobbying kept the issue on the council's agenda for years.",
+    "sentenceExplanation": "Her stubborn campaigning kept the issue before the council for many years.",
+    "synonyms": [
+      "tenacious",
+      "dogged",
+      "obstinate",
+      "unyielding"
+    ],
+    "antonyms": [
+      "irresolute",
+      "yielding"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal descriptions of stubborn persistence in debate, advocacy, or negotiation.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0077",
+    "word": "pecuniary",
+    "pronunciation": "/pɪˈkjuːniəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to money or financial matters.",
+    "bengaliMeaning": "আর্থিক",
+    "detailedExplanation": "Pecuniary is a formal adjective used in law and business for anything involving money, such as losses, benefits, or motives. It is narrower than economic, which concerns whole systems.",
+    "example": "The court dismissed the claim because it involved no pecuniary loss.",
+    "sentenceExplanation": "The court rejected the case because no financial loss was involved.",
+    "synonyms": [
+      "financial",
+      "monetary",
+      "fiscal",
+      "economic"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Legal and business writing about money-related losses, interests, or penalties.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0078",
+    "word": "phenomenon",
+    "pronunciation": "/fɪˈnɒmɪnən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An observable fact or event, especially one that is unusual or studied.",
+    "bengaliMeaning": "ঘটনাবিশেষ; পরিঘটনা",
+    "detailedExplanation": "A phenomenon is something that can be observed, from a natural event to a social trend. In science it is simply a measurable occurrence; in general use it often suggests something striking.",
+    "example": "Scientists still cannot fully explain the phenomenon of ball lightning.",
+    "sentenceExplanation": "Researchers do not yet have a complete explanation for the glowing ball of lightning.",
+    "synonyms": [
+      "occurrence",
+      "event",
+      "fact",
+      "happening"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Used in science for observable events and in journalism for striking social trends.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0079",
+    "word": "philanthropy",
+    "pronunciation": "/fɪˈlænθrəpi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The giving of money, time, or help to those in need.",
+    "bengaliMeaning": "জনহিতৈষণা; মানবপ্রেম",
+    "detailedExplanation": "Philanthropy is organized generosity for public good, often through donations or foundations. It differs from charity in emphasis: philanthropy tends to be larger, planned, and aimed at long-term change.",
+    "example": "Her philanthropy funded clinics and schools across three rural districts.",
+    "sentenceExplanation": "Her charitable giving paid for health clinics and schools in three country areas.",
+    "synonyms": [
+      "charity",
+      "generosity",
+      "benevolence",
+      "altruism"
+    ],
+    "antonyms": [
+      "selfishness",
+      "misanthropy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for large-scale charitable giving by individuals, companies, and foundations.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0080",
+    "word": "philistine",
+    "pronunciation": "/ˈfɪlɪstaɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person indifferent or hostile to culture and the arts.",
+    "bengaliMeaning": "সংস্কৃতিবিমুখ ব্যক্তি",
+    "detailedExplanation": "A philistine cares only about practical or material matters and dismisses art, music, or ideas. The word is a criticism, often used in debates about education and public funding for culture.",
+    "example": "The critic called the plan philistine because it cut all arts funding.",
+    "sentenceExplanation": "The critic said the plan showed no respect for culture since it removed money for the arts.",
+    "synonyms": [
+      "uncultured person",
+      "boor",
+      "materialist",
+      "ignoramus"
+    ],
+    "antonyms": [
+      "aesthete",
+      "connoisseur"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Cultural criticism aimed at people or policies that dismiss art and learning.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0081",
+    "word": "phlegmatic",
+    "pronunciation": "/fleɡˈmætɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Calm and not easily excited or upset.",
+    "bengaliMeaning": "শান্ত; ভাবপ্রবণতাহীন",
+    "detailedExplanation": "A phlegmatic person stays even-tempered under pressure and shows little emotional reaction. The word can be neutral or slightly critical, suggesting a lack of warmth or energy.",
+    "example": "Even during the emergency, the phlegmatic pilot spoke in a steady voice.",
+    "sentenceExplanation": "The calm pilot kept a steady voice even in the emergency.",
+    "synonyms": [
+      "calm",
+      "stoic",
+      "unemotional",
+      "impassive"
+    ],
+    "antonyms": [
+      "excitable",
+      "emotional",
+      "volatile"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of temperament, especially people who remain calm in crises.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0082",
+    "word": "phobia",
+    "pronunciation": "/ˈfəʊbiə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An extreme, irrational fear of something.",
+    "bengaliMeaning": "তীব্র অযৌক্তিক ভয়",
+    "detailedExplanation": "A phobia is more than ordinary fear: it is intense, persistent, and can disrupt daily life. The suffix appears in many names, such as claustrophobia and xenophobia, though the latter is often used socially rather than clinically.",
+    "example": "His phobia of crowded places made air travel almost impossible.",
+    "sentenceExplanation": "His severe fear of crowds made it very hard for him to fly.",
+    "synonyms": [
+      "fear",
+      "dread",
+      "terror",
+      "aversion"
+    ],
+    "antonyms": [
+      "attraction"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Health and psychology writing, and general descriptions of intense irrational fear.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0083",
+    "word": "phony",
+    "pronunciation": "/ˈfəʊni/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Fake, fraudulent, or insincere.",
+    "bengaliMeaning": "ভুয়া; কপট",
+    "detailedExplanation": "Phony describes something that pretends to be real or genuine but is not. It can refer to objects, accents, emotions, or people, and it carries a clear tone of disapproval.",
+    "example": "The website looked official, but its credentials were completely phony.",
+    "sentenceExplanation": "The site appeared official, but all of its qualifications were fake.",
+    "synonyms": [
+      "fake",
+      "fraudulent",
+      "counterfeit",
+      "insincere"
+    ],
+    "antonyms": [
+      "genuine",
+      "authentic",
+      "real"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal but common criticism of fake products, claims, or behavior.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0084",
+    "word": "physiological",
+    "pronunciation": "/ˌfɪziəˈlɒdʒɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the normal functions of living bodies.",
+    "bengaliMeaning": "শারীরবৃত্তীয়",
+    "detailedExplanation": "Physiological describes bodily processes such as breathing, digestion, or stress responses. It contrasts with psychological, which concerns the mind, though the two often interact.",
+    "example": "The study measured the physiological effects of sleep loss on the heart.",
+    "sentenceExplanation": "The research recorded how losing sleep affected the heart's bodily functions.",
+    "synonyms": [
+      "bodily",
+      "physical",
+      "biological",
+      "functional"
+    ],
+    "antonyms": [
+      "psychological"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Scientific and medical writing about how bodies function under different conditions.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0085",
+    "word": "pious",
+    "pronunciation": "/ˈpaɪəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deeply devoted to religion and its practices.",
+    "bengaliMeaning": "ধার্মিক",
+    "detailedExplanation": "Pious describes sincere religious devotion, shown through prayer, ritual, and moral conduct. It can also be used ironically for people who display virtue without practicing it.",
+    "example": "His pious grandmother attended the temple every morning before dawn.",
+    "sentenceExplanation": "His very religious grandmother went to the temple each morning before sunrise.",
+    "synonyms": [
+      "devout",
+      "religious",
+      "reverent",
+      "godly"
+    ],
+    "antonyms": [
+      "impious",
+      "irreverent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of religious devotion, sometimes with an ironic edge about showy virtue.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0086",
+    "word": "pique",
+    "pronunciation": "/piːk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To provoke interest or curiosity.",
+    "bengaliMeaning": "কৌতূহল জাগানো",
+    "detailedExplanation": "To pique someone's interest is to spark it, often because something is unusual or unexplained. The word also appears as a noun meaning wounded pride, as in a fit of pique.",
+    "example": "The unusual title piqued my curiosity enough to open the book.",
+    "sentenceExplanation": "The strange title made me curious enough to begin reading the book.",
+    "synonyms": [
+      "provoke",
+      "arouse",
+      "stimulate",
+      "spark"
+    ],
+    "antonyms": [
+      "bore",
+      "dull"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for sparking interest or curiosity, often in reviews and profiles.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0087",
+    "word": "pitfall",
+    "pronunciation": "/ˈpɪtfɔːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hidden danger or difficulty that is easy to overlook.",
+    "bengaliMeaning": "লুকানো বিপদ; ফাঁদ",
+    "detailedExplanation": "A pitfall is a trap in a process, argument, or plan that may not be obvious at first. The word is common in advice about research methods, investing, and decision-making.",
+    "example": "The guide lists common pitfalls that new investors should avoid.",
+    "sentenceExplanation": "The guide describes hidden dangers that people new to investing ought to avoid.",
+    "synonyms": [
+      "trap",
+      "hazard",
+      "snag",
+      "danger"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Advice and analysis about mistakes hidden in plans, methods, or unfamiliar situations.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0088",
+    "word": "pittance",
+    "pronunciation": "/ˈpɪtəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very small and inadequate amount of money.",
+    "bengaliMeaning": "সামান্য অর্থ",
+    "detailedExplanation": "A pittance is an amount so small that it seems unfair, especially as payment for work. It emphasizes inadequacy rather than the exact sum.",
+    "example": "The workers were paid a pittance for twelve-hour shifts in the factory.",
+    "sentenceExplanation": "The factory paid the workers very little for long twelve-hour shifts.",
+    "synonyms": [
+      "trifle",
+      "paltry sum",
+      "small change",
+      "token amount"
+    ],
+    "antonyms": [
+      "fortune",
+      "abundance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used critically about low wages, tiny budgets, or insultingly small offers.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0089",
+    "word": "pivotal",
+    "pronunciation": "/ˈpɪvətl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Of central importance in determining an outcome.",
+    "bengaliMeaning": "অত্যন্ত গুরুত্বপূর্ণ; নির্ণায়ক",
+    "detailedExplanation": "Pivotal describes a person, moment, or factor on which later events turn. It is stronger than important and often used for turning points in history, careers, or arguments.",
+    "example": "The discovery played a pivotal role in the development of modern vaccines.",
+    "sentenceExplanation": "The discovery was a central factor in how modern vaccines were developed.",
+    "synonyms": [
+      "crucial",
+      "central",
+      "critical",
+      "decisive"
+    ],
+    "antonyms": [
+      "minor",
+      "peripheral"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for turning points and decisive factors in history, science, and careers.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0090",
+    "word": "picturesque",
+    "pronunciation": "/ˌpɪktʃəˈresk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Visually charming, like a scene from a picture.",
+    "bengaliMeaning": "মনোরম; ছবির মতো সুন্দর",
+    "detailedExplanation": "Picturesque describes places or views that are attractive in a quaint or scenic way, often with old buildings or natural beauty. It praises appearance rather than function.",
+    "example": "The train climbed through a picturesque valley dotted with stone farmhouses.",
+    "sentenceExplanation": "The train went up through a beautiful valley with small stone farmhouses.",
+    "synonyms": [
+      "scenic",
+      "charming",
+      "quaint",
+      "beautiful"
+    ],
+    "antonyms": [
+      "ugly",
+      "drab"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel writing and descriptions of attractive villages, landscapes, and streets.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0091",
+    "word": "piety",
+    "pronunciation": "/ˈpaɪəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Strong devotion to religion and its duties.",
+    "bengaliMeaning": "ধার্মিকতা",
+    "detailedExplanation": "Piety is the quality of being religiously devout, shown through practice and reverence. Like pious, it can be sincere or, in some contexts, appear performative.",
+    "example": "Her piety was expressed through quiet service rather than public displays.",
+    "sentenceExplanation": "She showed her religious devotion by helping others quietly instead of showing off.",
+    "synonyms": [
+      "devoutness",
+      "reverence",
+      "godliness",
+      "devotion"
+    ],
+    "antonyms": [
+      "impiety",
+      "irreverence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Religious and literary writing about devotion, sometimes contrasted with outward display.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0092",
+    "word": "pillory",
+    "pronunciation": "/ˈpɪləri/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To attack or ridicule someone publicly.",
+    "bengaliMeaning": "প্রকাশ্যে অপমান করা",
+    "detailedExplanation": "To pillory someone is to expose them to public mockery or harsh criticism. The word comes from a wooden frame used for public punishment and still carries a tone of humiliation.",
+    "example": "The newspaper pilloried the minister for weeks over the failed contract.",
+    "sentenceExplanation": "The newspaper publicly mocked and criticized the minister for weeks about the failed deal.",
+    "synonyms": [
+      "ridicule",
+      "denounce",
+      "lambaste",
+      "mock"
+    ],
+    "antonyms": [
+      "praise",
+      "commend"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Journalism and public debate, where individuals are held up to harsh public criticism.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0093",
+    "word": "pinnacle",
+    "pronunciation": "/ˈpɪnəkl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The highest point of achievement or development.",
+    "bengaliMeaning": "শিখর; সর্বোচ্চ বিন্দু",
+    "detailedExplanation": "A pinnacle is the peak of success, status, or a career. It can also refer literally to a pointed mountain top or architectural spire.",
+    "example": "Winning the Nobel Prize was the pinnacle of her scientific career.",
+    "sentenceExplanation": "Receiving the Nobel Prize was the highest achievement of her working life as a scientist.",
+    "synonyms": [
+      "peak",
+      "summit",
+      "apex",
+      "zenith"
+    ],
+    "antonyms": [
+      "nadir",
+      "bottom"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for career highs, artistic achievements, and literal mountain peaks.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0094",
+    "word": "pioneer",
+    "pronunciation": "/ˌpaɪəˈnɪə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who is first to explore, develop, or settle a new field.",
+    "bengaliMeaning": "অগ্রপথিক",
+    "detailedExplanation": "A pioneer opens a path that others later follow, whether in science, geography, or social reform. The word praises originality and courage in starting something new.",
+    "example": "She was a pioneer in the study of how children acquire language.",
+    "sentenceExplanation": "She was among the first researchers to study how children learn language.",
+    "synonyms": [
+      "trailblazer",
+      "innovator",
+      "forerunner",
+      "explorer"
+    ],
+    "antonyms": [
+      "follower",
+      "imitator"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Praise for innovators and first settlers in science, technology, and exploration.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0095",
+    "word": "pithy",
+    "pronunciation": "/ˈpɪθi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Brief and full of meaning or force.",
+    "bengaliMeaning": "সংক্ষিপ্ত ও তাৎপর্যপূর্ণ",
+    "detailedExplanation": "A pithy remark is short but memorable, often because it captures a complex idea neatly. It is a compliment in writing and speech, unlike terse, which can sound cold.",
+    "example": "His pithy summary captured the whole argument in a single sentence.",
+    "sentenceExplanation": "His short, forceful summary expressed the entire argument in one sentence.",
+    "synonyms": [
+      "concise",
+      "succinct",
+      "terse",
+      "meaningful"
+    ],
+    "antonyms": [
+      "verbose",
+      "rambling"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Praise for memorable brevity in speeches, writing, and commentary.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0096",
+    "word": "pitiless",
+    "pronunciation": "/ˈpɪtiləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing no mercy or sympathy.",
+    "bengaliMeaning": "নির্দয়",
+    "detailedExplanation": "Pitiless describes harsh treatment without compassion, whether by a person, a system, or nature. It is close to ruthless but emphasizes the absence of pity rather than the pursuit of gain.",
+    "example": "The novel depicts a pitiless system that punishes the poor for being poor.",
+    "sentenceExplanation": "The story shows a cruel system that blames poor people for their poverty.",
+    "synonyms": [
+      "merciless",
+      "ruthless",
+      "cruel",
+      "heartless"
+    ],
+    "antonyms": [
+      "merciful",
+      "compassionate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary and critical descriptions of cruelty in people, institutions, or conditions.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0097",
+    "word": "placate",
+    "pronunciation": "/pləˈkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone less angry or hostile.",
+    "bengaliMeaning": "শান্ত করা; সন্তুষ্ট করা",
+    "detailedExplanation": "To placate is to calm someone by concessions or reassurance, often to avoid conflict. It can suggest a temporary fix that does not address the underlying complaint.",
+    "example": "The manager placated the customers with refunds and a written apology.",
+    "sentenceExplanation": "The manager calmed the customers by giving back their money and apologizing in writing.",
+    "synonyms": [
+      "appease",
+      "pacify",
+      "mollify",
+      "soothe"
+    ],
+    "antonyms": [
+      "provoke",
+      "anger",
+      "antagonize"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used when calming angry people or groups, often through concessions.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0098",
+    "word": "placid",
+    "pronunciation": "/ˈplæsɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Calm and peaceful, with little movement or disturbance.",
+    "bengaliMeaning": "শান্ত; প্রশান্ত",
+    "detailedExplanation": "Placid describes still water, a peaceful expression, or an easygoing temperament. It is generally positive, suggesting contentment rather than dullness.",
+    "example": "The lake was placid in the early morning, reflecting the surrounding hills.",
+    "sentenceExplanation": "The lake was still and peaceful at dawn, showing the hills around it like a mirror.",
+    "synonyms": [
+      "calm",
+      "serene",
+      "tranquil",
+      "peaceful"
+    ],
+    "antonyms": [
+      "turbulent",
+      "agitated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of calm water, peaceful places, and easygoing personalities.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0099",
+    "word": "plagiarize",
+    "pronunciation": "/ˈpleɪdʒəraɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To present someone else's work or ideas as one's own.",
+    "bengaliMeaning": "অন্যের লেখা বা ভাব নিজের বলে চালানো",
+    "detailedExplanation": "To plagiarize is to copy words or ideas without credit, whether deliberately or through carelessness. It is a serious academic and professional offense, distinct from legitimate quotation with citation.",
+    "example": "The student was expelled after he was found to have plagiarized an entire chapter.",
+    "sentenceExplanation": "The student lost his place at the school after copying a whole chapter without credit.",
+    "synonyms": [
+      "copy",
+      "steal",
+      "crib",
+      "appropriate"
+    ],
+    "antonyms": [
+      "cite",
+      "credit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Academic and publishing contexts where originality and proper citation are required.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0100",
+    "word": "plaintiff",
+    "pronunciation": "/ˈpleɪntɪf/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The person who brings a case against another in court.",
+    "bengaliMeaning": "বাদী",
+    "detailedExplanation": "In a lawsuit, the plaintiff is the party who files the complaint, while the defendant answers it. The word is standard in legal reporting and civil procedure.",
+    "example": "The plaintiff argued that the company had broken its written contract.",
+    "sentenceExplanation": "The person bringing the case said the company had violated their written agreement.",
+    "synonyms": [
+      "complainant",
+      "accuser",
+      "petitioner",
+      "claimant"
+    ],
+    "antonyms": [
+      "defendant",
+      "respondent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Legal news and courtroom writing about civil cases and lawsuits.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0101",
+    "word": "platitude",
+    "pronunciation": "/ˈplætɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A dull, obvious statement presented as if it were wise.",
+    "bengaliMeaning": "তুচ্ছ সাধারণ বক্তব্য",
+    "detailedExplanation": "A platitude sounds profound but says something everyone already knows, such as hard work pays off. The word criticizes empty moralizing and predictable advice.",
+    "example": "The speech was full of platitudes about teamwork and never offered a real plan.",
+    "sentenceExplanation": "The speech repeated obvious sayings about teamwork but gave no actual plan.",
+    "synonyms": [
+      "cliché",
+      "banality",
+      "truism",
+      "commonplace"
+    ],
+    "antonyms": [
+      "insight",
+      "profundity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Criticism of speeches, writing, and advice that rely on predictable generalities.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0102",
+    "word": "plausible",
+    "pronunciation": "/ˈplɔːzəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Seeming reasonable or likely to be true.",
+    "bengaliMeaning": "বিশ্বাসযোগ্য; সম্ভাব্য",
+    "detailedExplanation": "Plausible describes an explanation that sounds convincing, even if it has not been proven. It is weaker than true and often signals that something merely appears credible.",
+    "example": "The theory is plausible, but no experiment has yet confirmed it.",
+    "sentenceExplanation": "The idea sounds reasonable, but no test has shown it to be correct.",
+    "synonyms": [
+      "believable",
+      "credible",
+      "convincing",
+      "probable"
+    ],
+    "antonyms": [
+      "implausible",
+      "unlikely",
+      "far-fetched"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in argument, science, and law for explanations that seem credible but need proof.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0103",
+    "word": "plebeian",
+    "pronunciation": "/plɪˈbiːən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Common and unsophisticated, or relating to ordinary people.",
+    "bengaliMeaning": "সাধারণ; অভিজাতনয়",
+    "detailedExplanation": "Plebeian refers to the common class in ancient Rome and, more broadly, to tastes considered vulgar or low. It is often used snobbishly, so tone matters.",
+    "example": "The critic dismissed the popular show as plebeian entertainment.",
+    "sentenceExplanation": "The critic rejected the widely liked show as vulgar, low-class amusement.",
+    "synonyms": [
+      "common",
+      "vulgar",
+      "lowbrow",
+      "proletarian"
+    ],
+    "antonyms": [
+      "aristocratic",
+      "refined",
+      "elite"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in cultural criticism, often revealing snobbery about popular taste.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0104",
+    "word": "plentiful",
+    "pronunciation": "/ˈplentɪfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Existing in large amounts; more than enough.",
+    "bengaliMeaning": "প্রচুর",
+    "detailedExplanation": "Plentiful describes a supply that is ample and easy to obtain. It is neutral or positive, unlike excessive, which suggests too much.",
+    "example": "Fresh fruit was plentiful in the market during the summer months.",
+    "sentenceExplanation": "The market had plenty of fresh fruit throughout the summer.",
+    "synonyms": [
+      "abundant",
+      "ample",
+      "copious",
+      "bountiful"
+    ],
+    "antonyms": [
+      "scarce",
+      "meager"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday and academic descriptions of abundant food, resources, or opportunities.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0105",
+    "word": "pliable",
+    "pronunciation": "/ˈplaɪəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Easily bent, or easily influenced and controlled.",
+    "bengaliMeaning": "নমনীয়; সহজে প্রভাবিত",
+    "detailedExplanation": "Pliable can describe a material that bends without breaking or a person who yields too easily to others. The physical sense is neutral, while the personal sense often carries criticism.",
+    "example": "The clay remained pliable enough to shape long after it was unwrapped.",
+    "sentenceExplanation": "The clay was still soft and bendable enough to mold long after opening.",
+    "synonyms": [
+      "flexible",
+      "supple",
+      "malleable",
+      "compliant"
+    ],
+    "antonyms": [
+      "rigid",
+      "inflexible"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for flexible materials and, critically, for people who are too easily led.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0106",
+    "word": "plight",
+    "pronunciation": "/plaɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A difficult and unfortunate situation.",
+    "bengaliMeaning": "দুর্দশা",
+    "detailedExplanation": "A plight is a serious predicament, often one that evokes sympathy, such as the plight of refugees. It is more formal and emotional than problem.",
+    "example": "The documentary drew attention to the plight of families living in temporary shelters.",
+    "sentenceExplanation": "The film helped people notice the hard situation of families in temporary housing.",
+    "synonyms": [
+      "predicament",
+      "dilemma",
+      "trouble",
+      "quandary"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Journalism and advocacy writing about people or groups in serious difficulty.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0107",
+    "word": "plummet",
+    "pronunciation": "/ˈplʌmɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To fall or drop steeply and quickly.",
+    "bengaliMeaning": "খাড়াভাবে পড়ে যাওয়া",
+    "detailedExplanation": "Plummet describes a sharp downward movement, whether of prices, temperatures, or a physical object. It implies speed and steepness, not a gentle decline.",
+    "example": "Share prices plummeted after the company admitted the accounting error.",
+    "sentenceExplanation": "The value of the company's shares fell sharply once it revealed the accounting mistake.",
+    "synonyms": [
+      "plunge",
+      "dive",
+      "tumble",
+      "drop"
+    ],
+    "antonyms": [
+      "soar",
+      "rise",
+      "climb"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Financial news, weather reports, and descriptions of sudden falls.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0108",
+    "word": "plunder",
+    "pronunciation": "/ˈplʌndə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To steal goods violently, especially during war or disorder.",
+    "bengaliMeaning": "লুণ্ঠন করা",
+    "detailedExplanation": "To plunder is to take property by force, often on a large scale and in chaotic conditions. It is stronger than steal and usually implies open, destructive seizure.",
+    "example": "Soldiers plundered the abandoned town before the relief convoy arrived.",
+    "sentenceExplanation": "Soldiers stole everything from the empty town before help arrived.",
+    "synonyms": [
+      "loot",
+      "pillage",
+      "ransack",
+      "ravage"
+    ],
+    "antonyms": [
+      "protect",
+      "restore"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Historical and news accounts of wartime theft and large-scale looting.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0109",
+    "word": "plethora",
+    "pronunciation": "/ˈpleθərə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An amount far greater than is needed.",
+    "bengaliMeaning": "আধিক্য; অতিরিক্ত প্রাচুর্য",
+    "detailedExplanation": "A plethora is an excess, often of choices or information, to the point of being overwhelming. It is usually neutral to negative, unlike abundance, which can sound positive.",
+    "example": "The website offers a plethora of options, which leaves many users confused.",
+    "sentenceExplanation": "The site gives so many choices that a lot of users feel lost.",
+    "synonyms": [
+      "excess",
+      "abundance",
+      "surfeit",
+      "glut"
+    ],
+    "antonyms": [
+      "scarcity",
+      "dearth",
+      "shortage"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for overwhelming quantities of choices, data, or features.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-p-0110",
+    "word": "plaintive",
+    "pronunciation": "/ˈpleɪntɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sounding sad and mournful.",
+    "bengaliMeaning": "বিষণ্ন; বিলাপের মতো",
+    "detailedExplanation": "A plaintive sound or voice expresses sorrow in a soft, appealing way. It often describes music, animal cries, or a tone of complaint rather than loud grief.",
+    "example": "The dog gave a plaintive whine at the closed door.",
+    "sentenceExplanation": "The dog made a sad, soft crying sound at the door that was shut.",
+    "synonyms": [
+      "mournful",
+      "sorrowful",
+      "doleful",
+      "melancholy"
+    ],
+    "antonyms": [
+      "cheerful",
+      "joyful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary descriptions of sad sounds, music, and pleading voices.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

@@ -1,0 +1,390 @@
+{
+  "letter": "v",
+  "start": 86,
+  "out": "V5.json",
+  "entries": [
+    {
+      "w": "vent",
+      "p": "/vent/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "An opening for air or liquid, or to express strong feelings.",
+      "b": "ছিদ্র; বাতাসের পথ; আবেগ প্রকাশ করা",
+      "d": "A vent lets air, gas, or liquid escape, and as a verb it means to release feelings or opinions. The figurative sense often implies relief rather than careful discussion.",
+      "e": "She vented her frustration to a friend.",
+      "se": "She expressed her annoyance to a friend to feel better.",
+      "syn": [
+        "opening",
+        "outlet",
+        "release",
+        "express"
+      ],
+      "ant": [
+        "suppress",
+        "block"
+      ],
+      "diff": "Intermediate",
+      "u": "Buildings, machinery, and emotional expression.",
+      "g": "Medium",
+      "c": "Communication"
+    },
+    {
+      "w": "ventilate",
+      "p": "/ˈventɪleɪt/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To allow fresh air into a room or discuss an issue openly.",
+      "b": "বাতাস চলাচল করানো; খোলাখুলি আলোচনা করা",
+      "d": "To ventilate is to supply fresh air or, figuratively, to bring an issue into open discussion. The physical sense is common in building and health contexts.",
+      "e": "Open the windows to ventilate the kitchen.",
+      "se": "Open the windows so fresh air can enter the kitchen.",
+      "syn": [
+        "air",
+        "freshen",
+        "circulate",
+        "discuss"
+      ],
+      "ant": [
+        "stifle",
+        "seal"
+      ],
+      "diff": "Intermediate",
+      "u": "Buildings, health, and open discussion.",
+      "g": "Medium",
+      "c": "Health & Body"
+    },
+    {
+      "w": "venture",
+      "p": "/ˈventʃər/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A risky new project, or to dare to do something.",
+      "b": "উদ্যোগ; ঝুঁকি নেওয়া",
+      "d": "A venture is a business or activity involving risk, and as a verb it means to dare to go or say something. It implies willingness to accept uncertainty.",
+      "e": "They launched a new venture in renewable energy.",
+      "se": "They started a risky new business in clean energy.",
+      "syn": [
+        "enterprise",
+        "undertaking",
+        "risk",
+        "dare"
+      ],
+      "ant": [
+        "avoid",
+        "withdraw"
+      ],
+      "diff": "Intermediate",
+      "u": "Business, exploration, and personal risk.",
+      "g": "High",
+      "c": "Economy & Work"
+    },
+    {
+      "w": "venue",
+      "p": "/ˈvenjuː/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The place where an event happens.",
+      "b": "অনুষ্ঠানের স্থান; মিলনস্থল",
+      "d": "A venue is the location of a concert, meeting, trial, or sports event. It is a neutral organizational word common in planning.",
+      "e": "The venue can hold two thousand people.",
+      "se": "The place chosen for the event has room for two thousand people.",
+      "syn": [
+        "location",
+        "site",
+        "place",
+        "setting"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Events, law, sport, and event planning.",
+      "g": "Medium",
+      "c": "Society & Politics"
+    },
+    {
+      "w": "veranda",
+      "p": "/vəˈrændə/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A covered platform attached to the outside of a house.",
+      "b": "বারান্দা; ঘরের বাইরের ছাউনিযুক্ত অংশ",
+      "d": "A veranda is a roofed outdoor area along the side of a house, used for sitting or drying things. The spelling 'verandah' is also common.",
+      "e": "They drank tea on the veranda at sunset.",
+      "se": "They had tea on the covered porch as the sun went down.",
+      "syn": [
+        "porch",
+        "gallery",
+        "balcony",
+        "terrace"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Architecture, homes, and warm-climate living.",
+      "g": "Low",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "verbal",
+      "p": "/ˈvɜːrbəl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Relating to words or spoken language.",
+      "b": "মৌখিক; শব্দসংক্রান্ত",
+      "d": "Verbal means connected with words, and often specifically spoken rather than written. In careful usage it does not mean 'wordy' or 'hostile' unless context makes that clear.",
+      "e": "They reached a verbal agreement before signing.",
+      "se": "They agreed by speaking before anything was written down.",
+      "syn": [
+        "spoken",
+        "oral",
+        "linguistic",
+        "worded"
+      ],
+      "ant": [
+        "written",
+        "nonverbal"
+      ],
+      "diff": "Intermediate",
+      "u": "Communication, contracts, and language.",
+      "g": "High",
+      "c": "Language & Rhetoric"
+    },
+    {
+      "w": "verbalize",
+      "p": "/ˈvɜːrbəlaɪz/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To express something in words.",
+      "b": "শব্দে প্রকাশ করা",
+      "d": "To verbalize is to put a thought or feeling into words, especially when it was previously unspoken. It is common in psychology and communication advice.",
+      "e": "He struggled to verbalize his fear.",
+      "se": "He found it hard to put his fear into words.",
+      "syn": [
+        "articulate",
+        "express",
+        "utter",
+        "phrase"
+      ],
+      "ant": [
+        "suppress",
+        "hide"
+      ],
+      "diff": "Advanced",
+      "u": "Therapy, communication, and self-expression.",
+      "g": "High",
+      "c": "Communication"
+    },
+    {
+      "w": "verbatim",
+      "p": "/vɜːrˈbeɪtɪm/",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "m": "Using exactly the same words as the original.",
+      "b": "হুবহু শব্দে; অবিকল",
+      "d": "Verbatim means word for word, without paraphrasing or summarizing. It is common in reporting, law, and transcription.",
+      "e": "The report quoted the witness verbatim.",
+      "se": "The report repeated the witness's exact words.",
+      "syn": [
+        "word-for-word",
+        "exact",
+        "literal",
+        "faithful"
+      ],
+      "ant": [
+        "paraphrased",
+        "summarized"
+      ],
+      "diff": "Advanced",
+      "u": "Reporting, law, transcription, and translation.",
+      "g": "High",
+      "c": "Language & Rhetoric"
+    },
+    {
+      "w": "verdict",
+      "p": "/ˈvɜːrdɪkt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A decision reached by a jury or a considered judgment.",
+      "b": "রায়; সিদ্ধান্ত",
+      "d": "A verdict is a formal decision, especially by a jury, or a considered opinion after evidence. It implies that a judgment has been reached.",
+      "e": "The jury returned a verdict of not guilty.",
+      "se": "The jury decided that the accused was not guilty.",
+      "syn": [
+        "judgment",
+        "decision",
+        "ruling",
+        "finding"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Courts, investigations, and formal judgments.",
+      "g": "High",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "verdure",
+      "p": "/ˈvɜːrdʒər/",
+      "pos": [
+        "noun"
+      ],
+      "m": "Green vegetation or the freshness of green plants.",
+      "b": "সবুজ গাছপালা; সতেজ সবুজ",
+      "d": "Verdure is the green color and growth of healthy plants, often used in literary landscape description. It suggests lushness and life.",
+      "e": "The valley was covered in fresh spring verdure.",
+      "se": "The valley was full of new green plant growth.",
+      "syn": [
+        "greenery",
+        "foliage",
+        "vegetation",
+        "lushness"
+      ],
+      "ant": [
+        "barrenness",
+        "winter"
+      ],
+      "diff": "Advanced",
+      "u": "Literary landscape description and nature writing.",
+      "g": "Low",
+      "c": "Nature & Science"
+    },
+    {
+      "w": "verge",
+      "p": "/vɜːrdʒ/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "The edge of something, or to be close to a state.",
+      "b": "প্রান্ত; নিকটে হওয়া",
+      "d": "A verge is a border or edge, and the verb 'verge on' means to come close to a particular quality or state. It often appears in phrases like 'on the verge of tears'.",
+      "e": "The company is on the verge of collapse.",
+      "se": "The company is very close to failing completely.",
+      "syn": [
+        "edge",
+        "brink",
+        "threshold",
+        "border"
+      ],
+      "ant": [
+        "center",
+        "middle"
+      ],
+      "diff": "Intermediate",
+      "u": "Edges, thresholds, and approaching states.",
+      "g": "High",
+      "c": "Time & Order"
+    },
+    {
+      "w": "verification",
+      "p": "/ˌverɪfɪˈkeɪʃən/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The process of checking that something is true or accurate.",
+      "b": "যাচাই; সত্যতা প্রমাণ",
+      "d": "Verification is the act of confirming facts, identities, or claims through evidence. It is central to research, security, and quality control.",
+      "e": "The agency requires verification of every application.",
+      "se": "The office needs each application to be checked for accuracy.",
+      "syn": [
+        "confirmation",
+        "validation",
+        "proof",
+        "authentication"
+      ],
+      "ant": [
+        "disproof",
+        "refutation"
+      ],
+      "diff": "Advanced",
+      "u": "Research, security, and quality control.",
+      "g": "High",
+      "c": "Knowledge & Learning"
+    },
+    {
+      "w": "veritable",
+      "p": "/ˈverɪtəbəl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Used to emphasize that something is truly what it is called.",
+      "b": "সত্যিকার; প্রকৃত অর্থে",
+      "d": "Veritable is an intensifier meaning genuine or worthy of the name, often used before a metaphor. It stresses that a description is accurate rather than exaggerated.",
+      "e": "The archive is a veritable treasure house of local history.",
+      "se": "The collection is genuinely a rich store of local history.",
+      "syn": [
+        "genuine",
+        "actual",
+        "true",
+        "real"
+      ],
+      "ant": [
+        "false",
+        "pretended"
+      ],
+      "diff": "Advanced",
+      "u": "Emphatic description, journalism, and literary prose.",
+      "g": "High",
+      "c": "Language & Rhetoric"
+    },
+    {
+      "w": "vermin",
+      "p": "/ˈvɜːrmɪn/",
+      "pos": [
+        "noun"
+      ],
+      "m": "Small animals that are harmful or troublesome, or despised people.",
+      "b": "ক্ষতিকর পোকামাকড় বা প্রাণী; ঘৃণ্য ব্যক্তি",
+      "d": "Vermin refers collectively to pests such as rats and insects, and can be used insultingly for people considered worthless. The figurative use is dehumanizing.",
+      "e": "The old barn was overrun with vermin.",
+      "se": "The old farm building was full of harmful pests.",
+      "syn": [
+        "pests",
+        "parasites",
+        "rodents",
+        "scum"
+      ],
+      "ant": [],
+      "diff": "Advanced",
+      "u": "Pest control, hygiene, and hostile descriptions of people.",
+      "g": "Medium",
+      "c": "Nature & Science"
+    },
+    {
+      "w": "vermilion",
+      "p": "/vərˈmɪliən/",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "m": "A bright red or scarlet color.",
+      "b": "উজ্জ্বল লাল; সিঁদুরলাল",
+      "d": "Vermilion is a vivid red pigment or color, often associated with lacquer, paint, and traditional art. It is a descriptive color word with a slightly literary feel.",
+      "e": "The temple doors were painted vermilion.",
+      "se": "The doors of the temple were coated in bright red paint.",
+      "syn": [
+        "scarlet",
+        "crimson",
+        "red",
+        "cinnabar"
+      ],
+      "ant": [
+        "pale",
+        "colorless"
+      ],
+      "diff": "Advanced",
+      "u": "Art, architecture, and vivid color description.",
+      "g": "Low",
+      "c": "Appearance & Quality"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+[
+  {
+    "id": "w-y-0080",
+    "word": "yawner",
+    "pronunciation": "/ˈjɔːnər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something boring, or a person who yawns.",
+    "bengaliMeaning": "একঘেয়ে বিষয়; হাই তোলা ব্যক্তি",
+    "detailedExplanation": "Yawner is informal for something dull and unexciting, as in 'the film was a yawner'. Literally, it means a person who yawns.",
+    "example": "The final match was a real yawner.",
+    "sentenceExplanation": "The last match was very boring.",
+    "synonyms": [
+      "bore",
+      "dullard",
+      "tedium"
+    ],
+    "antonyms": [
+      "thriller",
+      "excitement"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal reviews of films, games, and events.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0081",
+    "word": "yawping",
+    "pronunciation": "/ˈjɔːpɪŋ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "Loud, noisy talk or shouting.",
+    "bengaliMeaning": "উচ্চস্বরে চিৎকার ও বকবক",
+    "detailedExplanation": "Yawping is loud, coarse speech or noise, often used critically of people who complain or lecture noisily. It is a descriptive and informal word.",
+    "example": "The yawping from the crowd drowned out the speaker.",
+    "sentenceExplanation": "The noisy shouting from the crowd overpowered the speaker.",
+    "synonyms": [
+      "bawling",
+      "clamor",
+      "shouting",
+      "din"
+    ],
+    "antonyms": [
+      "silence",
+      "calm"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crowds, public meetings, and noisy complaint.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0082",
+    "word": "yean",
+    "pronunciation": "/jiːn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give birth to a lamb or young sheep.",
+    "bengaliMeaning": "মেষশাবক জন্ম দেওয়া",
+    "detailedExplanation": "To yean is to give birth, used specifically of sheep and goats. The word is agricultural and somewhat archaic outside farming writing.",
+    "example": "The ewes yean in the sheltered field each spring.",
+    "sentenceExplanation": "The female sheep give birth in the sheltered field each spring.",
+    "synonyms": [
+      "lamb",
+      "give birth",
+      "bear"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Sheep farming, veterinary writing, and rural life.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0083",
+    "word": "year",
+    "pronunciation": "/jɪr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A period of twelve months, or a calendar unit.",
+    "bengaliMeaning": "বছর",
+    "detailedExplanation": "A year is the time Earth takes to orbit the sun, about 365 days, used as a calendar unit. The word also means a particular period, as in a school year.",
+    "example": "She lived in Japan for a year.",
+    "sentenceExplanation": "She stayed in Japan for twelve months.",
+    "synonyms": [
+      "twelvemonth",
+      "annum",
+      "period"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Calendar time, ages, and long-term plans.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0084",
+    "word": "yeasayer",
+    "pronunciation": "/ˈjeɪseɪər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who habitually agrees or is optimistic.",
+    "bengaliMeaning": "সর্বদা সম্মত হওয়া বা আশাবাদী ব্যক্তি",
+    "detailedExplanation": "A yeasayer is someone who tends to agree with proposals or see things positively, sometimes to a fault. It contrasts with a naysayer.",
+    "example": "The committee was full of yeasayers who never questioned the plan.",
+    "sentenceExplanation": "The committee was full of people who always agreed and never questioned the plan.",
+    "synonyms": [
+      "optimist",
+      "supporter",
+      "assenter"
+    ],
+    "antonyms": [
+      "naysayer",
+      "critic"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Meetings, optimism, and group dynamics.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0085",
+    "word": "yegg",
+    "pronunciation": "/jeɡ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A burglar who specializes in safecracking.",
+    "bengaliMeaning": "সিন্দুক ভাঙা চোর",
+    "detailedExplanation": "A yegg is an old slang term for a thief, especially one who breaks into safes. The word is associated with early twentieth-century American crime writing.",
+    "example": "The yegg cracked the safe before dawn.",
+    "sentenceExplanation": "The safe robber broke open the safe before sunrise.",
+    "synonyms": [
+      "burglar",
+      "safecracker",
+      "thief"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Crime fiction, historical slang, and policing.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0086",
+    "word": "yeld",
+    "pronunciation": "/jeld/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Barren or not producing young, especially of sheep.",
+    "bengaliMeaning": "বন্ধ্যা; বাচ্চা দেয় না এমন",
+    "detailedExplanation": "Yeld is a dialect adjective for an animal, usually a ewe, that is not producing offspring. It survives in northern English and Scottish farming speech.",
+    "example": "The farmer separated the yeld ewes from the breeding flock.",
+    "sentenceExplanation": "The farmer removed the barren sheep from the breeding group.",
+    "synonyms": [
+      "barren",
+      "infertile",
+      "sterile"
+    ],
+    "antonyms": [
+      "fertile",
+      "productive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sheep farming, dialect, and agricultural writing.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0087",
+    "word": "yellowy",
+    "pronunciation": "/ˈjeloʊi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Somewhat yellow in colour.",
+    "bengaliMeaning": "হলদেটে",
+    "detailedExplanation": "Yellowy describes a colour that is not fully yellow but has a noticeable yellow tinge, often used of skin, leaves, or old paper.",
+    "example": "The old photographs had a yellowy tint.",
+    "sentenceExplanation": "The old photos had a slightly yellow colour.",
+    "synonyms": [
+      "yellowish",
+      "golden",
+      "sallow"
+    ],
+    "antonyms": [
+      "colourless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Colour description, photography, and appearance.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0088",
+    "word": "yeshiva",
+    "pronunciation": "/jəˈʃiːvə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A Jewish school or seminary for religious study.",
+    "bengaliMeaning": "ইহুদি ধর্মীয় বিদ্যালয়",
+    "detailedExplanation": "A yeshiva is an institution devoted to the study of Torah and Talmud, ranging from a school for children to an advanced rabbinical seminary.",
+    "example": "He studied Talmud at a yeshiva in Jerusalem.",
+    "sentenceExplanation": "He studied Jewish law at a religious school in Jerusalem.",
+    "synonyms": [
+      "seminary",
+      "school",
+      "academy"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Judaism, education, and religious study.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0089",
+    "word": "yeti",
+    "pronunciation": "/ˈjeti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A legendary ape-like creature said to live in the Himalayas.",
+    "bengaliMeaning": "হিমালয়ের কিংবদন্তি বানরমানব",
+    "detailedExplanation": "The yeti is a folkloric creature of the Himalayas, also called the abominable snowman. No physical evidence confirms its existence.",
+    "example": "The climbers claimed to have seen a yeti.",
+    "sentenceExplanation": "The climbers said they had seen the legendary mountain creature.",
+    "synonyms": [
+      "bigfoot",
+      "monster",
+      "creature"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Folklore, mountaineering, and cryptozoology.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0090",
+    "word": "yodeler",
+    "pronunciation": "/ˈjoʊdələr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who sings with rapid changes between high and low notes.",
+    "bengaliMeaning": "ইয়োডেল গায়ক",
+    "detailedExplanation": "A yodeler sings in the traditional Alpine style, rapidly alternating between chest and head voice. The technique carries across mountain valleys.",
+    "example": "The yodeler's song echoed across the valley.",
+    "sentenceExplanation": "The Alpine singer's voice rang out across the valley.",
+    "synonyms": [
+      "singer",
+      "vocalist",
+      "warbler"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Alpine music, folk performance, and travel writing.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0091",
+    "word": "yogini",
+    "pronunciation": "/joʊˈɡiːni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A female practitioner of yoga, especially an advanced one.",
+    "bengaliMeaning": "নারী যোগী",
+    "detailedExplanation": "A yogini is a woman who practices yoga, particularly one devoted to spiritual discipline. In Hindu tradition the term can also refer to a goddess.",
+    "example": "The yogini taught breathing exercises at dawn.",
+    "sentenceExplanation": "The female yoga practitioner taught breathing exercises at sunrise.",
+    "synonyms": [
+      "yogi",
+      "ascetic",
+      "practitioner"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Yoga, spirituality, and wellness writing.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0092",
+    "word": "yokemate",
+    "pronunciation": "/ˈjoʊkmeɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A companion or partner, especially one joined in work.",
+    "bengaliMeaning": "সহকর্মী; সঙ্গী",
+    "detailedExplanation": "A yokemate is a person yoked or paired with another, literally in plowing or figuratively in work. The word is archaic and literary.",
+    "example": "He trusted his yokemate to share the burden.",
+    "sentenceExplanation": "He trusted his work partner to share the load.",
+    "synonyms": [
+      "companion",
+      "partner",
+      "colleague",
+      "mate"
+    ],
+    "antonyms": [
+      "rival"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description and historical farming.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0093",
+    "word": "youngish",
+    "pronunciation": "/ˈjʌŋɪʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Somewhat young; not old but no longer very young.",
+    "bengaliMeaning": "তুলনামূলকভাবে তরুণ",
+    "detailedExplanation": "Youngish describes someone or something that is fairly young, often implying middle youth rather than adolescence. It is a soft, approximate descriptor.",
+    "example": "The new director was a youngish man with grey hair.",
+    "sentenceExplanation": "The new director was a fairly young man with grey hair.",
+    "synonyms": [
+      "youthful",
+      "juvenile",
+      "immature"
+    ],
+    "antonyms": [
+      "elderly",
+      "aged"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of age and appearance.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0094",
+    "word": "younker",
+    "pronunciation": "/ˈjʌŋkər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A young person, especially a young man.",
+    "bengaliMeaning": "তরুণ; যুবক",
+    "detailedExplanation": "Younker is an archaic word for a youngster or young gentleman, sometimes used affectionately. It survives mainly in historical fiction.",
+    "example": "The old sailor grinned at the eager younker.",
+    "sentenceExplanation": "The old sailor smiled at the keen young man.",
+    "synonyms": [
+      "youth",
+      "youngster",
+      "lad",
+      "boy"
+    ],
+    "antonyms": [
+      "elder"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Archaic speech, historical fiction, and dialect.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0095",
+    "word": "youthy",
+    "pronunciation": "/ˈjuːθi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having the qualities of youth; youthful.",
+    "bengaliMeaning": "তারুণ্যপূর্ণ",
+    "detailedExplanation": "Youthy is a rare adjective meaning youthful or characteristic of young people. It is largely superseded by 'youthful' and appears in older writing.",
+    "example": "Her youthy enthusiasm surprised her colleagues.",
+    "sentenceExplanation": "Her youthful energy surprised her coworkers.",
+    "synonyms": [
+      "youthful",
+      "young",
+      "fresh",
+      "spirited"
+    ],
+    "antonyms": [
+      "aged",
+      "weary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description and older prose.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0096",
+    "word": "yow",
+    "pronunciation": "/jaʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A loud cry of pain or surprise.",
+    "bengaliMeaning": "ব্যথা বা বিস্ময়ের চিৎকার",
+    "detailedExplanation": "Yow is an informal exclamation or noun for a sharp cry, especially of pain. It is imitative and common in dialogue and comic writing.",
+    "example": "He let out a yow when he stubbed his toe.",
+    "sentenceExplanation": "He gave a sharp cry when he hit his toe.",
+    "synonyms": [
+      "yell",
+      "howl",
+      "cry",
+      "shriek"
+    ],
+    "antonyms": [
+      "whisper"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dialogue, comic writing, and sudden pain.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0097",
+    "word": "yowie",
+    "pronunciation": "/ˈjaʊi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A legendary ape-like creature of the Australian bush.",
+    "bengaliMeaning": "অস্ট্রেলিয়ার কিংবদন্তি বনমানুষ",
+    "detailedExplanation": "The yowie is a creature of Australian folklore, described as a large hairy humanoid said to live in remote bushland. Like the yeti, it lacks scientific evidence.",
+    "example": "The campers joked that a yowie was watching them.",
+    "sentenceExplanation": "The campers joked that a legendary bush creature was watching them.",
+    "synonyms": [
+      "bigfoot",
+      "monster",
+      "creature"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Australian folklore and cryptozoology.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0098",
+    "word": "yuan",
+    "pronunciation": "/juˈɑːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The basic unit of currency in China.",
+    "bengaliMeaning": "চীনের মুদ্রা ইউয়ান",
+    "detailedExplanation": "The yuan is the official currency of the People's Republic of China, divided into jiao and fen. The word is also used informally for the renminbi.",
+    "example": "The meal cost fifty yuan.",
+    "sentenceExplanation": "The meal cost fifty units of Chinese currency.",
+    "synonyms": [
+      "currency",
+      "money",
+      "renminbi"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Finance, travel, and international trade.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0099",
+    "word": "yuca",
+    "pronunciation": "/ˈjuːkə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The cassava plant or its starchy root.",
+    "bengaliMeaning": "কাসাভা গাছ বা তার শিকড়",
+    "detailedExplanation": "Yuca is the cassava plant, grown in tropical regions for its edible starchy root, which is made into flour, bread, and fries. It is not the same as yucca.",
+    "example": "The market sold fresh yuca and plantains.",
+    "sentenceExplanation": "The market sold cassava root and bananas.",
+    "synonyms": [
+      "cassava",
+      "manioc",
+      "root"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Tropical cooking, agriculture, and food markets.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0100",
+    "word": "yuck",
+    "pronunciation": "/jʌk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An exclamation of disgust.",
+    "bengaliMeaning": "ঘৃণার প্রকাশ; ছিঃ",
+    "detailedExplanation": "Yuck is an informal interjection expressing strong distaste, or the feeling of disgust itself. It is common in speech and children's writing.",
+    "example": "She said yuck when she tasted the bitter medicine.",
+    "sentenceExplanation": "She expressed disgust when she tasted the bitter medicine.",
+    "synonyms": [
+      "ugh",
+      "disgust",
+      "revulsion"
+    ],
+    "antonyms": [
+      "yum"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Informal speech, food reactions, and comic writing.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

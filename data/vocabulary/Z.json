@@ -1,0 +1,2191 @@
+[
+  {
+    "id": "w-z-0052",
+    "word": "zaddik",
+    "pronunciation": "/ˈtsædɪk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A righteous person in Judaism, especially a Hasidic leader.",
+    "bengaliMeaning": "ইহুদি ধর্মে ধার্মিক ব্যক্তি; হাসিদি নেতা",
+    "detailedExplanation": "A zaddik is a person of exceptional righteousness in Jewish tradition, and in Hasidism a spiritual leader believed to have special access to God. The word is Hebrew in origin.",
+    "example": "The villagers traveled to consult their zaddik.",
+    "sentenceExplanation": "The villagers went to seek advice from their holy leader.",
+    "synonyms": [
+      "sage",
+      "saint",
+      "rabbi",
+      "leader"
+    ],
+    "antonyms": [
+      "sinner"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Jewish religious history and Hasidic studies.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0053",
+    "word": "zaffre",
+    "pronunciation": "/ˈzæfər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An impure blue pigment made from cobalt ore.",
+    "bengaliMeaning": "কোবাল্ট থেকে তৈরি নীল রঙ",
+    "detailedExplanation": "Zaffre is a dark blue pigment produced by roasting cobalt ore, historically used in ceramics and glass. The word is chiefly technical and archaic.",
+    "example": "The potter applied a layer of zaffre before firing.",
+    "sentenceExplanation": "The potter put on a blue pigment before heating the clay.",
+    "synonyms": [
+      "pigment",
+      "cobalt",
+      "colorant"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ceramics, pigments, and craft history.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0012",
+    "word": "zaftig",
+    "pronunciation": "/ˈzɑːftɪɡ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having a full, rounded, and attractive figure.",
+    "bengaliMeaning": "ভরাট ও আকর্ষণীয় গড়নের",
+    "detailedExplanation": "Zaftig is a descriptive word, borrowed from Yiddish, for a woman with a pleasantly plump or curvaceous figure. It is generally appreciative rather than critical.",
+    "example": "The costume was designed for a zaftig actress.",
+    "sentenceExplanation": "The outfit was made for an actress with a full, rounded figure.",
+    "synonyms": [
+      "plump",
+      "curvy",
+      "voluptuous",
+      "rounded"
+    ],
+    "antonyms": [
+      "gaunt",
+      "skinny",
+      "emaciated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of body shape, fashion, and portraiture.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0054",
+    "word": "zamindar",
+    "pronunciation": "/zəˈmiːndɑːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A landowner or tax collector in South Asia, especially under British rule.",
+    "bengaliMeaning": "ভারতীয় উপমহাদেশের ভূস্বামী",
+    "detailedExplanation": "A zamindar was a hereditary landholder who collected revenue from peasants, prominent in Mughal and British India. The system shaped rural society and was abolished after independence.",
+    "example": "The zamindar owned most of the land around the village.",
+    "sentenceExplanation": "The large landowner held most of the land near the village.",
+    "synonyms": [
+      "landlord",
+      "proprietor",
+      "revenue collector"
+    ],
+    "antonyms": [
+      "tenant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "South Asian history, agrarian society, and colonial rule.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0055",
+    "word": "zander",
+    "pronunciation": "/ˈzændər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large freshwater fish related to the perch, found in Europe.",
+    "bengaliMeaning": "ইউরোপের মিঠাপানির বড় মাছ",
+    "detailedExplanation": "The zander is a predatory freshwater fish with a spiny dorsal fin, popular with anglers and valued as food in continental Europe. It is related to the pikeperch.",
+    "example": "The angler landed a large zander near the reeds.",
+    "sentenceExplanation": "The fisherman caught a big freshwater fish near the reeds.",
+    "synonyms": [
+      "pikeperch",
+      "fish",
+      "predator"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Angling, freshwater ecology, and European cuisine.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0056",
+    "word": "zaniness",
+    "pronunciation": "/ˈzeɪninəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being amusingly eccentric or absurd.",
+    "bengaliMeaning": "মজার উদ্ভটতা",
+    "detailedExplanation": "Zaniness is the quality of being wildly funny, eccentric, or playfully absurd. It often describes comedy, fashion, or behavior that is deliberately silly.",
+    "example": "The film is held together by the zaniness of its cast.",
+    "sentenceExplanation": "The movie is unified by the funny eccentricity of its actors.",
+    "synonyms": [
+      "eccentricity",
+      "absurdity",
+      "silliness",
+      "whimsy"
+    ],
+    "antonyms": [
+      "seriousness",
+      "dullness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Comedy, reviews, and descriptions of playful behavior.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0007",
+    "word": "zany",
+    "pronunciation": "/ˈzeɪni/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Amusingly strange and unconventional.",
+    "bengaliMeaning": "হাস্যকরভাবে অদ্ভুত; খেয়ালি",
+    "detailedExplanation": "Zany humour is deliberately silly and unpredictable, often relying on absurd situations. The word is more affectionate than 'ridiculous' and usually describes entertainment.",
+    "example": "The zany comedy divided critics but delighted audiences.",
+    "sentenceExplanation": "The wildly silly film received mixed reviews yet made viewers very happy.",
+    "synonyms": [
+      "wacky",
+      "eccentric",
+      "madcap",
+      "quirky"
+    ],
+    "antonyms": [
+      "conventional",
+      "serious",
+      "sober"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews of comedy, performance, and playful design.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0013",
+    "word": "zap",
+    "pronunciation": "/zæp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To strike or destroy suddenly, especially with electricity.",
+    "bengaliMeaning": "হঠাৎ আঘাত করা; বিদ্যুতের ঝটকা",
+    "detailedExplanation": "To zap is to hit or eliminate something quickly, often with a burst of energy. In informal use it can mean to change television channels rapidly or to energize food.",
+    "example": "The surge threatened to zap the computer's memory.",
+    "sentenceExplanation": "The sudden electrical burst could destroy the computer's memory.",
+    "synonyms": [
+      "strike",
+      "blast",
+      "electrify",
+      "destroy"
+    ],
+    "antonyms": [
+      "protect",
+      "spare"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Electricity, informal action, and sudden destruction.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0057",
+    "word": "zarzuela",
+    "pronunciation": "/ˌzɑːrˈzweɪlə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A Spanish lyric drama with spoken dialogue and music.",
+    "bengaliMeaning": "স্পেনের সংগীতনাট্য",
+    "detailedExplanation": "A zarzuela is a Spanish theatrical form that alternates spoken scenes with songs and orchestral music, often with topical or comic plots. It is distinct from opera.",
+    "example": "The company performed a nineteenth-century zarzuela.",
+    "sentenceExplanation": "The troupe staged a Spanish musical play from the 1800s.",
+    "synonyms": [
+      "operetta",
+      "musical",
+      "drama"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Spanish music, theater, and cultural history.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0058",
+    "word": "zazen",
+    "pronunciation": "/ˈzɑːzen/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Seated meditation practiced in Zen Buddhism.",
+    "bengaliMeaning": "জেন বৌদ্ধ ধ্যান",
+    "detailedExplanation": "Zazen is the core practice of Zen Buddhism: sitting in a stable posture and observing the breath or thoughts without grasping. The word is Japanese.",
+    "example": "He begins each morning with thirty minutes of zazen.",
+    "sentenceExplanation": "He starts every day with half an hour of seated Zen meditation.",
+    "synonyms": [
+      "meditation",
+      "contemplation",
+      "stillness"
+    ],
+    "antonyms": [
+      "agitation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Zen Buddhism, meditation, and wellness practice.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0001",
+    "word": "zeal",
+    "pronunciation": "/ziːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great energy and enthusiasm for a cause or activity.",
+    "bengaliMeaning": "প্রবল উৎসাহ; উদ্যম",
+    "detailedExplanation": "Zeal is energetic devotion to a cause, belief, or task. It is warmer than mere duty and less extreme than fanaticism, though the related word 'zealot' carries a harsher tone.",
+    "example": "Her zeal for reform survived years of setbacks.",
+    "sentenceExplanation": "Her strong enthusiasm for changing the system continued despite many disappointments.",
+    "synonyms": [
+      "enthusiasm",
+      "fervour",
+      "passion",
+      "ardour"
+    ],
+    "antonyms": [
+      "apathy",
+      "indifference",
+      "coolness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of commitment in politics, religion, and reform movements.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/zeal"
+    ]
+  },
+  {
+    "id": "w-z-0002",
+    "word": "zealot",
+    "pronunciation": "/ˈzelət/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who is fanatically devoted to a cause.",
+    "bengaliMeaning": "অন্ধভক্ত; উগ্র সমর্থক",
+    "detailedExplanation": "A zealot pursues a belief with uncompromising intensity and little tolerance for doubt. The word is critical and suggests that enthusiasm has hardened into fanaticism.",
+    "example": "The reformer was dismissed as a zealot by his opponents.",
+    "sentenceExplanation": "His critics labelled him an extreme fanatic rather than a serious reformer.",
+    "synonyms": [
+      "fanatic",
+      "extremist",
+      "militant",
+      "devotee"
+    ],
+    "antonyms": [
+      "moderate",
+      "sceptic",
+      "doubter"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political and religious commentary, often as a warning label.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0004",
+    "word": "zealotry",
+    "pronunciation": "/ˈzelətri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive and intolerant devotion to a cause.",
+    "bengaliMeaning": "অন্ধ গোঁড়ামি; উগ্র ভক্তি",
+    "detailedExplanation": "Zealotry is enthusiasm that has lost balance and refuses compromise. The word is a criticism of fanatical conviction, especially in religion or politics.",
+    "example": "The committee warned against zealotry in enforcing the rules.",
+    "sentenceExplanation": "The committee cautioned that the regulations should not be applied with fanatical rigidity.",
+    "synonyms": [
+      "fanaticism",
+      "extremism",
+      "dogmatism",
+      "militancy"
+    ],
+    "antonyms": [
+      "moderation",
+      "tolerance",
+      "open-mindedness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Debates about religion, ideology, and excessive enforcement.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0003",
+    "word": "zealous",
+    "pronunciation": "/ˈzeləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing energetic and devoted enthusiasm.",
+    "bengaliMeaning": "অত্যন্ত উৎসাহী; উদ্যমী",
+    "detailedExplanation": "A zealous supporter works hard for a cause and defends it eagerly. The word can praise commitment, but it can also hint at excess when the cause is questionable.",
+    "example": "The new recruits were zealous in defending the policy.",
+    "sentenceExplanation": "The recent members argued for the policy with great energy and devotion.",
+    "synonyms": [
+      "fervent",
+      "ardent",
+      "passionate",
+      "committed"
+    ],
+    "antonyms": [
+      "apathetic",
+      "indifferent",
+      "half-hearted"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of supporters, campaigners, and committed workers.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0014",
+    "word": "zebra",
+    "pronunciation": "/ˈziːbrə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An African wild horse with black-and-white stripes.",
+    "bengaliMeaning": "জেব্রা",
+    "detailedExplanation": "A zebra is a horse-like mammal known for its distinctive striped coat. The stripes are unique to each animal and are thought to confuse predators and insects.",
+    "example": "A zebra grazed beside the dusty road.",
+    "sentenceExplanation": "A striped African animal ate grass next to the dusty road.",
+    "synonyms": [
+      "equine",
+      "stallion",
+      "mare"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Wildlife, African landscapes, and zoology.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0059",
+    "word": "zebrass",
+    "pronunciation": "/ˈziːbræs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hybrid offspring of a zebra and a donkey.",
+    "bengaliMeaning": "জেব্রা ও গাধার সংকর",
+    "detailedExplanation": "A zebrass is a cross between a zebra and an ass or donkey, bred occasionally in captivity. Like other zebra hybrids, it is usually sterile.",
+    "example": "The reserve displayed a zebrass born last spring.",
+    "sentenceExplanation": "The reserve showed a hybrid of a zebra and a donkey born last spring.",
+    "synonyms": [
+      "hybrid",
+      "crossbreed",
+      "zebra-donkey hybrid"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Animal breeding, zoology, and reserves.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0048",
+    "word": "zebrine",
+    "pronunciation": "/ˈziːbraɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Resembling or relating to a zebra.",
+    "bengaliMeaning": "জেব্রাসদৃশ",
+    "detailedExplanation": "Zebrine describes something with the appearance or characteristics of a zebra, especially striped patterns. It is a rare descriptive word used in zoology and literary prose.",
+    "example": "The fabric had a bold zebrine pattern.",
+    "sentenceExplanation": "The cloth had a striking pattern like a zebra's coat.",
+    "synonyms": [
+      "striped",
+      "equine",
+      "patterned"
+    ],
+    "antonyms": [
+      "plain",
+      "solid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Zoology, textiles, and descriptive writing.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0015",
+    "word": "zebu",
+    "pronunciation": "/ˈziːbuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A humped domesticated ox from South Asia.",
+    "bengaliMeaning": "জেবু; কুঁজওয়ালা গরু",
+    "detailedExplanation": "A zebu is a breed of cattle with a prominent hump and loose skin, kept in South Asia and parts of Africa for milk and labor. It is adapted to hot climates.",
+    "example": "The farmer harnessed a zebu to the wooden cart.",
+    "sentenceExplanation": "The farmer tied a humped ox to the wooden cart.",
+    "synonyms": [
+      "ox",
+      "cattle",
+      "bovine"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Agriculture, South Asian rural life, and animal husbandry.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0060",
+    "word": "zecchino",
+    "pronunciation": "/tsekˈkiːnoʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An old Venetian gold coin.",
+    "bengaliMeaning": "ভেনিসের পুরনো স্বর্ণমুদ্রা",
+    "detailedExplanation": "A zecchino was a gold coin minted in Venice from the thirteenth century, widely used in Mediterranean trade. The word is historical and numismatic.",
+    "example": "The collector paid dearly for a single zecchino.",
+    "sentenceExplanation": "The collector spent a lot for one old Venetian gold coin.",
+    "synonyms": [
+      "coin",
+      "ducat",
+      "currency"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Numismatics, trade history, and Venice.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0061",
+    "word": "zeitgeber",
+    "pronunciation": "/ˈzaɪtɡeɪbər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An external cue that synchronizes an internal biological clock.",
+    "bengaliMeaning": "জৈব ঘড়ি নিয়ন্ত্রণকারী বাহ্যিক সংকেত",
+    "detailedExplanation": "A zeitgeber is any environmental signal, especially light or temperature, that resets circadian rhythms. The term is German for 'time giver' and is used in chronobiology.",
+    "example": "Daylight is the strongest zeitgeber for the human body clock.",
+    "sentenceExplanation": "Daylight is the strongest external signal for the body's internal clock.",
+    "synonyms": [
+      "cue",
+      "signal",
+      "synchronizer"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Chronobiology, sleep science, and physiology.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0016",
+    "word": "zeitgeist",
+    "pronunciation": "/ˈzaɪtɡaɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The general spirit or mood of a particular period.",
+    "bengaliMeaning": "সময়ের চেতনা; যুগের মেজাজ",
+    "detailedExplanation": "Zeitgeist is the dominant set of ideas and attitudes of an era, especially as reflected in art and culture. It is a German loanword used in intellectual writing.",
+    "example": "The novel captured the zeitgeist of the post-war years.",
+    "sentenceExplanation": "The novel expressed the mood of the period after the war.",
+    "synonyms": [
+      "mood",
+      "spirit",
+      "climate",
+      "ethos"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Cultural criticism, history, and discussions of art.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0049",
+    "word": "zemstvo",
+    "pronunciation": "/ˈzemstvə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A local council in pre-revolutionary Russia.",
+    "bengaliMeaning": "রাশিয়ার স্থানীয় পরিষদ",
+    "detailedExplanation": "A zemstvo was an elected local government body in imperial Russia, responsible for schools, roads, and health services. The institution is a topic in Russian history.",
+    "example": "The zemstvo funded a new village school.",
+    "sentenceExplanation": "The local council paid for a new school in the village.",
+    "synonyms": [
+      "council",
+      "assembly",
+      "authority"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Russian history and local government.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0062",
+    "word": "zenana",
+    "pronunciation": "/zeˈnɑːnə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The part of a South Asian house reserved for women.",
+    "bengaliMeaning": "দক্ষিণ এশিয়ার বাড়ির নারীদের অংশ",
+    "detailedExplanation": "A zenana was the women's quarters in a traditional South Asian household, where female family members lived in privacy. The term appears in colonial and gender history.",
+    "example": "The zenana was screened from the street.",
+    "sentenceExplanation": "The women's section of the house was hidden from the street.",
+    "synonyms": [
+      "harem",
+      "quarters",
+      "apartment"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "South Asian history, gender studies, and architecture.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0005",
+    "word": "zenith",
+    "pronunciation": "/ˈzenɪθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The highest point reached by something.",
+    "bengaliMeaning": "শীর্ষবিন্দু; চরমোৎকর্ষ",
+    "detailedExplanation": "Zenith originally names the point directly overhead in the sky and now describes the peak of power, fame, or achievement. Its opposite is 'nadir', the lowest point.",
+    "example": "The empire reached its zenith in the second century.",
+    "sentenceExplanation": "The empire was at the height of its power during the 100s.",
+    "synonyms": [
+      "peak",
+      "summit",
+      "pinnacle",
+      "height"
+    ],
+    "antonyms": [
+      "nadir",
+      "bottom",
+      "trough"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Historical analysis, biography, and descriptions of success.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0017",
+    "word": "zenithal",
+    "pronunciation": "/ˈzenɪθəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the point directly overhead, or to a highest point.",
+    "bengaliMeaning": "শীর্ষবিন্দুসংক্রান্ত; সর্বোচ্চ",
+    "detailedExplanation": "Zenithal describes the zenith, the point in the sky directly above an observer, or figuratively a highest point. It is used in astronomy and formal description.",
+    "example": "The telescope was aimed at a zenithal star.",
+    "sentenceExplanation": "The telescope pointed at a star directly overhead.",
+    "synonyms": [
+      "overhead",
+      "topmost",
+      "summit",
+      "peak"
+    ],
+    "antonyms": [
+      "nadir",
+      "lowest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Astronomy, navigation, and formal descriptions of height.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0018",
+    "word": "zeolite",
+    "pronunciation": "/ˈziːəlaɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A mineral used to soften water and filter chemicals.",
+    "bengaliMeaning": "জিওলাইট খনিজ",
+    "detailedExplanation": "Zeolite is a group of porous minerals that can trap and exchange ions, used in water softening, purification, and catalysis. The word is technical but appears in environmental writing.",
+    "example": "The filter contains a layer of zeolite.",
+    "sentenceExplanation": "The filter has a layer of a porous mineral that traps chemicals.",
+    "synonyms": [
+      "mineral",
+      "aluminosilicate",
+      "absorbent"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Chemistry, water treatment, and geology.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0006",
+    "word": "zephyr",
+    "pronunciation": "/ˈzefə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A soft, gentle breeze.",
+    "bengaliMeaning": "মৃদু বাতাস; মন্দমারুত",
+    "detailedExplanation": "A zephyr is a light, pleasant wind, often associated with spring in poetry. The word is literary and rarely used in ordinary weather reports.",
+    "example": "A warm zephyr carried the scent of orange blossom.",
+    "sentenceExplanation": "A gentle, warm wind brought the smell of flowers through the air.",
+    "synonyms": [
+      "breeze",
+      "gentle wind",
+      "breath of air"
+    ],
+    "antonyms": [
+      "gale",
+      "tempest",
+      "storm"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Poetry, travel writing, and lyrical landscape description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0019",
+    "word": "zephyrean",
+    "pronunciation": "/zəˈfɪriən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a gentle breeze; mild and airy.",
+    "bengaliMeaning": "মৃদু বাতাসসংক্রান্ত; কোমল",
+    "detailedExplanation": "Zephyrean means connected with a soft, gentle wind, and by extension something light or delicate. It is a literary adjective rarely used outside descriptive prose.",
+    "example": "A zephyrean breeze stirred the curtains.",
+    "sentenceExplanation": "A gentle breeze moved the curtains slightly.",
+    "synonyms": [
+      "breezy",
+      "airy",
+      "gentle",
+      "mild"
+    ],
+    "antonyms": [
+      "stormy",
+      "violent",
+      "stifling"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary nature writing and poetic description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0063",
+    "word": "zephyrous",
+    "pronunciation": "/ˈzefərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Resembling or carried by a gentle breeze.",
+    "bengaliMeaning": "মৃদু বাতাসময়",
+    "detailedExplanation": "Zephyrous means like a soft wind or filled with gentle air, used mainly in poetry and descriptive prose. It is a rare variant of zephyrean.",
+    "example": "A zephyrous afternoon drifted by in the garden.",
+    "sentenceExplanation": "A gentle, breezy afternoon passed in the garden.",
+    "synonyms": [
+      "breezy",
+      "airy",
+      "mild",
+      "gentle"
+    ],
+    "antonyms": [
+      "stormy",
+      "stifling"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Poetry and literary landscape description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0020",
+    "word": "zeppelin",
+    "pronunciation": "/ˈzepəlɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large rigid airship supported by gas.",
+    "bengaliMeaning": "জেপেলিন; বায়ুযান",
+    "detailedExplanation": "A zeppelin is a rigid airship with a metal frame and gas-filled compartments, used for passenger travel and bombing in the early twentieth century. The name comes from its inventor.",
+    "example": "The zeppelin drifted slowly over the harbor.",
+    "sentenceExplanation": "The large airship floated slowly above the harbor.",
+    "synonyms": [
+      "airship",
+      "dirigible",
+      "balloon"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Aviation history and early twentieth-century travel.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0021",
+    "word": "zero",
+    "pronunciation": "/ˈzɪəroʊ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "The number nothing, or to set a device to nothing.",
+    "bengaliMeaning": "শূন্য; শূন্যে নামানো",
+    "detailedExplanation": "Zero is the numerical symbol for nothing and, as an adjective, means none at all. As a verb it means to adjust an instrument to a baseline or to eliminate something.",
+    "example": "The temperature dropped below zero overnight.",
+    "sentenceExplanation": "The temperature fell below the freezing mark during the night.",
+    "synonyms": [
+      "nought",
+      "nil",
+      "nothing",
+      "none"
+    ],
+    "antonyms": [
+      "everything",
+      "maximum"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Mathematics, weather, and measurement.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0064",
+    "word": "zero-sum",
+    "pronunciation": "/ˌzɪəroʊˈsʌm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Describing a situation where one person's gain is another's loss.",
+    "bengaliMeaning": "শূন্য-সমষ্টি; একজনের লাভে অন্যজনের ক্ষতি",
+    "detailedExplanation": "Zero-sum describes a contest or negotiation in which total gains equal total losses, so any benefit to one side must harm the other. It is common in economics and game theory.",
+    "example": "They treated the negotiation as a zero-sum contest.",
+    "sentenceExplanation": "They approached the talks as a contest where one side's gain is the other's loss.",
+    "synonyms": [
+      "competitive",
+      "win-lose",
+      "exclusive"
+    ],
+    "antonyms": [
+      "win-win",
+      "cooperative"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Economics, game theory, and negotiations.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0008",
+    "word": "zest",
+    "pronunciation": "/zest/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great enthusiasm and enjoyment; also the peel of a citrus fruit.",
+    "bengaliMeaning": "উদ্দীপনা; আগ্রহ",
+    "detailedExplanation": "Zest is lively enjoyment that makes an activity feel fresh. The word also names the coloured outer peel of citrus fruit, a sense that links sharp flavour with keen appetite.",
+    "example": "She returned to teaching with renewed zest.",
+    "sentenceExplanation": "She went back to her job with a fresh sense of energy and enjoyment.",
+    "synonyms": [
+      "enthusiasm",
+      "gusto",
+      "relish",
+      "energy"
+    ],
+    "antonyms": [
+      "apathy",
+      "weariness",
+      "indifference"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of appetite for work, food, and life.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0009",
+    "word": "zestful",
+    "pronunciation": "/ˈzestfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Full of energy and eager enjoyment.",
+    "bengaliMeaning": "উদ্দীপনাময়; প্রাণবন্ত",
+    "detailedExplanation": "A zestful performance or approach is lively and clearly enjoyed by the person doing it. The word praises visible energy rather than mere competence.",
+    "example": "His zestful performance won over the sceptical audience.",
+    "sentenceExplanation": "The energy and enjoyment in his act convinced the doubtful crowd.",
+    "synonyms": [
+      "lively",
+      "spirited",
+      "enthusiastic",
+      "energetic"
+    ],
+    "antonyms": [
+      "listless",
+      "dull",
+      "apathetic"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews of performance and praise for energetic style.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0022",
+    "word": "zestless",
+    "pronunciation": "/ˈzestləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lacking enthusiasm, energy, or flavor.",
+    "bengaliMeaning": "উৎসাহহীন; স্বাদহীন",
+    "detailedExplanation": "Zestless describes someone or something without zest: dull, flat, or uninspired. It can refer to a person's mood, a performance, or even food lacking sharpness.",
+    "example": "The zestless performance failed to excite the audience.",
+    "sentenceExplanation": "The dull performance did not make the audience enthusiastic.",
+    "synonyms": [
+      "listless",
+      "lifeless",
+      "bland",
+      "apathetic"
+    ],
+    "antonyms": [
+      "energetic",
+      "lively",
+      "zesty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of performances, moods, and flavor.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0023",
+    "word": "zesty",
+    "pronunciation": "/ˈzesti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Full of energy and enthusiasm, or sharply flavored.",
+    "bengaliMeaning": "প্রাণবন্ত; ঝাঁঝালো",
+    "detailedExplanation": "Zesty can describe lively, spirited behavior or food with a sharp, refreshing taste. The word is positive and conveys vigor.",
+    "example": "She gave a zesty account of her travels.",
+    "sentenceExplanation": "She told the story of her travels in a lively, enthusiastic way.",
+    "synonyms": [
+      "lively",
+      "spirited",
+      "piquant",
+      "tangy"
+    ],
+    "antonyms": [
+      "dull",
+      "bland",
+      "listless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food writing, personality description, and reviews.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0010",
+    "word": "zeugma",
+    "pronunciation": "/ˈzjuːɡmə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A figure of speech in which one word governs two others in different senses.",
+    "bengaliMeaning": "এক শব্দে দুই ভিন্ন অর্থের পদ সংযুক্ত করার অলংকার",
+    "detailedExplanation": "Zeugma joins two phrases to a single verb or adjective that fits only one of them, as in 'she left in tears and a taxi'. The device can be witty or jarring and is studied in rhetoric.",
+    "example": "The line 'she left in tears and a taxi' is a zeugma.",
+    "sentenceExplanation": "The sentence uses one verb to link an emotional departure with a vehicle in an unexpected way.",
+    "synonyms": [
+      "syllepsis",
+      "ellipsis",
+      "rhetorical figure"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Rhetoric, literary criticism, and stylistic analysis.",
+    "greRelevance": "Low",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/zeugma"
+    ]
+  },
+  {
+    "id": "w-z-0065",
+    "word": "zeugmatic",
+    "pronunciation": "/zjuːɡˈmætɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to zeugma, a figure of speech joining two words to one verb.",
+    "bengaliMeaning": "এক ক্রিয়ার সঙ্গে দুই শব্দের সংযোগসংক্রান্ত",
+    "detailedExplanation": "Zeugmatic describes a construction in which a single word governs two others in different senses, as in 'she left in tears and a taxi'. It is a term in rhetoric and grammar.",
+    "example": "The editor removed the zeugmatic phrase because it confused readers.",
+    "sentenceExplanation": "The editor cut the phrase that joined two unlike ideas to one verb.",
+    "synonyms": [
+      "rhetorical",
+      "elliptical",
+      "grammatical"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Rhetoric, grammar, and literary analysis.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0050",
+    "word": "zibeline",
+    "pronunciation": "/ˈzɪbəlaɪn/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "The fur of the sable, or a soft fabric resembling it.",
+    "bengaliMeaning": "সেবল পশুর লোম; নরম কাপড়",
+    "detailedExplanation": "Zibeline is sable fur or a soft, plush fabric made to imitate it. The word appears mainly in fashion and historical descriptions of luxury clothing.",
+    "example": "The coat was trimmed with dark zibeline.",
+    "sentenceExplanation": "The coat was edged with soft sable fur.",
+    "synonyms": [
+      "sable",
+      "fur",
+      "plush"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Fashion history, luxury goods, and costume description.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0066",
+    "word": "zibet",
+    "pronunciation": "/ˈzɪbɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A civet cat, or the musky secretion it produces.",
+    "bengaliMeaning": "সিবেট বিড়াল বা তার সুগন্ধি নিঃসরণ",
+    "detailedExplanation": "A zibet is an Old World civet, especially the large Indian civet, or the strong-smelling substance obtained from its glands for perfume. The word is archaic.",
+    "example": "The old perfume contained a trace of zibet.",
+    "sentenceExplanation": "The old scent included a little civet musk.",
+    "synonyms": [
+      "civet",
+      "musk",
+      "fragrance"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Perfume history, zoology, and archaic usage.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0011",
+    "word": "ziggurat",
+    "pronunciation": "/ˈzɪɡəræt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A stepped temple tower of ancient Mesopotamia.",
+    "bengaliMeaning": "প্রাচীন মেসোপটেমিয়ার সোপানাকার মন্দির",
+    "detailedExplanation": "A ziggurat is a massive terraced structure with a shrine at the top, built in ancient Mesopotamia. The word is used in archaeology and architectural history.",
+    "example": "The ziggurat rose above the plain in stepped terraces.",
+    "sentenceExplanation": "The ancient temple tower stood over the flat land in a series of rising levels.",
+    "synonyms": [
+      "temple tower",
+      "stepped pyramid",
+      "sanctuary"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Archaeology, ancient history, and architectural description.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0024",
+    "word": "zigzag",
+    "pronunciation": "/ˈzɪɡzæɡ/",
+    "partOfSpeech": [
+      "noun",
+      "verb",
+      "adjective"
+    ],
+    "englishMeaning": "A line with sharp turns, or to move in such a pattern.",
+    "bengaliMeaning": "আঁকাবাঁকা রেখা; এদিক-ওদিক চলা",
+    "detailedExplanation": "A zigzag is a series of sharp alternating turns, and as a verb it means to follow such a path. It often describes mountain roads or erratic movement.",
+    "example": "The path zigzagged up the steep hill.",
+    "sentenceExplanation": "The path turned sharply left and right as it went up the hill.",
+    "synonyms": [
+      "crank",
+      "twist",
+      "weave",
+      "serpentine"
+    ],
+    "antonyms": [
+      "straight",
+      "direct"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Roads, patterns, and erratic movement.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0067",
+    "word": "zigzagger",
+    "pronunciation": "/ˈzɪɡzæɡər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or thing that moves in sharp alternating turns.",
+    "bengaliMeaning": "আঁকাবাঁকা পথে চলা ব্যক্তি বা বস্তু",
+    "detailedExplanation": "A zigzagger is someone or something that follows a zigzag course, or a sewing-machine attachment that makes zigzag stitches. The word is descriptive and informal.",
+    "example": "The zigzagger on the sewing machine makes a strong edge.",
+    "sentenceExplanation": "The attachment on the sewing machine creates a turning stitch for a strong edge.",
+    "synonyms": [
+      "weaver",
+      "winder",
+      "stitcher"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Sewing, movement description, and informal writing.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0025",
+    "word": "zilch",
+    "pronunciation": "/zɪltʃ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Nothing at all; zero.",
+    "bengaliMeaning": "কিছুই না; শূন্য",
+    "detailedExplanation": "Zilch is informal slang for nothing, often used when a person expects something and receives none. It emphasizes total absence rather than a small amount.",
+    "example": "We searched the drawer and found zilch.",
+    "sentenceExplanation": "We looked in the drawer and found nothing at all.",
+    "synonyms": [
+      "nothing",
+      "nil",
+      "none",
+      "zero"
+    ],
+    "antonyms": [
+      "everything",
+      "plenty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal speech and disappointed expectations.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0068",
+    "word": "zillah",
+    "pronunciation": "/ˈzɪlə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An administrative district in British India.",
+    "bengaliMeaning": "ব্রিটিশ ভারতের প্রশাসনিক জেলা",
+    "detailedExplanation": "A zillah was a district or subdivision used in colonial Indian administration, roughly equivalent to a modern district. The word appears in historical and administrative writing.",
+    "example": "The zillah headquarters was moved to the river town.",
+    "sentenceExplanation": "The district office was relocated to the town by the river.",
+    "synonyms": [
+      "district",
+      "province",
+      "region"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Colonial history, administration, and South Asia.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0026",
+    "word": "zillion",
+    "pronunciation": "/ˈzɪliən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "An extremely large but unspecified number.",
+    "bengaliMeaning": "অসংখ্য; বিপুল সংখ্যা",
+    "detailedExplanation": "Zillion is an informal word for a huge, exaggerated number, used when precision is unnecessary or impossible. It is not a real mathematical term.",
+    "example": "She has a zillion photos on her phone.",
+    "sentenceExplanation": "She has a very large number of photos on her phone.",
+    "synonyms": [
+      "millions",
+      "myriad",
+      "countless",
+      "umpteen"
+    ],
+    "antonyms": [
+      "few",
+      "none"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal exaggeration and casual counting.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0069",
+    "word": "zillionaire",
+    "pronunciation": "/ˌzɪljəˈner/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An extremely wealthy person, especially one with vast wealth.",
+    "bengaliMeaning": "অতি ধনী ব্যক্তি",
+    "detailedExplanation": "A zillionaire is an informal term for someone with enormous wealth, more emphatic than millionaire or billionaire. It is often used humorously or enviously.",
+    "example": "The zillionaire owned three private islands.",
+    "sentenceExplanation": "The extremely rich person owned three private islands.",
+    "synonyms": [
+      "billionaire",
+      "tycoon",
+      "magnate"
+    ],
+    "antonyms": [
+      "pauper"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal descriptions of wealth and business.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0027",
+    "word": "zinc",
+    "pronunciation": "/zɪŋk/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A bluish-white metal used to coat iron and in batteries.",
+    "bengaliMeaning": "দস্তা; জিংক",
+    "detailedExplanation": "Zinc is a metallic element that resists corrosion and is used in alloys, batteries, and protective coatings. As a verb it means to coat something with zinc.",
+    "example": "The gate was coated with zinc to prevent rust.",
+    "sentenceExplanation": "The gate was covered with a metal layer to stop rust.",
+    "synonyms": [
+      "metal",
+      "element",
+      "galvanize"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Chemistry, construction, and manufacturing.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0070",
+    "word": "zinfandel",
+    "pronunciation": "/ˈzɪnfəndel/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A red wine grape variety, or the wine made from it.",
+    "bengaliMeaning": "এক ধরনের লাল আঙুর ও তার মদ",
+    "detailedExplanation": "Zinfandel is a dark-skinned grape grown mainly in California, producing robust red wines and a sweet rosé called white zinfandel. Its origins trace to Croatia.",
+    "example": "They ordered a bottle of zinfandel with dinner.",
+    "sentenceExplanation": "They asked for a bottle of red wine from that grape with dinner.",
+    "synonyms": [
+      "wine",
+      "grape",
+      "red"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Winemaking, restaurants, and viticulture.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0028",
+    "word": "zing",
+    "pronunciation": "/zɪŋ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Energy, liveliness, or a sharp high-pitched sound.",
+    "bengaliMeaning": "প্রাণশক্তি; তীক্ষ্ণ শব্দ",
+    "detailedExplanation": "Zing is informal for vitality and appeal, or a sharp humming sound such as a passing bullet. As a verb it means to move rapidly with such a sound.",
+    "example": "The new slogan has a lot of zing.",
+    "sentenceExplanation": "The new slogan is full of energy and appeal.",
+    "synonyms": [
+      "vitality",
+      "sparkle",
+      "punch",
+      "hum"
+    ],
+    "antonyms": [
+      "dullness",
+      "flatness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Marketing, informal praise, and sound description.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0071",
+    "word": "zingaro",
+    "pronunciation": "/ˈzɪŋɡəroʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An Italian Roma person; historically a derogatory term.",
+    "bengaliMeaning": "ইতালীয় রোমা সম্প্রদায়ের ব্যক্তি",
+    "detailedExplanation": "Zingaro is an Italian word for a Roma person, derived from 'Gypsy'. It is often considered offensive, so it should be used with care or only in historical quotation.",
+    "example": "The opera includes a character described as a zingaro.",
+    "sentenceExplanation": "The opera has a character described as a Roma person.",
+    "synonyms": [
+      "Roma",
+      "traveler",
+      "nomad"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Italian culture, opera, and discussions of ethnic labels.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0029",
+    "word": "zinnia",
+    "pronunciation": "/ˈzɪniə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A colorful garden flower with many petals.",
+    "bengaliMeaning": "জিনিয়া ফুল",
+    "detailedExplanation": "A zinnia is a hardy annual plant with bright, daisy-like blooms, popular in gardens for its long flowering season. The word is a common gardening term.",
+    "example": "The garden was bright with red zinnia blooms.",
+    "sentenceExplanation": "The garden was full of bright red flowers of that kind.",
+    "synonyms": [
+      "flower",
+      "bloom",
+      "blossom"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Gardening, flowers, and landscape description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0030",
+    "word": "zip",
+    "pronunciation": "/zɪp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move quickly, or a fastener for clothes and bags.",
+    "bengaliMeaning": "দ্রুত চলা; জিপ",
+    "detailedExplanation": "To zip is to move rapidly with a sharp sound, and a zip is a sliding fastener. The word is common in everyday descriptions of speed and clothing.",
+    "example": "The cyclist zipped past the slow bus.",
+    "sentenceExplanation": "The cyclist moved very quickly past the slow bus.",
+    "synonyms": [
+      "dash",
+      "speed",
+      "whiz",
+      "fastener"
+    ],
+    "antonyms": [
+      "crawl",
+      "dawdle"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Movement, clothing, and informal descriptions of speed.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0072",
+    "word": "zippy",
+    "pronunciation": "/ˈzɪpi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lively, quick, and energetic.",
+    "bengaliMeaning": "চটপটে; প্রাণবন্ত",
+    "detailedExplanation": "Zippy describes something fast, lively, or refreshingly energetic, such as a tune, a car, or a piece of writing. The word is informal and positive.",
+    "example": "The show opened with a zippy song.",
+    "sentenceExplanation": "The performance began with a lively tune.",
+    "synonyms": [
+      "lively",
+      "brisk",
+      "energetic",
+      "snappy"
+    ],
+    "antonyms": [
+      "sluggish",
+      "dull"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews, music, and informal praise of speed.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0031",
+    "word": "zircon",
+    "pronunciation": "/ˈzɜːrkɒn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hard mineral sometimes used as a gemstone.",
+    "bengaliMeaning": "জির্কন রত্ন",
+    "detailedExplanation": "Zircon is a durable mineral found in many rocks, valued as a gem and used in geology to date ancient materials. It is often confused with synthetic cubic zirconia.",
+    "example": "The ring was set with a pale blue zircon.",
+    "sentenceExplanation": "The ring held a light blue gemstone made of that mineral.",
+    "synonyms": [
+      "gem",
+      "gemstone",
+      "crystal",
+      "mineral"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Jewelry, geology, and mineralogy.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0073",
+    "word": "zirconia",
+    "pronunciation": "/zɜːrˈkoʊniə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A synthetic white compound used to imitate diamonds.",
+    "bengaliMeaning": "কৃত্রিম হীরার বিকল্প পদার্থ",
+    "detailedExplanation": "Zirconia, especially cubic zirconia, is a crystalline material used in jewelry as a cheap substitute for diamond. It is also used in ceramics and dental work.",
+    "example": "The ring's stone was zirconia, not diamond.",
+    "sentenceExplanation": "The ring's stone was a synthetic imitation, not a real diamond.",
+    "synonyms": [
+      "gemstone",
+      "imitation",
+      "crystal"
+    ],
+    "antonyms": [
+      "diamond"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Jewelry, materials science, and consumer goods.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0032",
+    "word": "zither",
+    "pronunciation": "/ˈzɪðər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A stringed instrument played by plucking over a flat sounding board.",
+    "bengaliMeaning": "জিদার নামের তারের বাদ্যযন্ত্র",
+    "detailedExplanation": "A zither has many strings stretched across a shallow wooden body and is plucked with the fingers or a plectrum. It is common in central European and Asian folk music.",
+    "example": "She played a gentle melody on the zither.",
+    "sentenceExplanation": "She performed a soft tune on a flat stringed instrument.",
+    "synonyms": [
+      "lyre",
+      "harp",
+      "instrument"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Folk music, instrument description, and cultural history.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0074",
+    "word": "zloty",
+    "pronunciation": "/ˈzlɒti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The basic unit of currency in Poland.",
+    "bengaliMeaning": "পোল্যান্ডের মুদ্রা জ্লোটি",
+    "detailedExplanation": "The zloty is the official currency of Poland, divided into one hundred groszy. The word means 'golden' in Polish and has been used for centuries.",
+    "example": "The ticket cost twenty zloty.",
+    "sentenceExplanation": "The ticket cost twenty units of Polish currency.",
+    "synonyms": [
+      "currency",
+      "money",
+      "coin"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Finance, travel, and Polish commerce.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0033",
+    "word": "zodiac",
+    "pronunciation": "/ˈzoʊdiæk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A belt of the sky divided into twelve astrological signs.",
+    "bengaliMeaning": "রাশিচক্র",
+    "detailedExplanation": "The zodiac is an imaginary band of the sky containing twelve constellations used in astrology. The word also refers to a diagram of these signs.",
+    "example": "Her zodiac sign is Gemini.",
+    "sentenceExplanation": "Her astrological sign is Gemini.",
+    "synonyms": [
+      "constellations",
+      "horoscope",
+      "astrology"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Astrology, astronomy, and popular culture.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0075",
+    "word": "zodiacal",
+    "pronunciation": "/zoʊˈdaɪəkəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the zodiac or its signs.",
+    "bengaliMeaning": "রাশিচক্রসংক্রান্ত",
+    "detailedExplanation": "Zodiacal means connected with the zodiac, the band of constellations used in astrology. It appears in astronomy for zodiacal light and in popular writing about horoscopes.",
+    "example": "The zodiacal signs were painted on the ceiling.",
+    "sentenceExplanation": "The astrological symbols were painted on the ceiling.",
+    "synonyms": [
+      "astrological",
+      "celestial",
+      "constellational"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Astrology, astronomy, and decorative art.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0034",
+    "word": "zoetrope",
+    "pronunciation": "/ˈzoʊɪtroʊp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A spinning device that creates the illusion of moving pictures.",
+    "bengaliMeaning": "ঘূর্ণায়মান চিত্রযন্ত্র",
+    "detailedExplanation": "A zoetrope is an early animation device with a rotating cylinder of sequential images that appear to move when viewed through slits. It is a precursor of cinema.",
+    "example": "The museum's zoetrope delighted visiting children.",
+    "sentenceExplanation": "The museum's spinning picture device charmed the children who visited.",
+    "synonyms": [
+      "animation",
+      "illusion",
+      "projector"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Film history, optical toys, and museums.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0035",
+    "word": "zombie",
+    "pronunciation": "/ˈzɒmbi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A reanimated corpse, or a person who seems lifeless and mechanical.",
+    "bengaliMeaning": "জম্বি; প্রাণহীন মানুষ",
+    "detailedExplanation": "A zombie is a fictional undead creature, or informally a person who moves through life without energy or awareness. The figurative use is common in criticism of work and routine.",
+    "example": "He stumbled through the morning like a zombie.",
+    "sentenceExplanation": "He moved through the morning as if he had no energy or awareness.",
+    "synonyms": [
+      "undead",
+      "ghoul",
+      "automaton",
+      "drudge"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Horror fiction, film, and informal descriptions of exhaustion.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0051",
+    "word": "zonal",
+    "pronunciation": "/ˈzoʊnəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a zone or arranged in zones.",
+    "bengaliMeaning": "অঞ্চলভিত্তিক; বলয়সংক্রান্ত",
+    "detailedExplanation": "Zonal means connected with zones or organized by region, used in geography, climate science, and sports competitions. It emphasizes division into bands or areas.",
+    "example": "The zonal climate varies from coast to mountain.",
+    "sentenceExplanation": "The climate of each region differs from the coast to the mountains.",
+    "synonyms": [
+      "regional",
+      "sectional",
+      "territorial",
+      "banded"
+    ],
+    "antonyms": [
+      "global",
+      "uniform"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, climate science, and sports leagues.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0076",
+    "word": "zonate",
+    "pronunciation": "/ˈzoʊneɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Marked with bands or zones of colour.",
+    "bengaliMeaning": "বলয়যুক্ত; রঙের ডোরা দেওয়া",
+    "detailedExplanation": "Zonate describes a surface or organism marked with concentric or transverse bands, common in biology for leaves, shells, and fungi. It is a technical descriptive term.",
+    "example": "The shell had a zonate pattern of brown stripes.",
+    "sentenceExplanation": "The shell had a banded pattern of brown stripes.",
+    "synonyms": [
+      "banded",
+      "striped",
+      "ringed",
+      "zonal"
+    ],
+    "antonyms": [
+      "uniform"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biology, shells, and descriptive natural history.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0036",
+    "word": "zone",
+    "pronunciation": "/zoʊn/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An area with a particular purpose or character, or to divide into areas.",
+    "bengaliMeaning": "এলাকা; অঞ্চল; অঞ্চলে ভাগ করা",
+    "detailedExplanation": "A zone is a region defined by a feature, rule, or use, such as a flood zone or a time zone. As a verb it means to designate areas for specific purposes.",
+    "example": "The city created a pedestrian zone downtown.",
+    "sentenceExplanation": "The city set aside an area downtown for people on foot.",
+    "synonyms": [
+      "area",
+      "region",
+      "district",
+      "sector"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Geography, urban planning, and regulation.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0077",
+    "word": "zonked",
+    "pronunciation": "/zɒŋkt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely tired, or intoxicated.",
+    "bengaliMeaning": "অত্যন্ত ক্লান্ত; নেশাগ্রস্ত",
+    "detailedExplanation": "Zonked is slang for being utterly exhausted or, less often, heavily intoxicated. It emphasizes a state of collapse rather than mild tiredness.",
+    "example": "After the night shift he was completely zonked.",
+    "sentenceExplanation": "After the night shift he was totally exhausted.",
+    "synonyms": [
+      "exhausted",
+      "drained",
+      "spent",
+      "knackered"
+    ],
+    "antonyms": [
+      "energetic",
+      "fresh"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal speech about exhaustion and intoxication.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0037",
+    "word": "zoo",
+    "pronunciation": "/zuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place where wild animals are kept for public display.",
+    "bengaliMeaning": "চিড়িয়াখানা",
+    "detailedExplanation": "A zoo is a facility that houses wild animals for exhibition, conservation, and sometimes breeding. Modern zoos often emphasize education and species protection.",
+    "example": "The children saw elephants at the zoo.",
+    "sentenceExplanation": "The children watched elephants at the animal park.",
+    "synonyms": [
+      "menagerie",
+      "animal park",
+      "zoological garden"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Family outings, conservation, and animal welfare.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0078",
+    "word": "zoochore",
+    "pronunciation": "/ˈzoʊəkɔːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A plant dispersed by animals.",
+    "bengaliMeaning": "প্রাণীর মাধ্যমে বিস্তৃত উদ্ভিদ",
+    "detailedExplanation": "A zoochore is a plant whose seeds or spores are carried by animals, whether on fur, in feathers, or through digestion. The term belongs to ecology and botany.",
+    "example": "The burr is a classic zoochore that clings to fur.",
+    "sentenceExplanation": "The burr is a plant spread by sticking to animal fur.",
+    "synonyms": [
+      "plant",
+      "disperser",
+      "seed"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ecology, seed dispersal, and botany.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0047",
+    "word": "zooid",
+    "pronunciation": "/ˈzoʊɔɪd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An individual organism that forms part of a colony.",
+    "bengaliMeaning": "উপনিবেশের একটি স্বতন্ত্র জীব",
+    "detailedExplanation": "A zooid is a single animal in a colony of organisms such as corals or bryozoans, often specialized for feeding or reproduction. It is a technical zoological term.",
+    "example": "Each zooid in the coral has its own tentacles.",
+    "sentenceExplanation": "Each individual animal in the coral has its own tentacles.",
+    "synonyms": [
+      "organism",
+      "polyp",
+      "individual"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Marine biology, corals, and colonial organisms.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0079",
+    "word": "zoolatry",
+    "pronunciation": "/zoʊˈɒlətri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The worship of animals as gods.",
+    "bengaliMeaning": "পশুপূজা",
+    "detailedExplanation": "Zoolatry is the religious worship of animals or animal-shaped deities, found in several ancient and traditional cultures. It is a term in anthropology and religious studies.",
+    "example": "The temple's carvings suggest a tradition of zoolatry.",
+    "sentenceExplanation": "The temple's carvings point to a tradition of animal worship.",
+    "synonyms": [
+      "idolatry",
+      "animal worship",
+      "paganism"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Anthropology, ancient religion, and comparative studies.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0038",
+    "word": "zoology",
+    "pronunciation": "/zoʊˈɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The scientific study of animals.",
+    "bengaliMeaning": "প্রাণিবিজ্ঞান",
+    "detailedExplanation": "Zoology is the branch of biology concerned with animal structure, behavior, classification, and evolution. It covers everything from insects to mammals.",
+    "example": "She studied zoology before becoming a wildlife guide.",
+    "sentenceExplanation": "She studied animal science before working as a wildlife guide.",
+    "synonyms": [
+      "biology",
+      "animal science",
+      "natural history"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Science education, research, and conservation.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0039",
+    "word": "zoom",
+    "pronunciation": "/zuːm/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move very quickly, or to adjust a lens for a closer view.",
+    "bengaliMeaning": "দ্রুত চলা; জুম করা",
+    "detailedExplanation": "To zoom is to travel rapidly or to change a camera lens's focal length. The noun refers to the sound or act of rapid movement.",
+    "example": "The camera can zoom in on distant details.",
+    "sentenceExplanation": "The camera can bring faraway details closer.",
+    "synonyms": [
+      "speed",
+      "hurtle",
+      "rush",
+      "focus"
+    ],
+    "antonyms": [
+      "crawl",
+      "dawdle"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Photography, vehicles, and descriptions of speed.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0080",
+    "word": "zoomorphic",
+    "pronunciation": "/ˌzoʊəˈmɔːrfɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having or representing the form of an animal.",
+    "bengaliMeaning": "পশুর আকৃতিবিশিষ্ট",
+    "detailedExplanation": "Zoomorphic describes art, deities, or designs given animal form, common in ancient sculpture and decorative patterns. It contrasts with anthropomorphic, meaning human-shaped.",
+    "example": "The brooch featured a zoomorphic design of a coiled snake.",
+    "sentenceExplanation": "The pin had a design shaped like a curled snake.",
+    "synonyms": [
+      "animal-shaped",
+      "figurative",
+      "representational"
+    ],
+    "antonyms": [
+      "anthropomorphic",
+      "abstract"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art history, archaeology, and design.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0040",
+    "word": "zoospore",
+    "pronunciation": "/ˈzoʊəspɔːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A motile spore that swims by means of a tail-like flagellum.",
+    "bengaliMeaning": "চলনশীল রেণু",
+    "detailedExplanation": "A zoospore is an asexual spore produced by some algae and fungi that moves through water using flagella. It is a technical term in botany and microbiology.",
+    "example": "The algae release a zoospore into the water.",
+    "sentenceExplanation": "The algae send out a swimming spore into the water.",
+    "synonyms": [
+      "spore",
+      "swimming spore",
+      "cell"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, microbiology, and life cycles.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0081",
+    "word": "zori",
+    "pronunciation": "/ˈzɔːri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A Japanese sandal made of straw or rubber.",
+    "bengaliMeaning": "জাপানি স্ট্রের স্যান্ডেল",
+    "detailedExplanation": "Zori are flat Japanese sandals with a V-shaped thong, traditionally made of straw and now often of rubber or leather. They are worn with casual clothing and kimono.",
+    "example": "He left his zori at the door before entering.",
+    "sentenceExplanation": "He left his Japanese sandals at the door before going in.",
+    "synonyms": [
+      "sandal",
+      "flip-flop",
+      "footwear"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Japanese culture, footwear, and travel writing.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0041",
+    "word": "zucchini",
+    "pronunciation": "/zuːˈkiːni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long green summer squash used as a vegetable.",
+    "bengaliMeaning": "জুকিনি; এক ধরনের সবুজ লাউ",
+    "detailedExplanation": "Zucchini is a variety of summer squash with dark green skin, cooked as a vegetable. The word is Italian in origin and more common in American English than 'courgette'.",
+    "example": "She sliced the zucchini for the salad.",
+    "sentenceExplanation": "She cut the green squash into pieces for the salad.",
+    "synonyms": [
+      "courgette",
+      "squash",
+      "gourd"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Cooking, gardening, and food markets.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0042",
+    "word": "zwieback",
+    "pronunciation": "/ˈzwiːbæk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sweetened bread baked twice until crisp.",
+    "bengaliMeaning": "দুইবার সেঁকা শুকনো রুটি",
+    "detailedExplanation": "Zwieback is a dry, crisp biscuit made by baking bread twice, often given to infants or eaten with tea. The name is German for 'twice baked'.",
+    "example": "The baby chewed on a piece of zwieback.",
+    "sentenceExplanation": "The baby gnawed on a piece of twice-baked bread.",
+    "synonyms": [
+      "biscuit",
+      "rusk",
+      "cracker",
+      "toast"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Baking, infant food, and European cuisine.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0043",
+    "word": "zygote",
+    "pronunciation": "/ˈzaɪɡoʊt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A cell formed when an egg is fertilized.",
+    "bengaliMeaning": "নিষিক্ত ডিম্বাণু; জাইগোট",
+    "detailedExplanation": "A zygote is the single cell produced by the fusion of sperm and egg, which then divides to form an embryo. It is a basic concept in genetics and developmental biology.",
+    "example": "The zygote divides rapidly in the first days.",
+    "sentenceExplanation": "The fertilized cell splits quickly during the first days.",
+    "synonyms": [
+      "embryo",
+      "cell",
+      "fertilized egg"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Biology, reproduction, and genetics.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0044",
+    "word": "zymology",
+    "pronunciation": "/zaɪˈmɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The scientific study of fermentation.",
+    "bengaliMeaning": "গাঁজন-বিজ্ঞান",
+    "detailedExplanation": "Zymology is the branch of chemistry and biology that studies fermentation, including the action of yeasts and enzymes. It is closely related to brewing and winemaking.",
+    "example": "His work in zymology improved the brewery's process.",
+    "sentenceExplanation": "His research into fermentation made the brewery's method better.",
+    "synonyms": [
+      "fermentation science",
+      "biochemistry",
+      "brewing"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Food science, brewing, and industrial chemistry.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0045",
+    "word": "zymotic",
+    "pronunciation": "/zaɪˈmɒtɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to fermentation or, in older use, to infectious disease.",
+    "bengaliMeaning": "গাঁজনসংক্রান্ত; সংক্রামক",
+    "detailedExplanation": "Zymotic means connected with fermentation, and in nineteenth-century medicine it described diseases thought to spread by a fermenting process. The medical sense is now historical.",
+    "example": "The old text described zymotic fevers spreading through the city.",
+    "sentenceExplanation": "The old book said that infectious fevers were spreading through the city.",
+    "synonyms": [
+      "fermentative",
+      "infectious",
+      "contagious"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "History of medicine and fermentation science.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0046",
+    "word": "zymurgy",
+    "pronunciation": "/ˈzaɪmɜːrdʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The branch of chemistry dealing with fermentation in brewing.",
+    "bengaliMeaning": "মদ ও বিয়ার তৈরির গাঁজন-বিদ্যা",
+    "detailedExplanation": "Zymurgy is the practical science of fermentation, especially as applied to brewing and winemaking. It is narrower than zymology and focuses on industrial technique.",
+    "example": "The course in zymurgy covered yeast handling and brewing.",
+    "sentenceExplanation": "The class on fermentation dealt with yeast and making beer.",
+    "synonyms": [
+      "brewing",
+      "fermentation",
+      "distilling"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Brewing, winemaking, and applied chemistry.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

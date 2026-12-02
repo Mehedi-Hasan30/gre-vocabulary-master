@@ -1,0 +1,432 @@
+[
+  {
+    "id": "w-w-0056",
+    "word": "wander",
+    "pronunciation": "/ˈwɒndər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move around without a fixed route or aim.",
+    "bengaliMeaning": "ঘুরে বেড়ানো; পথ হারিয়ে চলা",
+    "detailedExplanation": "To wander is to move without a clear destination, often slowly or aimlessly. It can also describe a mind or conversation drifting from the subject.",
+    "example": "They wandered through the old streets for hours.",
+    "sentenceExplanation": "They walked around the old streets for a long time without a fixed route.",
+    "synonyms": [
+      "roam",
+      "ramble",
+      "stroll",
+      "drift"
+    ],
+    "antonyms": [
+      "settle",
+      "focus",
+      "hurry"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, exploration, and distracted thought.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0057",
+    "word": "wangle",
+    "pronunciation": "/ˈwæŋɡəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To obtain something by clever or slightly dishonest persuasion.",
+    "bengaliMeaning": "চালাকি করে আদায় করা",
+    "detailedExplanation": "To wangle is to get something through clever manipulation or influence rather than fair means. It often carries a tone of mild disapproval.",
+    "example": "He wangled a free ticket from the organizer.",
+    "sentenceExplanation": "He used clever persuasion to get a free ticket.",
+    "synonyms": [
+      "maneuver",
+      "contrive",
+      "scheme",
+      "obtain"
+    ],
+    "antonyms": [
+      "earn",
+      "deserve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal descriptions of favors and manipulation.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0058",
+    "word": "want",
+    "pronunciation": "/wɒnt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To desire something, or a lack of something.",
+    "bengaliMeaning": "চাওয়া; অভাব",
+    "detailedExplanation": "To want is to desire or need something. As a noun, want can mean a lack or poverty, especially in formal or literary writing.",
+    "example": "The children want a larger playground.",
+    "sentenceExplanation": "The children desire a bigger place to play.",
+    "synonyms": [
+      "desire",
+      "need",
+      "lack",
+      "wish"
+    ],
+    "antonyms": [
+      "have",
+      "abundance"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Desire, needs, and formal descriptions of poverty.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0059",
+    "word": "war",
+    "pronunciation": "/wɔːr/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Armed conflict between groups or countries.",
+    "bengaliMeaning": "যুদ্ধ",
+    "detailedExplanation": "War is organized armed conflict, often between states or large groups. It can also be used figuratively for a sustained campaign against something.",
+    "example": "The country was exhausted after years of war.",
+    "sentenceExplanation": "The nation was very tired after many years of fighting.",
+    "synonyms": [
+      "conflict",
+      "warfare",
+      "combat",
+      "hostilities"
+    ],
+    "antonyms": [
+      "peace",
+      "truce"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Politics, history, and figurative campaigns.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0060",
+    "word": "warble",
+    "pronunciation": "/ˈwɔːrbəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To sing with trills or a gentle fluctuating voice.",
+    "bengaliMeaning": "সুরেলা কণ্ঠে গান গাওয়া; পাখির গান",
+    "detailedExplanation": "To warble is to sing with a light, trilling quality, often used of birds or a sweet voice. It suggests a pleasant but not powerful sound.",
+    "example": "A bird warbled outside the window.",
+    "sentenceExplanation": "A bird sang with a light, shifting melody outside the window.",
+    "synonyms": [
+      "trill",
+      "chirp",
+      "sing",
+      "carol"
+    ],
+    "antonyms": [
+      "squawk",
+      "croak"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Birdsong, music, and gentle singing.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0061",
+    "word": "ward",
+    "pronunciation": "/wɔːrd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A separate room in a hospital, or to protect against something.",
+    "bengaliMeaning": "হাসপাতালের ওয়ার্ড; প্রতিরোধ করা",
+    "detailedExplanation": "A ward is a division of a hospital or city, and as a verb it means to keep away danger. It appears in phrases like 'ward off'.",
+    "example": "The patient was moved to a quieter ward.",
+    "sentenceExplanation": "The patient was taken to a calmer section of the hospital.",
+    "synonyms": [
+      "room",
+      "division",
+      "district",
+      "avert"
+    ],
+    "antonyms": [
+      "invite",
+      "expose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Hospitals, local government, and protection.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0062",
+    "word": "warden",
+    "pronunciation": "/ˈwɔːrdən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person responsible for supervising a place or group.",
+    "bengaliMeaning": "তত্ত্বাবধায়ক; কারাগারের প্রধান",
+    "detailedExplanation": "A warden supervises a prison, park, dormitory, or similar institution. The role implies authority and responsibility for safety and rules.",
+    "example": "The warden locked the prison gates at night.",
+    "sentenceExplanation": "The official in charge locked the prison gates in the evening.",
+    "synonyms": [
+      "supervisor",
+      "guard",
+      "custodian",
+      "keeper"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Prisons, parks, housing, and institutional authority.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0063",
+    "word": "wardrobe",
+    "pronunciation": "/ˈwɔːrdroʊb/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A collection of clothes, or a cupboard for storing them.",
+    "bengaliMeaning": "পোশাকের সংগ্রহ; আলমারি",
+    "detailedExplanation": "A wardrobe is a person's set of clothes or the furniture used to store them. It can also mean the costume department of a theater.",
+    "example": "She packed a small wardrobe for the trip.",
+    "sentenceExplanation": "She packed a limited set of clothes for the journey.",
+    "synonyms": [
+      "clothes",
+      "costumes",
+      "cupboard",
+      "closet"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Fashion, travel, furniture, and theater.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0064",
+    "word": "warehouse",
+    "pronunciation": "/ˈwerhaʊs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large building for storing goods.",
+    "bengaliMeaning": "গুদাম; মালখানা",
+    "detailedExplanation": "A warehouse is a large storage building for commercial goods before distribution or sale. It is central to logistics and supply chains.",
+    "example": "The goods were moved to a warehouse near the port.",
+    "sentenceExplanation": "The products were taken to a large storage building near the harbor.",
+    "synonyms": [
+      "depot",
+      "storehouse",
+      "repository",
+      "stockroom"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Logistics, retail, and industrial storage.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0065",
+    "word": "warfare",
+    "pronunciation": "/ˈwɔːrfer/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The activity of fighting a war.",
+    "bengaliMeaning": "যুদ্ধকৌশল; যুদ্ধ পরিচালনা",
+    "detailedExplanation": "Warfare is the conduct of war, including its methods and strategies. It can be used figuratively for intense competition, as in class warfare.",
+    "example": "The book examines modern urban warfare.",
+    "sentenceExplanation": "The book studies how fighting is carried out in modern cities.",
+    "synonyms": [
+      "combat",
+      "conflict",
+      "fighting",
+      "hostilities"
+    ],
+    "antonyms": [
+      "peace",
+      "diplomacy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Military history, strategy, and figurative conflict.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0066",
+    "word": "warhead",
+    "pronunciation": "/ˈwɔːrhed/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The explosive or destructive front part of a missile or torpedo.",
+    "bengaliMeaning": "ক্ষেপণাস্ত্রের বিস্ফোরক অংশ",
+    "detailedExplanation": "A warhead is the part of a weapon that carries the explosive, nuclear, or chemical payload. It is a technical military term.",
+    "example": "The missile carried a conventional warhead.",
+    "sentenceExplanation": "The missile contained a standard explosive front section.",
+    "synonyms": [
+      "payload",
+      "charge",
+      "bomb"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Weapons technology, defense, and arms control.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0067",
+    "word": "warlike",
+    "pronunciation": "/ˈwɔːrlaɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Eager for war or suggesting aggression.",
+    "bengaliMeaning": "যুদ্ধপ্রবণ; আক্রমণাত্মক",
+    "detailedExplanation": "Warlike describes people, groups, or actions that are aggressive or inclined toward conflict. It can describe a mood as well as a policy.",
+    "example": "The tribe was known for its warlike reputation.",
+    "sentenceExplanation": "The group was famous for being eager to fight.",
+    "synonyms": [
+      "aggressive",
+      "bellicose",
+      "hostile",
+      "combative"
+    ],
+    "antonyms": [
+      "peaceful",
+      "pacifist",
+      "friendly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, history, and descriptions of aggression.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0068",
+    "word": "warm",
+    "pronunciation": "/wɔːrm/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "At a comfortably high temperature, or friendly.",
+    "bengaliMeaning": "উষ্ণ; আন্তরিক; গরম করা",
+    "detailedExplanation": "Warm can describe temperature or a friendly manner. As a verb it means to make something warmer, literally or emotionally.",
+    "example": "The room was warm and welcoming.",
+    "sentenceExplanation": "The room felt comfortably heated and friendly.",
+    "synonyms": [
+      "heated",
+      "mild",
+      "friendly",
+      "affectionate"
+    ],
+    "antonyms": [
+      "cold",
+      "cool",
+      "hostile"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Weather, emotions, and everyday comfort.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0069",
+    "word": "warmth",
+    "pronunciation": "/wɔːrmθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A comfortable degree of heat, or friendliness.",
+    "bengaliMeaning": "উষ্ণতা; আন্তরিকতা",
+    "detailedExplanation": "Warmth is moderate heat or the quality of being kind and welcoming. The figurative sense is common in descriptions of hospitality.",
+    "example": "The warmth of the fire dried their wet clothes.",
+    "sentenceExplanation": "The heat from the fire dried their wet clothing.",
+    "synonyms": [
+      "heat",
+      "affection",
+      "kindness",
+      "coziness"
+    ],
+    "antonyms": [
+      "cold",
+      "hostility"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, hospitality, and emotional tone.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0070",
+    "word": "warn",
+    "pronunciation": "/wɔːrn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To tell someone about a possible danger or problem.",
+    "bengaliMeaning": "সতর্ক করা",
+    "detailedExplanation": "To warn is to alert someone to a risk or likely problem so they can act. It can be gentle advice or a formal notice.",
+    "example": "The guide warned us about the steep path.",
+    "sentenceExplanation": "The guide told us the path would be steep and dangerous.",
+    "synonyms": [
+      "alert",
+      "caution",
+      "advise",
+      "forewarn"
+    ],
+    "antonyms": [
+      "reassure",
+      "conceal"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Safety, weather, health, and formal notices.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

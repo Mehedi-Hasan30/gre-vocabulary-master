@@ -1,0 +1,516 @@
+[
+  {
+    "id": "w-b-0101",
+    "word": "babble",
+    "pronunciation": "/ˈbæbəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To talk rapidly in a confused way, or a gentle sound of water.",
+    "bengaliMeaning": "আবোলতাবোল কথা বলা; জলের কলতান",
+    "detailedExplanation": "To babble is to speak incoherently or make meaningless sounds, often like a baby. The noun can also describe the soft sound of a stream running over stones.",
+    "example": "The excited child began to babble about the zoo.",
+    "sentenceExplanation": "The excited child started talking quickly and unclearly about the zoo.",
+    "synonyms": [
+      "prattle",
+      "chatter",
+      "jabber",
+      "burble"
+    ],
+    "antonyms": [
+      "articulate",
+      "silence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Child speech, confused talk, and running water.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0102",
+    "word": "bacchanal",
+    "pronunciation": "/ˈbækənəl/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A drunken revelry, or relating to the Roman god Bacchus.",
+    "bengaliMeaning": "মদ্যপানকেন্দ্রিক উন্মত্ত উৎসব",
+    "detailedExplanation": "A bacchanal is a wild, drunken celebration, named after the Roman festivals of Bacchus. The word suggests unrestrained indulgence and noisy excess.",
+    "example": "The party turned into a bacchanal by midnight.",
+    "sentenceExplanation": "The party became a wild, drunken celebration by midnight.",
+    "synonyms": [
+      "revelry",
+      "orgy",
+      "debauch",
+      "festival"
+    ],
+    "antonyms": [
+      "solemnity",
+      "restraint"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Party description, mythology, and moral criticism.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0103",
+    "word": "backslide",
+    "pronunciation": "/ˈbækslaɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To relapse into bad habits or former wrongdoing.",
+    "bengaliMeaning": "আবার খারাপ অভ্যাসে ফিরে যাওয়া",
+    "detailedExplanation": "To backslide is to lapse back into a previous bad state, especially after trying to reform. It often appears in religious and recovery contexts.",
+    "example": "He began to backslide after months of sobriety.",
+    "sentenceExplanation": "He started returning to old habits after months of staying sober.",
+    "synonyms": [
+      "relapse",
+      "regress",
+      "lapse",
+      "revert"
+    ],
+    "antonyms": [
+      "improve",
+      "reform"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Addiction recovery, religion, and moral reform.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0104",
+    "word": "badinage",
+    "pronunciation": "/ˈbædɪnɑːʒ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Playful, teasing conversation.",
+    "bengaliMeaning": "রসিকতাপূর্ণ ঠাট্টা-মশকরা",
+    "detailedExplanation": "Badinage is light, witty banter, often with a teasing or flirtatious edge. It is a literary word for clever, good-natured repartee.",
+    "example": "Their badinage kept the dinner party lively.",
+    "sentenceExplanation": "Their playful teasing kept the dinner party cheerful.",
+    "synonyms": [
+      "banter",
+      "repartee",
+      "raillery",
+      "persiflage"
+    ],
+    "antonyms": [
+      "seriousness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of witty conversation.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0105",
+    "word": "bagatelle",
+    "pronunciation": "/ˌbæɡəˈtel/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something trivial, or a short light piece of music.",
+    "bengaliMeaning": "তুচ্ছ বিষয়; ছোট হালকা সুর",
+    "detailedExplanation": "A bagatelle is a thing of little importance, or a short, light musical composition. The word often dismisses a concern as insignificant.",
+    "example": "The cost was a mere bagatelle to the company.",
+    "sentenceExplanation": "The expense was a trivial amount to the company.",
+    "synonyms": [
+      "trifle",
+      "triviality",
+      "nothing",
+      "bauble"
+    ],
+    "antonyms": [
+      "essential",
+      "fortune"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dismissive description, music, and trivial matters.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0106",
+    "word": "balderdash",
+    "pronunciation": "/ˈbɔːldərdæʃ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Senseless or untrue talk; nonsense.",
+    "bengaliMeaning": "আবোলতাবোল; অর্থহীন কথা",
+    "detailedExplanation": "Balderdash is foolish or fabricated speech, used as a strong but old-fashioned dismissal. It implies that what was said is not merely wrong but absurd.",
+    "example": "He dismissed the rumour as pure balderdash.",
+    "sentenceExplanation": "He called the rumor completely foolish and untrue.",
+    "synonyms": [
+      "nonsense",
+      "rubbish",
+      "hogwash",
+      "twaddle"
+    ],
+    "antonyms": [
+      "sense",
+      "truth"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dismissing false claims and foolish talk.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0107",
+    "word": "ballad",
+    "pronunciation": "/ˈbæləd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A slow song or a poem telling a story.",
+    "bengaliMeaning": "কাহিনীমূলক গান বা কবিতা",
+    "detailedExplanation": "A ballad is a narrative song or poem, often about love, tragedy, or adventure, with a simple repeated form. The word also describes a slow sentimental pop song.",
+    "example": "The singer performed an old Scottish ballad.",
+    "sentenceExplanation": "The singer sang an old Scottish story-song.",
+    "synonyms": [
+      "song",
+      "poem",
+      "lay",
+      "ballade"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, poetry, and folk tradition.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0108",
+    "word": "ballast",
+    "pronunciation": "/ˈbæləst/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Heavy material that stabilizes a ship or balloon.",
+    "bengaliMeaning": "ভারসাম্য রক্ষাকারী ভারী পদার্থ",
+    "detailedExplanation": "Ballast is weight placed low in a vessel or basket to keep it stable, or gravel forming a railway bed. As a verb it means to stabilize with such material.",
+    "example": "The crew loaded ballast before the storm.",
+    "sentenceExplanation": "The crew added heavy material for stability before the storm.",
+    "synonyms": [
+      "weight",
+      "counterweight",
+      "stabilizer",
+      "gravel"
+    ],
+    "antonyms": [
+      "cargo"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sailing, aviation, and railway construction.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0109",
+    "word": "balmy",
+    "pronunciation": "/ˈbɑːmi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Pleasantly warm and mild, or mildly crazy.",
+    "bengaliMeaning": "মনোরম উষ্ণ; হালকা পাগলাটে",
+    "detailedExplanation": "Balmy describes soft, pleasant weather, especially a warm evening. Informally it can also mean slightly foolish or eccentric, especially in British slang.",
+    "example": "They walked home on a balmy summer night.",
+    "sentenceExplanation": "They walked home on a warm, gentle summer night.",
+    "synonyms": [
+      "mild",
+      "warm",
+      "gentle",
+      "soothing"
+    ],
+    "antonyms": [
+      "harsh",
+      "freezing"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, evenings, and informal descriptions of oddness.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0110",
+    "word": "bandy",
+    "pronunciation": "/ˈbændi/",
+    "partOfSpeech": [
+      "verb",
+      "adjective"
+    ],
+    "englishMeaning": "To exchange words or blows, or to spread ideas casually.",
+    "bengaliMeaning": "শব্দ বা আঘাত বিনিময় করা; ছড়িয়ে দেওয়া",
+    "detailedExplanation": "To bandy is to exchange remarks, especially in argument, or to pass ideas around casually. The adjective describes legs that curve outward.",
+    "example": "They began to bandy insults across the table.",
+    "sentenceExplanation": "They started exchanging insults across the table.",
+    "synonyms": [
+      "exchange",
+      "swap",
+      "trade",
+      "spread"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Arguments, gossip, and physical description.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0111",
+    "word": "banish",
+    "pronunciation": "/ˈbænɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To send someone away permanently, or to drive out a feeling.",
+    "bengaliMeaning": "নির্বাসন করা; দূর করা",
+    "detailedExplanation": "To banish is to exile someone from a place or to get rid of a thought or feeling completely. The word implies authoritative removal rather than temporary absence.",
+    "example": "The king chose to banish the traitor.",
+    "sentenceExplanation": "The king decided to send the traitor away for good.",
+    "synonyms": [
+      "exile",
+      "expel",
+      "deport",
+      "dispel"
+    ],
+    "antonyms": [
+      "welcome",
+      "admit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, punishment, and emotional relief.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0112",
+    "word": "banquet",
+    "pronunciation": "/ˈbæŋkwɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A large formal meal for many people.",
+    "bengaliMeaning": "ভোজসভা; বড় আনুষ্ঠানিক ভোজ",
+    "detailedExplanation": "A banquet is an elaborate meal held for a celebration or ceremony, often with speeches and entertainment. As a verb it means to feast formally.",
+    "example": "The charity held a banquet for its donors.",
+    "sentenceExplanation": "The charity hosted a formal meal for its donors.",
+    "synonyms": [
+      "feast",
+      "dinner",
+      "spread",
+      "repast"
+    ],
+    "antonyms": [
+      "fast"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Ceremonies, fundraising, and formal dining.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0113",
+    "word": "barb",
+    "pronunciation": "/bɑːrb/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A sharp projection, or a cutting remark.",
+    "bengaliMeaning": "কাঁটা; কটু মন্তব্য",
+    "detailedExplanation": "A barb is a sharp point on a hook or arrow, or a deliberately hurtful remark. As a verb it means to provide with barbs or to make a cutting comment.",
+    "example": "The barb of the hook caught in his sleeve.",
+    "sentenceExplanation": "The sharp point of the hook stuck in his sleeve.",
+    "synonyms": [
+      "spike",
+      "point",
+      "jibe",
+      "gibe"
+    ],
+    "antonyms": [
+      "compliment"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fishing, weapons, and hurtful remarks.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0114",
+    "word": "barbarian",
+    "pronunciation": "/bɑːrˈberiən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person from an uncivilized culture, or a brutal person.",
+    "bengaliMeaning": "বর্বর; অসভ্য ব্যক্তি",
+    "detailedExplanation": "Barbarian originally meant a foreigner outside Greco-Roman civilization, and now means someone considered crude or brutal. The word is often ethnocentric and should be used with care.",
+    "example": "The invaders were described as barbarian warriors.",
+    "sentenceExplanation": "The invaders were called brutal foreign fighters.",
+    "synonyms": [
+      "savage",
+      "heathen",
+      "brute",
+      "vandal"
+    ],
+    "antonyms": [
+      "civilized",
+      "native"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "History, cultural prejudice, and dramatic description.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0115",
+    "word": "barefaced",
+    "pronunciation": "/ˈberfeɪst/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shameless and undisguised, or without a beard.",
+    "bengaliMeaning": "নির্লজ্জ; স্পষ্টভাবে প্রকাশিত",
+    "detailedExplanation": "Barefaced describes a lie or act that is boldly obvious and shameless, as in a barefaced lie. Literally, it means having no beard or covering on the face.",
+    "example": "It was a barefaced attempt to avoid the question.",
+    "sentenceExplanation": "It was an obvious and shameless attempt to dodge the question.",
+    "synonyms": [
+      "blatant",
+      "shameless",
+      "flagrant",
+      "audacious"
+    ],
+    "antonyms": [
+      "subtle",
+      "hidden"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of blatant dishonesty and appearance.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0116",
+    "word": "barometer",
+    "pronunciation": "/bəˈrɒmɪtər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An instrument for measuring air pressure, or an indicator of change.",
+    "bengaliMeaning": "বায়ুচাপ মাপার যন্ত্র; পরিবর্তনের সূচক",
+    "detailedExplanation": "A barometer measures atmospheric pressure and helps forecast weather. Figuratively, it is any indicator that shows public mood or changing conditions.",
+    "example": "The barometer fell sharply before the storm.",
+    "sentenceExplanation": "The pressure gauge dropped quickly before the storm.",
+    "synonyms": [
+      "gauge",
+      "indicator",
+      "measure",
+      "meter"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather forecasting and figurative indicators.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0117",
+    "word": "barricade",
+    "pronunciation": "/ˌbæriˈkeɪd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A barrier set up to block a road or entrance.",
+    "bengaliMeaning": "অবরোধ; পথরোধ",
+    "detailedExplanation": "A barricade is a temporary barrier, often improvised from furniture or vehicles, used to block movement or defend a position. As a verb it means to block with such a barrier.",
+    "example": "Protesters built a barricade across the street.",
+    "sentenceExplanation": "Protesters put up a barrier across the street.",
+    "synonyms": [
+      "barrier",
+      "blockade",
+      "obstruction",
+      "fortification"
+    ],
+    "antonyms": [
+      "opening",
+      "passage"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Protests, warfare, and crowd control.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0118",
+    "word": "barrister",
+    "pronunciation": "/ˈbæristər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A lawyer who argues cases in higher courts.",
+    "bengaliMeaning": "উচ্চ আদালতে মামলা পরিচালনাকারী আইনজীবী",
+    "detailedExplanation": "A barrister is a legal advocate qualified to represent clients in court, especially in the English system. The role is distinct from a solicitor, who handles paperwork and advice.",
+    "example": "The barrister cross-examined the witness carefully.",
+    "sentenceExplanation": "The courtroom lawyer questioned the witness carefully.",
+    "synonyms": [
+      "lawyer",
+      "advocate",
+      "counsel",
+      "attorney"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Law, courts, and legal professions.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

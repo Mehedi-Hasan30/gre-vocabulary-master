@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "w-o-0041",
+    "word": "oaf",
+    "pronunciation": "/oʊf/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A clumsy, foolish person with little awareness of how they appear.",
+    "bengaliMeaning": "আনাড়ি ও বোকা মানুষ",
+    "detailedExplanation": "An oaf is not merely clumsy but also socially graceless, and the word is used with mild contempt or amusement. Unlike 'clumsy', it passes judgement on dullness of mind as well as on awkwardness of body.",
+    "example": "The giant oaf knocked over three chairs before he even sat down.",
+    "sentenceExplanation": "The large, clumsy man upset the furniture before taking his seat.",
+    "synonyms": [
+      "clod",
+      "lout",
+      "bumpkin",
+      "dolt"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal descriptions of clumsy, coarse behaviour, often in fiction or mild insults.",
+    "greRelevance": "Low",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0042",
+    "word": "oath",
+    "pronunciation": "/oʊθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A solemn promise, often confirmed by an appeal to something sacred.",
+    "bengaliMeaning": "শপথ; দৃঢ় প্রতিজ্ঞা",
+    "detailedExplanation": "An oath is a formal, binding pledge, stronger than an ordinary promise because it calls on a witness such as God, honour, or the law. It appears in courtrooms, where witnesses swear oaths, and in declarations of loyalty.",
+    "example": "The witness took an oath to tell the truth before the court.",
+    "sentenceExplanation": "The witness formally promised to speak truthfully in court.",
+    "synonyms": [
+      "pledge",
+      "vow",
+      "promise",
+      "avowal"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Legal proceedings, ceremonies, and declarations of loyalty or commitment.",
+    "greRelevance": "Low",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0043",
+    "word": "obedient",
+    "pronunciation": "/əˈbiːdiənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Willing to follow orders or rules without resistance.",
+    "bengaliMeaning": "বাধ্য; আজ্ঞাবহ",
+    "detailedExplanation": "Obedient describes a person or animal that readily complies with instructions. The word is neutral in itself, though it can sound critical when it hints at a lack of independent judgement.",
+    "example": "The obedient dog waited by the door until its owner returned.",
+    "sentenceExplanation": "The dog stayed by the door because it had been told to wait.",
+    "synonyms": [
+      "compliant",
+      "dutiful",
+      "submissive",
+      "docile"
+    ],
+    "antonyms": [
+      "disobedient",
+      "defiant",
+      "rebellious"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Describing children, pets, employees, or citizens who follow instructions.",
+    "greRelevance": "Low",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0044",
+    "word": "obelisk",
+    "pronunciation": "/ˈɒbəlɪsk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A tall, four-sided stone pillar that narrows as it rises.",
+    "bengaliMeaning": "সরু চারকোণা পাথরের স্তম্ভ",
+    "detailedExplanation": "An obelisk is a monument with a tapering shaft and a pyramid-like tip, common in ancient Egypt and later copied in public squares. The word is concrete and architectural rather than figurative.",
+    "example": "A granite obelisk stands at the centre of the memorial square.",
+    "sentenceExplanation": "A tall stone pillar marks the middle of the square.",
+    "synonyms": [
+      "pillar",
+      "monument",
+      "column",
+      "shaft"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Architecture, monuments, and descriptions of ancient sites.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0045",
+    "word": "obese",
+    "pronunciation": "/oʊˈbiːs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely overweight in a way that may harm health.",
+    "bengaliMeaning": "অত্যধিক মোটা; স্থূলকায়",
+    "detailedExplanation": "Obese is a clinical term for excess body fat, more formal and medical than 'fat'. Because it concerns health, it should be used carefully and neutrally when describing people.",
+    "example": "Doctors warned that the patient's sedentary routine had left him obese.",
+    "sentenceExplanation": "The patient had become dangerously overweight because he rarely moved.",
+    "synonyms": [
+      "corpulent",
+      "rotund",
+      "portly",
+      "stout"
+    ],
+    "antonyms": [
+      "thin",
+      "slender",
+      "emaciated"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medical writing and health discussions about body weight.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0046",
+    "word": "oblivion",
+    "pronunciation": "/əˈblɪviən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The state of being completely forgotten or unaware of what is happening.",
+    "bengaliMeaning": "বিস্মৃতি; সম্পূর্ণ বিস্মরণ",
+    "detailedExplanation": "Oblivion can mean being erased from memory, as when a once-famous name sinks into oblivion, or a loss of awareness, as in deep sleep. The word has a poetic, slightly grim tone.",
+    "example": "The once-celebrated poet died in poverty and faded into oblivion.",
+    "sentenceExplanation": "The famous poet was eventually forgotten by almost everyone.",
+    "synonyms": [
+      "obscurity",
+      "forgetfulness",
+      "nothingness"
+    ],
+    "antonyms": [
+      "fame",
+      "remembrance",
+      "renown"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and rhetorical writing about memory, fame, and loss of awareness.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0047",
+    "word": "observant",
+    "pronunciation": "/əbˈzɜːrvənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Quick to notice details and changes around oneself.",
+    "bengaliMeaning": "খুঁটিনাটি লক্ষ্য করতে সক্ষম; সূক্ষ্মদর্শী",
+    "detailedExplanation": "An observant person pays close attention and catches small details that others miss. The word is complimentary, unlike 'nosy', which suggests unwanted intrusion into other people's affairs.",
+    "example": "An observant reader will spot the clue hidden in the first paragraph.",
+    "sentenceExplanation": "A reader who pays close attention will find the early hint.",
+    "synonyms": [
+      "perceptive",
+      "attentive",
+      "alert",
+      "watchful"
+    ],
+    "antonyms": [
+      "inattentive",
+      "oblivious",
+      "careless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Praise for people who notice details, in teaching, detective work, or daily life.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0048",
+    "word": "observation",
+    "pronunciation": "/ˌɒbzərˈveɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of watching something carefully in order to learn about it.",
+    "bengaliMeaning": "পর্যবেক্ষণ; সূক্ষ্ম নিরীক্ষা",
+    "detailedExplanation": "Observation is the deliberate, sustained watching of events or behaviour, and it is central to science and diagnosis. It can also mean a remark, but the primary sense is disciplined attention rather than a casual glance.",
+    "example": "Careful observation of the birds revealed a change in their feeding habits.",
+    "sentenceExplanation": "By watching the birds closely, researchers noticed they were eating differently.",
+    "synonyms": [
+      "scrutiny",
+      "monitoring",
+      "study",
+      "examination"
+    ],
+    "antonyms": [
+      "neglect",
+      "inattention"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Scientific method, medicine, teaching, and analytical writing.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0049",
+    "word": "observe",
+    "pronunciation": "/əbˈzɜːrv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To watch something attentively, often to gather information.",
+    "bengaliMeaning": "পর্যবেক্ষণ করা; মনোযোগ দিয়ে দেখা",
+    "detailedExplanation": "To observe is to look with purpose rather than passively see. In academic and scientific English it signals systematic attention, and it can also mean to obey a rule or to make a remark.",
+    "example": "Researchers observe the colony for several hours each morning.",
+    "sentenceExplanation": "The scientists watch the group of animals closely every morning.",
+    "synonyms": [
+      "watch",
+      "monitor",
+      "scrutinize",
+      "study"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Science, teaching, and formal descriptions of careful attention.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0050",
+    "word": "obsession",
+    "pronunciation": "/əbˈseʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A thought or interest that dominates someone's mind persistently.",
+    "bengaliMeaning": "অতিরিক্ত আসক্তি; মনের উপর আধিপত্যকারী চিন্তা",
+    "detailedExplanation": "An obsession is more intense than a hobby or a preference: it crowds out other concerns and may feel involuntary. The word is often used critically in psychology and in descriptions of fanatical behaviour.",
+    "example": "His obsession with winning slowly damaged his friendships.",
+    "sentenceExplanation": "His constant need to win harmed the relationships around him.",
+    "synonyms": [
+      "fixation",
+      "preoccupation",
+      "mania",
+      "compulsion"
+    ],
+    "antonyms": [
+      "indifference",
+      "disinterest"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Psychology, criticism of extreme interests, and descriptions of compulsive behaviour.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0051",
+    "word": "obsidian",
+    "pronunciation": "/əbˈsɪdiən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hard, dark glass formed when lava cools very quickly.",
+    "bengaliMeaning": "আগ্নেয়গিরির লাভা থেকে তৈরি কালো কাচপাথর",
+    "detailedExplanation": "Obsidian is a natural volcanic glass, usually black and sharp-edged, and it was shaped into blades in prehistoric times. The term belongs to geology and archaeology rather than to everyday speech.",
+    "example": "The archaeologists found arrowheads made from obsidian.",
+    "sentenceExplanation": "The researchers discovered arrow tips carved from volcanic glass.",
+    "synonyms": [
+      "volcanic glass",
+      "lava glass",
+      "igneous glass"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Geology, archaeology, and descriptions of volcanic landscapes.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0052",
+    "word": "obsolete",
+    "pronunciation": "/ˌɒbsəˈliːt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "No longer used or useful because something newer has replaced it.",
+    "bengaliMeaning": "অপ্রচলিত; বাতিল হয়ে যাওয়া",
+    "detailedExplanation": "Obsolete describes tools, words, or practices that have fallen out of use, usually after a better alternative appeared. It is stronger than 'old-fashioned' because it implies practical uselessness now.",
+    "example": "The invention of the printing press made hand-copying obsolete.",
+    "sentenceExplanation": "Once books could be printed, copying them by hand was no longer practical.",
+    "synonyms": [
+      "outdated",
+      "antiquated",
+      "defunct",
+      "outmoded"
+    ],
+    "antonyms": [
+      "current",
+      "modern",
+      "up-to-date"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Technology, language change, and discussions of outdated practices.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0053",
+    "word": "obstacle",
+    "pronunciation": "/ˈɒbstəkl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something that blocks progress or makes a goal harder to reach.",
+    "bengaliMeaning": "বাধা; প্রতিবন্ধকতা",
+    "detailedExplanation": "An obstacle is a physical or figurative barrier standing between a person and an aim. It is neutral in tone, so it suits both literal objects such as fallen trees and abstract difficulties such as a lack of funding.",
+    "example": "A lack of reliable data proved the biggest obstacle to the study.",
+    "sentenceExplanation": "The research was held back mainly because good information was missing.",
+    "synonyms": [
+      "barrier",
+      "hindrance",
+      "impediment",
+      "hurdle"
+    ],
+    "antonyms": [
+      "aid",
+      "advantage",
+      "assistance"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Problem-solving, planning, sports, and academic writing about difficulties.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0054",
+    "word": "obstruct",
+    "pronunciation": "/əbˈstrʌkt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To block a path or prevent something from proceeding.",
+    "bengaliMeaning": "বাধা দেওয়া; পথ রোধ করা",
+    "detailedExplanation": "To obstruct is to put something in the way, either literally or deliberately. In legal and political contexts it often implies intentional interference, as in obstructing an official investigation.",
+    "example": "Fallen branches obstructed the only road into the village.",
+    "sentenceExplanation": "Broken tree limbs blocked the single route to the village.",
+    "synonyms": [
+      "block",
+      "hinder",
+      "impede",
+      "hamper"
+    ],
+    "antonyms": [
+      "clear",
+      "assist",
+      "facilitate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physical blockage, legal interference, and political obstruction.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0055",
+    "word": "obvious",
+    "pronunciation": "/ˈɒbviəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "So clear or plain that it is easily noticed or understood.",
+    "bengaliMeaning": "স্পষ্ট; সহজে বোঝা যায় এমন",
+    "detailedExplanation": "Obvious describes something that needs no explanation because the evidence is plain. Calling an idea obvious can be neutral or slightly dismissive, suggesting that it was hardly worth stating.",
+    "example": "It was obvious from her expression that the news had upset her.",
+    "sentenceExplanation": "Her face made it clear that she was distressed by the news.",
+    "synonyms": [
+      "evident",
+      "apparent",
+      "plain",
+      "unmistakable"
+    ],
+    "antonyms": [
+      "subtle",
+      "obscure",
+      "hidden"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday speech and academic writing when a point is self-evident.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0056",
+    "word": "occasion",
+    "pronunciation": "/əˈkeɪʒn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A particular time or event when something happens.",
+    "bengaliMeaning": "উপলক্ষ; বিশেষ ঘটনা বা সময়",
+    "detailedExplanation": "An occasion is a specific moment or a noteworthy event, often one marked by ceremony. The word is more formal than 'time' and frequently appears in phrases such as 'on occasion' and 'a special occasion'.",
+    "example": "Her graduation was the first occasion on which the family had gathered in years.",
+    "sentenceExplanation": "The family came together for the first time in years at her graduation.",
+    "synonyms": [
+      "event",
+      "instance",
+      "juncture",
+      "affair"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Ceremonies, formal writing, and phrases describing when something occurs.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0057",
+    "word": "occasional",
+    "pronunciation": "/əˈkeɪʒənl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Happening from time to time but not regularly.",
+    "bengaliMeaning": "মাঝে মাঝে ঘটে এমন; কালেভদ্রে",
+    "detailedExplanation": "Occasional marks something that occurs irregularly and without a fixed pattern. It suggests a low but real frequency, stronger than 'rare' yet far less than 'frequent'.",
+    "example": "She still receives the occasional letter from her old students.",
+    "sentenceExplanation": "Former students write to her now and then, though not often.",
+    "synonyms": [
+      "sporadic",
+      "intermittent",
+      "infrequent",
+      "periodic"
+    ],
+    "antonyms": [
+      "constant",
+      "regular",
+      "frequent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing irregular events, habits, or appearances in neutral writing.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0058",
+    "word": "occult",
+    "pronunciation": "/əˈkʌlt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to supernatural forces, magic, or hidden knowledge.",
+    "bengaliMeaning": "অতিপ্রাকৃত; গূঢ় বা জাদুবিদ্যাসংক্রান্ত",
+    "detailedExplanation": "Occult refers to practices and beliefs that claim access to hidden or supernatural powers, such as astrology or séances. It can also mean simply concealed, but the mystical sense dominates modern usage.",
+    "example": "The novel's plot turns on an occult ritual performed at midnight.",
+    "sentenceExplanation": "The story depends on a magical ceremony carried out late at night.",
+    "synonyms": [
+      "mystical",
+      "esoteric",
+      "supernatural",
+      "arcane"
+    ],
+    "antonyms": [
+      "mundane",
+      "natural"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, religion, and discussions of magic or hidden knowledge.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0059",
+    "word": "occupancy",
+    "pronunciation": "/ˈɒkjəpənsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The state of living in or using a place, or the number of people doing so.",
+    "bengaliMeaning": "দখল; কোনো স্থানে বসবাস বা ব্যবহারের অবস্থা",
+    "detailedExplanation": "Occupancy usually appears in technical or official contexts, such as hotel room rates or building regulations. It focuses on the fact of use rather than on the identity of the person using the space.",
+    "example": "The hotel reported full occupancy throughout the summer season.",
+    "sentenceExplanation": "Every room in the hotel was taken for the whole summer.",
+    "synonyms": [
+      "tenancy",
+      "residence",
+      "habitation",
+      "possession"
+    ],
+    "antonyms": [
+      "vacancy",
+      "emptiness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Property, hotels, and building regulations concerning use of space.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0060",
+    "word": "occupant",
+    "pronunciation": "/ˈɒkjəpənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who lives in or uses a particular place.",
+    "bengaliMeaning": "বাসিন্দা; কোনো স্থানের অধিকারভোগী ব্যক্তি",
+    "detailedExplanation": "An occupant is whoever is currently in a space, whether a resident, a tenant, or a driver. It is more neutral and factual than 'owner', since it says nothing about legal title.",
+    "example": "The previous occupant of the flat had left the walls unpainted.",
+    "sentenceExplanation": "The person who lived in the apartment before had not painted it.",
+    "synonyms": [
+      "resident",
+      "tenant",
+      "inhabitant",
+      "dweller"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Housing, vehicles, and official descriptions of who uses a space.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0061",
+    "word": "occupation",
+    "pronunciation": "/ˌɒkjuˈpeɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person's job or the kind of work they do.",
+    "bengaliMeaning": "পেশা; জীবিকা",
+    "detailedExplanation": "Occupation is a formal word for employment, common on forms and in official descriptions. It can also mean the act of taking control of a place, but the everyday sense concerns work.",
+    "example": "On the form she listed teaching as her occupation.",
+    "sentenceExplanation": "She wrote that her job was teaching.",
+    "synonyms": [
+      "profession",
+      "vocation",
+      "employment",
+      "trade"
+    ],
+    "antonyms": [
+      "unemployment",
+      "idleness"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Forms, official documents, and formal descriptions of work.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0062",
+    "word": "occur",
+    "pronunciation": "/əˈkɜːr/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To happen or take place, especially without being planned.",
+    "bengaliMeaning": "ঘটা; সংঘটিত হওয়া",
+    "detailedExplanation": "Occur is a neutral, slightly formal verb for events happening. It differs from 'happen' mainly in register, and in the phrase 'occur to' it means to come into someone's mind.",
+    "example": "Power failures occur most often during the hottest weeks of the year.",
+    "sentenceExplanation": "Electricity cuts happen most frequently in the hottest part of summer.",
+    "synonyms": [
+      "happen",
+      "arise",
+      "transpire",
+      "befall"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Reports, scientific writing, and formal accounts of events.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0063",
+    "word": "occurrence",
+    "pronunciation": "/əˈkʌrəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An event or incident that happens, especially one that is notable.",
+    "bengaliMeaning": "ঘটনা; সংঘটন",
+    "detailedExplanation": "An occurrence is a particular happening, often discussed in terms of how common or unusual it is. It is more formal than 'event' and frequently used in statistics and official reports.",
+    "example": "Such flooding was once a rare occurrence in the valley.",
+    "sentenceExplanation": "Floods like that used to happen very seldom in the valley.",
+    "synonyms": [
+      "event",
+      "incident",
+      "episode",
+      "instance"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Reports, statistics, and discussion of how often events happen.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0064",
+    "word": "ocean",
+    "pronunciation": "/ˈoʊʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very large body of salt water covering much of the earth.",
+    "bengaliMeaning": "মহাসাগর; সমুদ্র",
+    "detailedExplanation": "An ocean is one of the vast connected bodies of salt water, far larger than a sea. The word is also used figuratively for anything immense, as in 'an ocean of difference'.",
+    "example": "The plastic waste drifts across the ocean for decades.",
+    "sentenceExplanation": "Trash made of plastic floats through the sea for many years.",
+    "synonyms": [
+      "sea",
+      "deep",
+      "waters"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Geography, environmental writing, and figurative descriptions of vastness.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0065",
+    "word": "odd",
+    "pronunciation": "/ɒd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strange or unexpected in a way that is hard to explain.",
+    "bengaliMeaning": "অদ্ভুত; অস্বাভাবিক",
+    "detailedExplanation": "Odd describes something that strikes us as unusual or slightly puzzling, often in a mild or amused way. It is gentler than 'bizarre' and less judgemental than 'abnormal'.",
+    "example": "It was odd that nobody mentioned the missing keys.",
+    "sentenceExplanation": "The fact that no one spoke about the lost keys seemed strange.",
+    "synonyms": [
+      "strange",
+      "peculiar",
+      "curious",
+      "unusual"
+    ],
+    "antonyms": [
+      "normal",
+      "ordinary",
+      "typical"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday speech for mild surprise or slight peculiarity.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0066",
+    "word": "odium",
+    "pronunciation": "/ˈoʊdiəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Strong dislike or hatred directed at a person because of their actions.",
+    "bengaliMeaning": "ঘৃণা; তীব্র অসহিষ্ণুতা",
+    "detailedExplanation": "Odium is the hatred a person or group attracts through wrongdoing, and by extension the disgrace that follows. It is a formal, literary word, often paired with 'public'.",
+    "example": "The official bore the odium of a policy that ruined thousands of livelihoods.",
+    "sentenceExplanation": "People hated the official because of a policy that destroyed many people's jobs.",
+    "synonyms": [
+      "hatred",
+      "detestation",
+      "loathing",
+      "disgrace"
+    ],
+    "antonyms": [
+      "admiration",
+      "esteem",
+      "affection"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal and political writing about blame, disgrace, and public hatred.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0067",
+    "word": "odor",
+    "pronunciation": "/ˈoʊdər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A smell, especially one that is distinct or unpleasant.",
+    "bengaliMeaning": "গন্ধ; দুর্গন্ধ",
+    "detailedExplanation": "Odor refers to a smell that can be detected, and it often carries a negative hint, as in a lingering odor. It is the American spelling; British English usually writes 'odour'.",
+    "example": "A faint odor of smoke clung to the curtains.",
+    "sentenceExplanation": "The curtains still carried a slight smell of burning.",
+    "synonyms": [
+      "smell",
+      "scent",
+      "stench",
+      "aroma"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Descriptions of smells in everyday, medical, and literary writing.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0068",
+    "word": "offhand",
+    "pronunciation": "/ˌɒfˈhænd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Said or done casually, without careful thought or preparation.",
+    "bengaliMeaning": "বিনা ভাবনায় বলা; উপস্থিতবুদ্ধিহীনভাবে করা",
+    "detailedExplanation": "An offhand remark is spontaneous and often careless, so the word can imply a lack of consideration. As an adverb it means without preparation, as in answering offhand.",
+    "example": "His offhand comment about her accent offended the whole table.",
+    "sentenceExplanation": "His casual, unthinking remark about how she spoke upset everyone present.",
+    "synonyms": [
+      "casual",
+      "unprepared",
+      "impromptu",
+      "curt"
+    ],
+    "antonyms": [
+      "deliberate",
+      "considered",
+      "prepared"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing remarks or answers given without preparation, often critically.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0069",
+    "word": "offset",
+    "pronunciation": "/ˌɒfˈset/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To balance or cancel the effect of something by providing a counterweight.",
+    "bengaliMeaning": "পূরণ করা; বিপরীত প্রভাবে সমতা আনা",
+    "detailedExplanation": "To offset is to reduce the force of one thing by setting another against it, a pattern common in finance and environmental policy. It implies compensation rather than removal of the original problem.",
+    "example": "Higher fuel taxes were offset by cuts in income tax.",
+    "sentenceExplanation": "Reductions in income tax made up for the rise in fuel taxes.",
+    "synonyms": [
+      "counterbalance",
+      "compensate for",
+      "neutralize",
+      "counteract"
+    ],
+    "antonyms": [
+      "aggravate",
+      "intensify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Finance, policy, and environmental discussions of balancing costs.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0070",
+    "word": "offspring",
+    "pronunciation": "/ˈɒfsprɪŋ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The children or young of a person or animal.",
+    "bengaliMeaning": "সন্তানসন্ততি; বংশধর",
+    "detailedExplanation": "Offspring can be singular or plural and applies to humans, animals, and plants alike. It is neutral and biological in tone, often preferred in scientific writing over 'children'.",
+    "example": "The pair raised four offspring in the same nest over two seasons.",
+    "sentenceExplanation": "The two birds brought up four young in one nest across two breeding periods.",
+    "synonyms": [
+      "children",
+      "descendants",
+      "progeny",
+      "young"
+    ],
+    "antonyms": [
+      "parent",
+      "ancestor"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Biology, genealogy, and formal references to children or young.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0071",
+    "word": "omission",
+    "pronunciation": "/əˈmɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of leaving something out, or the thing that has been left out.",
+    "bengaliMeaning": "বাদ দেওয়া; বাদ পড়া অংশ",
+    "detailedExplanation": "An omission may be accidental or deliberate, and the word is common in editing, law, and criticism. Unlike a 'mistake', it points specifically to something missing rather than something wrong.",
+    "example": "The omission of her name from the report seemed deliberate.",
+    "sentenceExplanation": "It looked intentional that her name had been left out of the document.",
+    "synonyms": [
+      "exclusion",
+      "gap",
+      "oversight",
+      "deletion"
+    ],
+    "antonyms": [
+      "inclusion",
+      "addition"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Editing, legal documents, and criticism of incomplete accounts.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0072",
+    "word": "omit",
+    "pronunciation": "/əˈmɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To leave someone or something out, either by mistake or on purpose.",
+    "bengaliMeaning": "বাদ দেওয়া; ছেড়ে দেওয়া",
+    "detailedExplanation": "To omit is to fail to include something that might have been expected. The verb is neutral about intention, so context decides whether the leaving out was an error or a choice.",
+    "example": "The editor chose to omit the final paragraph for reasons of space.",
+    "sentenceExplanation": "Because there was not enough room, the editor left out the last paragraph.",
+    "synonyms": [
+      "exclude",
+      "skip",
+      "drop",
+      "leave out"
+    ],
+    "antonyms": [
+      "include",
+      "insert",
+      "add"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Writing, editing, lists, and formal accounts of what was left out.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0073",
+    "word": "onset",
+    "pronunciation": "/ˈɒnset/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The beginning of something, especially something unpleasant or forceful.",
+    "bengaliMeaning": "সূচনা; আক্রমণের শুরু",
+    "detailedExplanation": "Onset usually marks the start of a disease, storm, winter, or other difficult period. It is more formal than 'start' and often implies that what follows will be hard to bear.",
+    "example": "The onset of winter made the mountain roads dangerous.",
+    "sentenceExplanation": "Once winter began, travelling on the mountain roads became risky.",
+    "synonyms": [
+      "beginning",
+      "outbreak",
+      "arrival",
+      "commencement"
+    ],
+    "antonyms": [
+      "end",
+      "conclusion",
+      "termination"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, weather, and formal writing about the start of difficult periods.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0074",
+    "word": "onslaught",
+    "pronunciation": "/ˈɒnslɔːt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A fierce and sustained attack, either physical or verbal.",
+    "bengaliMeaning": "প্রচণ্ড আক্রমণ; তীব্র সমালোচনার ঝড়",
+    "detailedExplanation": "An onslaught is overwhelming in force and often continuous, whether from an army, a storm, or a crowd of critics. It suggests being pressed hard by something difficult to resist.",
+    "example": "The proposal faced an onslaught of criticism from local residents.",
+    "sentenceExplanation": "Local people attacked the plan with a great deal of continuous criticism.",
+    "synonyms": [
+      "assault",
+      "barrage",
+      "offensive",
+      "blitz"
+    ],
+    "antonyms": [
+      "retreat",
+      "defence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military writing, journalism, and descriptions of intense criticism.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0075",
+    "word": "operate",
+    "pronunciation": "/ˈɒpəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To work or function, especially of a machine, system, or organization.",
+    "bengaliMeaning": "পরিচালনা করা; কার্যকরভাবে চলা",
+    "detailedExplanation": "Operate can describe a machine running, a company doing business, or a surgeon performing a procedure. The core idea is purposeful functioning according to a method.",
+    "example": "The clinic operates from eight in the morning until six in the evening.",
+    "sentenceExplanation": "The clinic is open and running between those morning and evening hours.",
+    "synonyms": [
+      "function",
+      "run",
+      "work",
+      "manage"
+    ],
+    "antonyms": [
+      "fail",
+      "break down"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Machinery, business, medicine, and descriptions of how systems work.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0076",
+    "word": "operatic",
+    "pronunciation": "/ˌɒpəˈrætɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to opera, or resembling its highly dramatic style.",
+    "bengaliMeaning": "অপেরাসংক্রান্ত; নাটকীয়ভাবে অতিরঞ্জিত",
+    "detailedExplanation": "Operatic literally concerns opera, but it is often used to describe behaviour that is extravagantly emotional or theatrical. The figurative sense usually carries a hint of mockery.",
+    "example": "Her operatic gestures made even a simple apology seem theatrical.",
+    "sentenceExplanation": "The way she moved and spoke turned an ordinary apology into a drama.",
+    "synonyms": [
+      "theatrical",
+      "dramatic",
+      "melodramatic",
+      "histrionic"
+    ],
+    "antonyms": [
+      "understated",
+      "restrained"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Music criticism and descriptions of exaggerated, theatrical behaviour.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0077",
+    "word": "opinion",
+    "pronunciation": "/əˈpɪnjən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A belief or judgement that a person holds about something.",
+    "bengaliMeaning": "মতামত; ব্যক্তিগত বিশ্বাস",
+    "detailedExplanation": "An opinion is a view held without the certainty of proof, and it may be well or poorly supported. In academic writing it is often contrasted with evidence or established fact.",
+    "example": "In my opinion, the second proposal is far more practical.",
+    "sentenceExplanation": "I believe the second plan would work much better.",
+    "synonyms": [
+      "view",
+      "belief",
+      "judgement",
+      "stance"
+    ],
+    "antonyms": [
+      "fact",
+      "certainty"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Discussion, debate, and academic writing that separates views from evidence.",
+    "greRelevance": "Low",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0078",
+    "word": "opponent",
+    "pronunciation": "/əˈpoʊnənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who competes against another or argues the opposite side.",
+    "bengaliMeaning": "প্রতিপক্ষ; বিরোধী পক্ষ",
+    "detailedExplanation": "An opponent may be a rival in sport, an adversary in debate, or a political enemy. The word is neutral and does not by itself imply hostility beyond disagreement or competition.",
+    "example": "She studied her opponent's previous matches before the final.",
+    "sentenceExplanation": "Before the last game, she examined how her rival had played earlier.",
+    "synonyms": [
+      "rival",
+      "adversary",
+      "competitor",
+      "foe"
+    ],
+    "antonyms": [
+      "ally",
+      "supporter",
+      "partner"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Sport, debate, politics, and any competitive or adversarial setting.",
+    "greRelevance": "Low",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0079",
+    "word": "opportune",
+    "pronunciation": "/ˈɒpərtjuːn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Happening at a particularly suitable or lucky moment.",
+    "bengaliMeaning": "সময়োপযোগী; সুবিধাজনক সময়ে ঘটিত",
+    "detailedExplanation": "An opportune moment is one that favours a particular action, often by chance. It differs from 'convenient' in sounding more formal and in being more concerned with timing.",
+    "example": "The announcement came at an opportune moment for the struggling campaign.",
+    "sentenceExplanation": "The news arrived at a very helpful time for the campaign, which was doing badly.",
+    "synonyms": [
+      "timely",
+      "auspicious",
+      "fortunate",
+      "well-timed"
+    ],
+    "antonyms": [
+      "untimely",
+      "inopportune"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about timing, opportunity, and fortunate coincidence.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0080",
+    "word": "oppose",
+    "pronunciation": "/əˈpoʊz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To disagree with or actively resist a plan, person, or idea.",
+    "bengaliMeaning": "বিরোধিতা করা; প্রতিরোধ করা",
+    "detailedExplanation": "To oppose is to take a stand against something, ranging from verbal disagreement to organized resistance. It is broader and more formal than 'dislike'.",
+    "example": "Several residents oppose the plan to build a road through the park.",
+    "sentenceExplanation": "A number of local people are against building a road across the park.",
+    "synonyms": [
+      "resist",
+      "contest",
+      "challenge",
+      "object to"
+    ],
+    "antonyms": [
+      "support",
+      "endorse",
+      "favour"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Politics, debate, and any setting where people take sides.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0081",
+    "word": "oppressive",
+    "pronunciation": "/əˈpresɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unjustly harsh and controlling, or heavy enough to feel unbearable.",
+    "bengaliMeaning": "নিপীড়নমূলক; দমনকারী",
+    "detailedExplanation": "Oppressive describes systems or conditions that weigh heavily on people, such as a cruel government or stifling heat. The word links political cruelty with a physical sense of being crushed.",
+    "example": "The regime's oppressive laws silenced nearly all dissent.",
+    "sentenceExplanation": "The government's harsh rules stopped almost everyone from speaking out.",
+    "synonyms": [
+      "tyrannical",
+      "harsh",
+      "stifling",
+      "burdensome"
+    ],
+    "antonyms": [
+      "lenient",
+      "liberating",
+      "mild"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, human rights, and descriptions of weather or atmosphere.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0082",
+    "word": "opprobrium",
+    "pronunciation": "/əˈproʊbriəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Harsh public criticism and the shame that comes with it.",
+    "bengaliMeaning": "তীব্র জনসমালোচনা; কলঙ্ক",
+    "detailedExplanation": "Opprobrium is the disgrace a person or institution earns through shameful conduct, together with the loud condemnation that follows. It is a formal word, stronger and more public than 'disapproval'.",
+    "example": "The company drew international opprobrium for testing on animals.",
+    "sentenceExplanation": "People around the world condemned the company severely for its animal tests.",
+    "synonyms": [
+      "condemnation",
+      "disgrace",
+      "scorn",
+      "infamy"
+    ],
+    "antonyms": [
+      "praise",
+      "honour",
+      "approval"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal and journalistic writing about public shame and condemnation.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0083",
+    "word": "opt",
+    "pronunciation": "/ɒpt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To choose one option rather than another.",
+    "bengaliMeaning": "বেছে নেওয়া; পছন্দ করা",
+    "detailedExplanation": "To opt is to make a deliberate choice, usually between alternatives, and it commonly appears with 'for' or before an infinitive. It is slightly more formal than 'choose'.",
+    "example": "Many graduates opt for further study rather than immediate employment.",
+    "sentenceExplanation": "A lot of graduates decide to keep studying instead of starting work at once.",
+    "synonyms": [
+      "choose",
+      "select",
+      "decide",
+      "elect"
+    ],
+    "antonyms": [
+      "reject",
+      "decline"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Decisions about study, work, and consumer choices.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0084",
+    "word": "optimist",
+    "pronunciation": "/ˈɒptɪmɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who tends to expect good outcomes even in difficult situations.",
+    "bengaliMeaning": "আশাবাদী ব্যক্তি",
+    "detailedExplanation": "An optimist interprets uncertainty in a hopeful way, believing that things will turn out well. The word is generally positive, though it can be used ironically for someone who ignores real risks.",
+    "example": "Even after the third failure, the optimist insisted the project would succeed.",
+    "sentenceExplanation": "Despite failing three times, the hopeful person kept saying the plan would work.",
+    "synonyms": [
+      "idealist",
+      "hopeful",
+      "positive thinker"
+    ],
+    "antonyms": [
+      "pessimist",
+      "cynic",
+      "defeatist"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Describing outlooks on life, projects, and uncertain situations.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0085",
+    "word": "optimum",
+    "pronunciation": "/ˈɒptɪməm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "The most favourable or effective level or condition possible.",
+    "bengaliMeaning": "সর্বোত্তম; সবচেয়ে অনুকূল",
+    "detailedExplanation": "Optimum describes the best achievable point, often in technical contexts such as temperature, dosage, or performance. It implies a measurable ideal rather than a vague personal preference.",
+    "example": "The plants grow fastest at the optimum temperature of about twenty-five degrees.",
+    "sentenceExplanation": "The plants develop most quickly when the temperature is at its best level, around twenty-five degrees.",
+    "synonyms": [
+      "ideal",
+      "best",
+      "optimal",
+      "peak"
+    ],
+    "antonyms": [
+      "worst",
+      "suboptimal"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, engineering, economics, and discussions of best conditions.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0086",
+    "word": "oracle",
+    "pronunciation": "/ˈɒrəkl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or place believed to deliver wise or prophetic guidance.",
+    "bengaliMeaning": "দৈববাণীদাতা; ভবিষ্যৎবাণীর উৎস",
+    "detailedExplanation": "In ancient Greece an oracle spoke for a god and answered questions about the future, often ambiguously. Today the word can describe any trusted source of expert advice.",
+    "example": "Investors treated the old economist as an oracle whose words moved markets.",
+    "sentenceExplanation": "Investors regarded the elderly economist as an all-knowing guide whose opinions changed prices.",
+    "synonyms": [
+      "prophet",
+      "seer",
+      "soothsayer",
+      "sage"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ancient history, religion, and figurative references to trusted advice.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0087",
+    "word": "oral",
+    "pronunciation": "/ˈɔːrəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Spoken rather than written, or relating to the mouth.",
+    "bengaliMeaning": "মৌখিক; মুখগত",
+    "detailedExplanation": "Oral most often contrasts with written communication, as in an oral exam or an oral tradition. In medical contexts it refers to the mouth, so the surrounding words decide which sense is meant.",
+    "example": "Students must pass both a written test and an oral interview.",
+    "sentenceExplanation": "Learners have to succeed in a paper test and in a spoken interview.",
+    "synonyms": [
+      "spoken",
+      "verbal",
+      "vocal",
+      "unwritten"
+    ],
+    "antonyms": [
+      "written",
+      "recorded"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Examinations, medicine, and discussions of spoken tradition.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0088",
+    "word": "orate",
+    "pronunciation": "/ɔːˈreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To speak at length in a formal, often pompous, public manner.",
+    "bengaliMeaning": "বক্তৃতা দেওয়া; জোরালো ভাষণ দেওয়া",
+    "detailedExplanation": "To orate is to deliver a speech in an elevated style, and the word often hints at self-importance. It is less neutral than 'speak' and more theatrical than 'lecture'.",
+    "example": "The chairman orated for an hour without inviting a single question.",
+    "sentenceExplanation": "The chairman gave a long formal speech and allowed nobody to ask anything.",
+    "synonyms": [
+      "speechify",
+      "declaim",
+      "lecture",
+      "hold forth"
+    ],
+    "antonyms": [
+      "mumble",
+      "whisper"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of long public speeches and formal rhetorical delivery.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0089",
+    "word": "orator",
+    "pronunciation": "/ˈɒrətər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person skilled at making formal, persuasive public speeches.",
+    "bengaliMeaning": "বাগ্মী বক্তা; ভাষণদক্ষ ব্যক্তি",
+    "detailedExplanation": "An orator is admired for eloquence and the ability to move an audience, a term rooted in classical rhetoric. It implies skill and training rather than simply holding a microphone.",
+    "example": "The young lawyer proved a gifted orator at the national debate.",
+    "sentenceExplanation": "At the national debate, the young lawyer showed great skill in public speaking.",
+    "synonyms": [
+      "speaker",
+      "rhetorician",
+      "lecturer",
+      "spellbinder"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, law, and praise for skilled public speaking.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0090",
+    "word": "ordeal",
+    "pronunciation": "/ɔːrˈdiːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A prolonged and painful experience that tests a person's endurance.",
+    "bengaliMeaning": "কষ্টদায়ক অভিজ্ঞতা; কঠিন পরীক্ষা",
+    "detailedExplanation": "An ordeal is remembered for its suffering rather than its length alone, often involving fear or exhaustion. The word suits trials such as surgery, captivity, or a gruelling journey.",
+    "example": "The survivors described their week in the flooded mine as an ordeal.",
+    "sentenceExplanation": "The people who lived through the flooded mine called the week a terrible trial.",
+    "synonyms": [
+      "trial",
+      "torment",
+      "hardship",
+      "tribulation"
+    ],
+    "antonyms": [
+      "pleasure",
+      "delight"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Accounts of illness, disaster, and any severely testing experience.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0091",
+    "word": "order",
+    "pronunciation": "/ˈɔːrdər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An arrangement in which things follow a clear pattern or sequence.",
+    "bengaliMeaning": "ক্রম; সুশৃঙ্খল বিন্যাস",
+    "detailedExplanation": "Order can mean sequence, tidiness, or a command, but the core idea is a system in which each part has its proper place. It is often contrasted with chaos or disorder.",
+    "example": "The librarian restored the shelves to alphabetical order.",
+    "sentenceExplanation": "The librarian put the books back in the sequence of the alphabet.",
+    "synonyms": [
+      "arrangement",
+      "sequence",
+      "structure",
+      "system"
+    ],
+    "antonyms": [
+      "chaos",
+      "disorder",
+      "confusion"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Organization, lists, instructions, and discussions of structure versus chaos.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0092",
+    "word": "ordinance",
+    "pronunciation": "/ˈɔːrdɪnəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An official rule or law made by a local authority.",
+    "bengaliMeaning": "স্থানীয় আইন; প্রশাসনিক বিধি",
+    "detailedExplanation": "An ordinance is a regulation issued by a city or a similar body, narrower in scope than a national statute. The word is legal and administrative, and it is common in municipal contexts.",
+    "example": "A city ordinance now forbids smoking in public parks.",
+    "sentenceExplanation": "A local rule bans people from smoking in the city's parks.",
+    "synonyms": [
+      "regulation",
+      "decree",
+      "bylaw",
+      "statute"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Local government, municipal law, and official regulations.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0093",
+    "word": "ordinary",
+    "pronunciation": "/ˈɔːrdəneri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Normal, usual, and not special in any way.",
+    "bengaliMeaning": "সাধারণ; স্বাভাবিক",
+    "detailedExplanation": "Ordinary describes what fits the expected pattern of daily life, without distinction or excitement. It is neutral, though calling someone ordinary can sound unflattering.",
+    "example": "It began as an ordinary Tuesday until the letter arrived.",
+    "sentenceExplanation": "The day was completely normal until the letter came.",
+    "synonyms": [
+      "common",
+      "usual",
+      "routine",
+      "everyday"
+    ],
+    "antonyms": [
+      "extraordinary",
+      "unusual",
+      "exceptional"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday description of normal things, people, or events.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0094",
+    "word": "organic",
+    "pronunciation": "/ɔːrˈɡænɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to living things or developing naturally rather than by design.",
+    "bengaliMeaning": "জৈব; জীবন্ত প্রাকৃতিক",
+    "detailedExplanation": "Organic describes what belongs to or comes from living organisms, and by extension growth that happens gradually and naturally. In farming it means produce grown without synthetic chemicals.",
+    "example": "The soil is rich in organic matter from decades of fallen leaves.",
+    "sentenceExplanation": "The earth contains plenty of material from dead plants and animals.",
+    "synonyms": [
+      "living",
+      "natural",
+      "biological",
+      "animate"
+    ],
+    "antonyms": [
+      "inorganic",
+      "synthetic",
+      "artificial"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Biology, agriculture, and descriptions of natural growth.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0095",
+    "word": "organize",
+    "pronunciation": "/ˈɔːrɡənaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To arrange people or things into a working structure or plan.",
+    "bengaliMeaning": "সংগঠিত করা; সুবিন্যস্ত করা",
+    "detailedExplanation": "To organize is to bring order and purpose to scattered elements, whether files, events, or groups. The word implies deliberate planning rather than mere tidiness.",
+    "example": "Volunteers organized the relief supplies into clear categories.",
+    "sentenceExplanation": "Helpers sorted the emergency goods into distinct groups.",
+    "synonyms": [
+      "arrange",
+      "coordinate",
+      "structure",
+      "systematize"
+    ],
+    "antonyms": [
+      "disorganize",
+      "scatter",
+      "confuse"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Events, workplaces, groups, and any task requiring planning.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0096",
+    "word": "orientation",
+    "pronunciation": "/ˌɔːriənˈteɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person's awareness of their position or direction, or the direction something faces.",
+    "bengaliMeaning": "দিকনির্ণয়; অভিমুখ বা অবস্থান সম্পর্কে সচেতনতা",
+    "detailedExplanation": "Orientation can mean finding one's bearings in a place or situation, the direction a building faces, or an introductory session for newcomers. The common thread is alignment with a position or purpose.",
+    "example": "New students attend an orientation session before classes begin.",
+    "sentenceExplanation": "Before lessons start, new learners go to a meeting that introduces the college.",
+    "synonyms": [
+      "positioning",
+      "alignment",
+      "introduction",
+      "bearing"
+    ],
+    "antonyms": [
+      "disorientation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Education, navigation, architecture, and descriptions of direction.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0097",
+    "word": "orifice",
+    "pronunciation": "/ˈɒrɪfɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An opening or hole, especially one in a body or container.",
+    "bengaliMeaning": "ছিদ্র; শরীর বা পাত্রের মুখ",
+    "detailedExplanation": "Orifice is a technical word for a small opening through which something passes, common in anatomy and engineering. It is more precise and clinical than 'hole'.",
+    "example": "The engineer widened the orifice to increase the flow of water.",
+    "sentenceExplanation": "The technician made the opening larger so more water could pass through.",
+    "synonyms": [
+      "opening",
+      "aperture",
+      "hole",
+      "vent"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Anatomy, engineering, and technical descriptions of openings.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0098",
+    "word": "origin",
+    "pronunciation": "/ˈɒrɪdʒɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The point at which something begins or the source it comes from.",
+    "bengaliMeaning": "উৎস; সূচনাস্থল",
+    "detailedExplanation": "Origin refers to where something started, whether a word, a custom, or a species. It often implies a traceable source, and the plural 'origins' is common in historical and biological writing.",
+    "example": "The origin of the festival remains unclear to historians.",
+    "sentenceExplanation": "Historians still do not know where the celebration first began.",
+    "synonyms": [
+      "source",
+      "beginning",
+      "root",
+      "provenance"
+    ],
+    "antonyms": [
+      "end",
+      "conclusion",
+      "destination"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "History, etymology, biology, and any discussion of where things begin.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0099",
+    "word": "original",
+    "pronunciation": "/əˈrɪdʒənl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "New and inventive, not copied from anything that already exists.",
+    "bengaliMeaning": "মৌলিক; নতুন ও স্বতন্ত্র",
+    "detailedExplanation": "An original idea or work is genuinely fresh rather than derivative. The word can also mean 'first', as in the original version, but the creative sense is the one that usually carries praise.",
+    "example": "Her design was original enough to win the national competition.",
+    "sentenceExplanation": "Her design was so fresh and inventive that it won a nationwide contest.",
+    "synonyms": [
+      "innovative",
+      "inventive",
+      "novel",
+      "creative"
+    ],
+    "antonyms": [
+      "derivative",
+      "imitative",
+      "unoriginal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Praise for creative work in art, design, research, and writing.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-o-0100",
+    "word": "ornate",
+    "pronunciation": "/ɔːrˈneɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Elaborately decorated with many intricate details.",
+    "bengaliMeaning": "অলংকৃত; অতিরিক্ত কারুকাজযুক্ত",
+    "detailedExplanation": "Ornate describes decoration that is rich and complex, often to the point of excess. It is used for architecture, furniture, and prose, where it can suggest either beauty or unnecessary flourish.",
+    "example": "The hall's ornate ceiling was covered in gilded patterns.",
+    "sentenceExplanation": "The ceiling of the hall was richly decorated with gold designs.",
+    "synonyms": [
+      "elaborate",
+      "decorated",
+      "embellished",
+      "florid"
+    ],
+    "antonyms": [
+      "plain",
+      "simple",
+      "austere"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Architecture, art, design, and criticism of heavily decorated prose.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

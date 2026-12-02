@@ -1,0 +1,65 @@
+{
+  "name": "GRE Vocabulary Master",
+  "short_name": "GRE Vocab",
+  "description": "Learn GRE vocabulary deeply with Bengali meanings, spaced repetition, seven quiz modes and offline support.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Daily learning",
+      "short_name": "Daily",
+      "description": "Continue today's vocabulary plan",
+      "url": "./pages/daily.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Revision",
+      "short_name": "Review",
+      "description": "Review words that are due",
+      "url": "./pages/revision.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Practice quiz",
+      "short_name": "Practice",
+      "description": "Test yourself with seven quiz modes",
+      "url": "./pages/practice.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

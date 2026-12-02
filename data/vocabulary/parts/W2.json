@@ -1,0 +1,428 @@
+[
+  {
+    "id": "w-w-0041",
+    "word": "wad",
+    "pronunciation": "/wɒd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small mass of soft material, or a bundle of paper money.",
+    "bengaliMeaning": "কাগজ বা নরম বস্তুর গুটলি; নোটের বান্ডিল",
+    "detailedExplanation": "A wad is a compact lump of soft material, and informally a thick roll of banknotes. The word is concrete and often describes stuffing or padding.",
+    "example": "He pulled a wad of cotton from the first-aid kit.",
+    "sentenceExplanation": "He took a small lump of cotton from the medical box.",
+    "synonyms": [
+      "lump",
+      "bundle",
+      "mass",
+      "roll"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "First aid, packing, and informal money descriptions.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0042",
+    "word": "waddle",
+    "pronunciation": "/ˈwɒdəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To walk with short steps and a side-to-side motion.",
+    "bengaliMeaning": "হাঁসের মতো দুলে দুলে হাঁটা",
+    "detailedExplanation": "To waddle is to walk awkwardly from side to side, like a duck or a heavily pregnant person. The word is descriptive rather than insulting on its own.",
+    "example": "The duck waddled across the garden path.",
+    "sentenceExplanation": "The duck moved across the path with a side-to-side walk.",
+    "synonyms": [
+      "shuffle",
+      "totter",
+      "stump",
+      "lumber"
+    ],
+    "antonyms": [
+      "glide",
+      "stride"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing ducks, toddlers, and awkward walking.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0043",
+    "word": "wade",
+    "pronunciation": "/weɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To walk through water or something difficult and slow.",
+    "bengaliMeaning": "পানি ভেঙে হাঁটা; কষ্ট করে এগোনো",
+    "detailedExplanation": "To wade is to walk through water, mud, or a mass of something that resists movement. Figuratively, it means to work through a difficult quantity of material.",
+    "example": "We waded through the shallow river.",
+    "sentenceExplanation": "We walked through the shallow water of the river.",
+    "synonyms": [
+      "ford",
+      "trudge",
+      "plod",
+      "slog"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Rivers, mud, crowds, and paperwork.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0044",
+    "word": "wafer",
+    "pronunciation": "/ˈweɪfər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A thin, crisp biscuit or a very thin slice.",
+    "bengaliMeaning": "পাতলা বিস্কুট; অতি পাতলা টুকরো",
+    "detailedExplanation": "A wafer is a very thin, dry biscuit, or a thin slice of material used in electronics. The word emphasizes extreme thinness and fragility.",
+    "example": "She ate a vanilla wafer with her tea.",
+    "sentenceExplanation": "She had a thin vanilla biscuit with her tea.",
+    "synonyms": [
+      "cracker",
+      "biscuit",
+      "slice",
+      "disc"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Food, religious rituals, and electronics.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0045",
+    "word": "wage",
+    "pronunciation": "/weɪdʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Payment for work, or to carry on a campaign.",
+    "bengaliMeaning": "মজুরি; চালানো (যুদ্ধ বা প্রচার)",
+    "detailedExplanation": "Wage usually means money paid for work, but as a verb it means to conduct a campaign or conflict. The two senses are common and clearly distinguished by context.",
+    "example": "The workers demanded a fair wage.",
+    "sentenceExplanation": "The workers asked for fair pay for their labor.",
+    "synonyms": [
+      "pay",
+      "salary",
+      "earnings",
+      "conduct"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Employment, labor disputes, and military campaigns.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0046",
+    "word": "wager",
+    "pronunciation": "/ˈweɪdʒər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A bet, or to risk money on an uncertain outcome.",
+    "bengaliMeaning": "বাজি; বাজি ধরা",
+    "detailedExplanation": "A wager is a bet, and the verb means to stake something on a result. It is slightly more formal or literary than 'bet'.",
+    "example": "He placed a small wager on the final score.",
+    "sentenceExplanation": "He bet a small amount on the final result.",
+    "synonyms": [
+      "bet",
+      "stake",
+      "gamble",
+      "pledge"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Gambling, sport, and formal bets.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0047",
+    "word": "waggish",
+    "pronunciation": "/ˈwæɡɪʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Playfully mischievous or humorous.",
+    "bengaliMeaning": "দুষ্টু-মজার; রসিক",
+    "detailedExplanation": "Waggish describes a playful, teasing sense of humor, often with a hint of mischief. It is a literary word for someone who enjoys jokes and tricks.",
+    "example": "His waggish remark made the whole table laugh.",
+    "sentenceExplanation": "His playful joke made everyone at the table laugh.",
+    "synonyms": [
+      "mischievous",
+      "playful",
+      "joking",
+      "impish"
+    ],
+    "antonyms": [
+      "serious",
+      "solemn"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of humor and playful character.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0048",
+    "word": "waif",
+    "pronunciation": "/weɪf/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A thin, homeless child or a stray person or animal.",
+    "bengaliMeaning": "পথের শিশু; আশ্রয়হীন প্রাণী",
+    "detailedExplanation": "A waif is a neglected or homeless person, especially a child, or a stray animal. The word often evokes pity and fragility.",
+    "example": "The waif was found sleeping in the doorway.",
+    "sentenceExplanation": "The homeless child was discovered asleep in the entrance.",
+    "synonyms": [
+      "stray",
+      "orphan",
+      "urchin",
+      "outcast"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, social description, and animal rescue.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0049",
+    "word": "wail",
+    "pronunciation": "/weɪl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To cry out with grief or pain, or such a cry.",
+    "bengaliMeaning": "বিলাপ করা; কান্নার শব্দ",
+    "detailedExplanation": "To wail is to make a long, high sound of grief, pain, or protest. It can describe human crying, sirens, or wind.",
+    "example": "The child wailed when the toy broke.",
+    "sentenceExplanation": "The child cried loudly when the toy was broken.",
+    "synonyms": [
+      "howl",
+      "moan",
+      "lament",
+      "sob"
+    ],
+    "antonyms": [
+      "laugh",
+      "rejoice"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Grief, pain, sirens, and wind.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0050",
+    "word": "wait",
+    "pronunciation": "/weɪt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To stay until something happens, or a period of waiting.",
+    "bengaliMeaning": "অপেক্ষা করা",
+    "detailedExplanation": "To wait is to remain in place or delay action until an event occurs. It is a basic verb with many idiomatic uses.",
+    "example": "We waited for the bus in the rain.",
+    "sentenceExplanation": "We stayed in the rain until the bus came.",
+    "synonyms": [
+      "linger",
+      "pause",
+      "remain",
+      "await"
+    ],
+    "antonyms": [
+      "proceed",
+      "leave"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Transport, appointments, and everyday timing.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0051",
+    "word": "wake",
+    "pronunciation": "/weɪk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To stop sleeping, or a trail left by a moving ship.",
+    "bengaliMeaning": "জাগা; জাগানো; জাহাজের পিছনের ঢেউ",
+    "detailedExplanation": "To wake is to become awake or to rouse someone. A wake can also be the track left behind a moving vessel or a vigil for the dead.",
+    "example": "She did not wake until the alarm rang.",
+    "sentenceExplanation": "She stayed asleep until the alarm sounded.",
+    "synonyms": [
+      "awaken",
+      "rouse",
+      "stir",
+      "trail"
+    ],
+    "antonyms": [
+      "sleep",
+      "doze"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Sleep, ships, and funeral customs.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0052",
+    "word": "waken",
+    "pronunciation": "/ˈweɪkən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To wake or cause someone to wake.",
+    "bengaliMeaning": "জাগানো; জেগে ওঠা",
+    "detailedExplanation": "To waken is a more formal or literary way to say wake. It can be transitive or intransitive, though 'wake' is more common in speech.",
+    "example": "The sound of birds wakened him at dawn.",
+    "sentenceExplanation": "The birds' noise made him wake at sunrise.",
+    "synonyms": [
+      "awaken",
+      "rouse",
+      "wake",
+      "stir"
+    ],
+    "antonyms": [
+      "lull",
+      "sleep"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary writing and formal description of waking.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0053",
+    "word": "walk",
+    "pronunciation": "/wɔːk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move on foot, or a journey on foot.",
+    "bengaliMeaning": "হাঁটা; পদযাত্রা",
+    "detailedExplanation": "To walk is to move at a regular pace on foot. As a noun it names the act or a route taken on foot.",
+    "example": "They walked along the beach at sunset.",
+    "sentenceExplanation": "They traveled on foot beside the sea as the sun set.",
+    "synonyms": [
+      "stroll",
+      "stride",
+      "amble",
+      "trek"
+    ],
+    "antonyms": [
+      "run",
+      "ride"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Exercise, transport, and everyday movement.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0054",
+    "word": "wall",
+    "pronunciation": "/wɔːl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A vertical structure enclosing an area, or to enclose with one.",
+    "bengaliMeaning": "দেয়াল; প্রাচীর",
+    "detailedExplanation": "A wall is a solid vertical surface that divides or protects space. As a verb it means to enclose or block with a wall.",
+    "example": "A high stone wall surrounded the garden.",
+    "sentenceExplanation": "A tall stone structure enclosed the garden.",
+    "synonyms": [
+      "barrier",
+      "partition",
+      "rampart",
+      "fence"
+    ],
+    "antonyms": [
+      "opening",
+      "passage"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Architecture, boundaries, and figurative barriers.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0055",
+    "word": "wallow",
+    "pronunciation": "/ˈwɒloʊ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To roll about in mud or water, or to indulge in an emotion.",
+    "bengaliMeaning": "কাদায় গড়াগড়ি করা; আবেগে ডুবে থাকা",
+    "detailedExplanation": "To wallow is to roll in mud or water, or figuratively to indulge in self-pity or an emotion. The figurative sense is usually critical.",
+    "example": "The pigs wallowed in the cool mud.",
+    "sentenceExplanation": "The pigs rolled around in the cool mud.",
+    "synonyms": [
+      "roll",
+      "flounder",
+      "indulge",
+      "revel"
+    ],
+    "antonyms": [
+      "rise",
+      "resist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Animals, mud, and excessive self-pity.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

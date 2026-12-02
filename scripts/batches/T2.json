@@ -1,0 +1,1557 @@
+{
+  "letter": "t",
+  "start": 41,
+  "out": "T2.json",
+  "entries": [
+    {
+      "w": "tack",
+      "p": "/tæk/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A small nail, or a course of action; to fasten lightly.",
+      "b": "ছোট পেরেক; পথ বা কৌশল; হালকাভাবে আটকানো",
+      "d": "A tack can be a short nail or a change of direction, especially in sailing or argument. As a verb it means to fasten something lightly or to add a temporary element.",
+      "e": "The carpenter used a tack to hold the paper in place.",
+      "se": "The carpenter used a small nail to keep the paper in position.",
+      "syn": [
+        "nail",
+        "pin",
+        "approach",
+        "course"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Carpentry, sailing, and discussions of strategy.",
+      "g": "Low",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "tackle",
+      "p": "/ˈtækəl/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To deal with a difficult problem, or to stop an opponent in sport.",
+      "b": "মোকাবিলা করা; খেলায় প্রতিপক্ষকে থামানো",
+      "d": "To tackle is to confront a problem or task with energy, or to bring an opponent to the ground in sport. The word suggests direct, practical action.",
+      "e": "The committee must tackle the housing shortage.",
+      "se": "The committee has to deal directly with the lack of housing.",
+      "syn": [
+        "address",
+        "confront",
+        "handle",
+        "undertake"
+      ],
+      "ant": [
+        "avoid",
+        "ignore",
+        "evade"
+      ],
+      "diff": "Intermediate",
+      "u": "Problem solving, sports, and project management.",
+      "g": "Medium",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "tact",
+      "p": "/tækt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The ability to say or do the right thing without offending people.",
+      "b": "পরিস্থিতি বুঝে নম্রভাবে কথা বলার দক্ষতা",
+      "d": "Tact is social sensitivity in action: knowing how to raise a difficult subject without causing unnecessary embarrassment. It is close to diplomacy but operates in everyday relationships.",
+      "e": "She handled the complaint with tact and patience.",
+      "se": "She dealt with the complaint sensitively and calmly.",
+      "syn": [
+        "diplomacy",
+        "discretion",
+        "sensitivity",
+        "grace"
+      ],
+      "ant": [
+        "bluntness",
+        "insensitivity",
+        "rudeness"
+      ],
+      "diff": "Intermediate",
+      "u": "Workplace relations, difficult conversations, and diplomacy.",
+      "g": "High",
+      "c": "Communication"
+    },
+    {
+      "w": "tactic",
+      "p": "/ˈtæktɪk/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A planned action used to achieve a particular aim.",
+      "b": "কৌশল; পরিকল্পিত পদক্ষেপ",
+      "d": "A tactic is a specific move within a larger strategy, often used to gain an advantage. It can be neutral or manipulative depending on the aim.",
+      "e": "Changing the subject was a delaying tactic.",
+      "se": "Changing the topic was a way to postpone the discussion.",
+      "syn": [
+        "method",
+        "maneuver",
+        "ploy",
+        "strategy"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Negotiation, politics, sport, and military planning.",
+      "g": "High",
+      "c": "Argument & Logic"
+    },
+    {
+      "w": "tactile",
+      "p": "/ˈtæktəl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Relating to the sense of touch.",
+      "b": "স্পর্শসংক্রান্ত",
+      "d": "Tactile describes anything connected with touch or the physical feel of a surface. It is often used to praise textures that are pleasant to handle.",
+      "e": "The artist is known for her tactile sculptures.",
+      "se": "The artist is famous for sculptures that invite touching.",
+      "syn": [
+        "haptic",
+        "physical",
+        "textural",
+        "touching"
+      ],
+      "ant": [
+        "visual",
+        "intangible"
+      ],
+      "diff": "Advanced",
+      "u": "Art, design, materials, and sensory description.",
+      "g": "Medium",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "taint",
+      "p": "/teɪnt/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To spoil or contaminate something, especially a reputation.",
+      "b": "দূষিত করা; কলঙ্কিত করা",
+      "d": "To taint is to introduce something harmful or morally suspect, whether bacteria in food or doubt in a reputation. The effect is usually lasting and hard to remove.",
+      "e": "The scandal tainted the mayor's reputation.",
+      "se": "The scandal damaged the mayor's good name.",
+      "syn": [
+        "contaminate",
+        "pollute",
+        "stain",
+        "corrupt"
+      ],
+      "ant": [
+        "purify",
+        "cleanse",
+        "clear"
+      ],
+      "diff": "Advanced",
+      "u": "Food safety, reputation, and moral contamination.",
+      "g": "High",
+      "c": "Morality & Ethics"
+    },
+    {
+      "w": "talent",
+      "p": "/ˈtælənt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A natural ability to do something well.",
+      "b": "প্রাকৃতিক দক্ষতা; প্রতিভা",
+      "d": "Talent is an innate or early-developed capacity for a particular activity. It differs from skill because it suggests natural aptitude rather than only trained ability.",
+      "e": "She has a rare talent for languages.",
+      "se": "She is naturally very good at learning languages.",
+      "syn": [
+        "gift",
+        "aptitude",
+        "flair",
+        "ability"
+      ],
+      "ant": [
+        "inability",
+        "ineptitude"
+      ],
+      "diff": "Beginner",
+      "u": "Education, arts, sport, and recruitment.",
+      "g": "Medium",
+      "c": "Knowledge & Learning"
+    },
+    {
+      "w": "talisman",
+      "p": "/ˈtælɪzmən/",
+      "pos": [
+        "noun"
+      ],
+      "m": "An object believed to bring good luck or protection.",
+      "b": "কবচ; সৌভাগ্যের প্রতীক",
+      "d": "A talisman is a small object thought to have magical protective power. It is more personal than an amulet in some traditions, but the words often overlap.",
+      "e": "He kept a small stone talisman in his pocket.",
+      "se": "He carried a little lucky stone in his pocket.",
+      "syn": [
+        "amulet",
+        "charm",
+        "fetish",
+        "token"
+      ],
+      "ant": [],
+      "diff": "Advanced",
+      "u": "Folklore, religion, and descriptions of lucky objects.",
+      "g": "Low",
+      "c": "Literature & Arts"
+    },
+    {
+      "w": "tally",
+      "p": "/ˈtæli/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A count or record, or to count something.",
+      "b": "হিসাব; গণনা করা",
+      "d": "A tally is a running count or the record of one, and as a verb it means to count or correspond. It is common in informal and business contexts.",
+      "e": "The final tally showed more than a thousand visitors.",
+      "se": "The final count recorded over a thousand visitors.",
+      "syn": [
+        "count",
+        "record",
+        "total",
+        "reckoning"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Counting, accounts, and informal records.",
+      "g": "Low",
+      "c": "Quantity & Degree"
+    },
+    {
+      "w": "tame",
+      "p": "/teɪm/",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "m": "Not wild, or to make an animal or situation calm and controlled.",
+      "b": "পোষ; নিয়ন্ত্রণে আনা",
+      "d": "Tame describes an animal accustomed to humans or a situation that is dull and controlled. As a verb it means to domesticate or to make something less powerful.",
+      "e": "The once wild horse is now gentle and tame.",
+      "se": "The horse that used to be wild is now calm and used to people.",
+      "syn": [
+        "domesticated",
+        "docile",
+        "gentle",
+        "subdue"
+      ],
+      "ant": [
+        "wild",
+        "feral",
+        "untamed"
+      ],
+      "diff": "Intermediate",
+      "u": "Animals, gardens, and descriptions of dullness.",
+      "g": "Low",
+      "c": "Nature & Science"
+    },
+    {
+      "w": "tamper",
+      "p": "/ˈtæmpər/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To interfere with something in a damaging or dishonest way.",
+      "b": "অনুচিতভাবে হস্তক্ষেপ করা; নষ্ট করা",
+      "d": "To tamper is to meddle with something, often to alter it secretly or improperly. It implies harm or illegality rather than helpful adjustment.",
+      "e": "Someone had tampered with the lock.",
+      "se": "Someone had interfered with the lock in a suspicious way.",
+      "syn": [
+        "interfere",
+        "meddle",
+        "fiddle",
+        "manipulate"
+      ],
+      "ant": [
+        "leave alone",
+        "respect"
+      ],
+      "diff": "Advanced",
+      "u": "Security, evidence, machinery, and official records.",
+      "g": "High",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "tangent",
+      "p": "/ˈtændʒənt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A completely different line of thought or action.",
+      "b": "সম্পর্কহীন প্রসঙ্গ; স্পর্শক",
+      "d": "A tangent is a departure from the main subject, often introduced accidentally in conversation. In geometry it is a line touching a curve at one point.",
+      "e": "His lecture went off on a tangent about ancient roads.",
+      "se": "His talk drifted away from the main topic to ancient roads.",
+      "syn": [
+        "digression",
+        "aside",
+        "deviation"
+      ],
+      "ant": [
+        "focus",
+        "main point"
+      ],
+      "diff": "Advanced",
+      "u": "Conversation, lectures, and geometry.",
+      "g": "Medium",
+      "c": "Communication"
+    },
+    {
+      "w": "tangle",
+      "p": "/ˈtæŋɡəl/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To twist things together into a confused mass, or such a mass.",
+      "b": "জট পাকানো; জট",
+      "d": "To tangle is to become twisted or complicated, whether physically like hair or metaphorically like an argument. The noun names the resulting knot or confusion.",
+      "e": "The wires behind the desk were badly tangled.",
+      "se": "The cables behind the desk were twisted into a messy knot.",
+      "syn": [
+        "knot",
+        "snarl",
+        "entwine",
+        "mess"
+      ],
+      "ant": [
+        "untangle",
+        "straighten",
+        "unravel"
+      ],
+      "diff": "Intermediate",
+      "u": "Hair, cables, arguments, and complicated situations.",
+      "g": "Medium",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "tantalize",
+      "p": "/ˈtæntəlaɪz/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To tease someone by showing something desirable but keeping it away.",
+      "b": "প্রলুব্ধ করা; দেখিয়ে পাওয়া না দেওয়া",
+      "d": "To tantalize is to arouse desire or hope without satisfying it. The word often describes a promise that remains frustratingly out of reach.",
+      "e": "The menu tantalized us with dishes we could not afford.",
+      "se": "The menu made us want expensive dishes we could not buy.",
+      "syn": [
+        "tease",
+        "tempt",
+        "entice",
+        "torment"
+      ],
+      "ant": [
+        "satisfy",
+        "fulfill"
+      ],
+      "diff": "Advanced",
+      "u": "Desire, marketing, and frustrating near-misses.",
+      "g": "High",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "tantrum",
+      "p": "/ˈtæntrəm/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A sudden outburst of anger, especially by a child.",
+      "b": "রাগের বিক্ষোভ; খেয়ালি রাগ",
+      "d": "A tantrum is an uncontrolled display of anger or frustration, often noisy and brief. It is usually associated with children but can describe adults behaving childishly.",
+      "e": "The toddler threw a tantrum in the supermarket.",
+      "se": "The young child had a noisy fit of anger in the store.",
+      "syn": [
+        "fit",
+        "outburst",
+        "flare-up",
+        "scene"
+      ],
+      "ant": [
+        "calm",
+        "composure"
+      ],
+      "diff": "Intermediate",
+      "u": "Child behavior, emotional outbursts, and criticism of adults.",
+      "g": "Low",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "tardy",
+      "p": "/ˈtɑːrdi/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Late or delayed.",
+      "b": "বিলম্বিত; দেরি করা",
+      "d": "Tardy means arriving or happening after the expected time. It is more formal than 'late' and is common in school and workplace records.",
+      "e": "Three students were tardy for the morning class.",
+      "se": "Three students arrived late for the morning lesson.",
+      "syn": [
+        "late",
+        "delayed",
+        "overdue",
+        "slow"
+      ],
+      "ant": [
+        "punctual",
+        "early",
+        "timely"
+      ],
+      "diff": "Intermediate",
+      "u": "Attendance, appointments, and formal schedules.",
+      "g": "Medium",
+      "c": "Time & Order"
+    },
+    {
+      "w": "target",
+      "p": "/ˈtɑːrɡɪt/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "An aim or goal, or to aim at something.",
+      "b": "লক্ষ্য; লক্ষ্য করা",
+      "d": "A target is an object, person, or result that one aims to reach or hit. As a verb it means to select or aim at something, often deliberately.",
+      "e": "The company missed its sales target this quarter.",
+      "se": "The company did not reach the sales goal it had set.",
+      "syn": [
+        "goal",
+        "aim",
+        "objective",
+        "mark"
+      ],
+      "ant": [],
+      "diff": "Beginner",
+      "u": "Business, marketing, sport, and military language.",
+      "g": "Medium",
+      "c": "Economy & Work"
+    },
+    {
+      "w": "tarry",
+      "p": "/ˈtæri/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To stay somewhere longer than expected; to delay.",
+      "b": "দেরি করা; থেমে থাকা",
+      "d": "To tarry is to linger or delay, often in a literary or old-fashioned tone. It can suggest pleasant lingering or unnecessary postponement.",
+      "e": "We tarried by the river until the light faded.",
+      "se": "We stayed by the river until it began to get dark.",
+      "syn": [
+        "linger",
+        "dawdle",
+        "delay",
+        "loiter"
+      ],
+      "ant": [
+        "hurry",
+        "depart",
+        "rush"
+      ],
+      "diff": "Advanced",
+      "u": "Literary description, travel, and deliberate delay.",
+      "g": "Low",
+      "c": "Time & Order"
+    },
+    {
+      "w": "tart",
+      "p": "/tɑːrt/",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "m": "Sharp or sour in taste, or a small pie.",
+      "b": "টক; ছোট পাই",
+      "d": "Tart describes a sharp, sour flavor or a remark that is unpleasantly severe. As a noun it is a shallow pastry with filling.",
+      "e": "The apples were too tart to eat raw.",
+      "se": "The apples were so sour that they could not be eaten uncooked.",
+      "syn": [
+        "sour",
+        "sharp",
+        "acidic",
+        "caustic"
+      ],
+      "ant": [
+        "sweet",
+        "mild",
+        "gentle"
+      ],
+      "diff": "Intermediate",
+      "u": "Food, taste, and sharp remarks.",
+      "g": "Low",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "task",
+      "p": "/tæsk/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A piece of work to be done, or to assign work to someone.",
+      "b": "কাজ; দায়িত্ব",
+      "d": "A task is a defined piece of work, often part of a larger project. As a verb it means to give someone a responsibility, sometimes in a demanding way.",
+      "e": "The manager tasked her with organizing the event.",
+      "se": "The manager gave her the job of organizing the event.",
+      "syn": [
+        "job",
+        "assignment",
+        "chore",
+        "duty"
+      ],
+      "ant": [],
+      "diff": "Beginner",
+      "u": "Work, project management, and daily responsibilities.",
+      "g": "Medium",
+      "c": "Economy & Work"
+    },
+    {
+      "w": "tatter",
+      "p": "/ˈtætər/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A torn piece of cloth, or to tear into shreds.",
+      "b": "ছেঁড়া কাপড়ের টুকরো; ছিঁড়ে ফেলা",
+      "d": "A tatter is a ragged fragment, and the verb means to reduce something to such fragments. The plural 'tatters' often describes clothing that is badly torn.",
+      "e": "The flag hung in tatters after the storm.",
+      "se": "The flag was torn into ragged strips after the storm.",
+      "syn": [
+        "shred",
+        "rag",
+        "scrap",
+        "tear"
+      ],
+      "ant": [
+        "whole",
+        "mend"
+      ],
+      "diff": "Advanced",
+      "u": "Clothing, flags, and descriptions of severe damage.",
+      "g": "Low",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "taunt",
+      "p": "/tɔːnt/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To provoke or mock someone with insulting remarks.",
+      "b": "খোঁচা দিয়ে বিরক্ত করা; উপহাস",
+      "d": "To taunt is to tease or provoke in a way designed to upset the other person. It is more aggressive than playful teasing and often aims to get a reaction.",
+      "e": "The older boys taunted him about his accent.",
+      "se": "The older boys mocked him because of the way he spoke.",
+      "syn": [
+        "mock",
+        "jeer",
+        "provoke",
+        "ridicule"
+      ],
+      "ant": [
+        "praise",
+        "comfort",
+        "flatter"
+      ],
+      "diff": "Intermediate",
+      "u": "Bullying, rivalry, and hostile teasing.",
+      "g": "Medium",
+      "c": "Conflict & Power"
+    },
+    {
+      "w": "tavern",
+      "p": "/ˈtævərn/",
+      "pos": [
+        "noun"
+      ],
+      "m": "An old-fashioned inn or bar serving food and drink.",
+      "b": "সরাইখানা; পানশালা",
+      "d": "A tavern is a place where people gather to drink and eat, especially in historical settings. The word often suggests a warm, rustic, or slightly rowdy atmosphere.",
+      "e": "Travelers gathered at the tavern after the long ride.",
+      "se": "The travelers met at the inn after their long journey.",
+      "syn": [
+        "inn",
+        "pub",
+        "bar",
+        "alehouse"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Historical fiction, travel, and social drinking places.",
+      "g": "Low",
+      "c": "Literature & Arts"
+    },
+    {
+      "w": "tawdry",
+      "p": "/ˈtɔːdri/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Showy and cheap in appearance or quality.",
+      "b": "চটকদার কিন্তু সস্তা",
+      "d": "Tawdry describes something that tries to look attractive but is actually cheap or in poor taste. It often suggests vulgar display rather than genuine elegance.",
+      "e": "The hotel lobby was decorated with tawdry gold ornaments.",
+      "se": "The hotel lobby was filled with cheap, showy gold decorations.",
+      "syn": [
+        "gaudy",
+        "cheap",
+        "flashy",
+        "meretricious"
+      ],
+      "ant": [
+        "elegant",
+        "tasteful",
+        "refined"
+      ],
+      "diff": "Advanced",
+      "u": "Fashion, decoration, and criticism of vulgar display.",
+      "g": "High",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "tawny",
+      "p": "/ˈtɔːni/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Brownish-orange or golden-brown in color.",
+      "b": "সোনালি-বাদামি রঙের",
+      "d": "Tawny describes a warm brown or golden-brown shade, often used for hair, skin, animals, or autumn landscapes. It is a descriptive color word rather than a judgment.",
+      "e": "The lion's tawny coat blended into the dry grass.",
+      "se": "The lion's golden-brown fur matched the dry grass.",
+      "syn": [
+        "brownish",
+        "golden",
+        "bronze",
+        "tan"
+      ],
+      "ant": [
+        "pale",
+        "colorless"
+      ],
+      "diff": "Advanced",
+      "u": "Colors of animals, hair, landscapes, and food.",
+      "g": "Low",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "teach",
+      "p": "/tiːtʃ/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To give someone knowledge or skill.",
+      "b": "শেখানো; শিক্ষা দেওয়া",
+      "d": "To teach is to help someone learn by explaining, demonstrating, or guiding practice. It focuses on the learner's understanding rather than simply giving information.",
+      "e": "She teaches history at a local school.",
+      "se": "She gives history lessons at a school nearby.",
+      "syn": [
+        "instruct",
+        "educate",
+        "train",
+        "coach"
+      ],
+      "ant": [
+        "learn",
+        "misinform"
+      ],
+      "diff": "Beginner",
+      "u": "Education, training, and everyday guidance.",
+      "g": "Medium",
+      "c": "Knowledge & Learning"
+    },
+    {
+      "w": "tease",
+      "p": "/tiːz/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To make fun of someone playfully or unkindly.",
+      "b": "খ্যাপানো; ঠাট্টা করা",
+      "d": "To tease is to provoke mild annoyance in fun, but it can become cruel if the target is distressed. The tone depends on intent and the relationship.",
+      "e": "Her brothers teased her about her new haircut.",
+      "se": "Her brothers made fun of her new hairstyle.",
+      "syn": [
+        "mock",
+        "taunt",
+        "rib",
+        "provoke"
+      ],
+      "ant": [
+        "comfort",
+        "praise"
+      ],
+      "diff": "Beginner",
+      "u": "Friendship, family, and playful or hostile humor.",
+      "g": "Low",
+      "c": "Communication"
+    },
+    {
+      "w": "technical",
+      "p": "/ˈteknɪkəl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Relating to specialized knowledge, machines, or practical methods.",
+      "b": "কারিগরি; প্রযুক্তিগত",
+      "d": "Technical describes material that requires specialized knowledge or relates to technology and method. It can also mean strictly literal, as in a technical detail.",
+      "e": "The report was too technical for general readers.",
+      "se": "The report used too much specialist language for ordinary readers.",
+      "syn": [
+        "specialized",
+        "mechanical",
+        "procedural",
+        "expert"
+      ],
+      "ant": [
+        "simple",
+        "general",
+        "lay"
+      ],
+      "diff": "Intermediate",
+      "u": "Science, engineering, manuals, and specialized writing.",
+      "g": "Medium",
+      "c": "Knowledge & Learning"
+    },
+    {
+      "w": "technique",
+      "p": "/tekˈniːk/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A particular way of doing something skillfully.",
+      "b": "কৌশল; দক্ষ পদ্ধতি",
+      "d": "A technique is a method or procedure used to achieve a result, especially in art, sport, or science. It usually implies practiced skill rather than a casual approach.",
+      "e": "The surgeon used a new technique to repair the artery.",
+      "se": "The surgeon used a new method to fix the blood vessel.",
+      "syn": [
+        "method",
+        "procedure",
+        "approach",
+        "skill"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Arts, medicine, sport, and practical skills.",
+      "g": "Medium",
+      "c": "Knowledge & Learning"
+    },
+    {
+      "w": "tedious",
+      "p": "/ˈtiːdiəs/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Boring and lasting too long.",
+      "b": "ক্লান্তিকর; একঘেয়ে",
+      "d": "Tedious describes work or speech that is dull, repetitive, and feels endless. It emphasizes the fatigue of duration more than active annoyance.",
+      "e": "Copying the data by hand was tedious work.",
+      "se": "Copying the information by hand was boring and slow.",
+      "syn": [
+        "boring",
+        "monotonous",
+        "dreary",
+        "laborious"
+      ],
+      "ant": [
+        "engaging",
+        "exciting",
+        "brief"
+      ],
+      "diff": "Intermediate",
+      "u": "Repetitive work, long speeches, and dull tasks.",
+      "g": "High",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "teem",
+      "p": "/tiːm/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To be full of or swarming with things.",
+      "b": "ভরপুর থাকা; ভিড় করা",
+      "d": "To teem means to be crowded or abundant with something, often used of insects, people, or ideas. It usually takes 'with' and suggests lively multiplicity.",
+      "e": "The pond teems with frogs in spring.",
+      "se": "The pond is full of frogs during spring.",
+      "syn": [
+        "swarm",
+        "abound",
+        "overflow",
+        "bristle"
+      ],
+      "ant": [
+        "lack",
+        "empty"
+      ],
+      "diff": "Advanced",
+      "u": "Nature, crowded places, and abundant ideas.",
+      "g": "Medium",
+      "c": "Quantity & Degree"
+    },
+    {
+      "w": "teeter",
+      "p": "/ˈtiːtər/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To move unsteadily as if about to fall.",
+      "b": "টালমাটাল হওয়া; পড়ে যাওয়ার উপক্রম হওয়া",
+      "d": "To teeter is to balance unsteadily or be close to falling, literally or figuratively. It often describes a situation near a tipping point.",
+      "e": "The tower teetered on the edge of the cliff.",
+      "se": "The tower swayed unsteadily at the edge of the cliff.",
+      "syn": [
+        "wobble",
+        "stagger",
+        "totter",
+        "waver"
+      ],
+      "ant": [
+        "steady",
+        "stabilize"
+      ],
+      "diff": "Advanced",
+      "u": "Physical balance, unstable situations, and narrow margins.",
+      "g": "Medium",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "temper",
+      "p": "/ˈtempər/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A person's usual mood, or to moderate something.",
+      "b": "মেজাজ; প্রশমিত করা",
+      "d": "Temper can mean a tendency to become angry or a general state of mind. As a verb it means to soften or balance something, as in tempering criticism.",
+      "e": "He lost his temper during the argument.",
+      "se": "He became angry during the disagreement.",
+      "syn": [
+        "mood",
+        "disposition",
+        "moderate",
+        "soften"
+      ],
+      "ant": [
+        "aggravate",
+        "intensify"
+      ],
+      "diff": "Intermediate",
+      "u": "Emotions, metalworking, and balanced judgment.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "temperament",
+      "p": "/ˈtempərəmənt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A person's natural character and emotional tendencies.",
+      "b": "স্বভাব; মেজাজ",
+      "d": "Temperament refers to the stable emotional patterns that shape how someone reacts to the world. It is broader and more enduring than a temporary mood.",
+      "e": "Her calm temperament made her good in a crisis.",
+      "se": "Her naturally calm character helped her handle emergencies well.",
+      "syn": [
+        "disposition",
+        "character",
+        "nature",
+        "personality"
+      ],
+      "ant": [],
+      "diff": "Advanced",
+      "u": "Psychology, personality description, and child development.",
+      "g": "High",
+      "c": "Mind & Thought"
+    },
+    {
+      "w": "tempest",
+      "p": "/ˈtempɪst/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A violent storm, or a noisy disturbance.",
+      "b": "প্রচণ্ড ঝড়; তীব্র আলোড়ন",
+      "d": "A tempest is a severe storm with strong winds, and figuratively a violent emotional or political disturbance. It is more dramatic and literary than 'storm'.",
+      "e": "The ship survived a terrible tempest in the Atlantic.",
+      "se": "The ship made it through a very violent storm in the Atlantic.",
+      "syn": [
+        "storm",
+        "gale",
+        "squall",
+        "turmoil"
+      ],
+      "ant": [
+        "calm",
+        "stillness"
+      ],
+      "diff": "Advanced",
+      "u": "Weather, sea voyages, and dramatic emotional conflict.",
+      "g": "Medium",
+      "c": "Nature & Science"
+    },
+    {
+      "w": "template",
+      "p": "/ˈtempleɪt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A model or pattern used as a guide for making something.",
+      "b": "নমুনা; ছাঁচ",
+      "d": "A template is a standard form that can be copied or filled in, used in design, writing, and computing. It saves effort by preserving a proven structure.",
+      "e": "The team used a template for the project report.",
+      "se": "The team followed a standard pattern for the project report.",
+      "syn": [
+        "pattern",
+        "model",
+        "mold",
+        "blueprint"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Design, documents, software, and manufacturing.",
+      "g": "Medium",
+      "c": "Knowledge & Learning"
+    },
+    {
+      "w": "tempo",
+      "p": "/ˈtempoʊ/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The speed at which music or an activity proceeds.",
+      "b": "গতির ছন্দ; লয়",
+      "d": "Tempo is the pace of music or, by extension, the speed of any activity. It often suggests a rhythm that can be fast, slow, or changing.",
+      "e": "The tempo of the song increased near the end.",
+      "se": "The song became faster near its ending.",
+      "syn": [
+        "pace",
+        "speed",
+        "rhythm",
+        "rate"
+      ],
+      "ant": [
+        "slowness"
+      ],
+      "diff": "Intermediate",
+      "u": "Music, performance, and the pace of events.",
+      "g": "Medium",
+      "c": "Time & Order"
+    },
+    {
+      "w": "temporal",
+      "p": "/ˈtempərəl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Relating to time or worldly life rather than eternity.",
+      "b": "কালসংক্রান্ত; ইহজাগতিক",
+      "d": "Temporal means connected with time or ordinary worldly affairs, often contrasted with spiritual or eternal matters. In grammar, it can also mean expressing time.",
+      "e": "The monks renounced temporal power.",
+      "se": "The monks gave up worldly political authority.",
+      "syn": [
+        "worldly",
+        "secular",
+        "chronological",
+        "earthly"
+      ],
+      "ant": [
+        "spiritual",
+        "eternal",
+        "timeless"
+      ],
+      "diff": "Advanced",
+      "u": "Religion, philosophy, grammar, and discussions of time.",
+      "g": "High",
+      "c": "Time & Order"
+    },
+    {
+      "w": "temporary",
+      "p": "/ˈtempəreri/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Lasting only for a short time.",
+      "b": "অস্থায়ী; সাময়িক",
+      "d": "Temporary describes something that is not permanent and is expected to end or change. It is neutral and common in work, housing, and planning.",
+      "e": "The bridge is closed for temporary repairs.",
+      "se": "The bridge is shut while short-term repairs are carried out.",
+      "syn": [
+        "brief",
+        "provisional",
+        "short-term",
+        "transient"
+      ],
+      "ant": [
+        "permanent",
+        "lasting",
+        "enduring"
+      ],
+      "diff": "Beginner",
+      "u": "Work, housing, repairs, and short-term arrangements.",
+      "g": "Medium",
+      "c": "Time & Order"
+    },
+    {
+      "w": "tempt",
+      "p": "/tempt/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To make someone want to do something, often something unwise.",
+      "b": "প্রলুব্ধ করা",
+      "d": "To tempt is to attract someone toward a choice, especially one they may regret. It can be neutral in marketing or moral in religious contexts.",
+      "e": "The warm weather tempted us to skip work.",
+      "se": "The pleasant weather made us want to miss work.",
+      "syn": [
+        "entice",
+        "lure",
+        "attract",
+        "seduce"
+      ],
+      "ant": [
+        "deter",
+        "discourage",
+        "repel"
+      ],
+      "diff": "Intermediate",
+      "u": "Desire, marketing, moral choices, and food.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "tenant",
+      "p": "/ˈtenənt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A person who rents land or property from a landlord.",
+      "b": "ভাড়াটে; প্রজা",
+      "d": "A tenant occupies property under a rental agreement and pays rent to the owner. The word is central to housing law and landlord-tenant relations.",
+      "e": "The tenant complained about the broken heating.",
+      "se": "The person renting the flat complained that the heating was broken.",
+      "syn": [
+        "renter",
+        "occupant",
+        "leaseholder",
+        "lodger"
+      ],
+      "ant": [
+        "landlord",
+        "owner"
+      ],
+      "diff": "Intermediate",
+      "u": "Housing, rental agreements, and property law.",
+      "g": "Medium",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "tend",
+      "p": "/tend/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To be likely to do something, or to care for someone.",
+      "b": "প্রবণ হওয়া; যত্ন নেওয়া",
+      "d": "Tend has two common senses: to have a tendency, or to look after people, animals, or plants. Context makes the meaning clear.",
+      "e": "Prices tend to rise before the holidays.",
+      "se": "Prices usually go up before the holiday season.",
+      "syn": [
+        "incline",
+        "lean",
+        "care for",
+        "nurture"
+      ],
+      "ant": [
+        "neglect",
+        "avoid"
+      ],
+      "diff": "Beginner",
+      "u": "Trends, habits, gardening, and caregiving.",
+      "g": "Medium",
+      "c": "Time & Order"
+    },
+    {
+      "w": "tendency",
+      "p": "/ˈtendənsi/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A usual way of behaving or a likelihood to do something.",
+      "b": "প্রবণতা; ঝোঁক",
+      "d": "A tendency is a recurring inclination or pattern, either in a person or in data. It suggests a general direction rather than a fixed rule.",
+      "e": "He has a tendency to interrupt when excited.",
+      "se": "He often cuts in when he becomes excited.",
+      "syn": [
+        "inclination",
+        "trend",
+        "habit",
+        "disposition"
+      ],
+      "ant": [
+        "aversion",
+        "unlikely"
+      ],
+      "diff": "Intermediate",
+      "u": "Behavior, statistics, and predictions.",
+      "g": "High",
+      "c": "Mind & Thought"
+    },
+    {
+      "w": "tender",
+      "p": "/ˈtendər/",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "m": "Gentle and caring, or to offer something formally.",
+      "b": "কোমল; আনুষ্ঠানিকভাবে প্রস্তাব করা",
+      "d": "Tender describes gentle care or physical softness, and as a verb it means to offer formally, as in tendering a resignation. The senses are unrelated but both common.",
+      "e": "She gave the child a tender hug.",
+      "se": "She hugged the child gently and affectionately.",
+      "syn": [
+        "gentle",
+        "kind",
+        "soft",
+        "offer"
+      ],
+      "ant": [
+        "harsh",
+        "rough",
+        "withdraw"
+      ],
+      "diff": "Intermediate",
+      "u": "Care, food texture, and formal offers or contracts.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "tenure",
+      "p": "/ˈtenjər/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The right to hold a job permanently, or the period of holding something.",
+      "b": "স্থায়ী চাকরির অধিকার; মেয়াদ",
+      "d": "Tenure is the status of permanent employment, especially for professors, or the period during which someone holds an office or property. It implies security and duration.",
+      "e": "She was granted tenure after ten years of teaching.",
+      "se": "After ten years of teaching, she won a permanent position.",
+      "syn": [
+        "term",
+        "incumbency",
+        "possession",
+        "appointment"
+      ],
+      "ant": [
+        "dismissal",
+        "eviction"
+      ],
+      "diff": "Advanced",
+      "u": "Academia, employment law, and property.",
+      "g": "High",
+      "c": "Economy & Work"
+    },
+    {
+      "w": "terminology",
+      "p": "/ˌtɜːrmɪˈnɑːlədʒi/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The special words used in a particular subject.",
+      "b": "পরিভাষা; বিশেষ শব্দাবলি",
+      "d": "Terminology is the set of technical terms belonging to a field. Using it correctly signals expertise, but excessive use can exclude non-specialists.",
+      "e": "Medical terminology can confuse ordinary readers.",
+      "se": "Special medical words can be hard for general readers to understand.",
+      "syn": [
+        "jargon",
+        "vocabulary",
+        "nomenclature",
+        "language"
+      ],
+      "ant": [
+        "plain language"
+      ],
+      "diff": "Intermediate",
+      "u": "Science, law, medicine, and technical writing.",
+      "g": "High",
+      "c": "Language & Rhetoric"
+    },
+    {
+      "w": "terminus",
+      "p": "/ˈtɜːrmɪnəs/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The final stop or end point of a route or process.",
+      "b": "শেষ স্টেশন; অন্তিম বিন্দু",
+      "d": "A terminus is the end of a transport line or, more broadly, the final point of a journey or process. It is formal and often geographical.",
+      "e": "The train waited at the terminus for passengers.",
+      "se": "The train waited at the last station for people to board.",
+      "syn": [
+        "end",
+        "terminal",
+        "destination",
+        "conclusion"
+      ],
+      "ant": [
+        "origin",
+        "start",
+        "beginning"
+      ],
+      "diff": "Advanced",
+      "u": "Transport, journeys, and formal endpoints.",
+      "g": "Medium",
+      "c": "Time & Order"
+    },
+    {
+      "w": "testimony",
+      "p": "/ˈtestɪmoʊni/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A formal statement given as evidence, especially in court.",
+      "b": "সাক্ষ্য; সাক্ষ্যের বিবৃতি",
+      "d": "Testimony is a spoken or written statement offered as proof, particularly by a witness in legal proceedings. It can also mean public evidence of someone's character or experience.",
+      "e": "Her testimony helped the jury reach a verdict.",
+      "se": "Her statement in court helped the jury decide the case.",
+      "syn": [
+        "evidence",
+        "statement",
+        "declaration",
+        "witness"
+      ],
+      "ant": [
+        "denial",
+        "refutation"
+      ],
+      "diff": "Intermediate",
+      "u": "Courts, hearings, religion, and public evidence.",
+      "g": "High",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "texture",
+      "p": "/ˈtekstʃər/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The feel or appearance of a surface or substance.",
+      "b": "গঠন; পৃষ্ঠের অনুভূতি",
+      "d": "Texture is the physical feel of a surface or the overall character of a work, such as music or writing. It is a sensory word used in art, food, and design.",
+      "e": "The rough texture of the stone made it hard to polish.",
+      "se": "The stone's uneven surface was difficult to make smooth.",
+      "syn": [
+        "grain",
+        "feel",
+        "surface",
+        "consistency"
+      ],
+      "ant": [
+        "smoothness"
+      ],
+      "diff": "Intermediate",
+      "u": "Art, food, fabric, music, and writing.",
+      "g": "Medium",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "thaw",
+      "p": "/θɔː/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To become liquid after freezing, or a warming of relations.",
+      "b": "গলানো; সম্পর্কের উন্নতি",
+      "d": "To thaw is to melt after being frozen, and figuratively to become less hostile or formal. The political sense often describes a warming of tensions.",
+      "e": "The ice on the pond began to thaw in March.",
+      "se": "The ice on the pond started to melt in March.",
+      "syn": [
+        "melt",
+        "soften",
+        "defrost",
+        "warm"
+      ],
+      "ant": [
+        "freeze",
+        "harden",
+        "chill"
+      ],
+      "diff": "Intermediate",
+      "u": "Weather, food, and improving political relations.",
+      "g": "Medium",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "theft",
+      "p": "/θeft/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The crime of stealing something.",
+      "b": "চুরি; চুরি করা",
+      "d": "Theft is the act of taking property without permission, legally defined as stealing. It is broader than robbery because it does not require force or threat.",
+      "e": "The theft of the paintings remained unsolved.",
+      "se": "No one had been caught for stealing the paintings.",
+      "syn": [
+        "stealing",
+        "larceny",
+        "pilfering",
+        "robbery"
+      ],
+      "ant": [
+        "return",
+        "restitution"
+      ],
+      "diff": "Intermediate",
+      "u": "Crime, law, policing, and security.",
+      "g": "Medium",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "theme",
+      "p": "/θiːm/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The central subject or idea of a work or discussion.",
+      "b": "মূল বিষয়; থিম",
+      "d": "A theme is the main idea running through a text, event, or argument. It is broader than a topic because it usually carries meaning or interpretation.",
+      "e": "Loss is the central theme of the novel.",
+      "se": "The main idea running through the novel is loss.",
+      "syn": [
+        "subject",
+        "motif",
+        "topic",
+        "idea"
+      ],
+      "ant": [],
+      "diff": "Intermediate",
+      "u": "Literature, art, music, and discussion.",
+      "g": "High",
+      "c": "Literature & Arts"
+    },
+    {
+      "w": "theory",
+      "p": "/ˈθɪəri/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A systematic explanation of facts or a proposed idea.",
+      "b": "তত্ত্ব; মতবাদ",
+      "d": "In science, a theory is a well-supported explanation, not a guess. In everyday speech it can mean a personal hypothesis, so context matters.",
+      "e": "The theory explains how the disease spreads.",
+      "se": "The explanation describes the way the illness moves between people.",
+      "syn": [
+        "hypothesis",
+        "explanation",
+        "framework",
+        "model"
+      ],
+      "ant": [
+        "fact",
+        "practice"
+      ],
+      "diff": "Intermediate",
+      "u": "Science, philosophy, and everyday speculation.",
+      "g": "High",
+      "c": "Knowledge & Learning"
+    },
+    {
+      "w": "therapeutic",
+      "p": "/ˌθerəˈpjuːtɪk/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Having a healing or calming effect.",
+      "b": "চিকিৎসামূলক; আরোগ্যকারী",
+      "d": "Therapeutic describes treatments or experiences that improve health or well-being. It can refer to formal medicine or to calming activities such as music or gardening.",
+      "e": "Gardening has a therapeutic effect on her.",
+      "se": "Working in the garden helps her feel calm and well.",
+      "syn": [
+        "healing",
+        "curative",
+        "restorative",
+        "calming"
+      ],
+      "ant": [
+        "harmful",
+        "damaging"
+      ],
+      "diff": "Advanced",
+      "u": "Medicine, mental health, and calming activities.",
+      "g": "Medium",
+      "c": "Health & Body"
+    },
+    {
+      "w": "thermal",
+      "p": "/ˈθɜːrməl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Relating to heat or temperature.",
+      "b": "তাপসংক্রান্ত",
+      "d": "Thermal means connected with heat, often in science or clothing. It is a neutral technical word used for energy, insulation, and springs.",
+      "e": "The hikers wore thermal jackets in the snow.",
+      "se": "The walkers wore heat-retaining jackets in the snow.",
+      "syn": [
+        "heat-related",
+        "caloric",
+        "warm"
+      ],
+      "ant": [
+        "cooling"
+      ],
+      "diff": "Intermediate",
+      "u": "Physics, clothing, and geothermal features.",
+      "g": "Medium",
+      "c": "Nature & Science"
+    },
+    {
+      "w": "thesis",
+      "p": "/ˈθiːsɪs/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A long research paper, or a central claim in an argument.",
+      "b": "গবেষণাপত্র; মূল বক্তব্য",
+      "d": "A thesis can be a major academic dissertation or the main claim that an essay defends. Both senses involve a sustained argument or investigation.",
+      "e": "Her thesis argues that cities need more trees.",
+      "se": "Her main claim is that cities should have more trees.",
+      "syn": [
+        "dissertation",
+        "argument",
+        "proposition",
+        "claim"
+      ],
+      "ant": [],
+      "diff": "Advanced",
+      "u": "Academia, essays, and formal debate.",
+      "g": "High",
+      "c": "Argument & Logic"
+    },
+    {
+      "w": "thicket",
+      "p": "/ˈθɪkɪt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A dense group of bushes or small trees.",
+      "b": "ঘন ঝোপ",
+      "d": "A thicket is a tangled mass of shrubs or small trees that is difficult to pass through. Figuratively, it can mean a confusing cluster of rules or details.",
+      "e": "The rabbit disappeared into a thicket of brambles.",
+      "se": "The rabbit ran into a dense patch of thorny bushes.",
+      "syn": [
+        "brush",
+        "copse",
+        "undergrowth",
+        "tangle"
+      ],
+      "ant": [
+        "clearing"
+      ],
+      "diff": "Intermediate",
+      "u": "Landscape, wildlife, and figurative confusion.",
+      "g": "Low",
+      "c": "Nature & Science"
+    },
+    {
+      "w": "thief",
+      "p": "/θiːf/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A person who steals things.",
+      "b": "চোর",
+      "d": "A thief is someone who takes property dishonestly, often secretly rather than by force. The word is general and can describe both petty and serious theft.",
+      "e": "The thief slipped out through the back door.",
+      "se": "The person who stole something left quietly through the rear exit.",
+      "syn": [
+        "robber",
+        "burglar",
+        "pilferer",
+        "crook"
+      ],
+      "ant": [
+        "guardian",
+        "benefactor"
+      ],
+      "diff": "Beginner",
+      "u": "Crime, security, and storytelling.",
+      "g": "Low",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "thieve",
+      "p": "/θiːv/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To steal, especially repeatedly.",
+      "b": "চুরি করা",
+      "d": "To thieve is to steal, often as a habitual activity. It is less common than 'steal' and usually appears in literary or descriptive writing.",
+      "e": "The boys thieved apples from the orchard.",
+      "se": "The boys stole apples from the fruit garden.",
+      "syn": [
+        "steal",
+        "rob",
+        "pilfer",
+        "purloin"
+      ],
+      "ant": [
+        "return",
+        "restore"
+      ],
+      "diff": "Advanced",
+      "u": "Literary descriptions of theft and habitual stealing.",
+      "g": "Low",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "thorough",
+      "p": "/ˈθɜːroʊ/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Complete and careful in every detail.",
+      "b": "পুঙ্খানুপুঙ্খ; সম্পূর্ণ",
+      "d": "Thorough describes work that is careful, complete, and leaves nothing out. It is a positive quality in research, cleaning, and investigation.",
+      "e": "The inspector made a thorough examination of the building.",
+      "se": "The inspector examined the building carefully and completely.",
+      "syn": [
+        "complete",
+        "exhaustive",
+        "meticulous",
+        "detailed"
+      ],
+      "ant": [
+        "careless",
+        "superficial",
+        "partial"
+      ],
+      "diff": "Intermediate",
+      "u": "Research, inspections, cleaning, and planning.",
+      "g": "High",
+      "c": "Knowledge & Learning"
+    }
+  ]
+}

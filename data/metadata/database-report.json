@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-02T07:57:59.833Z",
+  "total": 3000,
+  "target": 3000,
+  "completion": "100% of the 3,000-word goal",
+  "letters": {
+    "A": 165,
+    "B": 135,
+    "C": 275,
+    "D": 130,
+    "E": 125,
+    "F": 120,
+    "G": 125,
+    "H": 120,
+    "I": 100,
+    "J": 100,
+    "K": 100,
+    "L": 100,
+    "M": 100,
+    "N": 100,
+    "O": 100,
+    "P": 140,
+    "Q": 88,
+    "R": 100,
+    "S": 145,
+    "T": 126,
+    "U": 100,
+    "V": 100,
+    "W": 100,
+    "X": 25,
+    "Y": 100,
+    "Z": 81
+  },
+  "missingLetters": [],
+  "difficulty": {
+    "Beginner": 330,
+    "Intermediate": 1188,
+    "Advanced": 1482
+  },
+  "greRelevance": {
+    "High": 1207,
+    "Medium": 1381,
+    "Low": 412
+  },
+  "verification": {
+    "Verified": 0,
+    "Partially Verified": 236,
+    "Needs Review": 2764
+  },
+  "fieldCoverage": {
+    "ipa": {
+      "count": 3000,
+      "percent": "100%"
+    },
+    "bengali": {
+      "count": 3000,
+      "percent": "100%"
+    },
+    "example": {
+      "count": 3000,
+      "percent": "100%"
+    },
+    "sources": {
+      "count": 236,
+      "percent": "8%"
+    }
+  },
+  "categories": {
+    "Attitude & Emotion": 243,
+    "Appearance & Quality": 219,
+    "Society & Politics": 205,
+    "Behavior & Character": 186,
+    "Nature & Science": 186,
+    "Change & Movement": 183,
+    "Conflict & Power": 173,
+    "Health & Body": 159,
+    "Communication": 157,
+    "Time & Order": 144,
+    "Morality & Ethics": 139,
+    "Literature & Arts": 124,
+    "Law & Justice": 123,
+    "Quantity & Degree": 121,
+    "Mind & Thought": 119,
+    "Knowledge & Learning": 116,
+    "Argument & Logic": 111,
+    "Language & Rhetoric": 108,
+    "Economy & Work": 102,
+    "Criticism & Judgment": 82
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "report": "data/metadata/validation-report.json"
+  },
+  "notes": [
+    "Every entry currently has IPA, a Bengali meaning and an example sentence.",
+    "Verification is evidence-based; no entry is labelled Verified without recorded sources.",
+    "Missing letters are a content gap, not a loading bug.",
+    "Bengali meanings and nuance should still be checked by a fluent reviewer."
+  ]
+}

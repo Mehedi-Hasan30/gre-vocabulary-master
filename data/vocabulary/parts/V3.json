@@ -1,0 +1,430 @@
+[
+  {
+    "id": "w-v-0056",
+    "word": "vanity",
+    "pronunciation": "/ˈvænəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive pride in oneself, or something pointless.",
+    "bengaliMeaning": "অহংকার; নিরর্থকতা",
+    "detailedExplanation": "Vanity is excessive concern with appearance or reputation, or the quality of being futile. The two senses appear in phrases like 'vanity project' and 'all is vanity'.",
+    "example": "His vanity was hurt when nobody praised the speech.",
+    "sentenceExplanation": "He felt wounded because no one complimented his talk.",
+    "synonyms": [
+      "conceit",
+      "narcissism",
+      "futility",
+      "emptiness"
+    ],
+    "antonyms": [
+      "humility",
+      "modesty",
+      "worth"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Character criticism, religion, and pointless projects.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0057",
+    "word": "vanquish",
+    "pronunciation": "/ˈvæŋkwɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To defeat thoroughly in battle or competition.",
+    "bengaliMeaning": "সম্পূর্ণভাবে পরাজিত করা",
+    "detailedExplanation": "To vanquish is to overcome an opponent decisively, often in a dramatic or literary context. It implies total defeat rather than a narrow win.",
+    "example": "The general vanquished the invading army.",
+    "sentenceExplanation": "The general completely defeated the army that had invaded.",
+    "synonyms": [
+      "defeat",
+      "conquer",
+      "subdue",
+      "overcome"
+    ],
+    "antonyms": [
+      "lose",
+      "surrender",
+      "yield"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Battles, sport, and dramatic victories.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0058",
+    "word": "vapor",
+    "pronunciation": "/ˈveɪpər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A substance in gas form, especially one that is usually liquid.",
+    "bengaliMeaning": "বাষ্প",
+    "detailedExplanation": "Vapor is the gaseous state of a substance that is normally liquid or solid at room temperature. It is a scientific term, distinct from visible mist.",
+    "example": "Water vapor rose from the hot pavement.",
+    "sentenceExplanation": "Steam from the heated ground went up into the air.",
+    "synonyms": [
+      "mist",
+      "steam",
+      "fog",
+      "gas"
+    ],
+    "antonyms": [
+      "liquid",
+      "solid"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, chemistry, and descriptions of mist.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0059",
+    "word": "vaporize",
+    "pronunciation": "/ˈveɪpəraɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To turn into vapor or destroy completely.",
+    "bengaliMeaning": "বাষ্পে পরিণত করা; সম্পূর্ণ ধ্বংস করা",
+    "detailedExplanation": "To vaporize is to convert a substance into vapor, or figuratively to obliterate something. The literal sense is scientific; the figurative sense is dramatic.",
+    "example": "The laser can vaporize a thin layer of metal.",
+    "sentenceExplanation": "The laser can turn a very thin layer of metal into gas.",
+    "synonyms": [
+      "evaporate",
+      "dissolve",
+      "obliterate",
+      "annihilate"
+    ],
+    "antonyms": [
+      "condense",
+      "solidify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physics, weapons, and dramatic destruction.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0060",
+    "word": "variability",
+    "pronunciation": "/ˌveriəˈbɪləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of changing or differing over time.",
+    "bengaliMeaning": "পরিবর্তনশীলতা",
+    "detailedExplanation": "Variability is the extent to which something varies, common in statistics and climate science. It describes range and inconsistency rather than a single value.",
+    "example": "The study measured variability in rainfall.",
+    "sentenceExplanation": "The research recorded how much rainfall changed.",
+    "synonyms": [
+      "variation",
+      "inconsistency",
+      "fluctuation",
+      "diversity"
+    ],
+    "antonyms": [
+      "uniformity",
+      "stability"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Statistics, climate, and scientific measurement.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0061",
+    "word": "variance",
+    "pronunciation": "/ˈveriəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A difference or disagreement, or a statistical measure of spread.",
+    "bengaliMeaning": "পার্থক্য; ভিন্নতা",
+    "detailedExplanation": "Variance can mean a discrepancy between things or a formal statistical measure of how spread out data are. The context signals the technical or everyday sense.",
+    "example": "There was a slight variance between the two reports.",
+    "sentenceExplanation": "The two reports differed a little.",
+    "synonyms": [
+      "difference",
+      "discrepancy",
+      "deviation",
+      "spread"
+    ],
+    "antonyms": [
+      "agreement",
+      "consistency"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Statistics, accounting, and formal comparisons.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0062",
+    "word": "variant",
+    "pronunciation": "/ˈveriənt/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A different version of something.",
+    "bengaliMeaning": "ভিন্ন রূপ; প্রকারভেদ",
+    "detailedExplanation": "A variant is a version that differs from others in some details while remaining related. It is common in language, biology, and product design.",
+    "example": "The new variant spreads more quickly.",
+    "sentenceExplanation": "The newer version of the virus passes between people faster.",
+    "synonyms": [
+      "version",
+      "form",
+      "variation",
+      "type"
+    ],
+    "antonyms": [
+      "original",
+      "standard"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Language, biology, products, and software.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0063",
+    "word": "variation",
+    "pronunciation": "/ˌveriˈeɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A change or difference in condition, amount, or form.",
+    "bengaliMeaning": "পরিবর্তন; ভিন্নতা",
+    "detailedExplanation": "Variation is the fact of differing or changing, and it can refer to a specific version. It is a neutral word used across science, music, and design.",
+    "example": "There is wide variation in prices between shops.",
+    "sentenceExplanation": "Prices differ a great deal from one shop to another.",
+    "synonyms": [
+      "difference",
+      "change",
+      "fluctuation",
+      "diversity"
+    ],
+    "antonyms": [
+      "uniformity",
+      "sameness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, music, prices, and design.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0064",
+    "word": "varied",
+    "pronunciation": "/ˈverid/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Including many different types or features.",
+    "bengaliMeaning": "বিভিন্ন ধরনের; বৈচিত্র্যময়",
+    "detailedExplanation": "Varied describes something made up of different kinds or showing change, often positively. It suggests richness rather than chaotic inconsistency.",
+    "example": "The festival offers a varied program of music and dance.",
+    "sentenceExplanation": "The festival has a diverse schedule of music and dance.",
+    "synonyms": [
+      "diverse",
+      "assorted",
+      "mixed",
+      "eclectic"
+    ],
+    "antonyms": [
+      "uniform",
+      "monotonous",
+      "identical"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Programs, diets, landscapes, and experience.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0065",
+    "word": "varnish",
+    "pronunciation": "/ˈvɑːrnɪʃ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A clear protective coating, or to cover something with it.",
+    "bengaliMeaning": "বার্ণিশ; চকচকে আবরণ",
+    "detailedExplanation": "Varnish is a transparent finish that protects wood or other surfaces. Figuratively, to varnish something is to give it a polished but possibly deceptive appearance.",
+    "example": "The table was protected with a thin layer of varnish.",
+    "sentenceExplanation": "A thin coat of clear finish protected the table.",
+    "synonyms": [
+      "lacquer",
+      "gloss",
+      "coating",
+      "polish"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Woodwork, art, and figurative polishing.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0066",
+    "word": "vary",
+    "pronunciation": "/ˈveri/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To change or differ from something else.",
+    "bengaliMeaning": "পরিবর্তন হওয়া; ভিন্ন হওয়া",
+    "detailedExplanation": "To vary is to undergo change or to differ among members of a group. It is a general verb used in science, pricing, and everyday description.",
+    "example": "Prices vary according to season.",
+    "sentenceExplanation": "The cost changes depending on the time of year.",
+    "synonyms": [
+      "differ",
+      "change",
+      "fluctuate",
+      "range"
+    ],
+    "antonyms": [
+      "remain",
+      "uniform"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Prices, conditions, behavior, and scientific data.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0067",
+    "word": "vascular",
+    "pronunciation": "/ˈvæskjələr/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to blood vessels or the tubes that carry fluids in plants.",
+    "bengaliMeaning": "রক্তনালীসংক্রান্ত; সংবহনতন্ত্রের",
+    "detailedExplanation": "Vascular describes the network of vessels that transport blood in animals or water and nutrients in plants. It is a technical biological term.",
+    "example": "The disease affects the vascular system.",
+    "sentenceExplanation": "The illness harms the network of blood vessels.",
+    "synonyms": [
+      "circulatory",
+      "arterial",
+      "venous"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, biology, and plant science.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0068",
+    "word": "vase",
+    "pronunciation": "/veɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A container used for holding cut flowers.",
+    "bengaliMeaning": "ফুলদানি",
+    "detailedExplanation": "A vase is a decorative container, usually taller than it is wide, for displaying flowers. The word is simple but can appear in discussions of art and ceramics.",
+    "example": "She placed the roses in a glass vase.",
+    "sentenceExplanation": "She put the roses into a clear container for flowers.",
+    "synonyms": [
+      "container",
+      "vessel",
+      "urn",
+      "pot"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Home decoration, flowers, and ceramics.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0069",
+    "word": "vassal",
+    "pronunciation": "/ˈvæsəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who pledged loyalty and service to a lord in return for land.",
+    "bengaliMeaning": "সামন্ত; অধীনস্থ প্রজা",
+    "detailedExplanation": "A vassal held land from a lord and owed military or other service in return. The term belongs to feudal history but can describe someone in a subordinate relationship.",
+    "example": "The vassal swore loyalty to the duke.",
+    "sentenceExplanation": "The lesser noble promised to serve the duke faithfully.",
+    "synonyms": [
+      "servant",
+      "subject",
+      "liegeman",
+      "dependent"
+    ],
+    "antonyms": [
+      "lord",
+      "sovereign"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Feudal history, politics, and dependency.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0070",
+    "word": "vault",
+    "pronunciation": "/vɔːlt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An arched roof or secure room, or to jump over something.",
+    "bengaliMeaning": "খিলান; সুরক্ষিত কক্ষ; লাফ দেওয়া",
+    "detailedExplanation": "A vault is an arched structure or a strongroom for valuables, and as a verb it means to leap over an obstacle. The senses are unrelated but both common.",
+    "example": "The thieves broke into the bank vault.",
+    "sentenceExplanation": "The robbers forced their way into the bank's secure room.",
+    "synonyms": [
+      "strongroom",
+      "arch",
+      "leap",
+      "spring"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Architecture, banking, and athletics.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

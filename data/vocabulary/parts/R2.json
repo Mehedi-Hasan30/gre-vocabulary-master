@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "w-r-0041",
+    "word": "rancid",
+    "pronunciation": "/ˈrænsɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Smelling or tasting stale and unpleasant because fats have spoiled.",
+    "bengaliMeaning": "বাসি ও দুর্গন্ধযুক্ত (চর্বি নষ্ট হওয়ার ফলে)",
+    "detailedExplanation": "Rancid describes fats or oils that have gone off and developed a sharp, stale smell. It is more specific than 'spoiled' and is used mainly about food.",
+    "example": "The pantry smelled of rancid butter and old flour.",
+    "sentenceExplanation": "The stored butter had gone bad and gave off an unpleasant smell.",
+    "synonyms": [
+      "stale",
+      "putrid",
+      "tainted"
+    ],
+    "antonyms": [
+      "fresh",
+      "sweet"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food storage, cooking, and descriptions of spoiled fats or oils.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0042",
+    "word": "rampant",
+    "pronunciation": "/ˈræmpənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Spreading widely and without control, often in a harmful way.",
+    "bengaliMeaning": "ব্যাপকভাবে ছড়িয়ে পড়া; অনিয়ন্ত্রিত",
+    "detailedExplanation": "Rampant describes something unwanted that grows or spreads unchecked, such as disease, corruption, or rumor. It suggests serious and widespread excess rather than a small local problem.",
+    "example": "Corruption was rampant in the city government.",
+    "sentenceExplanation": "Dishonest behavior had spread through the city government without restraint.",
+    "synonyms": [
+      "widespread",
+      "unchecked",
+      "rife",
+      "epidemic"
+    ],
+    "antonyms": [
+      "contained",
+      "controlled",
+      "rare"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing disease, crime, corruption, rumors, or unchecked growth.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0043",
+    "word": "rampart",
+    "pronunciation": "/ˈræmpɑːrt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A defensive wall or bank of earth around a fort or city.",
+    "bengaliMeaning": "দুর্গ বা নগরীর প্রতিরক্ষা প্রাচীর",
+    "detailedExplanation": "A rampart is a thick protective wall, often with a walkway on top, built to resist attack. In figurative use it can mean a strong barrier against something harmful.",
+    "example": "Soldiers watched the valley from the old stone rampart.",
+    "sentenceExplanation": "The soldiers kept watch from the protective wall of the fortress.",
+    "synonyms": [
+      "battlement",
+      "bulwark",
+      "barrier"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Fortifications, military history, and metaphorical barriers.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0044",
+    "word": "ramshackle",
+    "pronunciation": "/ˈræmʃækəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Badly built or badly maintained and likely to fall apart.",
+    "bengaliMeaning": "জীর্ণ; ভাঙাচোরা",
+    "detailedExplanation": "Ramshackle describes a building, vehicle, or organization that is poorly constructed or neglected and looks ready to collapse. It often carries a slightly comic or disapproving tone.",
+    "example": "They rented a ramshackle cottage with crooked windows.",
+    "sentenceExplanation": "The cottage they rented was old, poorly maintained, and nearly falling down.",
+    "synonyms": [
+      "dilapidated",
+      "derelict",
+      "rickety",
+      "decrepit"
+    ],
+    "antonyms": [
+      "sturdy",
+      "solid",
+      "well-built"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Old buildings, vehicles, and badly organized systems.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0045",
+    "word": "rankle",
+    "pronunciation": "/ˈræŋkəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cause lasting annoyance or resentment.",
+    "bengaliMeaning": "দীর্ঘস্থায়ী বিরক্তি বা ক্ষোভ সৃষ্টি করা",
+    "detailedExplanation": "Something that rankles continues to irritate long after the event, often because it felt unfair. The word usually describes a hidden or slowly growing resentment rather than an open quarrel.",
+    "example": "The unfair criticism continued to rankle for years.",
+    "sentenceExplanation": "The unfair comment kept causing quiet resentment long afterward.",
+    "synonyms": [
+      "fester",
+      "gall",
+      "irritate",
+      "resent"
+    ],
+    "antonyms": [
+      "soothe",
+      "comfort",
+      "appease"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Describing lingering resentment, insults, and unfair treatment.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0046",
+    "word": "ransom",
+    "pronunciation": "/ˈrænsəm/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Money demanded to release a captive, or to pay such a demand.",
+    "bengaliMeaning": "মুক্তিপণ; মুক্তিপণ দেওয়া",
+    "detailedExplanation": "A ransom is the price demanded for the release of a person or thing held captive. As a verb it means to pay that price or to hold someone for it.",
+    "example": "The kidnappers demanded a large ransom for his release.",
+    "sentenceExplanation": "The criminals asked for a lot of money before they would free him.",
+    "synonyms": [
+      "payment",
+      "price",
+      "redemption"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, kidnapping, and historical accounts of captivity.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0047",
+    "word": "rapacious",
+    "pronunciation": "/rəˈpeɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Greedy for money or possessions, often by taking from others.",
+    "bengaliMeaning": "লোভী; অন্যের সম্পদ কেড়ে নিতে আগ্রহী",
+    "detailedExplanation": "Rapacious suggests aggressive greed, especially when someone exploits people or resources for profit. It is stronger than 'greedy' and often implies predation or plunder.",
+    "example": "The rapacious landlord raised rents three times in a year.",
+    "sentenceExplanation": "The extremely greedy landlord kept increasing the rent.",
+    "synonyms": [
+      "greedy",
+      "predatory",
+      "avaricious",
+      "exploitative"
+    ],
+    "antonyms": [
+      "generous",
+      "selfless",
+      "charitable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Describing exploitative business people, governments, or predators.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0048",
+    "word": "rapid",
+    "pronunciation": "/ˈræpɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Happening or moving very quickly.",
+    "bengaliMeaning": "দ্রুত; দ্রুতগতিসম্পন্ন",
+    "detailedExplanation": "Rapid means fast in rate or speed and is common in formal descriptions of change, growth, or movement. It usually modifies a process rather than a single physical action.",
+    "example": "The region experienced rapid economic growth.",
+    "sentenceExplanation": "The area's economy grew very quickly.",
+    "synonyms": [
+      "swift",
+      "quick",
+      "speedy",
+      "fast"
+    ],
+    "antonyms": [
+      "slow",
+      "gradual",
+      "leisurely"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Describing growth, change, movement, or response.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0049",
+    "word": "rapt",
+    "pronunciation": "/ræpt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Completely absorbed and fascinated by something.",
+    "bengaliMeaning": "মগ্ন; মুগ্ধ",
+    "detailedExplanation": "Rapt describes intense attention, as when an audience is held by a story or performance. It suggests that the person is so absorbed that they are unaware of anything else.",
+    "example": "The children sat rapt as the storyteller described the dragon.",
+    "sentenceExplanation": "The children listened with complete attention to the dragon story.",
+    "synonyms": [
+      "engrossed",
+      "absorbed",
+      "enthralled",
+      "spellbound"
+    ],
+    "antonyms": [
+      "bored",
+      "indifferent",
+      "distracted"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Audiences, listeners, and moments of intense fascination.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0050",
+    "word": "rapture",
+    "pronunciation": "/ˈræptʃər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A feeling of intense pleasure or delight.",
+    "bengaliMeaning": "পরম আনন্দ; মুগ্ধতা",
+    "detailedExplanation": "Rapture is a strong, almost overwhelming joy, often caused by beauty, love, or religious experience. It is more intense and less physical than ordinary happiness.",
+    "example": "She listened to the symphony in silent rapture.",
+    "sentenceExplanation": "She enjoyed the music with intense, quiet delight.",
+    "synonyms": [
+      "ecstasy",
+      "bliss",
+      "elation",
+      "delight"
+    ],
+    "antonyms": [
+      "misery",
+      "despair",
+      "boredom"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Music, beauty, romance, and intense emotional experiences.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0051",
+    "word": "rare",
+    "pronunciation": "/rer/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Uncommon, or cooked only lightly so the inside stays soft.",
+    "bengaliMeaning": "বিরল; কম রান্না করা",
+    "detailedExplanation": "Rare means seldom found or occurring, and it can also describe meat cooked briefly so that it remains red inside. Context makes clear whether the sense is scarcity or cooking.",
+    "example": "Such clear nights are rare in this rainy region.",
+    "sentenceExplanation": "Clear nights like that do not often happen in the area.",
+    "synonyms": [
+      "scarce",
+      "uncommon",
+      "infrequent",
+      "exceptional"
+    ],
+    "antonyms": [
+      "common",
+      "frequent",
+      "abundant"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Describing uncommon events, scarce objects, or lightly cooked meat.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0052",
+    "word": "rarefied",
+    "pronunciation": "/ˈrerəfaɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Exclusive and remote from ordinary experience, or made less dense.",
+    "bengaliMeaning": "অত্যন্ত অভিজাত ও দূরবর্তী; বিরলীকৃত",
+    "detailedExplanation": "Rarefied can describe an atmosphere that is thin, or a social or intellectual world that is refined and far removed from everyday life. The figurative sense often hints at elitism.",
+    "example": "The debate took place in the rarefied world of academic journals.",
+    "sentenceExplanation": "The discussion happened in an exclusive academic setting far from ordinary concerns.",
+    "synonyms": [
+      "exclusive",
+      "esoteric",
+      "lofty",
+      "thin"
+    ],
+    "antonyms": [
+      "ordinary",
+      "accessible",
+      "dense"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Intellectual elites, specialized circles, or thin mountain air.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0053",
+    "word": "rascal",
+    "pronunciation": "/ˈræskəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A mischievous or dishonest person, often used affectionately.",
+    "bengaliMeaning": "দুষ্টু বা প্রতারক ব্যক্তি",
+    "detailedExplanation": "A rascal is someone who behaves badly or dishonestly, but the word can be playful when aimed at a child or charming rogue. The tone ranges from mild scolding to genuine disapproval.",
+    "example": "The little rascal hid his sister's shoes again.",
+    "sentenceExplanation": "The mischievous child played another annoying trick on his sister.",
+    "synonyms": [
+      "rogue",
+      "scoundrel",
+      "imp",
+      "knave"
+    ],
+    "antonyms": [
+      "saint",
+      "gentleman"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Playful scolding of children or descriptions of charming rogues.",
+    "greRelevance": "Low",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0054",
+    "word": "rasp",
+    "pronunciation": "/ræsp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To make a harsh scraping sound, or to speak in a rough voice.",
+    "bengaliMeaning": "ঘর্ষণের কর্কশ শব্দ করা; কর্কশ স্বরে বলা",
+    "detailedExplanation": "To rasp is to produce a rough, grating sound, often by rubbing a hard surface. It can also describe a voice that sounds harsh or irritated.",
+    "example": "His voice rasped with exhaustion after the long climb.",
+    "sentenceExplanation": "His voice sounded rough and strained because he was very tired.",
+    "synonyms": [
+      "scrape",
+      "grate",
+      "croak",
+      "scratch"
+    ],
+    "antonyms": [
+      "smooth",
+      "soothe"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sounds, voices, and physical scraping.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0055",
+    "word": "ratio",
+    "pronunciation": "/ˈreɪʃioʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The relationship in size or amount between two things.",
+    "bengaliMeaning": "অনুপাত",
+    "detailedExplanation": "A ratio expresses how much of one thing there is compared with another, often written as two numbers. It is a neutral mathematical term used in analysis and measurement.",
+    "example": "The ratio of teachers to students has improved.",
+    "sentenceExplanation": "There are now more teachers for each student than before.",
+    "synonyms": [
+      "proportion",
+      "relationship",
+      "rate"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Mathematics, statistics, and comparisons of quantities.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0056",
+    "word": "rational",
+    "pronunciation": "/ˈræʃənəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Based on clear thought and reason rather than emotion.",
+    "bengaliMeaning": "যুক্তিসঙ্গত; বিচারবুদ্ধিসম্পন্ন",
+    "detailedExplanation": "Rational describes decisions or people that follow logic and evidence. It contrasts with impulsive or emotional behavior, though it does not guarantee that the conclusion is correct.",
+    "example": "She made a rational choice despite the pressure.",
+    "sentenceExplanation": "She decided by using reason rather than letting pressure control her.",
+    "synonyms": [
+      "logical",
+      "reasoned",
+      "sensible",
+      "coherent"
+    ],
+    "antonyms": [
+      "irrational",
+      "emotional",
+      "absurd"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Arguments, decisions, behavior, and economic theory.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0057",
+    "word": "rave",
+    "pronunciation": "/reɪv/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To speak wildly and enthusiastically, or to talk in a confused way.",
+    "bengaliMeaning": "উত্তেজিত হয়ে প্রশংসা করা; প্রলাপ বকা",
+    "detailedExplanation": "To rave can mean praising something extravagantly or speaking incoherently because of strong emotion or illness. The context decides whether the tone is admiring or disturbed.",
+    "example": "Critics raved about the young pianist's performance.",
+    "sentenceExplanation": "The critics praised the young pianist with great enthusiasm.",
+    "synonyms": [
+      "enthuse",
+      "gush",
+      "rant",
+      "babble"
+    ],
+    "antonyms": [
+      "criticize",
+      "pan",
+      "condemn"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews, enthusiastic praise, or feverish confused speech.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0058",
+    "word": "ravel",
+    "pronunciation": "/ˈrævəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To tangle or become complicated, or to unravel something.",
+    "bengaliMeaning": "জট পাকানো; জটিল হয়ে যাওয়া",
+    "detailedExplanation": "Ravel is a contronym: it can mean to tangle threads together or to unravel them. In careful writing, the context should make the intended direction clear.",
+    "example": "The loose thread raveled into a knot.",
+    "sentenceExplanation": "The loose thread became tangled into a knot.",
+    "synonyms": [
+      "tangle",
+      "knot",
+      "snarl",
+      "entwine"
+    ],
+    "antonyms": [
+      "untangle",
+      "unravel",
+      "smooth"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Threads, arguments, and situations that become complicated.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0059",
+    "word": "ravenous",
+    "pronunciation": "/ˈrævənəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely hungry, or fiercely eager for something.",
+    "bengaliMeaning": "অত্যন্ত ক্ষুধার্ত; লোভাতুর",
+    "detailedExplanation": "Ravenous means suffering from intense hunger, stronger than simply 'hungry'. It can also describe a fierce appetite for power, attention, or success.",
+    "example": "After the hike, they were ravenous and ate everything.",
+    "sentenceExplanation": "The long walk made them extremely hungry, so they ate all the food.",
+    "synonyms": [
+      "famished",
+      "starving",
+      "voracious",
+      "insatiable"
+    ],
+    "antonyms": [
+      "sated",
+      "full",
+      "satisfied"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Hunger after exertion, or figurative appetite for success.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0060",
+    "word": "ravine",
+    "pronunciation": "/rəˈviːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A deep, narrow valley with steep sides.",
+    "bengaliMeaning": "গভীর সংকীর্ণ উপত্যকা",
+    "detailedExplanation": "A ravine is a steep-sided gorge, often carved by water. It is narrower and more dramatic than a valley and can be difficult to cross.",
+    "example": "The trail descended into a shadowy ravine.",
+    "sentenceExplanation": "The path went down into a dark, narrow valley.",
+    "synonyms": [
+      "gorge",
+      "gully",
+      "canyon",
+      "chasm"
+    ],
+    "antonyms": [
+      "plateau",
+      "ridge"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Landscape description, hiking, and geography.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0061",
+    "word": "reactionary",
+    "pronunciation": "/riˈækʃəneri/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Opposing social or political change and wanting to return to older ways.",
+    "bengaliMeaning": "প্রতিক্রিয়াশীল; পুরোনো ব্যবস্থায় ফিরতে চায় এমন",
+    "detailedExplanation": "A reactionary person or policy resists reform and often wants to restore an earlier order. The term is usually critical and implies that the proposed return is excessive or unjust.",
+    "example": "The reactionary faction blocked every reform proposal.",
+    "sentenceExplanation": "The group that opposed change stopped all the reform plans.",
+    "synonyms": [
+      "conservative",
+      "traditionalist",
+      "regressive",
+      "diehard"
+    ],
+    "antonyms": [
+      "progressive",
+      "radical",
+      "reformist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, social reform, and debates about tradition.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0062",
+    "word": "realm",
+    "pronunciation": "/relm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An area of activity or knowledge, or a kingdom.",
+    "bengaliMeaning": "ক্ষেত্র; রাজ্য",
+    "detailedExplanation": "Realm can mean a kingdom, but it is often used figuratively for a field of activity or thought, such as the realm of science. It suggests a defined domain with its own rules.",
+    "example": "That question belongs to the realm of philosophy.",
+    "sentenceExplanation": "That question is a matter for philosophy rather than another field.",
+    "synonyms": [
+      "domain",
+      "sphere",
+      "kingdom",
+      "province"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Fields of knowledge, influence, and figurative kingdoms.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0063",
+    "word": "reap",
+    "pronunciation": "/riːp/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To harvest a crop, or to receive a result of one's actions.",
+    "bengaliMeaning": "ফসল কাটা; ফল পাওয়া",
+    "detailedExplanation": "To reap literally means to cut and gather a crop. Figuratively, it means to gain the consequences, good or bad, of earlier actions, as in reaping the benefits.",
+    "example": "Farmers reap the wheat in late summer.",
+    "sentenceExplanation": "Farmers gather the wheat crop at the end of summer.",
+    "synonyms": [
+      "harvest",
+      "gather",
+      "obtain",
+      "gain"
+    ],
+    "antonyms": [
+      "sow",
+      "plant",
+      "lose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Agriculture and figurative discussions of consequences.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0064",
+    "word": "reason",
+    "pronunciation": "/ˈriːzən/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The power to think logically, or a cause for something.",
+    "bengaliMeaning": "কারণ; যুক্তি",
+    "detailedExplanation": "Reason refers to the mental capacity for logical thought or to a justification for an action. As a verb, it means to think carefully or argue a point.",
+    "example": "There is no reason to doubt her honesty.",
+    "sentenceExplanation": "Nothing gives a good cause to question whether she is honest.",
+    "synonyms": [
+      "cause",
+      "logic",
+      "justification",
+      "sense"
+    ],
+    "antonyms": [
+      "unreason",
+      "absurdity"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Arguments, explanations, and discussions of human thought.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0065",
+    "word": "rebate",
+    "pronunciation": "/ˈriːbeɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A partial refund or deduction from a payment.",
+    "bengaliMeaning": "ছাড়; আংশিক ফেরত",
+    "detailedExplanation": "A rebate is money returned after a payment, often as an incentive or correction. It differs from a discount because the buyer usually pays first and receives part of the money back later.",
+    "example": "The company offered a rebate on the new refrigerator.",
+    "sentenceExplanation": "The company returned part of the price of the new fridge.",
+    "synonyms": [
+      "refund",
+      "discount",
+      "deduction",
+      "repayment"
+    ],
+    "antonyms": [
+      "surcharge",
+      "penalty"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Shopping, taxes, and financial incentives.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0066",
+    "word": "rebel",
+    "pronunciation": "/ˈrebəl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A person who resists authority, or to resist it.",
+    "bengaliMeaning": "বিদ্রোহী; বিদ্রোহ করা",
+    "detailedExplanation": "A rebel opposes an established government or authority, often through organized action. As a verb, rebel can also describe personal resistance to rules or expectations.",
+    "example": "The rebels seized the radio station at dawn.",
+    "sentenceExplanation": "The people fighting the government took control of the radio station early in the morning.",
+    "synonyms": [
+      "insurgent",
+      "revolutionary",
+      "mutineer",
+      "resist"
+    ],
+    "antonyms": [
+      "loyalist",
+      "supporter",
+      "obey"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, uprisings, and personal resistance to authority.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0067",
+    "word": "rebuke",
+    "pronunciation": "/rɪˈbjuːk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To criticize someone sharply because of their behavior.",
+    "bengaliMeaning": "তীব্রভাবে ভর্ৎসনা করা",
+    "detailedExplanation": "To rebuke is to express strong disapproval, often directly and formally. It is stronger than 'warn' but usually less severe than 'condemn'.",
+    "example": "The coach rebuked the players for their careless passing.",
+    "sentenceExplanation": "The coach sharply criticized the players for passing badly.",
+    "synonyms": [
+      "reprimand",
+      "scold",
+      "chide",
+      "censure"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "approve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Discipline, workplace criticism, and formal disapproval.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0068",
+    "word": "rebut",
+    "pronunciation": "/rɪˈbʌt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To argue that a claim or accusation is false.",
+    "bengaliMeaning": "খণ্ডন করা; যুক্তি দিয়ে প্রতিবাদ করা",
+    "detailedExplanation": "To rebut is to answer an argument with counter-evidence or reasoning. It is common in debate, law, and formal writing, where a claim must be directly challenged.",
+    "example": "The lawyer rebutted the accusation with new evidence.",
+    "sentenceExplanation": "The lawyer used fresh evidence to show the accusation was wrong.",
+    "synonyms": [
+      "refute",
+      "disprove",
+      "counter",
+      "confute"
+    ],
+    "antonyms": [
+      "confirm",
+      "support",
+      "concede"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Debate, law, and formal arguments.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0069",
+    "word": "recapitulate",
+    "pronunciation": "/ˌriːkəˈpɪtʃəleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To restate the main points of something briefly.",
+    "bengaliMeaning": "সংক্ষেপে পুনরাবৃত্তি করা",
+    "detailedExplanation": "To recapitulate is to summarize the key points of a speech, argument, or event. It is more formal than 'sum up' and often signals the end of a discussion.",
+    "example": "The chair recapitulated the committee's main conclusions.",
+    "sentenceExplanation": "The chair briefly repeated the committee's most important findings.",
+    "synonyms": [
+      "summarize",
+      "restate",
+      "review",
+      "outline"
+    ],
+    "antonyms": [
+      "elaborate",
+      "expand"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Speeches, meetings, essays, and formal summaries.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0070",
+    "word": "recede",
+    "pronunciation": "/rɪˈsiːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move back or become weaker and less noticeable.",
+    "bengaliMeaning": "পিছিয়ে যাওয়া; কমে যাওয়া",
+    "detailedExplanation": "To recede is to move away from the viewer or to diminish over time, as floodwater, pain, or memory can. It often suggests a gradual withdrawal rather than a sudden disappearance.",
+    "example": "The floodwater began to recede after the storm.",
+    "sentenceExplanation": "The flood slowly moved back after the storm ended.",
+    "synonyms": [
+      "retreat",
+      "withdraw",
+      "subside",
+      "diminish"
+    ],
+    "antonyms": [
+      "advance",
+      "approach",
+      "increase"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Floods, hairlines, memories, and diminishing threats.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0071",
+    "word": "receptive",
+    "pronunciation": "/rɪˈseptɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Willing to consider or accept new ideas.",
+    "bengaliMeaning": "গ্রহণশীল; নতুন ধারণা মেনে নিতে ইচ্ছুক",
+    "detailedExplanation": "A receptive person or audience is open to suggestions, evidence, or new experiences. The word describes willingness to listen, not necessarily agreement.",
+    "example": "The committee was receptive to the young designer's proposal.",
+    "sentenceExplanation": "The committee was willing to consider the young designer's idea.",
+    "synonyms": [
+      "open-minded",
+      "responsive",
+      "amenable",
+      "welcoming"
+    ],
+    "antonyms": [
+      "resistant",
+      "hostile",
+      "closed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Audiences, learners, negotiations, and feedback.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0072",
+    "word": "recession",
+    "pronunciation": "/rɪˈseʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A period when a country's economy shrinks and jobs are lost.",
+    "bengaliMeaning": "মন্দা; অর্থনৈতিক সংকোচন",
+    "detailedExplanation": "A recession is a sustained decline in economic activity, usually measured by falling output and rising unemployment. It is broader and longer than a temporary slowdown.",
+    "example": "Many shops closed during the recession.",
+    "sentenceExplanation": "A large number of stores shut down when the economy contracted.",
+    "synonyms": [
+      "downturn",
+      "slump",
+      "depression",
+      "contraction"
+    ],
+    "antonyms": [
+      "boom",
+      "expansion",
+      "recovery"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Economics, employment, and business news.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0073",
+    "word": "recipient",
+    "pronunciation": "/rɪˈsɪpiənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who receives something.",
+    "bengaliMeaning": "প্রাপক",
+    "detailedExplanation": "The recipient is the person or organization that receives a gift, message, award, or payment. It is a neutral, formal word common in official writing.",
+    "example": "The recipient of the award gave a short speech.",
+    "sentenceExplanation": "The person who received the award spoke briefly.",
+    "synonyms": [
+      "receiver",
+      "beneficiary",
+      "donee"
+    ],
+    "antonyms": [
+      "donor",
+      "giver",
+      "sender"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Awards, payments, messages, and official correspondence.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0074",
+    "word": "reciprocal",
+    "pronunciation": "/rɪˈsɪprəkəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Given or felt by both sides equally.",
+    "bengaliMeaning": "পারস্পরিক; উভয়পক্ষীয়",
+    "detailedExplanation": "Reciprocal describes an arrangement where each side gives or receives something similar. It is common in agreements, relationships, and mathematics.",
+    "example": "The two countries signed a reciprocal trade agreement.",
+    "sentenceExplanation": "Both countries agreed to give each other the same trade benefits.",
+    "synonyms": [
+      "mutual",
+      "shared",
+      "corresponding",
+      "two-way"
+    ],
+    "antonyms": [
+      "one-sided",
+      "unilateral"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Agreements, relationships, trade, and mathematics.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0075",
+    "word": "reckon",
+    "pronunciation": "/ˈrekən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To calculate, judge, or expect something.",
+    "bengaliMeaning": "হিসাব করা; মনে করা",
+    "detailedExplanation": "To reckon is to work out an amount or form an opinion, and in informal British English it means to think or expect. It is older and more formal than 'think' in the calculation sense.",
+    "example": "Experts reckon the repairs will take six months.",
+    "sentenceExplanation": "Experts estimate that the repairs will take six months.",
+    "synonyms": [
+      "calculate",
+      "estimate",
+      "suppose",
+      "judge"
+    ],
+    "antonyms": [
+      "doubt",
+      "miscalculate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Estimates, opinions, and informal predictions.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0076",
+    "word": "reclaim",
+    "pronunciation": "/rɪˈkleɪm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To get something back, or to make waste land usable.",
+    "bengaliMeaning": "ফিরে পাওয়া; পুনরুদ্ধার করা",
+    "detailedExplanation": "To reclaim means to recover possession of something or to restore land, materials, or rights to a useful state. It often implies effort and improvement.",
+    "example": "The city plans to reclaim the abandoned waterfront.",
+    "sentenceExplanation": "The city intends to restore the unused waterfront to good use.",
+    "synonyms": [
+      "recover",
+      "retrieve",
+      "regain",
+      "restore"
+    ],
+    "antonyms": [
+      "abandon",
+      "forfeit",
+      "surrender"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Land restoration, lost property, and environmental projects.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0077",
+    "word": "recluse",
+    "pronunciation": "/ˈrekluːs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who lives alone and avoids other people.",
+    "bengaliMeaning": "নিঃসঙ্গবাসী; লোকজন এড়িয়ে চলা ব্যক্তি",
+    "detailedExplanation": "A recluse withdraws from society, often by choice, and lives a solitary life. The word can be neutral or slightly critical, depending on whether the isolation seems chosen or unhealthy.",
+    "example": "The old novelist became a recluse in his final years.",
+    "sentenceExplanation": "The elderly writer chose to live alone and avoid visitors late in life.",
+    "synonyms": [
+      "hermit",
+      "loner",
+      "solitary",
+      "anchorite"
+    ],
+    "antonyms": [
+      "socialite",
+      "extrovert"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of solitary people, artists, and hermits.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0078",
+    "word": "recognize",
+    "pronunciation": "/ˈrekəɡnaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To identify someone or something from previous knowledge.",
+    "bengaliMeaning": "চিনতে পারা; স্বীকৃতি দেওয়া",
+    "detailedExplanation": "To recognize is to identify a person or thing as familiar, or to formally acknowledge something as valid. The two senses differ between perception and official acceptance.",
+    "example": "I recognized her voice before she entered the room.",
+    "sentenceExplanation": "I knew who she was from the sound of her voice before she came in.",
+    "synonyms": [
+      "identify",
+      "acknowledge",
+      "distinguish",
+      "accept"
+    ],
+    "antonyms": [
+      "misidentify",
+      "ignore",
+      "deny"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Perception, memory, and official acknowledgment.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0079",
+    "word": "recoil",
+    "pronunciation": "/rɪˈkɔɪl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move back suddenly in fear or disgust, or the backward force of a gun.",
+    "bengaliMeaning": "ভয়ে বা ঘৃণায় পিছিয়ে যাওয়া; প্রতিক্রিয়া",
+    "detailedExplanation": "To recoil is to jerk backward physically or emotionally, often from shock or distaste. As a noun, it names the kick of a firearm or the act of shrinking back.",
+    "example": "She recoiled from the smell of the rotting food.",
+    "sentenceExplanation": "She pulled back suddenly because the rotting food smelled awful.",
+    "synonyms": [
+      "flinch",
+      "shrink",
+      "reel",
+      "reverberate"
+    ],
+    "antonyms": [
+      "advance",
+      "embrace",
+      "accept"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fear, disgust, firearms, and strong reactions.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0080",
+    "word": "recollect",
+    "pronunciation": "/ˌrekəˈlekt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To remember something after thinking about it.",
+    "bengaliMeaning": "স্মরণ করা; মনে করা",
+    "detailedExplanation": "To recollect is to bring a past event or fact back to mind, often with effort. It is more deliberate than simply remembering something spontaneously.",
+    "example": "He could not recollect where he had left the keys.",
+    "sentenceExplanation": "He was unable to remember where the keys had been left.",
+    "synonyms": [
+      "remember",
+      "recall",
+      "retrieve",
+      "reminisce"
+    ],
+    "antonyms": [
+      "forget",
+      "misremember"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Memory, testimony, and deliberate recall.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0081",
+    "word": "recommend",
+    "pronunciation": "/ˌrekəˈmend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To suggest something as suitable or advise it.",
+    "bengaliMeaning": "সুপারিশ করা; পরামর্শ দেওয়া",
+    "detailedExplanation": "To recommend is to present something as worthy of choice or to advise a course of action. It usually carries a positive judgment, unlike the neutral 'suggest'.",
+    "example": "The doctor recommended a week of rest.",
+    "sentenceExplanation": "The doctor advised taking a week to rest.",
+    "synonyms": [
+      "suggest",
+      "advise",
+      "endorse",
+      "advocate"
+    ],
+    "antonyms": [
+      "discourage",
+      "oppose",
+      "warn against"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Advice, reviews, referrals, and formal guidance.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0082",
+    "word": "recompense",
+    "pronunciation": "/ˈrekəmpens/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Compensation for loss or effort, or to compensate someone.",
+    "bengaliMeaning": "ক্ষতিপূরণ; প্রতিদান",
+    "detailedExplanation": "Recompense is payment or reward given to make up for loss, injury, or hard work. It is more formal than 'payback' and often implies fairness.",
+    "example": "The workers received little recompense for their extra hours.",
+    "sentenceExplanation": "The workers were given very little payment for the additional time they worked.",
+    "synonyms": [
+      "compensation",
+      "repayment",
+      "reward",
+      "restitution"
+    ],
+    "antonyms": [
+      "penalty",
+      "forfeiture"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Labor, injury, and formal compensation.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0083",
+    "word": "recondite",
+    "pronunciation": "/ˈrekəndaɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Difficult to understand because it deals with obscure knowledge.",
+    "bengaliMeaning": "দুর্জ্ঞেয়; গূঢ়",
+    "detailedExplanation": "Recondite describes ideas or writing that are deeply specialized and hard for ordinary readers to follow. It is not necessarily bad, but it signals that specialist knowledge is required.",
+    "example": "The lecture was full of recondite references to medieval law.",
+    "sentenceExplanation": "The talk contained many obscure references that only specialists would understand.",
+    "synonyms": [
+      "obscure",
+      "abstruse",
+      "esoteric",
+      "arcane"
+    ],
+    "antonyms": [
+      "simple",
+      "obvious",
+      "accessible"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Scholarship, technical writing, and obscure subjects.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0084",
+    "word": "reconnaissance",
+    "pronunciation": "/rɪˈkɑːnəsəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of exploring an area to gather military information.",
+    "bengaliMeaning": "গোয়েন্দাগিরি; সামরিক তথ্য সংগ্রহ",
+    "detailedExplanation": "Reconnaissance is a preliminary survey, especially by soldiers, to learn about enemy positions or terrain. It can also mean any exploratory check before a larger operation.",
+    "example": "The patrol returned from reconnaissance before dawn.",
+    "sentenceExplanation": "The patrol came back from exploring the area before sunrise.",
+    "synonyms": [
+      "survey",
+      "scouting",
+      "exploration",
+      "probe"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Military operations, exploration, and preliminary surveys.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0085",
+    "word": "recourse",
+    "pronunciation": "/ˈriːkɔːrs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The use of someone or something for help in a difficult situation.",
+    "bengaliMeaning": "আশ্রয়; সাহায্যের উপায়",
+    "detailedExplanation": "Recourse is the act of turning to a person, institution, or action for help. It is often used in the phrase 'have recourse to' and suggests that other options have failed.",
+    "example": "Without recourse to legal advice, she felt helpless.",
+    "sentenceExplanation": "She felt helpless because she had no way to get legal help.",
+    "synonyms": [
+      "resort",
+      "appeal",
+      "option",
+      "remedy"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Law, emergencies, and last-resort options.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0086",
+    "word": "recover",
+    "pronunciation": "/rɪˈkʌvər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To become healthy again, or to get something back.",
+    "bengaliMeaning": "সুস্থ হওয়া; ফিরে পাওয়া",
+    "detailedExplanation": "To recover means to return to a normal state after illness, damage, or loss, or to regain possession of something. The context usually makes clear whether health or property is involved.",
+    "example": "She recovered quickly after the operation.",
+    "sentenceExplanation": "She returned to good health soon after the surgery.",
+    "synonyms": [
+      "heal",
+      "recuperate",
+      "regain",
+      "restore"
+    ],
+    "antonyms": [
+      "worsen",
+      "decline",
+      "lose"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Health, economics, and regaining lost things.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0087",
+    "word": "recruit",
+    "pronunciation": "/rɪˈkruːt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To enlist new members, or a newly enlisted person.",
+    "bengaliMeaning": "নিয়োগ করা; নতুন সদস্য",
+    "detailedExplanation": "To recruit is to persuade people to join an organization, especially the military or a company. A recruit is the person who has just joined.",
+    "example": "The firm plans to recruit twenty engineers.",
+    "sentenceExplanation": "The company intends to hire twenty engineers.",
+    "synonyms": [
+      "enlist",
+      "hire",
+      "enroll",
+      "conscript"
+    ],
+    "antonyms": [
+      "dismiss",
+      "discharge",
+      "reject"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Employment, military service, and membership drives.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0088",
+    "word": "rectify",
+    "pronunciation": "/ˈrektɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To correct something that is wrong.",
+    "bengaliMeaning": "সংশোধন করা",
+    "detailedExplanation": "To rectify is to put right a mistake, injustice, or fault. It is formal and often implies a deliberate repair rather than simply acknowledging the problem.",
+    "example": "The bank promised to rectify the billing error.",
+    "sentenceExplanation": "The bank said it would correct the mistake in the bill.",
+    "synonyms": [
+      "correct",
+      "remedy",
+      "fix",
+      "amend"
+    ],
+    "antonyms": [
+      "worsen",
+      "corrupt",
+      "neglect"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Errors, injustice, and formal corrections.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0089",
+    "word": "recur",
+    "pronunciation": "/rɪˈkɜːr/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To happen again, especially repeatedly.",
+    "bengaliMeaning": "পুনরায় ঘটা; বারবার ফিরে আসা",
+    "detailedExplanation": "To recur is to occur again after an interval, often in a pattern. It is common in medical, mathematical, and narrative contexts where repetition matters.",
+    "example": "The same problem may recur next winter.",
+    "sentenceExplanation": "The same difficulty could happen again next winter.",
+    "synonyms": [
+      "repeat",
+      "reappear",
+      "return",
+      "persist"
+    ],
+    "antonyms": [
+      "cease",
+      "stop",
+      "disappear"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Symptoms, problems, patterns, and recurring events.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0090",
+    "word": "redeem",
+    "pronunciation": "/rɪˈdiːm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To compensate for a fault, or to exchange a coupon for goods.",
+    "bengaliMeaning": "ক্ষতিপূরণ করা; ভাঙানো",
+    "detailedExplanation": "To redeem can mean to make up for something bad, to save someone from sin, or to exchange a voucher for value. The context determines which sense is intended.",
+    "example": "His honesty redeemed an otherwise poor performance.",
+    "sentenceExplanation": "His truthfulness made up for the weak parts of his performance.",
+    "synonyms": [
+      "compensate",
+      "atone",
+      "rescue",
+      "exchange"
+    ],
+    "antonyms": [
+      "condemn",
+      "worsen",
+      "forfeit"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Moral repair, religion, finance, and vouchers.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0091",
+    "word": "redemption",
+    "pronunciation": "/rɪˈdempʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of being saved from sin, error, or a bad situation.",
+    "bengaliMeaning": "মুক্তি; পরিত্রাণ",
+    "detailedExplanation": "Redemption is deliverance from wrongdoing or failure, often through sacrifice or effort. It carries a strong moral or religious tone and suggests a meaningful change.",
+    "example": "The final chapter offers the hero a chance at redemption.",
+    "sentenceExplanation": "The last part of the story gives the hero an opportunity to make up for past wrongs.",
+    "synonyms": [
+      "salvation",
+      "deliverance",
+      "atonement",
+      "recovery"
+    ],
+    "antonyms": [
+      "damnation",
+      "condemnation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, literature, and moral recovery.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0092",
+    "word": "redoubtable",
+    "pronunciation": "/rɪˈdaʊtəbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Formidable and deserving respect or fear.",
+    "bengaliMeaning": "ভয়ংকর ও শ্রদ্ধেয়; দুর্দান্ত",
+    "detailedExplanation": "Redoubtable describes someone or something so strong or impressive that it commands respect, sometimes with a hint of fear. It is often used of formidable opponents or authorities.",
+    "example": "She faced a redoubtable opponent in the final.",
+    "sentenceExplanation": "She competed against a very strong and respected opponent in the last match.",
+    "synonyms": [
+      "formidable",
+      "daunting",
+      "fearsome",
+      "imposing"
+    ],
+    "antonyms": [
+      "weak",
+      "unimpressive",
+      "trivial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Opponents, authorities, and impressive challenges.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0093",
+    "word": "redress",
+    "pronunciation": "/rɪˈdres/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To correct a wrong or compensate for it.",
+    "bengaliMeaning": "প্রতিকার করা; ক্ষতিপূরণ",
+    "detailedExplanation": "To redress is to set right an injustice or imbalance, often by compensation or reform. It is formal and implies that a real harm needs a remedy.",
+    "example": "The court tried to redress the damage caused by the ruling.",
+    "sentenceExplanation": "The court attempted to correct the harm that the decision had caused.",
+    "synonyms": [
+      "remedy",
+      "compensate",
+      "correct",
+      "repair"
+    ],
+    "antonyms": [
+      "wrong",
+      "injure",
+      "aggravate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, social justice, and formal complaints.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0094",
+    "word": "reduce",
+    "pronunciation": "/rɪˈduːs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something smaller or less in amount.",
+    "bengaliMeaning": "কমানো; হ্রাস করা",
+    "detailedExplanation": "To reduce is to decrease size, amount, importance, or intensity. It is a general verb used across economics, science, and everyday planning.",
+    "example": "The city hopes to reduce traffic in the center.",
+    "sentenceExplanation": "The city wants to lower the amount of traffic downtown.",
+    "synonyms": [
+      "decrease",
+      "lessen",
+      "lower",
+      "diminish"
+    ],
+    "antonyms": [
+      "increase",
+      "raise",
+      "expand"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Quantities, costs, risks, and everyday planning.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0095",
+    "word": "reek",
+    "pronunciation": "/riːk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To smell strongly and unpleasantly.",
+    "bengaliMeaning": "দুর্গন্ধ ছড়ানো",
+    "detailedExplanation": "To reek is to give off a powerful, usually bad smell. It can also be used figuratively when something strongly suggests corruption or dishonesty.",
+    "example": "The room reeked of smoke and damp wool.",
+    "sentenceExplanation": "The room smelled strongly of smoke and wet wool.",
+    "synonyms": [
+      "stink",
+      "smell",
+      "stench",
+      "suggest"
+    ],
+    "antonyms": [
+      "fragrance",
+      "sweetness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Bad smells and figurative suggestions of corruption.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0096",
+    "word": "referendum",
+    "pronunciation": "/ˌrefəˈrendəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A direct vote by the public on a specific political question.",
+    "bengaliMeaning": "গণভোট; জনগণের সরাসরি ভোট",
+    "detailedExplanation": "A referendum asks voters to decide a particular issue, such as a constitutional change, rather than electing representatives to decide. It is a tool of direct democracy.",
+    "example": "The country held a referendum on the new constitution.",
+    "sentenceExplanation": "Citizens voted directly on whether to accept the new constitution.",
+    "synonyms": [
+      "plebiscite",
+      "ballot",
+      "vote",
+      "poll"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, constitutional change, and direct democracy.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0097",
+    "word": "regalia",
+    "pronunciation": "/rɪˈɡeɪliə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The special clothes and symbols of an office or rank.",
+    "bengaliMeaning": "রাজকীয় পোশাক ও প্রতীক",
+    "detailedExplanation": "Regalia are the ceremonial garments and objects associated with a monarch, official, or organization. The word is plural in form and often suggests pomp and tradition.",
+    "example": "The mayor wore full regalia for the ceremony.",
+    "sentenceExplanation": "The mayor dressed in the official ceremonial clothes for the event.",
+    "synonyms": [
+      "insignia",
+      "finery",
+      "paraphernalia",
+      "trappings"
+    ],
+    "antonyms": [
+      "plain clothes"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Ceremonies, royalty, universities, and formal offices.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0098",
+    "word": "regent",
+    "pronunciation": "/ˈriːdʒənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who rules temporarily because the monarch is absent or too young.",
+    "bengaliMeaning": "প্রতিনিধি শাসক",
+    "detailedExplanation": "A regent governs in place of a monarch who is unable to rule, often because of youth, illness, or absence. The role is temporary and usually defined by law.",
+    "example": "The queen's uncle served as regent for five years.",
+    "sentenceExplanation": "The queen's uncle ruled temporarily on her behalf for five years.",
+    "synonyms": [
+      "governor",
+      "viceroy",
+      "deputy",
+      "proxy"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Monarchy, constitutional history, and temporary rule.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0099",
+    "word": "regime",
+    "pronunciation": "/reɪˈʒiːm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A system or government, often one that is authoritarian.",
+    "bengaliMeaning": "শাসনব্যবস্থা; শাসকগোষ্ঠী",
+    "detailedExplanation": "A regime is a system of government or a particular administration. It is often used critically for an authoritarian government, but it can also describe a formal set of rules or a diet.",
+    "example": "The regime restricted freedom of the press.",
+    "sentenceExplanation": "The governing group limited what newspapers were allowed to publish.",
+    "synonyms": [
+      "government",
+      "administration",
+      "system",
+      "rule"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, authoritarian rule, and formal systems.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-r-0100",
+    "word": "regimen",
+    "pronunciation": "/ˈredʒɪmən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A prescribed plan of diet, exercise, or medical treatment.",
+    "bengaliMeaning": "নির্দিষ্ট চিকিৎসা বা অনুশীলন পরিকল্পনা",
+    "detailedExplanation": "A regimen is a structured routine followed for health or training. It is narrower than 'regime' and usually refers to personal habits or medical treatment.",
+    "example": "Her morning regimen includes stretching and a short walk.",
+    "sentenceExplanation": "Her regular morning routine includes stretching and a brief walk.",
+    "synonyms": [
+      "routine",
+      "program",
+      "schedule",
+      "course"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Health, fitness, and medical treatment plans.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

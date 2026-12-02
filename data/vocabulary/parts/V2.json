@@ -1,0 +1,439 @@
+[
+  {
+    "id": "w-v-0041",
+    "word": "vacate",
+    "pronunciation": "/vəˈkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To leave a place or position empty.",
+    "bengaliMeaning": "খালি করা; ছেড়ে যাওয়া",
+    "detailedExplanation": "To vacate is to leave a room, building, job, or position so that it becomes available. It is formal and often used in legal or official contexts.",
+    "example": "Tenants must vacate the building by Friday.",
+    "sentenceExplanation": "The people renting the flats have to leave the building before Friday.",
+    "synonyms": [
+      "leave",
+      "evacuate",
+      "quit",
+      "abandon"
+    ],
+    "antonyms": [
+      "occupy",
+      "fill",
+      "remain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Housing, jobs, and official notices.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0042",
+    "word": "vaccination",
+    "pronunciation": "/ˌvæksɪˈneɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of giving a vaccine to protect against disease.",
+    "bengaliMeaning": "টিকাদান",
+    "detailedExplanation": "Vaccination introduces a weakened or harmless part of a pathogen to train the immune system. It is a public-health measure rather than a treatment for existing illness.",
+    "example": "The campaign increased vaccination rates in rural areas.",
+    "sentenceExplanation": "The campaign helped more people in the countryside receive protective injections.",
+    "synonyms": [
+      "immunization",
+      "inoculation",
+      "injection"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Public health, medicine, and disease prevention.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0043",
+    "word": "vacuity",
+    "pronunciation": "/væˈkjuːəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Emptiness of mind or meaning; lack of thought.",
+    "bengaliMeaning": "শূন্যতা; চিন্তাহীনতা",
+    "detailedExplanation": "Vacuity is a lack of substance, especially in ideas or expression. It often criticizes speech or writing that sounds impressive but says nothing.",
+    "example": "The speech was polished but full of vacuity.",
+    "sentenceExplanation": "The speech sounded smooth but contained no real ideas.",
+    "synonyms": [
+      "emptiness",
+      "blankness",
+      "inanity",
+      "hollowness"
+    ],
+    "antonyms": [
+      "substance",
+      "depth",
+      "meaning"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of empty rhetoric, art, or thought.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0044",
+    "word": "vagabond",
+    "pronunciation": "/ˈvæɡəbɒnd/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person who wanders from place to place without a home.",
+    "bengaliMeaning": "ভবঘুরে; ঘুরে বেড়ানো",
+    "detailedExplanation": "A vagabond travels without fixed work or home, often by choice or necessity. The word can be romantic or disapproving depending on tone.",
+    "example": "The old vagabond slept under the bridge.",
+    "sentenceExplanation": "The homeless wanderer slept beneath the bridge.",
+    "synonyms": [
+      "wanderer",
+      "drifter",
+      "nomad",
+      "tramp"
+    ],
+    "antonyms": [
+      "settler",
+      "resident"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Travel, homelessness, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0045",
+    "word": "vagrant",
+    "pronunciation": "/ˈveɪɡrənt/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person without a home or steady work, or wandering.",
+    "bengaliMeaning": "ভবঘুরে; অস্থায়ী",
+    "detailedExplanation": "Vagrant is a legal and social term for someone who wanders without a home or visible means of support. It can sound harsh or outdated, so context matters.",
+    "example": "The city opened a shelter for vagrant men.",
+    "sentenceExplanation": "The city started a place where homeless men could stay.",
+    "synonyms": [
+      "drifter",
+      "tramp",
+      "wanderer",
+      "itinerant"
+    ],
+    "antonyms": [
+      "resident",
+      "settler"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social policy, homelessness, and legal language.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0046",
+    "word": "vague",
+    "pronunciation": "/veɪɡ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not clear or precise in meaning or form.",
+    "bengaliMeaning": "অস্পষ্ট; অনির্দিষ্ট",
+    "detailedExplanation": "Vague describes statements, plans, or memories that lack detail or clear boundaries. It often implies that more precision is needed.",
+    "example": "He gave a vague answer about his plans.",
+    "sentenceExplanation": "His reply about what he would do was not specific.",
+    "synonyms": [
+      "unclear",
+      "ambiguous",
+      "indistinct",
+      "imprecise"
+    ],
+    "antonyms": [
+      "clear",
+      "specific",
+      "definite"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions, plans, memories, and unclear language.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0047",
+    "word": "valediction",
+    "pronunciation": "/ˌvælɪˈdɪkʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A farewell speech or the act of saying goodbye.",
+    "bengaliMeaning": "বিদায়ী ভাষণ; বিদায়",
+    "detailedExplanation": "A valediction is a formal farewell, especially at a graduation or the end of a letter. It is more ceremonial than a simple goodbye.",
+    "example": "His valediction moved the graduating class.",
+    "sentenceExplanation": "His farewell speech touched the students who were graduating.",
+    "synonyms": [
+      "farewell",
+      "goodbye",
+      "leave-taking"
+    ],
+    "antonyms": [
+      "greeting",
+      "welcome"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Graduations, speeches, and formal letters.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0048",
+    "word": "valedictory",
+    "pronunciation": "/ˌvælɪˈdɪktəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a farewell, especially a graduation speech.",
+    "bengaliMeaning": "বিদায়সংক্রান্ত",
+    "detailedExplanation": "Valedictory describes a speech or address given at a farewell, most often by a graduating student. It can also mean any final statement before leaving.",
+    "example": "She delivered the valedictory address at commencement.",
+    "sentenceExplanation": "She gave the farewell speech at the graduation ceremony.",
+    "synonyms": [
+      "farewell",
+      "parting",
+      "final"
+    ],
+    "antonyms": [
+      "welcoming",
+      "inaugural"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Graduation ceremonies and formal farewells.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0049",
+    "word": "valetudinarian",
+    "pronunciation": "/ˌvælɪtjuːdɪˈneriən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person who is excessively concerned with poor health.",
+    "bengaliMeaning": "অতিরিক্ত রোগভীত ব্যক্তি",
+    "detailedExplanation": "A valetudinarian is preoccupied with illness or weakness, often to the point of hypochondria. The word is formal and slightly mocking.",
+    "example": "The valetudinarian complained of a new ailment each week.",
+    "sentenceExplanation": "The man obsessed with his health found a different illness every week.",
+    "synonyms": [
+      "hypochondriac",
+      "invalid",
+      "complainer"
+    ],
+    "antonyms": [
+      "stoic",
+      "robust"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal or humorous descriptions of health anxiety.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0050",
+    "word": "valor",
+    "pronunciation": "/ˈvælər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great courage, especially in battle.",
+    "bengaliMeaning": "বীরত্ব; সাহস",
+    "detailedExplanation": "Valor is courageous behavior in the face of danger, traditionally associated with soldiers. It is a literary and honorific word.",
+    "example": "The soldier was decorated for valor under fire.",
+    "sentenceExplanation": "The soldier received an award for bravery during shooting.",
+    "synonyms": [
+      "bravery",
+      "courage",
+      "heroism",
+      "gallantry"
+    ],
+    "antonyms": [
+      "cowardice",
+      "timidity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military honors, literature, and formal praise.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0051",
+    "word": "valuable",
+    "pronunciation": "/ˈvæljuəbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Worth a lot of money or very useful.",
+    "bengaliMeaning": "মূল্যবান; উপকারী",
+    "detailedExplanation": "Valuable can mean expensive or highly useful, depending on context. It often describes advice, time, or relationships as well as objects.",
+    "example": "Her advice was valuable during the crisis.",
+    "sentenceExplanation": "Her suggestions were very useful when trouble arose.",
+    "synonyms": [
+      "precious",
+      "costly",
+      "useful",
+      "worthwhile"
+    ],
+    "antonyms": [
+      "worthless",
+      "cheap",
+      "useless"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Finance, advice, relationships, and objects.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0052",
+    "word": "value",
+    "pronunciation": "/ˈvæljuː/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The worth of something, or to regard it as important.",
+    "bengaliMeaning": "মূল্য; গুরুত্ব দেওয়া",
+    "detailedExplanation": "Value can be monetary worth or personal importance, and as a verb it means to appreciate or assess something. The context distinguishes price from principle.",
+    "example": "She values honesty more than popularity.",
+    "sentenceExplanation": "She considers honesty more important than being liked.",
+    "synonyms": [
+      "worth",
+      "importance",
+      "appreciate",
+      "prize"
+    ],
+    "antonyms": [
+      "disdain",
+      "worthlessness"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Ethics, economics, relationships, and appraisal.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0053",
+    "word": "vandal",
+    "pronunciation": "/ˈvændəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who deliberately damages property.",
+    "bengaliMeaning": "ভাঙচুরকারী",
+    "detailedExplanation": "A vandal destroys or defaces public or private property, often for fun or protest. The word comes from a historical group but is now general.",
+    "example": "The vandals spray-painted the station walls.",
+    "sentenceExplanation": "The people damaging property painted graffiti on the station walls.",
+    "synonyms": [
+      "destroyer",
+      "defacer",
+      "hooligan",
+      "saboteur"
+    ],
+    "antonyms": [
+      "preserver",
+      "protector"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, public property, and security.",
+    "greRelevance": "Low",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0054",
+    "word": "vandalism",
+    "pronunciation": "/ˈvændəlɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The deliberate destruction or damage of property.",
+    "bengaliMeaning": "ভাঙচুর",
+    "detailedExplanation": "Vandalism is intentional damage to property, ranging from graffiti to broken windows. It is a legal and social problem rather than accidental wear.",
+    "example": "The school spent thousands repairing vandalism.",
+    "sentenceExplanation": "The school paid a large sum to fix damage caused on purpose.",
+    "synonyms": [
+      "destruction",
+      "defacement",
+      "damage",
+      "sabotage"
+    ],
+    "antonyms": [
+      "preservation",
+      "repair"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, urban policy, and property damage.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0055",
+    "word": "vanish",
+    "pronunciation": "/ˈvænɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To disappear suddenly or completely.",
+    "bengaliMeaning": "অদৃশ্য হওয়া; হারিয়ে যাওয়া",
+    "detailedExplanation": "To vanish is to disappear, often mysteriously or completely. It is stronger than 'fade' and can describe people, objects, or hopes.",
+    "example": "The keys seemed to vanish from the table.",
+    "sentenceExplanation": "The keys appeared to disappear from the table.",
+    "synonyms": [
+      "disappear",
+      "evaporate",
+      "fade",
+      "depart"
+    ],
+    "antonyms": [
+      "appear",
+      "materialize",
+      "remain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Missing objects, magic, and lost hopes.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

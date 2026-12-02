@@ -1,0 +1,408 @@
+[
+  {
+    "id": "w-d-0101",
+    "word": "dachshund",
+    "pronunciation": "/ˈdækshʊnd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small dog with a long body and very short legs.",
+    "bengaliMeaning": "লম্বা শরীর ও ছোট পায়ের কুকুর",
+    "detailedExplanation": "A dachshund is a German breed with a long body, short legs, and floppy ears, originally bred to hunt badgers. The word means 'badger dog'.",
+    "example": "The dachshund trotted along the pavement.",
+    "sentenceExplanation": "The long, short-legged dog walked along the pavement.",
+    "synonyms": [
+      "hound",
+      "dog",
+      "terrier"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Dog breeds, pets, and domestic life.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0102",
+    "word": "dactyl",
+    "pronunciation": "/ˈdæktɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A metrical foot of one stressed syllable followed by two unstressed ones.",
+    "bengaliMeaning": "এক ভারী ও দুই হালকা অক্ষরের ছন্দ",
+    "detailedExplanation": "A dactyl is a poetic foot with one long or stressed syllable followed by two short or unstressed syllables, as in 'merrily'. It is common in classical epic poetry.",
+    "example": "The line opens with a dactyl before the caesura.",
+    "sentenceExplanation": "The verse begins with a stressed beat followed by two lighter ones.",
+    "synonyms": [
+      "foot",
+      "meter",
+      "rhythm"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Poetry, prosody, and classical literature.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0103",
+    "word": "daffodil",
+    "pronunciation": "/ˈdæfədɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A spring flower with a yellow trumpet-shaped centre.",
+    "bengaliMeaning": "হলুদ বসন্তফুল; ড্যাফোডিল",
+    "detailedExplanation": "A daffodil is a bulbous plant that blooms in early spring with yellow or white trumpet-shaped flowers. It is a common symbol of renewal.",
+    "example": "The garden was full of yellow daffodil blooms.",
+    "sentenceExplanation": "The garden was full of yellow spring flowers.",
+    "synonyms": [
+      "flower",
+      "narcissus",
+      "bloom"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Gardening, spring, and nature description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0104",
+    "word": "dagger",
+    "pronunciation": "/ˈdæɡər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A short knife with a pointed blade used as a weapon.",
+    "bengaliMeaning": "ছোট ছুরি; খঞ্জর",
+    "detailedExplanation": "A dagger is a short, pointed blade designed for thrusting, carried as a weapon or ceremonial object. It appears often in historical and dramatic contexts.",
+    "example": "The guard carried a dagger at his belt.",
+    "sentenceExplanation": "The guard had a short knife at his belt.",
+    "synonyms": [
+      "knife",
+      "blade",
+      "poniard",
+      "stiletto"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Weapons, history, and dramatic literature.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0105",
+    "word": "dahlia",
+    "pronunciation": "/ˈdeɪliə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A garden plant with brightly coloured, many-petalled flowers.",
+    "bengaliMeaning": "ডালিয়া ফুল",
+    "detailedExplanation": "A dahlia is a tuberous plant grown for its showy, layered blooms in late summer and autumn. It is popular with gardeners and flower exhibitors.",
+    "example": "The dahlia won first prize at the flower show.",
+    "sentenceExplanation": "The brightly petalled flower won first prize at the show.",
+    "synonyms": [
+      "flower",
+      "bloom",
+      "tuber"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Gardening, flower shows, and horticulture.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0106",
+    "word": "dais",
+    "pronunciation": "/ˈdeɪɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A raised platform for a speaker or honoured guests.",
+    "bengaliMeaning": "উঁচু মঞ্চ; আসনবেদি",
+    "detailedExplanation": "A dais is a low raised platform at the front of a hall, used for a lectern, throne, or head table. It gives prominence to those on it.",
+    "example": "The speaker stepped onto the dais to begin.",
+    "sentenceExplanation": "The speaker climbed onto the raised platform to start.",
+    "synonyms": [
+      "platform",
+      "podium",
+      "stage",
+      "rostrum"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ceremonies, lectures, and formal events.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0107",
+    "word": "dale",
+    "pronunciation": "/deɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A valley, especially in northern England.",
+    "bengaliMeaning": "উপত্যকা",
+    "detailedExplanation": "A dale is a broad valley, especially one in the north of England, often used in place names and rural description. It is a literary and regional word.",
+    "example": "The village lay in a green dale between hills.",
+    "sentenceExplanation": "The village sat in a green valley between hills.",
+    "synonyms": [
+      "valley",
+      "glen",
+      "vale",
+      "dell"
+    ],
+    "antonyms": [
+      "hill",
+      "ridge"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Landscape description and northern English place names.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0108",
+    "word": "dalliance",
+    "pronunciation": "/ˈdæliəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A casual romantic involvement, or wasting time.",
+    "bengaliMeaning": "হালকা প্রেমালাপ; সময় নষ্ট",
+    "detailedExplanation": "Dalliance is a brief or unserious romantic relationship, or the act of wasting time on a trivial activity. The word often implies a lack of commitment.",
+    "example": "Their summer dalliance ended when the holiday finished.",
+    "sentenceExplanation": "Their casual summer romance ended when the holiday was over.",
+    "synonyms": [
+      "flirtation",
+      "affair",
+      "trifling",
+      "dawdling"
+    ],
+    "antonyms": [
+      "commitment",
+      "diligence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Relationships, leisure, and criticism of idleness.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0109",
+    "word": "damask",
+    "pronunciation": "/ˈdæməsk/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A rich fabric with a reversible woven pattern, often silk or linen.",
+    "bengaliMeaning": "নকশাদার বোনা কাপড় (সিল্ক বা লিনেন)",
+    "detailedExplanation": "Damask is a woven fabric, originally silk, with a pattern visible on both sides, used for tablecloths, curtains, and upholstery. The word also describes the deep red colour associated with it.",
+    "example": "The table was covered with a white damask cloth.",
+    "sentenceExplanation": "The table had a patterned white cloth on it.",
+    "synonyms": [
+      "fabric",
+      "textile",
+      "brocade",
+      "linen"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Textiles, interiors, and formal dining.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0110",
+    "word": "dandelion",
+    "pronunciation": "/ˈdændɪlaɪən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A common yellow wildflower that turns into a ball of seeds.",
+    "bengaliMeaning": "ড্যান্ডেলিয়ন; হলুদ বুনো ফুল",
+    "detailedExplanation": "A dandelion is a hardy plant with a yellow flower that develops into a spherical head of wind-borne seeds. It is often treated as a weed but is also edible.",
+    "example": "A dandelion grew through a crack in the path.",
+    "sentenceExplanation": "A yellow wild plant pushed up through a crack in the path.",
+    "synonyms": [
+      "weed",
+      "wildflower",
+      "blowball"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Gardens, wildflowers, and childhood play.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0111",
+    "word": "dander",
+    "pronunciation": "/ˈdændər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Tiny flakes of skin shed by animals, or anger.",
+    "bengaliMeaning": "পশুর চামড়ার ছোট কণা; রাগ",
+    "detailedExplanation": "Dander is microscopic flakes of skin shed by pets and people, a common allergen. Informally, 'to get one's dander up' means to become angry.",
+    "example": "Her allergy is triggered by cat dander.",
+    "sentenceExplanation": "Her allergy is caused by tiny skin flakes from cats.",
+    "synonyms": [
+      "flakes",
+      "allergen",
+      "irritation",
+      "temper"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Allergies, pet care, and informal anger.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0112",
+    "word": "dandy",
+    "pronunciation": "/ˈdændi/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A man overly concerned with his appearance, or something excellent.",
+    "bengaliMeaning": "সাজসজ্জাপ্রিয় পুরুষ; চমৎকার",
+    "detailedExplanation": "A dandy is a man who dresses elaborately and cares greatly about fashion. As an adjective, especially in older slang, it means excellent or first-rate.",
+    "example": "The dandy spent an hour polishing his boots.",
+    "sentenceExplanation": "The fashion-conscious man spent an hour polishing his boots.",
+    "synonyms": [
+      "fop",
+      "beau",
+      "excellent",
+      "fine"
+    ],
+    "antonyms": [
+      "slob"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fashion history, character description, and old slang.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0113",
+    "word": "dangle",
+    "pronunciation": "/ˈdæŋɡəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To hang or swing loosely, or to offer something temptingly.",
+    "bengaliMeaning": "ঝুলে থাকা; প্রলোভন দেখানো",
+    "detailedExplanation": "To dangle is to hang loosely and swing, or to offer an incentive in order to tempt someone. The figurative sense often implies manipulation.",
+    "example": "Keys dangle from a hook by the door.",
+    "sentenceExplanation": "Keys hang loosely from a hook near the door.",
+    "synonyms": [
+      "hang",
+      "swing",
+      "suspend",
+      "entice"
+    ],
+    "antonyms": [
+      "raise",
+      "lift"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physical hanging, temptation, and negotiation.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0114",
+    "word": "dare",
+    "pronunciation": "/der/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To be brave enough to do something, or to challenge someone.",
+    "bengaliMeaning": "সাহস করা; চ্যালেঞ্জ করা",
+    "detailedExplanation": "To dare is to have the courage to attempt something risky, or to challenge someone to act. The noun means a challenge, often playful.",
+    "example": "She did not dare to open the letter.",
+    "sentenceExplanation": "She did not have the courage to open the letter.",
+    "synonyms": [
+      "venture",
+      "risk",
+      "challenge",
+      "defy"
+    ],
+    "antonyms": [
+      "fear",
+      "shrink"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Courage, challenges, and childhood games.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0115",
+    "word": "dart",
+    "pronunciation": "/dɑːrt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A small pointed missile, or to move quickly.",
+    "bengaliMeaning": "ছোট তীর; দ্রুত ছুটে চলা",
+    "detailedExplanation": "A dart is a slender pointed object thrown in games or used as a weapon, and as a verb it means to move suddenly and quickly. It can also mean a tapered tuck in clothing.",
+    "example": "The lizard can dart into a crevice in a second.",
+    "sentenceExplanation": "The lizard can move quickly into a crack in a second.",
+    "synonyms": [
+      "dash",
+      "bolt",
+      "arrow",
+      "flit"
+    ],
+    "antonyms": [
+      "crawl",
+      "linger"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Games, swift movement, and tailoring.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

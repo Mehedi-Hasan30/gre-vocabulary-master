@@ -1,0 +1,484 @@
+[
+  {
+    "id": "w-b-0119",
+    "word": "barter",
+    "pronunciation": "/ˈbɑːrtər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To exchange goods or services without money.",
+    "bengaliMeaning": "পণ্য বিনিময় করা; বিনিময় ব্যবসা",
+    "detailedExplanation": "To barter is to trade goods or services directly for other goods or services, without using currency. The noun refers to such an exchange or the system itself.",
+    "example": "The villagers barter grain for tools.",
+    "sentenceExplanation": "The villagers trade grain directly for tools.",
+    "synonyms": [
+      "trade",
+      "swap",
+      "exchange",
+      "haggle"
+    ],
+    "antonyms": [
+      "buy",
+      "sell"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Traditional economies, trade, and negotiation.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0120",
+    "word": "bashful",
+    "pronunciation": "/ˈbæʃfəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shy and easily embarrassed.",
+    "bengaliMeaning": "লজ্জাশীল; সংকুচিত",
+    "detailedExplanation": "Bashful describes a shy, retiring manner, especially in social situations or when receiving attention. It is gentler than 'timid' and often affectionate.",
+    "example": "The bashful boy hid behind his mother.",
+    "sentenceExplanation": "The shy boy stood behind his mother.",
+    "synonyms": [
+      "shy",
+      "timid",
+      "reserved",
+      "diffident"
+    ],
+    "antonyms": [
+      "bold",
+      "confident",
+      "forward"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Personality description and social behavior.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0121",
+    "word": "bask",
+    "pronunciation": "/bæsk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To lie in warmth or enjoy approval and attention.",
+    "bengaliMeaning": "উষ্ণতায় শুয়ে থাকা; প্রশংসা উপভোগ করা",
+    "detailedExplanation": "To bask is to relax in pleasant warmth, or figuratively to enjoy attention or approval. The word suggests comfortable, unhurried pleasure.",
+    "example": "The lizards bask on the warm rocks.",
+    "sentenceExplanation": "The lizards rest in the heat of the rocks.",
+    "synonyms": [
+      "sunbathe",
+      "luxuriate",
+      "revel",
+      "enjoy"
+    ],
+    "antonyms": [
+      "shiver",
+      "suffer"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sunbathing, animals, and enjoying praise.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0122",
+    "word": "bastion",
+    "pronunciation": "/ˈbæstiən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A strong fortress, or a person or group defending a principle.",
+    "bengaliMeaning": "দুর্গ; নীতির রক্ষক",
+    "detailedExplanation": "A bastion is a projecting part of a fortification, or figuratively a stronghold of a belief or institution. It implies firm defense against change or attack.",
+    "example": "The university remained a bastion of free inquiry.",
+    "sentenceExplanation": "The university stayed a strong defender of free inquiry.",
+    "synonyms": [
+      "stronghold",
+      "fortress",
+      "bulwark",
+      "citadel"
+    ],
+    "antonyms": [
+      "weakness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military architecture, politics, and institutions.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0123",
+    "word": "bauble",
+    "pronunciation": "/ˈbɔːbəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small, showy ornament of little value.",
+    "bengaliMeaning": "চকচকে কিন্তু মূল্যহীন অলংকার",
+    "detailedExplanation": "A bauble is a cheap, decorative trinket, or figuratively something attractive but worthless. The word often criticizes empty display.",
+    "example": "The stall sold glass baubles to tourists.",
+    "sentenceExplanation": "The stall sold cheap shiny ornaments to visitors.",
+    "synonyms": [
+      "trinket",
+      "gewgaw",
+      "ornament",
+      "trifle"
+    ],
+    "antonyms": [
+      "treasure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Markets, decoration, and criticism of superficiality.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0124",
+    "word": "bawl",
+    "pronunciation": "/bɔːl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cry or shout loudly.",
+    "bengaliMeaning": "উচ্চস্বরে কাঁদা বা চিৎকার করা",
+    "detailedExplanation": "To bawl is to weep noisily or to shout at full volume. It suggests unrestrained, often unpleasant loudness rather than quiet emotion.",
+    "example": "The baby began to bawl when the door slammed.",
+    "sentenceExplanation": "The baby started crying loudly when the door slammed.",
+    "synonyms": [
+      "howl",
+      "yell",
+      "wail",
+      "shout"
+    ],
+    "antonyms": [
+      "whisper",
+      "whimper"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crying children, angry shouting, and noise.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0125",
+    "word": "bayou",
+    "pronunciation": "/ˈbaɪuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A slow-moving marshy stream in the southern United States.",
+    "bengaliMeaning": "যুক্তরাষ্ট্রের দক্ষিণাঞ্চলের জলাভূমির ধীর নদী",
+    "detailedExplanation": "A bayou is a sluggish tributary or marshy outlet, especially in Louisiana, often lined with cypress and Spanish moss. The word evokes the American South.",
+    "example": "A small boat drifted down the bayou at dusk.",
+    "sentenceExplanation": "A little boat floated along the marshy stream at dusk.",
+    "synonyms": [
+      "stream",
+      "creek",
+      "marsh",
+      "waterway"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Southern US geography and regional writing.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0126",
+    "word": "beacon",
+    "pronunciation": "/ˈbiːkən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A light or signal used as a guide, or a source of inspiration.",
+    "bengaliMeaning": "বাতিঘর; পথপ্রদর্শক আলো",
+    "detailedExplanation": "A beacon is a fire or light set on a hill or tower to guide or warn, and figuratively a person or idea that inspires others. It implies guidance through danger.",
+    "example": "The lighthouse beacon guided the ships home.",
+    "sentenceExplanation": "The lighthouse light led the ships back to port.",
+    "synonyms": [
+      "signal",
+      "lighthouse",
+      "guide",
+      "guiding light"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Navigation, warning systems, and inspiration.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0127",
+    "word": "beatitude",
+    "pronunciation": "/biˈætɪtuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Supreme blessedness or deep happiness.",
+    "bengaliMeaning": "পরম সুখ; ধন্যতা",
+    "detailedExplanation": "Beatitude is a state of perfect happiness or spiritual blessedness, often associated with religious teachings such as the Beatitudes in the Sermon on the Mount.",
+    "example": "The old monk radiated a quiet beatitude.",
+    "sentenceExplanation": "The old monk showed a calm, deep happiness.",
+    "synonyms": [
+      "bliss",
+      "blessedness",
+      "joy",
+      "serenity"
+    ],
+    "antonyms": [
+      "misery",
+      "suffering"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, spirituality, and literary description.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0128",
+    "word": "bedlam",
+    "pronunciation": "/ˈbedləm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A scene of noisy confusion and chaos.",
+    "bengaliMeaning": "হৈচৈ ও বিশৃঙ্খলা",
+    "detailedExplanation": "Bedlam is wild uproar and disorder, originally the name of a London mental hospital. The word is now used for any noisy, chaotic scene.",
+    "example": "The classroom was bedlam after the fire alarm.",
+    "sentenceExplanation": "The classroom was chaotic and noisy after the alarm.",
+    "synonyms": [
+      "chaos",
+      "pandemonium",
+      "uproar",
+      "turmoil"
+    ],
+    "antonyms": [
+      "calm",
+      "order"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crowds, emergencies, and noisy confusion.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0129",
+    "word": "beeline",
+    "pronunciation": "/ˈbiːlaɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A direct, straight route to a destination.",
+    "bengaliMeaning": "সোজা পথ",
+    "detailedExplanation": "A beeline is the shortest, most direct path, used in the phrase 'make a beeline for'. It suggests purposeful, unswerving movement toward something.",
+    "example": "The children made a beeline for the dessert table.",
+    "sentenceExplanation": "The children went straight to the table of sweets.",
+    "synonyms": [
+      "direct route",
+      "straight line",
+      "shortcut"
+    ],
+    "antonyms": [
+      "detour"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Movement, crowds, and informal description.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0130",
+    "word": "behemoth",
+    "pronunciation": "/bɪˈhiːmɒθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A huge or powerful person, organization, or thing.",
+    "bengaliMeaning": "বিশাল ও শক্তিশালী কিছু",
+    "detailedExplanation": "A behemoth is something enormous and powerful, such as a giant corporation or machine. The word comes from a biblical beast and often implies intimidating scale.",
+    "example": "The tech behemoth controls much of the market.",
+    "sentenceExplanation": "The huge technology company dominates much of the market.",
+    "synonyms": [
+      "giant",
+      "colossus",
+      "leviathan",
+      "monolith"
+    ],
+    "antonyms": [
+      "dwarf",
+      "minnow"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Business, politics, and descriptions of great size.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0131",
+    "word": "beleaguer",
+    "pronunciation": "/bɪˈliːɡər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To surround with problems or besiege a place.",
+    "bengaliMeaning": "সমস্যায় ঘিরে ফেলা; অবরোধ করা",
+    "detailedExplanation": "To beleaguer is to besiege a place with troops or to overwhelm someone with difficulties and complaints. The word suggests persistent pressure from all sides.",
+    "example": "The team was beleaguered by delays and criticism.",
+    "sentenceExplanation": "The team was surrounded by delays and criticism.",
+    "synonyms": [
+      "besiege",
+      "harass",
+      "pester",
+      "beset"
+    ],
+    "antonyms": [
+      "relieve",
+      "assist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military sieges, criticism, and overwhelming problems.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0132",
+    "word": "bevy",
+    "pronunciation": "/ˈbevi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large group of people or things, especially birds.",
+    "bengaliMeaning": "দল; ঝাঁক",
+    "detailedExplanation": "A bevy is a group, originally of quails or birds, and now often of people, such as a bevy of reporters. It implies a lively cluster rather than an organized body.",
+    "example": "A bevy of photographers waited outside the hotel.",
+    "sentenceExplanation": "A crowd of photographers waited outside the hotel.",
+    "synonyms": [
+      "group",
+      "crowd",
+      "flock",
+      "cluster"
+    ],
+    "antonyms": [
+      "individual"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Groups of birds, reporters, and social gatherings.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0133",
+    "word": "bicameral",
+    "pronunciation": "/baɪˈkæmərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having two legislative chambers or houses.",
+    "bengaliMeaning": "দুই কক্ষবিশিষ্ট আইনসভা",
+    "detailedExplanation": "Bicameral describes a legislature divided into two houses, such as a senate and a house of representatives. The arrangement allows separate deliberation and representation.",
+    "example": "The country adopted a bicameral parliament in 1999.",
+    "sentenceExplanation": "The country set up a two-house legislature in 1999.",
+    "synonyms": [
+      "two-chamber",
+      "dual",
+      "legislative"
+    ],
+    "antonyms": [
+      "unicameral"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, constitutional law, and government.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0134",
+    "word": "bigot",
+    "pronunciation": "/ˈbɪɡət/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who is intolerant of other views, races, or religions.",
+    "bengaliMeaning": "অসহিষ্ণু ব্যক্তি",
+    "detailedExplanation": "A bigot is someone obstinately devoted to their own opinions and prejudiced against those who differ, especially in religion, race, or politics. The word is strongly critical.",
+    "example": "The letter revealed the writer as a bigot.",
+    "sentenceExplanation": "The letter showed the writer to be deeply intolerant.",
+    "synonyms": [
+      "zealot",
+      "chauvinist",
+      "racist",
+      "fanatic"
+    ],
+    "antonyms": [
+      "tolerant",
+      "liberal"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Prejudice, politics, and social criticism.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-b-0135",
+    "word": "bilge",
+    "pronunciation": "/bɪldʒ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The dirty water collected in a ship's bottom, or nonsense.",
+    "bengaliMeaning": "জাহাজের তলার নোংরা পানি; আজেবাজে কথা",
+    "detailedExplanation": "Bilge is the stagnant water that collects in the lowest part of a ship, or informally worthless talk. The figurative sense dismisses speech as foul or empty.",
+    "example": "The crew pumped the bilge out of the hold.",
+    "sentenceExplanation": "The crew removed the dirty water from the ship's bottom.",
+    "synonyms": [
+      "slop",
+      "filth",
+      "nonsense",
+      "rubbish"
+    ],
+    "antonyms": [
+      "clean water",
+      "sense"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Ships, maintenance, and dismissive speech.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

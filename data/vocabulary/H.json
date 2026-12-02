@@ -1,0 +1,3582 @@
+[
+  {
+    "id": "w-h-0101",
+    "word": "habitat",
+    "pronunciation": "/ˈhæbɪtæt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The natural home of an animal or plant.",
+    "bengaliMeaning": "স্বাভাবিক বাসস্থান",
+    "detailedExplanation": "A habitat is the environment in which a species normally lives, providing food, shelter, and conditions for reproduction. Loss of habitat is a major cause of extinction.",
+    "example": "The marsh is an important habitat for rare birds.",
+    "sentenceExplanation": "The marsh is an important natural home for rare birds.",
+    "synonyms": [
+      "environment",
+      "home",
+      "territory",
+      "ecosystem"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Ecology, conservation, and biology.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0102",
+    "word": "habitual",
+    "pronunciation": "/həˈbɪtʃuəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done regularly as a habit, or customary.",
+    "bengaliMeaning": "অভ্যাসগত",
+    "detailedExplanation": "Habitual describes behaviour repeated so often that it has become automatic, or a person who does something regularly. It can sound neutral or critical.",
+    "example": "His habitual lateness annoyed the whole team.",
+    "sentenceExplanation": "His regular pattern of being late annoyed the whole team.",
+    "synonyms": [
+      "customary",
+      "routine",
+      "regular",
+      "chronic"
+    ],
+    "antonyms": [
+      "occasional",
+      "irregular"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Behaviour, routine, and character.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0041",
+    "word": "habituate",
+    "pronunciation": "/həˈbɪtʃueɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To accustom someone to a regular pattern or condition.",
+    "bengaliMeaning": "অভ্যস্ত করা; অভ্যাস গড়ে তোলা",
+    "detailedExplanation": "To habituate is to make someone or oneself used to something through repetition. The word is formal and common in psychology and training.",
+    "example": "The recruits were habituated to early rising.",
+    "sentenceExplanation": "The new soldiers were trained to become used to getting up at dawn.",
+    "synonyms": [
+      "accustom",
+      "condition",
+      "inure",
+      "familiarise"
+    ],
+    "antonyms": [
+      "wean",
+      "estrange",
+      "unsettle"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Psychology, training, and habit formation.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0096",
+    "word": "hackles",
+    "pronunciation": "/ˈhæklz/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The hairs on an animal's neck, or a feeling of anger.",
+    "bengaliMeaning": "ঘাড়ের লোম; ক্রোধ",
+    "detailedExplanation": "Hackles are the erectile hairs along an animal's neck. To raise someone's hackles is to make them angry or defensive.",
+    "example": "The remark raised hackles among the staff.",
+    "sentenceExplanation": "The comment made the employees feel angry and defensive.",
+    "synonyms": [
+      "anger",
+      "irritation",
+      "bristles",
+      "temper"
+    ],
+    "antonyms": [
+      "calm",
+      "soothing",
+      "pleasure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Animal description and idiomatic anger.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0001",
+    "word": "hackneyed",
+    "pronunciation": "/ˈhæknid/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "So overused that it has lost force or freshness.",
+    "bengaliMeaning": "বহুল ব্যবহৃত ও নীরস",
+    "detailedExplanation": "A hackneyed phrase or idea has been repeated so often that it no longer makes an impression. The word criticises lack of originality, especially in writing and speech.",
+    "example": "The essay was weakened by hackneyed phrases about the journey of a thousand miles.",
+    "sentenceExplanation": "The essay used tired expressions that made it feel unoriginal.",
+    "synonyms": [
+      "trite",
+      "banal",
+      "stale",
+      "worn-out"
+    ],
+    "antonyms": [
+      "original",
+      "fresh",
+      "novel"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism and feedback on writing.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0042",
+    "word": "haggard",
+    "pronunciation": "/ˈhæɡəd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Looking exhausted and unwell.",
+    "bengaliMeaning": "ক্লান্ত ও রুগ্ণ দেখতে",
+    "detailedExplanation": "A haggard face shows the strain of illness, worry, or lack of sleep. The word describes a worn, hollow appearance.",
+    "example": "She looked haggard after weeks of night shifts.",
+    "sentenceExplanation": "She appeared exhausted and unwell after many weeks of working at night.",
+    "synonyms": [
+      "gaunt",
+      "drawn",
+      "careworn",
+      "exhausted"
+    ],
+    "antonyms": [
+      "fresh",
+      "radiant",
+      "rested"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, overwork, and descriptions of exhaustion.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0043",
+    "word": "haggle",
+    "pronunciation": "/ˈhæɡl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To argue about a price or terms.",
+    "bengaliMeaning": "দামাদামি করা; দর কষাকষি করা",
+    "detailedExplanation": "To haggle is to bargain persistently until a deal is reached. The word is common in markets and political negotiations.",
+    "example": "They haggled over the price of the carpet.",
+    "sentenceExplanation": "They argued back and forth about how much the rug should cost.",
+    "synonyms": [
+      "bargain",
+      "negotiate",
+      "barter",
+      "wrangle"
+    ],
+    "antonyms": [
+      "accept",
+      "pay",
+      "concede"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Markets, contracts, and informal negotiation.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0002",
+    "word": "halcyon",
+    "pronunciation": "/ˈhælsiən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Peaceful and happy, especially when describing a past period.",
+    "bengaliMeaning": "শান্ত ও সুখময়; সুখস্মৃতিময়",
+    "detailedExplanation": "Halcyon is almost always used nostalgically, as in 'halcyon days', to describe a time remembered as calm and golden. It may smooth over the difficulties that actually existed.",
+    "example": "He spoke of the halcyon summers of his childhood by the river.",
+    "sentenceExplanation": "He remembered his childhood summers as peaceful and wonderfully happy.",
+    "synonyms": [
+      "idyllically peaceful",
+      "golden",
+      "serene",
+      "tranquil"
+    ],
+    "antonyms": [
+      "turbulent",
+      "grim",
+      "chaotic"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nostalgic and literary writing about the past.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0097",
+    "word": "hale",
+    "pronunciation": "/heɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strong and healthy, especially in old age.",
+    "bengaliMeaning": "সুস্থ ও সবল",
+    "detailedExplanation": "A hale person is robust and free from illness, often despite age. The word appears in the phrase 'hale and hearty'.",
+    "example": "She remained hale well into her nineties.",
+    "sentenceExplanation": "She stayed strong and healthy until she was in her late nineties.",
+    "synonyms": [
+      "healthy",
+      "robust",
+      "hearty",
+      "vigorous"
+    ],
+    "antonyms": [
+      "frail",
+      "sickly",
+      "infirm"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, ageing, and formal description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0103",
+    "word": "halfhearted",
+    "pronunciation": "/ˌhɑːfˈhɑːrtɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done without enthusiasm or real effort.",
+    "bengaliMeaning": "উদ্দীপনাহীন; আধা-মনোযোগী",
+    "detailedExplanation": "Halfhearted describes an attempt or support that lacks conviction and energy. It implies the person is going through the motions rather than committing fully.",
+    "example": "They made a halfhearted attempt to clean the kitchen.",
+    "sentenceExplanation": "They made a weak, unenthusiastic attempt to clean the kitchen.",
+    "synonyms": [
+      "lukewarm",
+      "unenthusiastic",
+      "perfunctory",
+      "indifferent"
+    ],
+    "antonyms": [
+      "wholehearted",
+      "eager"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Effort, commitment, and criticism of apathy.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0003",
+    "word": "hallmark",
+    "pronunciation": "/ˈhɔːlmɑːk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A distinctive feature that identifies something.",
+    "bengaliMeaning": "বিশিষ্ট বৈশিষ্ট্য; চিহ্ন",
+    "detailedExplanation": "A hallmark is a reliable sign of a particular quality or source, originally a mark stamped on precious metal. In general use it names the characteristic that defines a person or style.",
+    "example": "Careful research is the hallmark of her journalism.",
+    "sentenceExplanation": "Thorough research is the quality that distinguishes her reporting.",
+    "synonyms": [
+      "trademark",
+      "signature",
+      "characteristic",
+      "stamp"
+    ],
+    "antonyms": [
+      "anomaly",
+      "exception"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of style, quality, and professional identity.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0098",
+    "word": "hallowed",
+    "pronunciation": "/ˈhæləʊd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Regarded as holy or deeply respected.",
+    "bengaliMeaning": "পবিত্র; গভীর শ্রদ্ধেয়",
+    "detailedExplanation": "Hallowed ground or traditions are treated with reverence. The word is literary and often used in religious or patriotic contexts.",
+    "example": "The soldiers were buried in hallowed ground.",
+    "sentenceExplanation": "The troops were laid to rest in a place regarded as sacred.",
+    "synonyms": [
+      "sacred",
+      "blessed",
+      "revered",
+      "sanctified"
+    ],
+    "antonyms": [
+      "profane",
+      "desecrated",
+      "ordinary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, memorials, and patriotic language.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0104",
+    "word": "hallucination",
+    "pronunciation": "/həˌluːsɪˈneɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A false perception of something not present.",
+    "bengaliMeaning": "মতিভ্রম; অলীক দর্শন",
+    "detailedExplanation": "A hallucination is a sensory experience, such as seeing or hearing something, that has no external cause. It can result from illness, drugs, or extreme stress.",
+    "example": "The fever caused a vivid hallucination.",
+    "sentenceExplanation": "The fever caused a vivid false vision.",
+    "synonyms": [
+      "illusion",
+      "delusion",
+      "vision",
+      "phantasm"
+    ],
+    "antonyms": [
+      "reality"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, psychology, and mental health.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0105",
+    "word": "halo",
+    "pronunciation": "/ˈheɪloʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A circle of light around a person or object.",
+    "bengaliMeaning": "আলোর বৃত্ত; জ্যোতির্বলয়",
+    "detailedExplanation": "A halo is a ring of light around the sun or moon, or a disc of light shown around a holy figure in art. It can also mean an aura of virtue.",
+    "example": "A pale halo surrounded the winter moon.",
+    "sentenceExplanation": "A pale ring of light surrounded the winter moon.",
+    "synonyms": [
+      "ring",
+      "aura",
+      "nimbus",
+      "glow"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Art, religion, and atmospheric optics.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0044",
+    "word": "halting",
+    "pronunciation": "/ˈhɔːltɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Hesitant and stopping frequently.",
+    "bengaliMeaning": "দ্বিধাগ্রস্ত; থেমে থেমে চলা",
+    "detailedExplanation": "Halting speech or progress is slow and uneven because of uncertainty. The word often describes someone speaking with difficulty or reluctance.",
+    "example": "He gave a halting explanation of the delay.",
+    "sentenceExplanation": "He explained the hold-up in an uncertain way, pausing often.",
+    "synonyms": [
+      "hesitant",
+      "stumbling",
+      "broken",
+      "fitful"
+    ],
+    "antonyms": [
+      "fluent",
+      "confident",
+      "smooth"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Speech, testimony, and descriptions of uncertain progress.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0004",
+    "word": "hamper",
+    "pronunciation": "/ˈhæmpə/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To hinder or slow the progress of something.",
+    "bengaliMeaning": "বাধা দেওয়া; ব্যাহত করা",
+    "detailedExplanation": "To hamper is to make movement or progress difficult without stopping it completely. Bad weather hampers rescue work; bureaucracy hampers reform.",
+    "example": "Heavy rain hampered the search for the missing climbers.",
+    "sentenceExplanation": "The bad weather made the rescue operation much harder.",
+    "synonyms": [
+      "hinder",
+      "impede",
+      "obstruct",
+      "encumber"
+    ],
+    "antonyms": [
+      "assist",
+      "facilitate",
+      "expedite"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "News reporting, logistics, and descriptions of obstacles.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0045",
+    "word": "hamstring",
+    "pronunciation": "/ˈhæmstrɪŋ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To cripple or severely restrict someone's ability to act.",
+    "bengaliMeaning": "পঙ্গু করা; ক্ষমতা ব্যাহত করা",
+    "detailedExplanation": "To hamstring is literally to cut the tendon behind the knee and figuratively to disable an effort. The word is common in political and business criticism.",
+    "example": "The new rules hamstring local businesses.",
+    "sentenceExplanation": "The fresh regulations severely limited what local companies could do.",
+    "synonyms": [
+      "cripple",
+      "disable",
+      "undermine",
+      "restrict"
+    ],
+    "antonyms": [
+      "enable",
+      "strengthen",
+      "empower"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, regulation, and descriptions of obstruction.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0106",
+    "word": "handicap",
+    "pronunciation": "/ˈhændikæp/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A disadvantage that makes success harder, or to impose one.",
+    "bengaliMeaning": "প্রতিবন্ধকতা; অসুবিধা",
+    "detailedExplanation": "A handicap is a condition or circumstance that limits someone's ability to compete or function, and as a verb it means to place at a disadvantage. In sport it can be a deliberate equalizing burden.",
+    "example": "Poor transport is a handicap for rural businesses.",
+    "sentenceExplanation": "Weak transport is a disadvantage for rural businesses.",
+    "synonyms": [
+      "disadvantage",
+      "impediment",
+      "obstacle",
+      "burden"
+    ],
+    "antonyms": [
+      "advantage",
+      "benefit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Disability, sport, and competitive fairness.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0107",
+    "word": "hanker",
+    "pronunciation": "/ˈhæŋkər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To have a strong desire for something.",
+    "bengaliMeaning": "প্রবল আকাঙ্ক্ষা করা",
+    "detailedExplanation": "To hanker is to long persistently for something absent or past, often with a hint of nostalgia. It usually appears with 'after' or 'for'.",
+    "example": "She still hankers after the quiet life of the village.",
+    "sentenceExplanation": "She still longs for the quiet life of the village.",
+    "synonyms": [
+      "yearn",
+      "crave",
+      "long",
+      "pine"
+    ],
+    "antonyms": [
+      "reject"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nostalgia, desire, and longing.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0005",
+    "word": "haphazard",
+    "pronunciation": "/ˌhæpˈhæzəd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Disorganised and lacking any clear plan.",
+    "bengaliMeaning": "এলোমেলো; পরিকল্পনাহীন",
+    "detailedExplanation": "Haphazard arrangements happen by chance rather than design. The word criticises a lack of method, especially when the result is unreliable or unsafe.",
+    "example": "The files had been stored in a haphazard way, so nothing could be found quickly.",
+    "sentenceExplanation": "The documents were kept without any system, making them hard to locate.",
+    "synonyms": [
+      "random",
+      "disorderly",
+      "unsystematic",
+      "slapdash"
+    ],
+    "antonyms": [
+      "systematic",
+      "methodical",
+      "organised"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Criticism of planning, storage, and procedure.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0046",
+    "word": "hapless",
+    "pronunciation": "/ˈhæpləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unlucky and deserving sympathy.",
+    "bengaliMeaning": "হতভাগ্য; দুর্ভাগা",
+    "detailedExplanation": "A hapless person is repeatedly unfortunate and often helpless. The word is sympathetic but can sound slightly patronising.",
+    "example": "The hapless traveller lost both luggage and passport.",
+    "sentenceExplanation": "The unlucky tourist misplaced both his bags and his travel document.",
+    "synonyms": [
+      "unlucky",
+      "ill-fated",
+      "unfortunate",
+      "doomed"
+    ],
+    "antonyms": [
+      "fortunate",
+      "lucky",
+      "blessed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "News reporting, literature, and descriptions of misfortune.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0006",
+    "word": "harangue",
+    "pronunciation": "/həˈræŋ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A long, aggressive speech, often delivered as a scolding.",
+    "bengaliMeaning": "দীর্ঘ তিরস্কারমূলক ভাষণ",
+    "detailedExplanation": "A harangue is not a calm argument but a forceful, one-sided outpouring. It usually implies that the audience is trapped and the speaker is more interested in venting than persuading.",
+    "example": "The coach delivered a twenty-minute harangue about discipline.",
+    "sentenceExplanation": "The coach scolded the team at length about following rules.",
+    "synonyms": [
+      "tirade",
+      "diatribe",
+      "rant",
+      "lecture"
+    ],
+    "antonyms": [
+      "discussion",
+      "dialogue",
+      "praise"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, sport, and descriptions of angry speeches.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0047",
+    "word": "harass",
+    "pronunciation": "/ˈhærəs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To subject someone to repeated unwanted attention or attack.",
+    "bengaliMeaning": "উত্পীড়ন করা; বারবার বিরক্ত করা",
+    "detailedExplanation": "To harass is to trouble someone persistently, often in a way that is intimidating or exhausting. The word is central to employment and criminal law.",
+    "example": "The workers complained that managers harassed them.",
+    "sentenceExplanation": "The employees said their supervisors repeatedly treated them in an intimidating way.",
+    "synonyms": [
+      "pester",
+      "torment",
+      "intimidate",
+      "badger"
+    ],
+    "antonyms": [
+      "protect",
+      "reassure",
+      "leave alone"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Workplace policy, law, and conflict reporting.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0007",
+    "word": "harbinger",
+    "pronunciation": "/ˈhɑːbɪndʒə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sign that something is about to happen.",
+    "bengaliMeaning": "পূর্বলক্ষণ; আগমনসংকেত",
+    "detailedExplanation": "A harbinger announces what is coming, often something significant or unwelcome. Swallows were once harbingers of spring; a rise in prices can be a harbinger of inflation.",
+    "example": "The first layoffs were a harbinger of the company's collapse.",
+    "sentenceExplanation": "The early job cuts signalled that the company would soon fail.",
+    "synonyms": [
+      "omen",
+      "sign",
+      "forerunner",
+      "portent"
+    ],
+    "antonyms": [
+      "result",
+      "aftermath",
+      "consequence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary, journalistic, and historical writing about signs.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0108",
+    "word": "hardship",
+    "pronunciation": "/ˈhɑːrdʃɪp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Severe suffering or difficult conditions.",
+    "bengaliMeaning": "কষ্ট; দুর্দশা",
+    "detailedExplanation": "Hardship is prolonged difficulty such as poverty, illness, or dangerous work. The word emphasizes endurance rather than a single painful event.",
+    "example": "The family endured years of hardship after the flood.",
+    "sentenceExplanation": "The family lived through years of suffering after the flood.",
+    "synonyms": [
+      "adversity",
+      "suffering",
+      "deprivation",
+      "difficulty"
+    ],
+    "antonyms": [
+      "comfort",
+      "ease"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Poverty, resilience, and difficult circumstances.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0008",
+    "word": "hardy",
+    "pronunciation": "/ˈhɑːdi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strong and able to endure difficult conditions.",
+    "bengaliMeaning": "কষ্টসহিষ্ণু; শক্তসমর্থ",
+    "detailedExplanation": "Hardy describes plants, animals, or people that survive hardship without special protection. It is a practical compliment about resilience rather than elegance.",
+    "example": "These hardy shrubs survive both drought and frost.",
+    "sentenceExplanation": "The plants are tough enough to live through very dry and very cold weather.",
+    "synonyms": [
+      "robust",
+      "tough",
+      "resilient",
+      "sturdy"
+    ],
+    "antonyms": [
+      "delicate",
+      "fragile",
+      "tender"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Gardening, biology, and descriptions of resilient people.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0048",
+    "word": "harmonious",
+    "pronunciation": "/hɑːˈməʊniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Pleasingly combined or free from conflict.",
+    "bengaliMeaning": "সুসংগত; ঐক্যপূর্ণ",
+    "detailedExplanation": "Harmonious elements fit together well, whether sounds, colours, or people. The word praises balance and cooperation.",
+    "example": "The garden is a harmonious blend of colours.",
+    "sentenceExplanation": "The colours in the garden combine in a pleasing and balanced way.",
+    "synonyms": [
+      "balanced",
+      "congruous",
+      "peaceful",
+      "melodious"
+    ],
+    "antonyms": [
+      "discordant",
+      "conflicting",
+      "jarring"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, design, relationships, and community life.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0109",
+    "word": "harmony",
+    "pronunciation": "/ˈhɑːrməni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Pleasant agreement or a pleasing combination of parts.",
+    "bengaliMeaning": "সামঞ্জস্য; ঐক্য",
+    "detailedExplanation": "Harmony is peaceful cooperation between people or a pleasing arrangement of sounds, colours, or elements. It implies balance rather than uniformity.",
+    "example": "The choir sang in perfect harmony.",
+    "sentenceExplanation": "The choir sang with perfectly matched voices.",
+    "synonyms": [
+      "concord",
+      "accord",
+      "unity",
+      "balance"
+    ],
+    "antonyms": [
+      "discord",
+      "conflict"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, relationships, and design.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0049",
+    "word": "harness",
+    "pronunciation": "/ˈhɑːnɪs/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To control and use something for a purpose.",
+    "bengaliMeaning": "কাজে লাগানো; নিয়ন্ত্রণে এনে ব্যবহার করা",
+    "detailedExplanation": "To harness energy or talent is to capture and direct it productively. The word comes from fitting a horse with straps and suggests disciplined power.",
+    "example": "The project harnesses solar energy for the village.",
+    "sentenceExplanation": "The scheme captures sunlight and uses it to supply power to the settlement.",
+    "synonyms": [
+      "utilise",
+      "channel",
+      "exploit",
+      "control"
+    ],
+    "antonyms": [
+      "waste",
+      "release",
+      "squander"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Energy, technology, and management of resources.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0009",
+    "word": "harrowing",
+    "pronunciation": "/ˈhærəʊɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely distressing and upsetting.",
+    "bengaliMeaning": "হৃদয়বিদারক; অত্যন্ত যন্ত্রণাদায়ক",
+    "detailedExplanation": "A harrowing experience is one that causes deep emotional pain, often because it involves danger, loss, or helplessness. It is stronger than 'difficult'.",
+    "example": "The survivors gave a harrowing account of the flood.",
+    "sentenceExplanation": "The survivors described the flood in a way that was deeply upsetting to hear.",
+    "synonyms": [
+      "distressing",
+      "traumatic",
+      "agonising",
+      "gut-wrenching"
+    ],
+    "antonyms": [
+      "comforting",
+      "pleasant",
+      "soothing"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Journalism, memoir, and descriptions of trauma.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0038",
+    "word": "harry",
+    "pronunciation": "/ˈhæri/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To harass or attack someone repeatedly.",
+    "bengaliMeaning": "বারবার আক্রমণ বা বিরক্ত করা",
+    "detailedExplanation": "To harry is to keep pressing an opponent with attacks or demands. It suggests relentless pressure rather than a single confrontation.",
+    "example": "Reporters harried the minister with questions as she left the building.",
+    "sentenceExplanation": "Journalists repeatedly pressed the minister for answers as she tried to leave.",
+    "synonyms": [
+      "harass",
+      "pester",
+      "badger",
+      "assail"
+    ],
+    "antonyms": [
+      "leave alone",
+      "protect",
+      "relieve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, journalism, and descriptions of pressure.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0110",
+    "word": "harsh",
+    "pronunciation": "/hɑːrʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unpleasantly rough, severe, or cruel.",
+    "bengaliMeaning": "কঠোর; রুক্ষ",
+    "detailedExplanation": "Harsh describes conditions, treatment, or sounds that are unpleasantly severe or rough. It can refer to weather, criticism, light, or a voice.",
+    "example": "The desert sun was harsh at midday.",
+    "sentenceExplanation": "The desert sun was unpleasantly strong at midday.",
+    "synonyms": [
+      "severe",
+      "rough",
+      "cruel",
+      "grating"
+    ],
+    "antonyms": [
+      "gentle",
+      "mild"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, criticism, and sensory description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0111",
+    "word": "haste",
+    "pronunciation": "/heɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive speed or urgency in acting.",
+    "bengaliMeaning": "তাড়াহুড়ো",
+    "detailedExplanation": "Haste is the quality of moving or acting too quickly, often leading to mistakes. It is close to speed but carries a warning about carelessness.",
+    "example": "In her haste she left the keys on the table.",
+    "sentenceExplanation": "Because she was in a rush, she left the keys on the table.",
+    "synonyms": [
+      "hurry",
+      "rush",
+      "urgency",
+      "speed"
+    ],
+    "antonyms": [
+      "delay",
+      "care"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Mistakes, deadlines, and hurried action.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0039",
+    "word": "hasten",
+    "pronunciation": "/ˈheɪsn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move quickly or make something happen sooner.",
+    "bengaliMeaning": "ত্বরান্বিত করা; দ্রুত করা",
+    "detailedExplanation": "To hasten is to speed up an action or event. It can be neutral, as in hastening a process, or ominous, as in hastening someone's decline.",
+    "example": "The poor harvest hastened the collapse of the local economy.",
+    "sentenceExplanation": "The bad crop made the economy fail sooner.",
+    "synonyms": [
+      "accelerate",
+      "expedite",
+      "speed up",
+      "rush"
+    ],
+    "antonyms": [
+      "delay",
+      "retard",
+      "slow"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal writing about processes, decline, and urgency.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0050",
+    "word": "hasty",
+    "pronunciation": "/ˈheɪsti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done too quickly without enough thought.",
+    "bengaliMeaning": "তাড়াহুড়ো করা; অবিবেচনাপ্রসূত",
+    "detailedExplanation": "A hasty decision is made in a rush and may need to be reversed. The word criticises speed at the expense of care.",
+    "example": "They made a hasty exit when the alarm sounded.",
+    "sentenceExplanation": "They left in a hurry as soon as the warning noise began.",
+    "synonyms": [
+      "rushed",
+      "hurried",
+      "impetuous",
+      "premature"
+    ],
+    "antonyms": [
+      "deliberate",
+      "careful",
+      "considered"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Decision-making, travel, and criticism of haste.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0051",
+    "word": "hatch",
+    "pronunciation": "/hætʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To devise a plan secretly or to emerge from an egg.",
+    "bengaliMeaning": "গোপন পরিকল্পনা করা; ডিম ফুটে বের হওয়া",
+    "detailedExplanation": "To hatch a scheme is to plot it quietly, while young animals hatch from eggs. The two senses both suggest something developing out of sight.",
+    "example": "The pair hatched a plan to avoid the fee.",
+    "sentenceExplanation": "The two of them secretly devised a scheme to escape the charge.",
+    "synonyms": [
+      "devise",
+      "concoct",
+      "plot",
+      "emerge"
+    ],
+    "antonyms": [
+      "abandon",
+      "reveal",
+      "disclose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Plotting, biology, and descriptions of secret plans.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0010",
+    "word": "haughty",
+    "pronunciation": "/ˈhɔːti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Arrogantly proud and dismissive of others.",
+    "bengaliMeaning": "অহংকারী; ঔদ্ধত্যপূর্ণ",
+    "detailedExplanation": "Haughty behaviour looks down on others as inferior. It is a moral criticism of pride expressed through manner, not merely high status.",
+    "example": "The haughty receptionist ignored anyone who did not look wealthy.",
+    "sentenceExplanation": "The receptionist acted superior and paid no attention to people she considered unimportant.",
+    "synonyms": [
+      "arrogant",
+      "supercilious",
+      "disdainful",
+      "condescending"
+    ],
+    "antonyms": [
+      "humble",
+      "modest",
+      "unassuming"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of manner and social class.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0052",
+    "word": "haul",
+    "pronunciation": "/hɔːl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To pull something heavy, or an amount obtained.",
+    "bengaliMeaning": "টেনে নেওয়া; প্রাপ্ত পরিমাণ",
+    "detailedExplanation": "To haul is to drag or transport with effort, and a haul is the result of a search or theft. The word is common in fishing, policing, and logistics.",
+    "example": "They hauled the boat onto the beach.",
+    "sentenceExplanation": "They dragged the vessel up onto the sand.",
+    "synonyms": [
+      "drag",
+      "pull",
+      "tug",
+      "transport"
+    ],
+    "antonyms": [
+      "push",
+      "drop",
+      "release"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Transport, fishing, and police reporting.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0053",
+    "word": "haunt",
+    "pronunciation": "/hɔːnt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To visit a place as a ghost or to trouble someone persistently.",
+    "bengaliMeaning": "ভূতে ভর করা; মনে ঘুরে বেড়ানো",
+    "detailedExplanation": "A ghost haunts a house, and a memory haunts a person. The word suggests something that returns repeatedly and cannot be escaped.",
+    "example": "The memory of the accident haunted him for years.",
+    "sentenceExplanation": "He kept remembering the crash and could not put it out of his mind for a long time.",
+    "synonyms": [
+      "obsess",
+      "plague",
+      "torment",
+      "frequent"
+    ],
+    "antonyms": [
+      "comfort",
+      "soothe",
+      "release"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Ghost stories, psychology, and descriptions of persistent memory.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0040",
+    "word": "hauteur",
+    "pronunciation": "/əʊˈtɜː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Arrogant pride shown in manner.",
+    "bengaliMeaning": "ঔদ্ধত্য; অহংকারপূর্ণ ভঙ্গি",
+    "detailedExplanation": "Hauteur is a cold, superior bearing that makes others feel inferior. It is close to haughtiness but emphasises the style of behaviour rather than the belief.",
+    "example": "The ambassador's hauteur made even routine meetings uncomfortable.",
+    "sentenceExplanation": "The ambassador's arrogant manner made ordinary discussions tense.",
+    "synonyms": [
+      "arrogance",
+      "disdain",
+      "superciliousness",
+      "condescension"
+    ],
+    "antonyms": [
+      "humility",
+      "warmth",
+      "approachability"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and social description of manner.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0011",
+    "word": "haven",
+    "pronunciation": "/ˈheɪvn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place of safety and shelter.",
+    "bengaliMeaning": "আশ্রয়স্থল; নিরাপদ স্থান",
+    "detailedExplanation": "A haven is a refuge from danger, noise, or pressure. It can be physical, like a harbour, or emotional, like a quiet room or a trusted friendship.",
+    "example": "The library became a haven for students during the heatwave.",
+    "sentenceExplanation": "The library gave students a cool, safe place to escape the extreme heat.",
+    "synonyms": [
+      "refuge",
+      "sanctuary",
+      "shelter",
+      "retreat"
+    ],
+    "antonyms": [
+      "danger zone",
+      "exposure",
+      "battleground"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Travel, humanitarian writing, and descriptions of comfort.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0012",
+    "word": "havoc",
+    "pronunciation": "/ˈhævək/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Widespread destruction or chaotic disorder.",
+    "bengaliMeaning": "ব্যাপক ধ্বংস ও বিশৃঙ্খলা",
+    "detailedExplanation": "Havoc is the kind of damage left by a storm, a policy failure, or an unrestrained crowd. The word often appears in the phrase 'wreak havoc'.",
+    "example": "The power cut wreaked havoc on the city's transport system.",
+    "sentenceExplanation": "The electricity failure caused widespread disruption to trains and buses.",
+    "synonyms": [
+      "chaos",
+      "devastation",
+      "mayhem",
+      "disorder"
+    ],
+    "antonyms": [
+      "order",
+      "calm",
+      "stability"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Disaster reporting, politics, and descriptions of disruption.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0099",
+    "word": "hazard",
+    "pronunciation": "/ˈhæzəd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A danger or risk, or to risk something.",
+    "bengaliMeaning": "বিপদ; ঝুঁকি নেওয়া",
+    "detailedExplanation": "A hazard is a source of potential harm, and to hazard a guess is to offer it despite uncertainty. The word is common in safety and insurance.",
+    "example": "Ice on the road is a serious hazard.",
+    "sentenceExplanation": "Frozen water on the street is a major source of danger.",
+    "synonyms": [
+      "danger",
+      "risk",
+      "peril",
+      "threat"
+    ],
+    "antonyms": [
+      "safety",
+      "protection",
+      "security"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Safety, insurance, and risk assessment.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0054",
+    "word": "headlong",
+    "pronunciation": "/ˈhedlɒŋ/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "With reckless speed or without deliberation.",
+    "bengaliMeaning": "বেপরোয়া গতিতে; মাথা নিচু করে ঝাঁপানো",
+    "detailedExplanation": "A headlong rush is impulsive and dangerous. The word can describe physical falling or a rash decision.",
+    "example": "He made a headlong dash across the road.",
+    "sentenceExplanation": "He ran across the street in a reckless, unthinking way.",
+    "synonyms": [
+      "rash",
+      "reckless",
+      "impetuous",
+      "precipitate"
+    ],
+    "antonyms": [
+      "cautious",
+      "deliberate",
+      "measured"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Accident description, decision-making, and criticism of haste.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0013",
+    "word": "headstrong",
+    "pronunciation": "/ˈhedstrɒŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Stubbornly determined to follow one's own plans.",
+    "bengaliMeaning": "একগুঁয়ে; নিজের ইচ্ছায় অটল",
+    "detailedExplanation": "A headstrong person acts on impulse and refuses advice, even when the advice is sound. The word suggests energy and willpower as well as obstinacy.",
+    "example": "The headstrong teenager ignored every warning about the dangerous route.",
+    "sentenceExplanation": "The determined teenager paid no attention to warnings and took the risky path anyway.",
+    "synonyms": [
+      "obstinate",
+      "wilful",
+      "reckless",
+      "unyielding"
+    ],
+    "antonyms": [
+      "docile",
+      "compliant",
+      "open to advice"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of character, especially in youth.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0112",
+    "word": "headway",
+    "pronunciation": "/ˈhedweɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Progress toward a goal, especially against difficulty.",
+    "bengaliMeaning": "অগ্রগতি",
+    "detailedExplanation": "Headway is forward movement or progress, often used in the phrase 'make headway'. It suggests overcoming resistance rather than easy advance.",
+    "example": "The rescue team made headway through the snow.",
+    "sentenceExplanation": "The rescue team made progress through the snow.",
+    "synonyms": [
+      "progress",
+      "advance",
+      "improvement",
+      "ground"
+    ],
+    "antonyms": [
+      "setback",
+      "stagnation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Projects, travel, and problem solving.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0100",
+    "word": "heady",
+    "pronunciation": "/ˈhedi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Exhilarating and slightly intoxicating.",
+    "bengaliMeaning": "মাতাল করা; উত্তেজনাপূর্ণ",
+    "detailedExplanation": "A heady experience or atmosphere is so exciting that it feels intoxicating. The word can also describe a strong drink or powerful smell.",
+    "example": "The heady atmosphere of victory swept the team.",
+    "sentenceExplanation": "The exciting mood created by winning overwhelmed the players.",
+    "synonyms": [
+      "intoxicating",
+      "exhilarating",
+      "stimulating",
+      "potent"
+    ],
+    "antonyms": [
+      "sobering",
+      "dull",
+      "flat"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sport, celebrations, and descriptions of strong effects.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0014",
+    "word": "hearsay",
+    "pronunciation": "/ˈhɪəseɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Information learned from others rather than direct knowledge.",
+    "bengaliMeaning": "জনশ্রুতি; শোনা কথা",
+    "detailedExplanation": "Hearsay is second-hand and often unreliable, which is why courts restrict it as evidence. The word implies that the source cannot be checked directly.",
+    "example": "The decision was based on hearsay rather than documented evidence.",
+    "sentenceExplanation": "They acted on rumours instead of reliable written proof.",
+    "synonyms": [
+      "rumour",
+      "gossip",
+      "second-hand report",
+      "hearsay evidence"
+    ],
+    "antonyms": [
+      "evidence",
+      "testimony",
+      "first-hand account"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, journalism, and everyday discussion of evidence.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0055",
+    "word": "hearten",
+    "pronunciation": "/ˈhɑːtn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give someone courage or confidence.",
+    "bengaliMeaning": "উৎসাহ দেওয়া; সাহস জোগানো",
+    "detailedExplanation": "To hearten is to raise someone's spirits, especially after disappointment. The word is the opposite of 'dishearten'.",
+    "example": "The early results heartened the campaigners.",
+    "sentenceExplanation": "The first figures gave the activists more confidence and hope.",
+    "synonyms": [
+      "encourage",
+      "cheer",
+      "embolden",
+      "reassure"
+    ],
+    "antonyms": [
+      "discourage",
+      "dishearten",
+      "depress"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, politics, and messages of encouragement.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0113",
+    "word": "hearth",
+    "pronunciation": "/hɑːrθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The floor of a fireplace, or the home as a symbol.",
+    "bengaliMeaning": "উনুনের তলা; গৃহকেন্দ্র",
+    "detailedExplanation": "A hearth is the paved area in front of a fireplace, and by extension the home and its warmth. The word carries strong associations of domestic comfort.",
+    "example": "They sat by the hearth on a cold evening.",
+    "sentenceExplanation": "They sat by the fireplace on a cold evening.",
+    "synonyms": [
+      "fireplace",
+      "fireside",
+      "home",
+      "hearthstone"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Homes, domestic life, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0114",
+    "word": "heathen",
+    "pronunciation": "/ˈhiːðən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person who does not follow a major religion, used offensively.",
+    "bengaliMeaning": "অবিশ্বাসী; পৌত্তলিক",
+    "detailedExplanation": "Heathen is an old term for someone outside the Christian, Jewish, or Muslim faiths, and it is now usually considered offensive. It can also mean uncivilized.",
+    "example": "The missionaries described the islanders as heathen.",
+    "sentenceExplanation": "The missionaries called the islanders people without their religion.",
+    "synonyms": [
+      "pagan",
+      "unbeliever",
+      "infidel",
+      "idolater"
+    ],
+    "antonyms": [
+      "believer"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religious history, missionary writing, and offensive labels.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0115",
+    "word": "heave",
+    "pronunciation": "/hiːv/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To lift or throw with great effort, or to rise and fall.",
+    "bengaliMeaning": "ভারীভাবে তোলা; ওঠাপড়া করা",
+    "detailedExplanation": "To heave is to raise or throw something heavy with effort, or to move up and down like a ship on waves. The noun means a strong pull or throw.",
+    "example": "They had to heave the crate onto the truck.",
+    "sentenceExplanation": "They had to lift the heavy crate onto the truck.",
+    "synonyms": [
+      "lift",
+      "haul",
+      "hoist",
+      "toss"
+    ],
+    "antonyms": [
+      "lower",
+      "drop"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Heavy lifting, ships, and physical effort.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0056",
+    "word": "heckle",
+    "pronunciation": "/ˈhekl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To interrupt a speaker with mocking comments.",
+    "bengaliMeaning": "বক্তাকে খোঁচা দিয়ে থামানো; টিটকারি করা",
+    "detailedExplanation": "To heckle is to harass a performer or speaker from the audience. The word implies rude, persistent interruption rather than reasoned challenge.",
+    "example": "The comedian was heckled by a drunk customer.",
+    "sentenceExplanation": "A customer who had drunk too much kept shouting insults at the performer.",
+    "synonyms": [
+      "jeer",
+      "taunt",
+      "barrack",
+      "interrupt"
+    ],
+    "antonyms": [
+      "applaud",
+      "listen",
+      "respect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Comedy, politics, and public meetings.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0057",
+    "word": "hectic",
+    "pronunciation": "/ˈhektɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Full of frantic activity and stress.",
+    "bengaliMeaning": "অতি ব্যস্ত ও উত্তেজনাপূর্ণ",
+    "detailedExplanation": "A hectic period is crowded with urgent tasks and movement. The word is common in descriptions of work, travel, and city life.",
+    "example": "The office was hectic before the deadline.",
+    "sentenceExplanation": "The workplace was extremely busy and stressful in the days before the due date.",
+    "synonyms": [
+      "frantic",
+      "frenetic",
+      "rushed",
+      "turbulent"
+    ],
+    "antonyms": [
+      "calm",
+      "leisurely",
+      "quiet"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work, travel, and descriptions of stressful activity.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0015",
+    "word": "hedonism",
+    "pronunciation": "/ˈhiːdənɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The pursuit of pleasure as the highest good.",
+    "bengaliMeaning": "সুখবাদ; ইন্দ্রিয়সুখের সাধনা",
+    "detailedExplanation": "Hedonism is a philosophical position as well as a lifestyle criticism. It can be thoughtful, as in Epicurean moderation, or reckless, as in endless indulgence.",
+    "example": "The novel contrasts the hero's hedonism with his sister's disciplined idealism.",
+    "sentenceExplanation": "The book sets the hero's pleasure-seeking life against his sister's principled self-control.",
+    "synonyms": [
+      "sensualism",
+      "indulgence",
+      "epicureanism",
+      "pleasure-seeking"
+    ],
+    "antonyms": [
+      "asceticism",
+      "abstinence",
+      "self-denial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Philosophy, cultural criticism, and lifestyle debate.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0058",
+    "word": "heed",
+    "pronunciation": "/hiːd/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To pay careful attention to advice or a warning.",
+    "bengaliMeaning": "মনোযোগ দেওয়া; গ্রাহ্য করা",
+    "detailedExplanation": "To heed is to take notice of something and act on it. The word is formal and often appears in warnings and lessons.",
+    "example": "The sailors did not heed the storm warning.",
+    "sentenceExplanation": "The crew ignored the alert about dangerous weather.",
+    "synonyms": [
+      "obey",
+      "note",
+      "follow",
+      "observe"
+    ],
+    "antonyms": [
+      "ignore",
+      "disregard",
+      "neglect"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Warnings, advice, and formal instruction.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0059",
+    "word": "heedless",
+    "pronunciation": "/ˈhiːdləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Careless and not paying attention to danger.",
+    "bengaliMeaning": "অমনোযোগী; বেপরোয়া",
+    "detailedExplanation": "A heedless person acts without regard for consequences or warnings. The word often criticises reckless disregard.",
+    "example": "Heedless driving caused the collision.",
+    "sentenceExplanation": "The crash was caused by driving that showed no attention to danger.",
+    "synonyms": [
+      "careless",
+      "reckless",
+      "thoughtless",
+      "inattentive"
+    ],
+    "antonyms": [
+      "careful",
+      "attentive",
+      "mindful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Road safety, criticism, and descriptions of negligence.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0060",
+    "word": "heft",
+    "pronunciation": "/heft/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The weight of something, or to lift it to judge its weight.",
+    "bengaliMeaning": "ওজন; ভারী করে তোলা",
+    "detailedExplanation": "Heft is the sense of weight when something is held, and to heft is to lift it. The word is common in descriptions of tools and physical effort.",
+    "example": "She hefted the bag onto her shoulder.",
+    "sentenceExplanation": "She lifted the heavy bag up onto her shoulder.",
+    "synonyms": [
+      "weight",
+      "lift",
+      "hoist",
+      "heave"
+    ],
+    "antonyms": [
+      "lightness",
+      "drop",
+      "lower"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physical work, tools, and descriptions of weight.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0116",
+    "word": "hefty",
+    "pronunciation": "/ˈhefti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Large, heavy, or substantial in amount.",
+    "bengaliMeaning": "ভারী ও বড়; যথেষ্ট বড়",
+    "detailedExplanation": "Hefty describes something big and weighty, or a considerable amount such as a hefty fee. The word is informal but common in business and everyday speech.",
+    "example": "They charged a hefty deposit for the room.",
+    "sentenceExplanation": "They asked for a large deposit for the room.",
+    "synonyms": [
+      "substantial",
+      "sizeable",
+      "bulky",
+      "considerable"
+    ],
+    "antonyms": [
+      "slight",
+      "small"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Costs, physical size, and informal description.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0016",
+    "word": "hegemony",
+    "pronunciation": "/hɪˈɡeməni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Dominance of one state or group over others.",
+    "bengaliMeaning": "আধিপত্য; নেতৃত্বাধীন প্রভাব",
+    "detailedExplanation": "Hegemony can be military, economic, or cultural. It often implies that the dominant power shapes the rules and assumptions of the whole system, not just that it is stronger.",
+    "example": "The empire's cultural hegemony outlasted its political control.",
+    "sentenceExplanation": "The empire's influence on language and ideas continued after it lost power.",
+    "synonyms": [
+      "dominance",
+      "supremacy",
+      "ascendancy",
+      "leadership"
+    ],
+    "antonyms": [
+      "subordination",
+      "equality",
+      "dependence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "International relations, history, and cultural theory.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0117",
+    "word": "heifer",
+    "pronunciation": "/ˈhefər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A young cow that has not yet had a calf.",
+    "bengaliMeaning": "অপ্রসূত গাভী; তরুণী গরু",
+    "detailedExplanation": "A heifer is a female bovine before her first calving. The term is standard in farming and veterinary writing.",
+    "example": "The farmer kept every heifer for the dairy herd.",
+    "sentenceExplanation": "The farmer kept every young cow for the dairy herd.",
+    "synonyms": [
+      "cow",
+      "calf",
+      "bovine"
+    ],
+    "antonyms": [
+      "bull"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Farming, livestock, and agriculture.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0017",
+    "word": "heinous",
+    "pronunciation": "/ˈheɪnəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Utterly wicked and shocking.",
+    "bengaliMeaning": "জঘন্য; অত্যন্ত নৃশংস",
+    "detailedExplanation": "Heinous is reserved for crimes or acts that provoke moral horror. It is much stronger than 'bad' and is common in legal and journalistic condemnation.",
+    "example": "The court described the attack as a heinous crime against a child.",
+    "sentenceExplanation": "The judges called the attack an extremely evil crime.",
+    "synonyms": [
+      "atrocious",
+      "abominable",
+      "vile",
+      "monstrous"
+    ],
+    "antonyms": [
+      "virtuous",
+      "admirable",
+      "praiseworthy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime reporting, law, and moral condemnation.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0118",
+    "word": "heir",
+    "pronunciation": "/er/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who inherits property or a title.",
+    "bengaliMeaning": "উত্তরাধিকারী",
+    "detailedExplanation": "An heir is someone legally entitled to receive property, money, or a title when another person dies. The word can also mean a successor to a tradition or idea.",
+    "example": "The eldest son was the sole heir to the estate.",
+    "sentenceExplanation": "The oldest son was the only person to inherit the estate.",
+    "synonyms": [
+      "successor",
+      "inheritor",
+      "beneficiary",
+      "legatee"
+    ],
+    "antonyms": [
+      "ancestor"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Inheritance, law, and family lineage.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0119",
+    "word": "heirloom",
+    "pronunciation": "/ˈerluːm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A valuable object passed down through generations.",
+    "bengaliMeaning": "বংশানুক্রমিক সম্পদ",
+    "detailedExplanation": "An heirloom is a treasured possession, such as jewellery or furniture, handed down within a family. It carries sentimental as well as material value.",
+    "example": "The ring is a family heirloom from her grandmother.",
+    "sentenceExplanation": "The ring is a treasured object passed down from her grandmother.",
+    "synonyms": [
+      "keepsake",
+      "relic",
+      "antique",
+      "legacy"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Family history, inheritance, and antiques.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0061",
+    "word": "helter-skelter",
+    "pronunciation": "/ˌheltəˈskeltə/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "In disordered and hurried confusion.",
+    "bengaliMeaning": "এলোমেলো তাড়াহুড়োয়",
+    "detailedExplanation": "Helter-skelter movement is chaotic and without plan. The word is informal and often describes a panicked rush.",
+    "example": "The crowd ran helter-skelter from the square.",
+    "sentenceExplanation": "The people fled the open area in a confused, panicked scramble.",
+    "synonyms": [
+      "chaotically",
+      "haphazardly",
+      "pell-mell",
+      "disorderly"
+    ],
+    "antonyms": [
+      "orderly",
+      "calmly",
+      "methodically"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Emergency description, crowd behaviour, and informal narrative.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0120",
+    "word": "hemisphere",
+    "pronunciation": "/ˈhemɪsfɪr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Half of a sphere, especially half of the Earth.",
+    "bengaliMeaning": "গোলার্ধ",
+    "detailedExplanation": "A hemisphere is one of two halves of a sphere, such as the northern and southern halves of the Earth or the two sides of the brain. The word appears in geography and anatomy.",
+    "example": "Australia lies in the southern hemisphere.",
+    "sentenceExplanation": "Australia is located in the southern half of the Earth.",
+    "synonyms": [
+      "half",
+      "region",
+      "zone",
+      "side"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, anatomy, and global description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0019",
+    "word": "herald",
+    "pronunciation": "/ˈherəld/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To announce or signal the arrival of something.",
+    "bengaliMeaning": "ঘোষণা করা; আগমনের সংকেত দেওয়া",
+    "detailedExplanation": "To herald is to proclaim something important, often before it fully arrives. A herald was once an official messenger, so the word retains a formal, public tone.",
+    "example": "The first snowfall heralded the start of a long winter.",
+    "sentenceExplanation": "The early snow showed that winter was beginning.",
+    "synonyms": [
+      "announce",
+      "proclaim",
+      "signal",
+      "presage"
+    ],
+    "antonyms": [
+      "conceal",
+      "suppress",
+      "follow"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Journalism, history, and literary announcement.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0062",
+    "word": "herculean",
+    "pronunciation": "/ˌhɜːkjuˈliːən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Requiring enormous strength or effort.",
+    "bengaliMeaning": "অতিমানবীয় শক্তি বা পরিশ্রমসাপেক্ষ",
+    "detailedExplanation": "A herculean task is extremely difficult and demands great endurance. The word comes from the mythological hero Hercules.",
+    "example": "Cleaning the site was a herculean effort.",
+    "sentenceExplanation": "Making the area clean required an enormous amount of work.",
+    "synonyms": [
+      "strenuous",
+      "arduous",
+      "colossal",
+      "grueling"
+    ],
+    "antonyms": [
+      "easy",
+      "effortless",
+      "trivial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Projects, sport, and descriptions of immense effort.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0063",
+    "word": "hereditary",
+    "pronunciation": "/həˈredɪtri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Passed from parent to child, or inherited by right.",
+    "bengaliMeaning": "বংশানুক্রমিক; উত্তরাধিকারসূত্রে প্রাপ্ত",
+    "detailedExplanation": "Hereditary traits are transmitted genetically, while hereditary titles pass by family succession. The word is used in biology and political history.",
+    "example": "The disease is hereditary in some families.",
+    "sentenceExplanation": "The illness is passed down from parents to children in certain households.",
+    "synonyms": [
+      "inherited",
+      "inborn",
+      "genetic",
+      "ancestral"
+    ],
+    "antonyms": [
+      "acquired",
+      "environmental",
+      "elected"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, monarchy, and family history.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0018",
+    "word": "heresy",
+    "pronunciation": "/ˈherəsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A belief that contradicts established religious or accepted doctrine.",
+    "bengaliMeaning": "ধর্মবিরোধী মত; প্রচলিত বিশ্বাসের বিরোধিতা",
+    "detailedExplanation": "Heresy originally meant a religious error and now also describes any idea that challenges an orthodoxy. The word implies that an authority treats the deviation as dangerous.",
+    "example": "Suggesting that the theory might be wrong was treated as heresy in the department.",
+    "sentenceExplanation": "Questioning the accepted theory was seen as an unacceptable challenge.",
+    "synonyms": [
+      "unorthodoxy",
+      "dissent",
+      "heterodoxy",
+      "blasphemy"
+    ],
+    "antonyms": [
+      "orthodoxy",
+      "conformity",
+      "doctrine"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, intellectual history, and institutional criticism.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0064",
+    "word": "heretic",
+    "pronunciation": "/ˈherətɪk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who holds beliefs contrary to official doctrine.",
+    "bengaliMeaning": "ধর্মদ্রোহী; প্রচলিত মতবিরোধী",
+    "detailedExplanation": "A heretic challenges established religious or intellectual orthodoxy. The word can be solemn or, in modern use, admiring of independent thinkers.",
+    "example": "The heretic was expelled from the community.",
+    "sentenceExplanation": "The person whose beliefs contradicted official teaching was forced to leave the group.",
+    "synonyms": [
+      "dissenter",
+      "nonconformist",
+      "rebel",
+      "schismatic"
+    ],
+    "antonyms": [
+      "orthodox believer",
+      "conformist",
+      "loyalist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, intellectual history, and dissent.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0020",
+    "word": "hermetic",
+    "pronunciation": "/hɜːˈmetɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Completely sealed; isolated from outside influence.",
+    "bengaliMeaning": "সম্পূর্ণ বদ্ধ; বিচ্ছিন্ন",
+    "detailedExplanation": "Hermetic containers are airtight, and hermetic communities or theories are closed off from outside contact. The word often criticises isolation that prevents fresh input.",
+    "example": "The department had become a hermetic world with its own jargon and rules.",
+    "sentenceExplanation": "The department was so closed off that it developed its own private language and customs.",
+    "synonyms": [
+      "sealed",
+      "airtight",
+      "isolated",
+      "closed"
+    ],
+    "antonyms": [
+      "open",
+      "porous",
+      "connected"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, philosophy, and institutional critique.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0065",
+    "word": "hesitant",
+    "pronunciation": "/ˈhezɪtənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Uncertain and slow to act or decide.",
+    "bengaliMeaning": "দ্বিধাগ্রস্ত; দ্বিধান্বিত",
+    "detailedExplanation": "A hesitant person pauses because of doubt or fear. The word is milder than 'reluctant' and often describes a temporary state.",
+    "example": "She was hesitant about accepting the offer.",
+    "sentenceExplanation": "She was unsure whether she should agree to the proposal.",
+    "synonyms": [
+      "uncertain",
+      "tentative",
+      "reluctant",
+      "unsure"
+    ],
+    "antonyms": [
+      "decisive",
+      "confident",
+      "eager"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Decisions, interviews, and descriptions of doubt.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0021",
+    "word": "heterodox",
+    "pronunciation": "/ˈhetərədɒks/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not conforming to accepted or official beliefs.",
+    "bengaliMeaning": "অপ্রচলিত মতের; প্রচলিত মতবিরোধী",
+    "detailedExplanation": "Heterodox ideas depart from an established orthodoxy, often in economics or religion. The word is more neutral than 'heretical' and can imply valuable originality.",
+    "example": "Her heterodox views on taxation initially puzzled the committee.",
+    "sentenceExplanation": "Her unorthodox ideas about tax surprised the committee at first.",
+    "synonyms": [
+      "unorthodox",
+      "dissenting",
+      "nonconformist",
+      "revisionist"
+    ],
+    "antonyms": [
+      "orthodox",
+      "conventional",
+      "mainstream"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Economics, religion, and intellectual debate.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0066",
+    "word": "heterogeneous",
+    "pronunciation": "/ˌhetərəˈdʒiːniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Consisting of many different kinds.",
+    "bengaliMeaning": "বিভিন্ন উপাদানে গঠিত; বৈচিত্র্যময়",
+    "detailedExplanation": "A heterogeneous group or mixture contains unlike elements. The word is common in science, sociology, and descriptions of diversity.",
+    "example": "The city has a heterogeneous population.",
+    "sentenceExplanation": "The urban area is home to people of many different backgrounds.",
+    "synonyms": [
+      "diverse",
+      "varied",
+      "mixed",
+      "assorted"
+    ],
+    "antonyms": [
+      "homogeneous",
+      "uniform",
+      "identical"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, demography, and descriptions of diversity.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0067",
+    "word": "hew",
+    "pronunciation": "/hjuː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cut or shape with an axe, or to conform to a rule.",
+    "bengaliMeaning": "কুঠার দিয়ে কাটা; আকার দেওয়া",
+    "detailedExplanation": "To hew is to chop wood or stone into shape. In phrases like 'hew to the line', it means to adhere strictly to a principle.",
+    "example": "The workers hewed the stone by hand.",
+    "sentenceExplanation": "The labourers cut and shaped the rock manually.",
+    "synonyms": [
+      "chop",
+      "carve",
+      "cut",
+      "shape"
+    ],
+    "antonyms": [
+      "join",
+      "assemble",
+      "leave"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Craft, construction, and figurative adherence.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0068",
+    "word": "heyday",
+    "pronunciation": "/ˈheɪdeɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The period of greatest success or popularity.",
+    "bengaliMeaning": "সর্বোচ্চ সমৃদ্ধির সময়; গৌরবের যুগ",
+    "detailedExplanation": "The heyday of a person or institution is its most flourishing era. The word is often used nostalgically about the past.",
+    "example": "The resort was in its heyday in the 1920s.",
+    "sentenceExplanation": "The holiday place was at its most successful during the nineteen-twenties.",
+    "synonyms": [
+      "peak",
+      "prime",
+      "zenith",
+      "acme"
+    ],
+    "antonyms": [
+      "decline",
+      "nadir",
+      "twilight"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "History, biography, and cultural nostalgia.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0022",
+    "word": "hiatus",
+    "pronunciation": "/haɪˈeɪtəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A pause or gap in a series of events.",
+    "bengaliMeaning": "বিরতি; সাময়িক ফাঁক",
+    "detailedExplanation": "A hiatus is a break in continuity, whether in a television series, a career, or a conversation. It usually implies that the activity will resume later.",
+    "example": "After a five-year hiatus, the band returned with a new album.",
+    "sentenceExplanation": "The band stopped working for five years and then came back with new music.",
+    "synonyms": [
+      "pause",
+      "break",
+      "interruption",
+      "lacuna"
+    ],
+    "antonyms": [
+      "continuation",
+      "continuity",
+      "resumption"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Media, careers, and formal descriptions of interruption.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0023",
+    "word": "hidebound",
+    "pronunciation": "/ˈhaɪdbaʊnd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Rigidly attached to old ideas and unwilling to change.",
+    "bengaliMeaning": "গোঁড়া; পুরনো মতের প্রতি অন্ধভাবে আসক্ত",
+    "detailedExplanation": "Hidebound describes institutions or people whose thinking has hardened. The word criticises resistance to reform, especially when change is clearly needed.",
+    "example": "The hidebound committee rejected every proposal that threatened tradition.",
+    "sentenceExplanation": "The committee refused all new ideas because it wanted to preserve old customs.",
+    "synonyms": [
+      "conservative",
+      "inflexible",
+      "reactionary",
+      "entrenched"
+    ],
+    "antonyms": [
+      "progressive",
+      "flexible",
+      "open-minded"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of institutions and management.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0069",
+    "word": "hideous",
+    "pronunciation": "/ˈhɪdiəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely ugly or unpleasant.",
+    "bengaliMeaning": "কুৎসিত; ভয়ানক",
+    "detailedExplanation": "Hideous describes something so ugly or shocking that it repels the senses. The word is stronger than 'unattractive'.",
+    "example": "The building was a hideous concrete block.",
+    "sentenceExplanation": "The structure was an extremely ugly mass of concrete.",
+    "synonyms": [
+      "grotesque",
+      "repulsive",
+      "monstrous",
+      "ugly"
+    ],
+    "antonyms": [
+      "beautiful",
+      "attractive",
+      "lovely"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Design criticism, horror, and strong disapproval.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0024",
+    "word": "hierarchy",
+    "pronunciation": "/ˈhaɪərɑːki/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A system in which people or things are ranked by status or authority.",
+    "bengaliMeaning": "ক্রমবিন্যাস; শ্রেণিবিন্যাস",
+    "detailedExplanation": "A hierarchy organises power or importance into levels. The word is neutral in structure but often critical in tone when the ranking seems rigid or unjust.",
+    "example": "The reform aimed to flatten the hierarchy between managers and staff.",
+    "sentenceExplanation": "The change tried to reduce the strict ranking that separated bosses from employees.",
+    "synonyms": [
+      "ranking",
+      "pecking order",
+      "order",
+      "chain of command"
+    ],
+    "antonyms": [
+      "equality",
+      "flat structure",
+      "anarchy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Organisations, society, biology, and systems theory.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0025",
+    "word": "hilarity",
+    "pronunciation": "/hɪˈlærəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Loud and unrestrained laughter.",
+    "bengaliMeaning": "হাসির রোল; আনন্দোচ্ছ্বাস",
+    "detailedExplanation": "Hilarity is the noise and energy of a group finding something very funny. It is more social and boisterous than private amusement.",
+    "example": "The mishap with the microphone caused hilarity among the audience.",
+    "sentenceExplanation": "The microphone accident made the audience laugh loudly.",
+    "synonyms": [
+      "merriment",
+      "mirth",
+      "laughter",
+      "glee"
+    ],
+    "antonyms": [
+      "gloom",
+      "solemnity",
+      "sorrow"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of gatherings, comedy, and social mood.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0070",
+    "word": "hinterland",
+    "pronunciation": "/ˈhɪntəlænd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The remote inland area beyond a coast or city.",
+    "bengaliMeaning": "উপকূল বা শহরের পেছনের প্রত্যন্ত অঞ্চল",
+    "detailedExplanation": "The hinterland is the rural territory that supplies or surrounds a port or urban centre. The word is used in geography and economics.",
+    "example": "Goods from the hinterland reached the port by rail.",
+    "sentenceExplanation": "Products from the inland region arrived at the harbour by train.",
+    "synonyms": [
+      "backcountry",
+      "interior",
+      "outback",
+      "countryside"
+    ],
+    "antonyms": [
+      "coast",
+      "metropolis",
+      "centre"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Geography, trade, and regional planning.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0071",
+    "word": "hireling",
+    "pronunciation": "/ˈhaɪəlɪŋ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who works only for payment, often used with contempt.",
+    "bengaliMeaning": "টাকার বিনিময়ে কাজ করা ব্যক্তি; ভাড়াটে",
+    "detailedExplanation": "A hireling is someone whose loyalty is bought rather than freely given. The word is literary and usually dismissive.",
+    "example": "The pamphlet dismissed the witnesses as hirelings.",
+    "sentenceExplanation": "The leaflet described the people giving evidence as paid servants with no independent judgement.",
+    "synonyms": [
+      "mercenary",
+      "henchman",
+      "lackey",
+      "employee"
+    ],
+    "antonyms": [
+      "volunteer",
+      "idealist",
+      "independent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political polemic, literature, and criticism of loyalty.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0072",
+    "word": "hoard",
+    "pronunciation": "/hɔːd/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To collect and hide a large supply of something.",
+    "bengaliMeaning": "জমিয়ে রাখা; গোপনে সঞ্চয় করা",
+    "detailedExplanation": "To hoard is to accumulate goods, often secretly and beyond need. The word is common in reports of shortages and greed.",
+    "example": "Some families hoarded food during the panic.",
+    "sentenceExplanation": "Certain households stored large amounts of provisions while people were frightened.",
+    "synonyms": [
+      "stockpile",
+      "amass",
+      "stash",
+      "cache"
+    ],
+    "antonyms": [
+      "share",
+      "distribute",
+      "squander"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Shortages, finance, and criticism of greed.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0026",
+    "word": "hoary",
+    "pronunciation": "/ˈhɔːri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Old and familiar to the point of being stale; grey with age.",
+    "bengaliMeaning": "প্রাচীন ও জীর্ণ; পলিতকেশ",
+    "detailedExplanation": "Hoary literally means grey-haired and figuratively means ancient and overfamiliar. A hoary joke is one that has been told so often that it has lost its point.",
+    "example": "The proposal revived a hoary argument about the dangers of street lighting.",
+    "sentenceExplanation": "The proposal brought back an old argument that had been repeated for years.",
+    "synonyms": [
+      "ancient",
+      "trite",
+      "time-worn",
+      "venerable"
+    ],
+    "antonyms": [
+      "fresh",
+      "modern",
+      "novel"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism and descriptions of old customs.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0073",
+    "word": "hoax",
+    "pronunciation": "/həʊks/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A deceptive trick presented as genuine.",
+    "bengaliMeaning": "প্রতারণা; ভুয়া কাণ্ড",
+    "detailedExplanation": "A hoax is a deliberate lie or stunt designed to fool people. The word is common in media reporting and security warnings.",
+    "example": "The bomb warning turned out to be a hoax.",
+    "sentenceExplanation": "The alert about an explosive device proved to be a false trick.",
+    "synonyms": [
+      "deception",
+      "fraud",
+      "prank",
+      "sham"
+    ],
+    "antonyms": [
+      "truth",
+      "genuine warning",
+      "fact"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Media, security, and fraud reporting.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0074",
+    "word": "hobble",
+    "pronunciation": "/ˈhɒbl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To walk with difficulty or to restrict movement.",
+    "bengaliMeaning": "খুঁড়িয়ে চলা; ব্যাহত করা",
+    "detailedExplanation": "To hobble is to limp, or to tie an animal's legs to limit movement. Figuratively, rules can hobble an organisation.",
+    "example": "The injury hobbled him for months.",
+    "sentenceExplanation": "The wound made it difficult for him to walk properly for a long time.",
+    "synonyms": [
+      "limp",
+      "shackle",
+      "restrict",
+      "hamper"
+    ],
+    "antonyms": [
+      "stride",
+      "free",
+      "enable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Injury, animal husbandry, and institutional restriction.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0075",
+    "word": "hogwash",
+    "pronunciation": "/ˈhɒɡwɒʃ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Nonsense or worthless talk.",
+    "bengaliMeaning": "আজেবাজে কথা; অর্থহীন বক্তব্য",
+    "detailedExplanation": "Hogwash is an informal word for ideas that are silly or false. It is often used to dismiss an argument bluntly.",
+    "example": "The claim that the tax would help the poor is hogwash.",
+    "sentenceExplanation": "The assertion that the charge would benefit poorer people is simply nonsense.",
+    "synonyms": [
+      "nonsense",
+      "rubbish",
+      "drivel",
+      "balderdash"
+    ],
+    "antonyms": [
+      "sense",
+      "truth",
+      "wisdom"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political debate, informal criticism, and media comment.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0027",
+    "word": "hollow",
+    "pronunciation": "/ˈhɒləʊ/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Empty inside; lacking real value or sincerity.",
+    "bengaliMeaning": "ফাঁপা; অন্তঃসারশূন্য",
+    "detailedExplanation": "Hollow promises or victories sound impressive but contain nothing substantial. The physical sense of an empty cavity supports the metaphor of emotional or moral emptiness.",
+    "example": "The victory felt hollow because the team had played so badly.",
+    "sentenceExplanation": "Winning did not feel satisfying because their performance had been poor.",
+    "synonyms": [
+      "empty",
+      "meaningless",
+      "insubstantial",
+      "vacuous"
+    ],
+    "antonyms": [
+      "substantial",
+      "sincere",
+      "solid"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Descriptions of promises, victories, and emotions.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0028",
+    "word": "homage",
+    "pronunciation": "/ˈhɒmɪdʒ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Public respect or tribute paid to someone.",
+    "bengaliMeaning": "শ্রদ্ধাঞ্জলি; সম্মান প্রদর্শন",
+    "detailedExplanation": "Homage is a formal acknowledgement of respect, often through art, ceremony, or imitation. It implies admiration rather than mere politeness.",
+    "example": "The film is an homage to the silent comedies of the 1920s.",
+    "sentenceExplanation": "The film pays respectful tribute to old silent comedy films.",
+    "synonyms": [
+      "tribute",
+      "respect",
+      "honour",
+      "obeisance"
+    ],
+    "antonyms": [
+      "insult",
+      "disrespect",
+      "scorn"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Art criticism, ceremonies, and cultural tribute.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0076",
+    "word": "homespun",
+    "pronunciation": "/ˈhəʊmspʌn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Simple and unsophisticated, often in a charming way.",
+    "bengaliMeaning": "সাদামাটা; ঘরে তৈরি",
+    "detailedExplanation": "Homespun wisdom or cloth is plain and made at home rather than refined. The word can praise genuineness or suggest naivety.",
+    "example": "The memoir is full of homespun advice.",
+    "sentenceExplanation": "The life story contains a lot of simple, practical guidance.",
+    "synonyms": [
+      "simple",
+      "unpretentious",
+      "plain",
+      "rustic"
+    ],
+    "antonyms": [
+      "sophisticated",
+      "polished",
+      "elaborate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, lifestyle writing, and descriptions of simplicity.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0029",
+    "word": "homily",
+    "pronunciation": "/ˈhɒməli/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A moralising talk, often long and tedious.",
+    "bengaliMeaning": "নীতিবাক্য; উপদেশমূলক বক্তৃতা",
+    "detailedExplanation": "A homily is a sermon or a piece of moral advice. Outside religion it often carries a critical tone, suggesting a lecture that states the obvious.",
+    "example": "His homily on the virtues of hard work ignored the structural problems.",
+    "sentenceExplanation": "His moral lecture about effort failed to address the real causes of the problem.",
+    "synonyms": [
+      "sermon",
+      "lecture",
+      "moralising",
+      "preachment"
+    ],
+    "antonyms": [
+      "analysis",
+      "dialogue",
+      "praise"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion and criticism of preachy writing.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0030",
+    "word": "homogeneous",
+    "pronunciation": "/ˌhɒməˈdʒiːniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Uniform in composition; made of similar parts.",
+    "bengaliMeaning": "সমজাতীয়; একরকম",
+    "detailedExplanation": "A homogeneous group or substance is the same throughout. The word is neutral in science but can be critical in social contexts, where uniformity may mean a lack of diversity.",
+    "example": "The suburb was socially homogeneous, with almost identical incomes and backgrounds.",
+    "sentenceExplanation": "The neighbourhood had very little variety in wealth or social background.",
+    "synonyms": [
+      "uniform",
+      "consistent",
+      "alike",
+      "monolithic"
+    ],
+    "antonyms": [
+      "heterogeneous",
+      "diverse",
+      "mixed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, demographics, and social analysis.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0077",
+    "word": "hone",
+    "pronunciation": "/həʊn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To sharpen a skill or tool.",
+    "bengaliMeaning": "ধারালো করা; দক্ষতা বাড়ানো",
+    "detailedExplanation": "To hone is to refine something until it is sharp and effective. The word is common in descriptions of practice and training.",
+    "example": "She honed her debating skills at university.",
+    "sentenceExplanation": "She improved and sharpened her ability to argue during her studies.",
+    "synonyms": [
+      "sharpen",
+      "refine",
+      "polish",
+      "whet"
+    ],
+    "antonyms": [
+      "blunt",
+      "dull",
+      "neglect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Training, craft, and professional development.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0078",
+    "word": "honorary",
+    "pronunciation": "/ˈɒnərəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Given as an honour without the usual duties or payment.",
+    "bengaliMeaning": "সম্মানসূচক; বিনা বেতনে প্রদত্ত",
+    "detailedExplanation": "An honorary title or degree is awarded in recognition of achievement rather than earned through normal requirements. The word is common in academia and civic life.",
+    "example": "The scientist received an honorary doctorate.",
+    "sentenceExplanation": "The researcher was given a high academic title as a mark of respect.",
+    "synonyms": [
+      "ceremonial",
+      "titular",
+      "commemorative",
+      "unpaid"
+    ],
+    "antonyms": [
+      "earned",
+      "salaried",
+      "substantive"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Universities, civic awards, and formal titles.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0079",
+    "word": "hoodwink",
+    "pronunciation": "/ˈhʊdwɪŋk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To deceive or trick someone.",
+    "bengaliMeaning": "ঠকানো; চোখে ধুলো দেওয়া",
+    "detailedExplanation": "To hoodwink is to mislead someone so that they accept something false. The word is informal but strong.",
+    "example": "The salesman hoodwinked elderly customers.",
+    "sentenceExplanation": "The seller deceived older buyers into believing false claims.",
+    "synonyms": [
+      "deceive",
+      "dupe",
+      "trick",
+      "mislead"
+    ],
+    "antonyms": [
+      "enlighten",
+      "inform",
+      "undeceive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fraud, politics, and informal criticism.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0080",
+    "word": "horde",
+    "pronunciation": "/hɔːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large, moving crowd.",
+    "bengaliMeaning": "বিশাল জনতা; দল",
+    "detailedExplanation": "A horde is a great number of people or animals moving together, often in a way that feels overwhelming. The word can sound threatening.",
+    "example": "A horde of tourists filled the square.",
+    "sentenceExplanation": "A very large crowd of visitors packed the open space.",
+    "synonyms": [
+      "crowd",
+      "multitude",
+      "swarm",
+      "throng"
+    ],
+    "antonyms": [
+      "individual",
+      "handful",
+      "trickle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crowd description, travel, and historical narrative.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0081",
+    "word": "horrendous",
+    "pronunciation": "/hɒˈrendəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely unpleasant or shocking.",
+    "bengaliMeaning": "ভয়ানক; ভয়ংকর খারাপ",
+    "detailedExplanation": "Horrendous describes something dreadful in quality or effect. The word is stronger than 'bad' and common in informal complaints.",
+    "example": "The traffic was horrendous this morning.",
+    "sentenceExplanation": "The movement of vehicles was extremely bad earlier today.",
+    "synonyms": [
+      "dreadful",
+      "appalling",
+      "terrible",
+      "atrocious"
+    ],
+    "antonyms": [
+      "wonderful",
+      "excellent",
+      "pleasant"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, conditions, and strong informal criticism.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0082",
+    "word": "horrific",
+    "pronunciation": "/həˈrɪfɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing horror and shock.",
+    "bengaliMeaning": "ভয়ংকর; আতঙ্কজনক",
+    "detailedExplanation": "A horrific event is deeply shocking and frightening. The word is common in disaster and crime reporting.",
+    "example": "The survivors described horrific scenes.",
+    "sentenceExplanation": "The people who lived through it described sights that were deeply shocking.",
+    "synonyms": [
+      "appalling",
+      "ghastly",
+      "terrifying",
+      "gruesome"
+    ],
+    "antonyms": [
+      "comforting",
+      "pleasant",
+      "reassuring"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Disaster, crime, and descriptions of shock.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0083",
+    "word": "hortatory",
+    "pronunciation": "/ˈhɔːtətri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Urging or encouraging a course of action.",
+    "bengaliMeaning": "উৎসাহদায়ক; উপদেশমূলক",
+    "detailedExplanation": "Hortatory speech urges people to act or adopt a belief. The word is formal and common in rhetorical analysis.",
+    "example": "The sermon was hortatory rather than reflective.",
+    "sentenceExplanation": "The religious talk was intended to urge action rather than to encourage quiet thought.",
+    "synonyms": [
+      "encouraging",
+      "exhortatory",
+      "persuasive",
+      "admonitory"
+    ],
+    "antonyms": [
+      "descriptive",
+      "neutral",
+      "discouraging"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Rhetoric, sermons, and political speech.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0084",
+    "word": "hospitable",
+    "pronunciation": "/hɒˈspɪtəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Friendly and generous to guests.",
+    "bengaliMeaning": "অতিথিপরায়ণ; আন্তরিক",
+    "detailedExplanation": "A hospitable person or place welcomes visitors warmly. The word can also describe an environment that supports growth.",
+    "example": "The villagers were hospitable to the stranded travellers.",
+    "sentenceExplanation": "The local people treated the stuck visitors in a warm and generous way.",
+    "synonyms": [
+      "welcoming",
+      "cordial",
+      "generous",
+      "friendly"
+    ],
+    "antonyms": [
+      "inhospitable",
+      "unwelcoming",
+      "hostile"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, community life, and descriptions of welcome.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0085",
+    "word": "hostility",
+    "pronunciation": "/hɒˈstɪləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Unfriendly or aggressive opposition.",
+    "bengaliMeaning": "শত্রুতা; বৈরিতা",
+    "detailedExplanation": "Hostility is open antagonism, whether in attitude or action. The word can describe personal dislike or military conflict.",
+    "example": "His proposal met with hostility from the board.",
+    "sentenceExplanation": "The directors responded to his suggestion with strong opposition.",
+    "synonyms": [
+      "antagonism",
+      "enmity",
+      "aggression",
+      "opposition"
+    ],
+    "antonyms": [
+      "friendliness",
+      "support",
+      "goodwill"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, workplace conflict, and international relations.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0086",
+    "word": "hover",
+    "pronunciation": "/ˈhɒvə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To remain suspended in one place or linger nearby.",
+    "bengaliMeaning": "বাতাসে ভেসে থাকা; কাছে ঘোরাঘুরি করা",
+    "detailedExplanation": "A bird or aircraft hovers by staying in one position in the air. A person can hover nearby in an anxious or watchful way.",
+    "example": "A helicopter hovered above the rescue site.",
+    "sentenceExplanation": "An aircraft stayed in the air over the place where people were being saved.",
+    "synonyms": [
+      "float",
+      "linger",
+      "loiter",
+      "hang"
+    ],
+    "antonyms": [
+      "land",
+      "settle",
+      "depart"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Aviation, nature, and descriptions of waiting nearby.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0031",
+    "word": "hubris",
+    "pronunciation": "/ˈhjuːbrɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive pride that leads to downfall.",
+    "bengaliMeaning": "অহংকার; দর্প",
+    "detailedExplanation": "Hubris is the arrogance of someone who overestimates their power and ignores limits. In Greek tragedy it is the flaw that invites divine punishment.",
+    "example": "The company's hubris led it to ignore repeated warnings from engineers.",
+    "sentenceExplanation": "The company was so arrogant that it dismissed the engineers' warnings.",
+    "synonyms": [
+      "arrogance",
+      "presumption",
+      "conceit",
+      "overconfidence"
+    ],
+    "antonyms": [
+      "humility",
+      "modesty",
+      "self-awareness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, politics, and business analysis.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0087",
+    "word": "humane",
+    "pronunciation": "/hjuːˈmeɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing compassion and kindness.",
+    "bengaliMeaning": "মানবিক; সহানুভূতিশীল",
+    "detailedExplanation": "Humane treatment is considerate and avoids unnecessary suffering. The word is common in debates about animals, prisoners, and refugees.",
+    "example": "The charity demanded humane conditions for detainees.",
+    "sentenceExplanation": "The organisation called for compassionate and decent treatment of people held in custody.",
+    "synonyms": [
+      "compassionate",
+      "kind",
+      "merciful",
+      "civilised"
+    ],
+    "antonyms": [
+      "cruel",
+      "brutal",
+      "inhumane"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Human rights, animal welfare, and ethical policy.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0088",
+    "word": "humdrum",
+    "pronunciation": "/ˈhʌmdrʌm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Dull and lacking variety.",
+    "bengaliMeaning": "একঘেয়ে; নীরস",
+    "detailedExplanation": "A humdrum life or task is monotonous and unexciting. The word is mildly critical but often sympathetic.",
+    "example": "He escaped a humdrum office job to travel.",
+    "sentenceExplanation": "He left a boring, repetitive workplace role in order to see the world.",
+    "synonyms": [
+      "mundane",
+      "tedious",
+      "monotonous",
+      "drab"
+    ],
+    "antonyms": [
+      "exciting",
+      "varied",
+      "stimulating"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Work, lifestyle, and descriptions of routine.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0089",
+    "word": "humiliate",
+    "pronunciation": "/hjuːˈmɪlieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone feel ashamed or foolish.",
+    "bengaliMeaning": "অপমানিত করা; লজ্জা দেওয়া",
+    "detailedExplanation": "To humiliate is to damage someone's dignity, often in front of others. The word is stronger than 'embarrass'.",
+    "example": "The coach humiliated the player in front of the team.",
+    "sentenceExplanation": "The trainer made the sportsman feel deeply ashamed while the others watched.",
+    "synonyms": [
+      "shame",
+      "mortify",
+      "degrade",
+      "embarrass"
+    ],
+    "antonyms": [
+      "honour",
+      "respect",
+      "dignify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Bullying, discipline, and descriptions of public shame.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0032",
+    "word": "humility",
+    "pronunciation": "/hjuːˈmɪləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A modest view of one's own importance.",
+    "bengaliMeaning": "বিনয়; নম্রতা",
+    "detailedExplanation": "Humility is not self-doubt but an accurate sense of one's limits. It is often praised in leaders because it allows them to listen and learn.",
+    "example": "Her humility made it easy for junior colleagues to raise objections.",
+    "sentenceExplanation": "Because she did not act superior, younger colleagues felt comfortable disagreeing with her.",
+    "synonyms": [
+      "modesty",
+      "meekness",
+      "unpretentiousness",
+      "diffidence"
+    ],
+    "antonyms": [
+      "arrogance",
+      "hubris",
+      "vanity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Leadership, ethics, and personal character.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0090",
+    "word": "hurdle",
+    "pronunciation": "/ˈhɜːdl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An obstacle to be overcome.",
+    "bengaliMeaning": "বাধা; প্রতিবন্ধকতা",
+    "detailedExplanation": "A hurdle is literally a frame to jump over in racing and figuratively a difficulty in progress. The word is common in project and policy discussion.",
+    "example": "Funding remains the biggest hurdle.",
+    "sentenceExplanation": "Obtaining money is still the largest obstacle.",
+    "synonyms": [
+      "obstacle",
+      "barrier",
+      "impediment",
+      "difficulty"
+    ],
+    "antonyms": [
+      "aid",
+      "advantage",
+      "clear path"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Projects, sport, and problem-solving.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0091",
+    "word": "hurl",
+    "pronunciation": "/hɜːl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To throw something with great force.",
+    "bengaliMeaning": "জোরে ছুড়ে মারা",
+    "detailedExplanation": "To hurl is to throw violently, often in anger. The word can also describe shouting abuse.",
+    "example": "Protesters hurled stones at the barrier.",
+    "sentenceExplanation": "The demonstrators threw rocks forcefully at the fence.",
+    "synonyms": [
+      "fling",
+      "throw",
+      "pitch",
+      "cast"
+    ],
+    "antonyms": [
+      "catch",
+      "hold",
+      "place"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Protest, sport, and descriptions of violent throwing.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0033",
+    "word": "husband",
+    "pronunciation": "/ˈhʌzbənd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To use resources carefully and economically.",
+    "bengaliMeaning": "সাশ্রয় করা; মিতব্যয়ীভাবে ব্যবহার করা",
+    "detailedExplanation": "To husband resources is to manage them prudently so they last. The verb has nothing to do with marriage and is common in formal writing about money, energy, and time.",
+    "example": "The team husbanded its limited budget until the final stage of the project.",
+    "sentenceExplanation": "The team used its small budget carefully so it would last until the end.",
+    "synonyms": [
+      "conserve",
+      "economise",
+      "ration",
+      "manage"
+    ],
+    "antonyms": [
+      "squander",
+      "waste",
+      "exhaust"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Finance, resource management, and formal prose.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0092",
+    "word": "hushed",
+    "pronunciation": "/hʌʃt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Quiet and subdued.",
+    "bengaliMeaning": "শান্ত; নীরব",
+    "detailedExplanation": "A hushed room or voice is deliberately quiet, often out of respect or secrecy. The word suggests an atmosphere of restraint.",
+    "example": "The audience waited in hushed silence.",
+    "sentenceExplanation": "The spectators waited without making any noise.",
+    "synonyms": [
+      "quiet",
+      "muted",
+      "soft",
+      "silent"
+    ],
+    "antonyms": [
+      "loud",
+      "noisy",
+      "boisterous"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Ceremonies, libraries, and descriptions of atmosphere.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0093",
+    "word": "hustle",
+    "pronunciation": "/ˈhʌsl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move hurriedly or to push someone roughly.",
+    "bengaliMeaning": "তাড়াহুড়ো করা; ধাক্কা দিয়ে সরানো",
+    "detailedExplanation": "To hustle is to act with urgent energy or to force someone along. The word can also describe energetic, sometimes dubious, money-making.",
+    "example": "The guards hustled the visitors out of the hall.",
+    "sentenceExplanation": "The security staff quickly and roughly moved the guests out of the room.",
+    "synonyms": [
+      "rush",
+      "bustle",
+      "shove",
+      "hurry"
+    ],
+    "antonyms": [
+      "dawdle",
+      "linger",
+      "slow"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crowds, work, and descriptions of hurried movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0034",
+    "word": "hybrid",
+    "pronunciation": "/ˈhaɪbrɪd/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "Something made by combining two different elements.",
+    "bengaliMeaning": "সংকর; মিশ্র",
+    "detailedExplanation": "A hybrid combines features of two sources, whether a plant, a car, or a genre. The word is usually neutral and often positive, suggesting the strengths of both parents.",
+    "example": "The course is a hybrid of online lectures and weekly seminars.",
+    "sentenceExplanation": "The course mixes internet teaching with regular in-person classes.",
+    "synonyms": [
+      "mixture",
+      "crossbreed",
+      "blend",
+      "composite"
+    ],
+    "antonyms": [
+      "purebred",
+      "uniform",
+      "single-source"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Biology, technology, education, and art.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0035",
+    "word": "hyperbole",
+    "pronunciation": "/haɪˈpɜːbəli/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Deliberate exaggeration used for effect.",
+    "bengaliMeaning": "অতিশয়োক্তি; অতিরঞ্জন",
+    "detailedExplanation": "Hyperbole is not meant to be taken literally; it is a rhetorical device that intensifies a point. 'I've told you a million times' is a familiar example.",
+    "example": "The advertisement's claim that the pen would change your life was pure hyperbole.",
+    "sentenceExplanation": "The ad exaggerated the pen's importance far beyond reality.",
+    "synonyms": [
+      "exaggeration",
+      "overstatement",
+      "embellishment",
+      "magnification"
+    ],
+    "antonyms": [
+      "understatement",
+      "literalness",
+      "accuracy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Rhetoric, advertising, and literary analysis.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0094",
+    "word": "hypochondria",
+    "pronunciation": "/ˌhaɪpəˈkɒndriə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive anxiety about having a serious illness.",
+    "bengaliMeaning": "অতিরিক্ত রোগভীতির মানসিকতা",
+    "detailedExplanation": "Hypochondria is persistent worry about illness despite reassurance or lack of evidence. The word is used in medicine and everyday criticism.",
+    "example": "His constant checking of symptoms suggested hypochondria.",
+    "sentenceExplanation": "The fact that he repeatedly examined signs of sickness indicated excessive health anxiety.",
+    "synonyms": [
+      "health anxiety",
+      "illness obsession",
+      "somatisation",
+      "neurosis"
+    ],
+    "antonyms": [
+      "reassurance",
+      "indifference",
+      "well-being"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, psychology, and descriptions of health anxiety.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0036",
+    "word": "hypocritical",
+    "pronunciation": "/ˌhɪpəˈkrɪtɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Pretending to have moral standards that one does not actually follow.",
+    "bengaliMeaning": "ভণ্ডামিপূর্ণ; নিজের উপদেশ নিজে না মানা",
+    "detailedExplanation": "Hypocritical behaviour criticises others for faults the speaker also has. The word targets inconsistency between public principles and private conduct.",
+    "example": "It seemed hypocritical to preach thrift while spending lavishly on parties.",
+    "sentenceExplanation": "Telling others to save money while spending wildly looked insincere.",
+    "synonyms": [
+      "insincere",
+      "two-faced",
+      "sanctimonious",
+      "duplicitous"
+    ],
+    "antonyms": [
+      "sincere",
+      "consistent",
+      "authentic"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Moral criticism, politics, and personal conduct.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0037",
+    "word": "hypothesis",
+    "pronunciation": "/haɪˈpɒθəsɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A proposed explanation that can be tested.",
+    "bengaliMeaning": "প্রকল্প; পরীক্ষণীয় অনুমান",
+    "detailedExplanation": "A hypothesis is a disciplined guess, not a settled fact. It must be stated in a way that evidence could support or refute.",
+    "example": "The hypothesis predicted that warmer water would speed up the reaction.",
+    "sentenceExplanation": "The proposed explanation said the reaction would go faster in warmer water, which could be tested.",
+    "synonyms": [
+      "theory",
+      "proposition",
+      "conjecture",
+      "premise"
+    ],
+    "antonyms": [
+      "fact",
+      "conclusion",
+      "certainty"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Science, research, and academic argument.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0095",
+    "word": "hysteria",
+    "pronunciation": "/hɪˈstɪəriə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Uncontrolled excitement or fear in a group or person.",
+    "bengaliMeaning": "উন্মাদনা; আতঙ্কজনিত উত্তেজনা",
+    "detailedExplanation": "Hysteria is wild emotional reaction that spreads and overwhelms reason. The word is often used critically of media panics and crowds.",
+    "example": "The rumour caused hysteria in the village.",
+    "sentenceExplanation": "The false story produced wild fear among the local people.",
+    "synonyms": [
+      "panic",
+      "frenzy",
+      "madness",
+      "agitation"
+    ],
+    "antonyms": [
+      "calm",
+      "composure",
+      "rationality"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Media panics, crowd behaviour, and psychology.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

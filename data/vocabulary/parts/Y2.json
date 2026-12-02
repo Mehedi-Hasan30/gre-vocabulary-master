@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "w-y-0016",
+    "word": "yaw",
+    "pronunciation": "/jɔː/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To swing unsteadily off a straight course, especially of a ship or aircraft.",
+    "bengaliMeaning": "পথ থেকে বিচ্যুত হয়ে দুলে ওঠা (জাহাজ বা বিমানের)",
+    "detailedExplanation": "To yaw is to turn briefly away from a set course, usually because of wind or faulty steering. Ships and aircraft yaw around a vertical axis, unlike pitch and roll, which tilt the nose or the wings.",
+    "example": "The aircraft began to yaw sharply in the crosswind.",
+    "sentenceExplanation": "The plane started swinging off its course in the side wind.",
+    "synonyms": [
+      "veer",
+      "swerve",
+      "deviate",
+      "turn"
+    ],
+    "antonyms": [
+      "straighten"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Aviation, sailing, and any vehicle that drifts off course.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0017",
+    "word": "yawl",
+    "pronunciation": "/jɔːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small sailing boat with two masts, the rear one set far back.",
+    "bengaliMeaning": "দুই মাস্তুলের ছোট পালতোলা নৌকা",
+    "detailedExplanation": "A yawl is a fore-and-aft rigged sailboat whose mizzen mast stands behind the rudder post. Sailors value the rig for balance and easy handling in rough coastal water.",
+    "example": "The yawl rocked gently at its mooring.",
+    "sentenceExplanation": "The small two-masted sailboat swayed softly where it was tied up.",
+    "synonyms": [
+      "ketch",
+      "sloop",
+      "boat",
+      "vessel"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Sailing, traditional boat design, and coastal waters.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0018",
+    "word": "yawn",
+    "pronunciation": "/jɔːn/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To open the mouth wide and breathe in deeply, usually from tiredness or boredom.",
+    "bengaliMeaning": "হাই তোলা; ক্লান্তি বা একঘেয়েমিতে মুখ প্রশস্ত করা",
+    "detailedExplanation": "A yawn is an involuntary opening of the mouth followed by a deep breath, common when a person is tired or bored. The word can also describe something opening wide, such as a chasm.",
+    "example": "She tried to hide a yawn behind her hand.",
+    "sentenceExplanation": "She attempted to cover the open-mouthed breath of tiredness with her hand.",
+    "synonyms": [
+      "gape",
+      "oscitate",
+      "drowse"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday tiredness, long lectures, and body language.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0019",
+    "word": "yawp",
+    "pronunciation": "/jɔːp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To make a loud, harsh cry, or to talk noisily and foolishly.",
+    "bengaliMeaning": "কর্কশ চিৎকার করা; উচ্চৈঃস্বরে অর্থহীন কথা বলা",
+    "detailedExplanation": "To yawp is to utter a rough, braying sound or to speak loudly without much sense. The word is informal and often carries mild contempt for noisy, empty talk.",
+    "example": "The gulls yawp above the fishing boats at dawn.",
+    "sentenceExplanation": "The seabirds cry loudly over the boats early in the morning.",
+    "synonyms": [
+      "bawl",
+      "bellow",
+      "squawk",
+      "clamor"
+    ],
+    "antonyms": [
+      "whisper",
+      "murmur"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Noisy birds, raucous speech, and informal description.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0020",
+    "word": "yea",
+    "pronunciation": "/jeɪ/",
+    "partOfSpeech": [
+      "adverb",
+      "noun"
+    ],
+    "englishMeaning": "An affirmative vote, or a formal way of saying yes.",
+    "bengaliMeaning": "হ্যাঁ; সম্মতিসূচক ভোট",
+    "detailedExplanation": "Yea is an older form of yes, still used when votes are counted aloud in assemblies. It survives in the phrase 'yea or nay' and in deliberately archaic writing.",
+    "example": "The clerk recorded every yea and nay in the ledger.",
+    "sentenceExplanation": "The official wrote down each vote for and against in the record book.",
+    "synonyms": [
+      "aye",
+      "yes",
+      "indeed",
+      "truly"
+    ],
+    "antonyms": [
+      "nay",
+      "no"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Legislative voting, formal debate, and archaic prose.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0021",
+    "word": "yearling",
+    "pronunciation": "/ˈjɪəlɪŋ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An animal that is between one and two years old.",
+    "bengaliMeaning": "এক থেকে দুই বছর বয়সি তরুণ পশু",
+    "detailedExplanation": "A yearling is a young animal in its second year, a term used mostly for horses, cattle, and deer. Breeders use it to describe growth and readiness for training.",
+    "example": "The yearling followed its mother across the paddock.",
+    "sentenceExplanation": "The young one-year-old animal walked behind its mother across the field.",
+    "synonyms": [
+      "fledgling",
+      "weanling",
+      "stripling"
+    ],
+    "antonyms": [
+      "adult",
+      "veteran"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Farming, horse breeding, and animal husbandry.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0022",
+    "word": "yearlong",
+    "pronunciation": "/ˈjɪəlɒŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Continuing for a whole year.",
+    "bengaliMeaning": "এক বছরব্যাপী; সারা বছর ধরে চলা",
+    "detailedExplanation": "Yearlong describes something that lasts an entire year, such as a study, a contract, or a celebration. It stresses continuous duration rather than repetition, unlike yearly.",
+    "example": "They finished a yearlong survey of the river basin.",
+    "sentenceExplanation": "They completed a study of the river area that went on for a full year.",
+    "synonyms": [
+      "twelve-month",
+      "annual",
+      "protracted"
+    ],
+    "antonyms": [
+      "brief",
+      "momentary"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Research projects, contracts, and extended programs.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0023",
+    "word": "yearbook",
+    "pronunciation": "/ˈjɪəbʊk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An annual publication that records the events and people of a year.",
+    "bengaliMeaning": "বার্ষিকী; বছরের ঘটনা ও সদস্যদের সংকলন",
+    "detailedExplanation": "A yearbook is a book issued once a year, most often by a school, containing photographs, events, and tributes. The word can also mean a reference volume updated annually.",
+    "example": "Her photograph appeared in the school yearbook.",
+    "sentenceExplanation": "Her picture was printed in the yearly record book of the school.",
+    "synonyms": [
+      "annual",
+      "almanac",
+      "chronicle",
+      "register"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Schools, institutions, and annual records.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0024",
+    "word": "yearly",
+    "pronunciation": "/ˈjɪəli/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "Happening once a year, or calculated over a year.",
+    "bengaliMeaning": "বার্ষিক; বছরে একবার ঘটে এমন",
+    "detailedExplanation": "Yearly means occurring once each year or covering a period of one year. It works as both adjective and adverb, as in a yearly report or a fee paid yearly.",
+    "example": "The club holds a yearly meeting in June.",
+    "sentenceExplanation": "The club gathers once every year, in June.",
+    "synonyms": [
+      "annual",
+      "annually",
+      "per annum"
+    ],
+    "antonyms": [
+      "daily",
+      "monthly"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Schedules, reports, and recurring events.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0025",
+    "word": "yeast",
+    "pronunciation": "/jiːst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A microscopic fungus used to make bread rise and to ferment drinks.",
+    "bengaliMeaning": "ঈস্ট; রুটি ফোলাতে ও পানীয় গাঁজন করতে ব্যবহৃত ছত্রাক",
+    "detailedExplanation": "Yeast is a single-celled fungus that feeds on sugar and releases carbon dioxide and alcohol. Bakers use it to raise dough, and brewers use it to ferment beer and wine.",
+    "example": "The dough rose slowly as the yeast fed on the sugar.",
+    "sentenceExplanation": "The mixture swelled gradually while the fungus consumed the sugar.",
+    "synonyms": [
+      "leaven",
+      "ferment",
+      "fungus"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Baking, brewing, and microbiology.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0026",
+    "word": "yeasty",
+    "pronunciation": "/ˈjiːsti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Smelling or tasting of yeast, or full of restless energy.",
+    "bengaliMeaning": "ঈস্টের গন্ধযুক্ত; অস্থির উদ্দীপনায় ভরা",
+    "detailedExplanation": "Yeasty literally describes the smell of fermenting dough or beer. Figuratively it suggests something bubbling with energy, change, or unrest, like a yeasty political mood.",
+    "example": "The kitchen had a warm, yeasty smell before dawn.",
+    "sentenceExplanation": "The kitchen smelled warmly of fermenting dough early in the morning.",
+    "synonyms": [
+      "fermented",
+      "frothy",
+      "bubbly",
+      "fermenting"
+    ],
+    "antonyms": [
+      "sterile",
+      "flat"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Baking, brewing, and figurative descriptions of ferment.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0027",
+    "word": "yell",
+    "pronunciation": "/jel/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To shout loudly, or a loud cry.",
+    "bengaliMeaning": "চিৎকার করা; উচ্চস্বরে চিৎকার",
+    "detailedExplanation": "To yell is to raise the voice sharply, often from anger, fear, or the need to be heard. As a noun it names the shout itself, and it is less formal than 'exclaim'.",
+    "example": "He had to yell to be heard over the engine.",
+    "sentenceExplanation": "He needed to shout so that his voice carried above the motor.",
+    "synonyms": [
+      "shout",
+      "scream",
+      "holler",
+      "bellow"
+    ],
+    "antonyms": [
+      "whisper",
+      "murmur"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Emergencies, crowds, and emotional outbursts.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0028",
+    "word": "yellow",
+    "pronunciation": "/ˈjeləʊ/",
+    "partOfSpeech": [
+      "adjective",
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The colour of ripe lemons, or cowardly in informal use.",
+    "bengaliMeaning": "হলুদ রং; অপ্রাতিষ্ঠানিক অর্থে ভীরু",
+    "detailedExplanation": "Yellow names the bright colour between green and orange, as of sunflowers and egg yolks. Informally it can mean cowardly, a sense best avoided in formal writing.",
+    "example": "The fields turned yellow in early autumn.",
+    "sentenceExplanation": "The open land became golden in the first weeks of fall.",
+    "synonyms": [
+      "golden",
+      "amber",
+      "flaxen"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Colour description, nature writing, and informal insult.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0029",
+    "word": "yeomanly",
+    "pronunciation": "/ˈjəʊmənli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sturdy, honest, and dependable, in the manner of a yeoman.",
+    "bengaliMeaning": "কৃষকের মতো বলিষ্ঠ, সৎ ও নির্ভরযোগ্য",
+    "detailedExplanation": "Yeomanly describes the solid, unpretentious virtues once associated with a yeoman farmer: hard work, honesty, and reliability. It is a formal word of praise for steady character.",
+    "example": "She answered the accusation with yeomanly directness.",
+    "sentenceExplanation": "She replied to the charge with plain, sturdy honesty.",
+    "synonyms": [
+      "sturdy",
+      "dependable",
+      "honest",
+      "solid"
+    ],
+    "antonyms": [
+      "feckless",
+      "unreliable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Character praise in formal, historical, or literary prose.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0030",
+    "word": "yesterday",
+    "pronunciation": "/ˈjestədeɪ/",
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "englishMeaning": "The day before today.",
+    "bengaliMeaning": "গতকাল",
+    "detailedExplanation": "Yesterday means the day immediately before today, and by extension the recent past. It can be a noun or an adverb, as in 'yesterday's news' or 'she left yesterday'.",
+    "example": "The letter arrived yesterday, long after it was sent.",
+    "sentenceExplanation": "The letter came a day ago, well after it had been posted.",
+    "synonyms": [
+      "the day before",
+      "the recent past",
+      "formerly"
+    ],
+    "antonyms": [
+      "tomorrow",
+      "today"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday time references and discussion of the recent past.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0031",
+    "word": "yet",
+    "pronunciation": "/jet/",
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "englishMeaning": "Up to now, or nevertheless.",
+    "bengaliMeaning": "এখনো; তবুও",
+    "detailedExplanation": "Yet can mark something still expected, as in 'not yet', or introduce a contrast, as in 'cheap yet durable'. Both senses are common in formal argument and in narrative.",
+    "example": "The results are not yet conclusive.",
+    "sentenceExplanation": "The findings are still not clear enough to decide.",
+    "synonyms": [
+      "still",
+      "however",
+      "nevertheless",
+      "so far"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Academic writing, contrast, and statements about time.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0032",
+    "word": "yew",
+    "pronunciation": "/juː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A slow-growing evergreen tree with dark needles and red berries.",
+    "bengaliMeaning": "ইউ গাছ; চিরসবুজ কনিফার",
+    "detailedExplanation": "The yew is a long-lived evergreen conifer with flat dark needles and bright red arils. Its wood is dense and elastic, once prized for longbows, while its foliage is toxic.",
+    "example": "An old yew cast deep shade over the churchyard.",
+    "sentenceExplanation": "A very old evergreen tree threw heavy shadow across the burial ground.",
+    "synonyms": [
+      "conifer",
+      "evergreen",
+      "tree"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Botany, churchyards, and traditional woodcraft.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0033",
+    "word": "yacht",
+    "pronunciation": "/jɒt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A boat used for racing or pleasure cruising.",
+    "bengaliMeaning": "প্রমোদ বা দৌড় প্রতিযোগিতার নৌকা; ইয়ট",
+    "detailedExplanation": "A yacht is a light, fast vessel kept for sport or leisure rather than commerce. The word can be a noun or, informally, a verb meaning to sail or race such a boat.",
+    "example": "They moored the yacht beside the harbour wall.",
+    "sentenceExplanation": "They tied the pleasure boat next to the wall of the port.",
+    "synonyms": [
+      "sloop",
+      "cruiser",
+      "boat",
+      "vessel"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Sailing, tourism, and wealthy leisure.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0034",
+    "word": "yak",
+    "pronunciation": "/jæk/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A large long-haired ox of the Himalayas, or to chatter at length.",
+    "bengaliMeaning": "হিমালয়ের লম্বা লোমের গরু; দীর্ঘক্ষণ বকবক করা",
+    "detailedExplanation": "A yak is a shaggy Himalayan ox used as a pack animal. Informally, to yak means to talk on and on, a sense that suits the animal's low, continuous grumbling.",
+    "example": "The yak carried supplies across the high pass.",
+    "sentenceExplanation": "The shaggy mountain ox transported goods over the mountain route.",
+    "synonyms": [
+      "ox",
+      "bovine",
+      "prattle"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Himalayan travel, agriculture, and informal talk.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0035",
+    "word": "yam",
+    "pronunciation": "/jæm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A starchy tuber eaten as a vegetable, or the sweet potato in American use.",
+    "bengaliMeaning": "ইয়াম; মিষ্টি আলুর মতো কন্দ",
+    "detailedExplanation": "A yam is the edible root of a tropical vine, widely eaten in Africa and Asia. In North America the word is often used for the sweet potato, which is botanically different.",
+    "example": "She roasted the yam with pepper and oil.",
+    "sentenceExplanation": "She cooked the starchy root in an oven with spice and fat.",
+    "synonyms": [
+      "tuber",
+      "sweet potato",
+      "root"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Food, agriculture, and regional cooking.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0036",
+    "word": "yard",
+    "pronunciation": "/jɑːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A unit of length of three feet, or an enclosed area beside a building.",
+    "bengaliMeaning": "গজ (তিন ফুট); বাড়ির পাশের আঙিনা",
+    "detailedExplanation": "A yard is a measure of about ninety centimetres, used in imperial systems for cloth and distance. It also means an enclosed plot beside a house or around a worksite.",
+    "example": "The fabric shop sold linen by the yard.",
+    "sentenceExplanation": "The cloth store measured out linen in units of three feet.",
+    "synonyms": [
+      "courtyard",
+      "enclosure",
+      "garden"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Measurement, building, and household description.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0037",
+    "word": "yarn",
+    "pronunciation": "/jɑːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Spun thread used for knitting, or a long, exaggerated story.",
+    "bengaliMeaning": "সুতা; দীর্ঘ ও বাড়িয়ে বলা গল্প",
+    "detailedExplanation": "Yarn is fibre twisted into a strand for knitting or weaving. Informally it also means a long, often embellished tale, as in the phrase 'spinning a yarn'.",
+    "example": "He spun a lively yarn about the shipwreck.",
+    "sentenceExplanation": "He told an entertaining invented story about the sinking ship.",
+    "synonyms": [
+      "thread",
+      "fibre",
+      "tale",
+      "story"
+    ],
+    "antonyms": [
+      "fact",
+      "truth"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Textiles, storytelling, and informal conversation.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0038",
+    "word": "yarrow",
+    "pronunciation": "/ˈjærəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A common plant with feathery leaves and flat clusters of small white flowers.",
+    "bengaliMeaning": "শ্বেতপুষ্পী ঔষধি গাছ; ইয়ারো",
+    "detailedExplanation": "Yarrow is a hardy herb with finely divided leaves and dense white flower heads. It grows in meadows, has a bitter scent, and has long been used in folk medicine.",
+    "example": "Yarrow grew thickly along the meadow path.",
+    "sentenceExplanation": "The white-flowered herb spread densely beside the field track.",
+    "synonyms": [
+      "milfoil",
+      "herb",
+      "wildflower"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, wildflower meadows, and herbal medicine.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0039",
+    "word": "yaws",
+    "pronunciation": "/jɔːz/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A chronic tropical skin disease caused by a bacterium.",
+    "bengaliMeaning": "গ্রীষ্মমণ্ডলীয় ত্বকব্যাধি; ইয়জ",
+    "detailedExplanation": "Yaws is a neglected tropical infection that produces crusty sores on the skin and bones, chiefly in children. It spreads by direct contact and is treated with penicillin.",
+    "example": "Yaws remains a public health problem in remote villages.",
+    "sentenceExplanation": "The tropical skin infection is still a health concern in isolated settlements.",
+    "synonyms": [
+      "infection",
+      "disease",
+      "treponematosis"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Tropical medicine, epidemiology, and public health.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0040",
+    "word": "yip",
+    "pronunciation": "/jɪp/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A short, sharp bark or cry.",
+    "bengaliMeaning": "তীক্ষ্ণ ছোট ঘেউ ঘেউ; চিৎকার",
+    "detailedExplanation": "A yip is a quick, high-pitched bark, usually from a small dog, or a similar sharp cry. As a verb it describes making that sound, often in excitement or alarm.",
+    "example": "The puppy gave a sharp yip at the doorbell.",
+    "sentenceExplanation": "The young dog let out a quick, high bark when the bell rang.",
+    "synonyms": [
+      "bark",
+      "yelp",
+      "squeak",
+      "cry"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Animal sounds and informal description of small dogs.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0041",
+    "word": "yodel",
+    "pronunciation": "/ˈjəʊdəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To sing with rapid changes between a low voice and a high falsetto.",
+    "bengaliMeaning": "দ্রুত সুর পরিবর্তন করে গান করা; ইয়োডেল",
+    "detailedExplanation": "To yodel is to sing in a style that leaps between chest voice and falsetto, associated with Alpine herders. The sound carries far across valleys and is now also a novelty vocal trick.",
+    "example": "She learned to yodel while hiking in the Alps.",
+    "sentenceExplanation": "She picked up the Alpine style of rapid high-low singing during a mountain walk.",
+    "synonyms": [
+      "warble",
+      "trill",
+      "carol"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, Alpine culture, and vocal performance.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0042",
+    "word": "yoga",
+    "pronunciation": "/ˈjəʊɡə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A Hindu discipline of physical postures, breathing, and meditation.",
+    "bengaliMeaning": "যোগ; শারীরিক ভঙ্গি ও ধ্যানের অনুশীলন",
+    "detailedExplanation": "Yoga is an Indian tradition combining posture, breath control, and meditation for health and spiritual calm. In the West the word usually refers to the physical exercises alone.",
+    "example": "He practices yoga every morning before work.",
+    "sentenceExplanation": "He does the stretching and breathing discipline each morning before his job.",
+    "synonyms": [
+      "meditation",
+      "discipline",
+      "stretching"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Fitness, spirituality, and Indian philosophy.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0043",
+    "word": "yoghurt",
+    "pronunciation": "/ˈjɒɡət/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A thick food made from milk fermented with bacteria.",
+    "bengaliMeaning": "দই; গাঁজন করা দুধ",
+    "detailedExplanation": "Yoghurt is milk thickened and soured by bacterial fermentation. It supplies protein and live cultures, and the spelling varies between yoghurt and yogurt.",
+    "example": "She ate plain yoghurt with fruit for breakfast.",
+    "sentenceExplanation": "She had unflavoured fermented milk with fruit in the morning.",
+    "synonyms": [
+      "curd",
+      "fermented milk",
+      "dairy"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Food, nutrition, and everyday meals.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0044",
+    "word": "yogi",
+    "pronunciation": "/ˈjəʊɡi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who practises yoga, especially one devoted to meditation.",
+    "bengaliMeaning": "যোগী; যোগসাধক",
+    "detailedExplanation": "A yogi is someone who follows yoga as a discipline, often living simply and meditating. In Indian tradition the term implies spiritual training rather than gym exercise.",
+    "example": "The old yogi sat motionless beneath the tree.",
+    "sentenceExplanation": "The aged meditation master remained completely still under the tree.",
+    "synonyms": [
+      "ascetic",
+      "mystic",
+      "meditator"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Indian philosophy, spirituality, and meditation.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0045",
+    "word": "yogic",
+    "pronunciation": "/ˈjəʊɡɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to yoga or its practices.",
+    "bengaliMeaning": "যোগসংশ্লিষ্ট; যোগের সাথে সম্পর্কিত",
+    "detailedExplanation": "Yogic describes anything connected with yoga, such as breathing methods, postures, or states of calm. It is an adjective used in health writing and in studies of meditation.",
+    "example": "She showed him a few simple yogic breathing exercises.",
+    "sentenceExplanation": "She demonstrated some easy breathing techniques from the yoga tradition.",
+    "synonyms": [
+      "meditative",
+      "spiritual",
+      "postural"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Health writing, meditation, and Indian tradition.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0046",
+    "word": "yolk",
+    "pronunciation": "/jəʊk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The yellow inner part of an egg.",
+    "bengaliMeaning": "ডিমের কুসুম",
+    "detailedExplanation": "The yolk is the nutrient-rich centre of an egg that feeds a developing embryo. It carries most of the egg's fat and vitamins, and its colour comes from pigments in the hen's diet.",
+    "example": "The yolk broke as she cracked the egg.",
+    "sentenceExplanation": "The yellow centre split when she opened the shell.",
+    "synonyms": [
+      "vitellus",
+      "egg centre",
+      "middle"
+    ],
+    "antonyms": [
+      "white",
+      "albumen"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Cooking, biology, and nutrition.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0047",
+    "word": "yokel",
+    "pronunciation": "/ˈjəʊkəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A country person seen as simple or unsophisticated.",
+    "bengaliMeaning": "গ্রাম্য, সরল ও অপরিশীলিত ব্যক্তি",
+    "detailedExplanation": "Yokel is a condescending label for a rural person, suggesting ignorance of city ways. It appears in satire and older fiction, and modern writers use it with visible irony.",
+    "example": "The smug visitor dismissed every farmer as a yokel.",
+    "sentenceExplanation": "The arrogant traveller called every farmer a simple country bumpkin.",
+    "synonyms": [
+      "bumpkin",
+      "rustic",
+      "peasant",
+      "hayseed"
+    ],
+    "antonyms": [
+      "sophisticate",
+      "urbanite"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Satire, social class, and descriptions of rural life.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0048",
+    "word": "young",
+    "pronunciation": "/jʌŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having lived or existed for only a short time; not old.",
+    "bengaliMeaning": "তরুণ; অল্পবয়সি",
+    "detailedExplanation": "Young describes a person, animal, or thing in an early stage of life or development. Used of ideas or institutions, it suggests recent origin and vigour rather than age in years.",
+    "example": "The young trees needed protection from frost.",
+    "sentenceExplanation": "The newly planted trees required shelter from the cold.",
+    "synonyms": [
+      "youthful",
+      "juvenile",
+      "immature",
+      "fresh"
+    ],
+    "antonyms": [
+      "old",
+      "aged",
+      "mature"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Age, growth, and descriptions of newness.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0049",
+    "word": "youngster",
+    "pronunciation": "/ˈjʌŋstə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A young person or child.",
+    "bengaliMeaning": "কিশোর; তরুণ ব্যক্তি",
+    "detailedExplanation": "A youngster is an informal word for a child or adolescent. It is warmer than 'juvenile' and often appears in sport reporting and community news.",
+    "example": "The youngster scored twice in the second half.",
+    "sentenceExplanation": "The young player found the net two times after the break.",
+    "synonyms": [
+      "youth",
+      "child",
+      "adolescent",
+      "kid"
+    ],
+    "antonyms": [
+      "elder",
+      "adult"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Sport, community news, and informal description of children.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0050",
+    "word": "youth",
+    "pronunciation": "/juːθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The period of being young, or a young person.",
+    "bengaliMeaning": "যৌবন; তরুণ ব্যক্তি",
+    "detailedExplanation": "Youth names the stage between childhood and adulthood, and also young people collectively. The word can sound formal or sociological, as in youth unemployment or the youth of a nation.",
+    "example": "He spent his youth working on cargo ships.",
+    "sentenceExplanation": "He passed his early adult years employed on freight vessels.",
+    "synonyms": [
+      "adolescence",
+      "boyhood",
+      "young people",
+      "teens"
+    ],
+    "antonyms": [
+      "age",
+      "maturity",
+      "old age"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Sociology, biography, and discussion of generations.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0051",
+    "word": "ytterbium",
+    "pronunciation": "/ɪˈtɜːbiəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A soft silvery metallic element of the rare-earth group.",
+    "bengaliMeaning": "ইটারবিয়াম; বিরল মৃত্তিকা ধাতু",
+    "detailedExplanation": "Ytterbium is a rare-earth metal with the symbol Yb, used in lasers, atomic clocks, and certain steels. It is soft, tarnishes in air, and was named after a Swedish village.",
+    "example": "Ytterbium is used in some high-precision atomic clocks.",
+    "sentenceExplanation": "The rare-earth metal appears in certain extremely accurate timekeeping devices.",
+    "synonyms": [
+      "metal",
+      "element",
+      "rare earth"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Chemistry, metallurgy, and materials science.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0052",
+    "word": "yttrium",
+    "pronunciation": "/ˈɪtriəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A silvery metallic element used in alloys, lasers, and phosphors.",
+    "bengaliMeaning": "ইট্রিয়াম; ধাতব মৌল",
+    "detailedExplanation": "Yttrium is a rare-earth element with the symbol Y, added to alloys to strengthen them and used in superconductors and screen phosphors. It is never found free in nature.",
+    "example": "Yttrium improves the strength of certain light alloys.",
+    "sentenceExplanation": "The metallic element makes some low-density metal mixtures stronger.",
+    "synonyms": [
+      "metal",
+      "element",
+      "rare earth"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Chemistry, engineering, and materials science.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0053",
+    "word": "yucca",
+    "pronunciation": "/ˈjʌkə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A desert plant with stiff, sword-shaped leaves and tall flower spikes.",
+    "bengaliMeaning": "মরুভূমির কাঁটাযুক্ত গাছ; ইউকা",
+    "detailedExplanation": "Yucca is a genus of tough plants from dry regions of the Americas, with rosettes of pointed leaves and tall clusters of white flowers. Some species yield fibre and soap-like saponins.",
+    "example": "A yucca stood alone on the dry hillside.",
+    "sentenceExplanation": "A spiky desert plant grew by itself on the arid slope.",
+    "synonyms": [
+      "agave",
+      "succulent",
+      "desert plant"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Botany, desert landscapes, and gardening.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0054",
+    "word": "yule",
+    "pronunciation": "/juːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The Christmas season, especially in older or literary use.",
+    "bengaliMeaning": "বড়দিনের উৎসবকাল",
+    "detailedExplanation": "Yule originally named a midwinter festival and now serves as a literary or traditional word for Christmas. It survives in phrases such as yule log and yuletide.",
+    "example": "The hall was decked with greenery for yule.",
+    "sentenceExplanation": "The great room was decorated with branches for the midwinter feast.",
+    "synonyms": [
+      "Christmas",
+      "yuletide",
+      "midwinter"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Festive writing, tradition, and seasonal greeting.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0055",
+    "word": "yuletide",
+    "pronunciation": "/ˈjuːltaɪd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The period of the Christmas festival.",
+    "bengaliMeaning": "বড়দিনের উৎসবের সময়",
+    "detailedExplanation": "Yuletide is the season around Christmas, carrying a warm, old-fashioned tone. It evokes fireside gatherings, carols, and the older midwinter festival of Yule.",
+    "example": "Shops fill with carols during yuletide.",
+    "sentenceExplanation": "Stores are full of seasonal songs throughout the Christmas period.",
+    "synonyms": [
+      "Christmas",
+      "yule",
+      "holiday season"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Seasonal writing, greetings, and festive tradition.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0056",
+    "word": "yummy",
+    "pronunciation": "/ˈjʌmi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Delicious or very pleasant to taste.",
+    "bengaliMeaning": "সুস্বাদু; খুব মজাদার",
+    "detailedExplanation": "Yummy is an informal word for food that tastes excellent. It is common in speech and advertising, and out of place in formal academic prose.",
+    "example": "The stall sold yummy cakes and hot tea.",
+    "sentenceExplanation": "The stand offered delicious baked goods and warm tea.",
+    "synonyms": [
+      "delicious",
+      "tasty",
+      "scrumptious",
+      "delectable"
+    ],
+    "antonyms": [
+      "disgusting",
+      "bland"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Informal food talk, advertising, and family conversation.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0057",
+    "word": "yuppie",
+    "pronunciation": "/ˈjʌpi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A young professional with an affluent urban lifestyle.",
+    "bengaliMeaning": "শহরের ধনী তরুণ পেশাজীবী",
+    "detailedExplanation": "Yuppie, from 'young urban professional', labels a well-paid city worker of the 1980s known for expensive tastes. The term is often mildly mocking and now slightly dated.",
+    "example": "The bar catered to a yuppie crowd on Friday nights.",
+    "sentenceExplanation": "The drinking place served a wealthy young city crowd at the end of the week.",
+    "synonyms": [
+      "professional",
+      "urbanite",
+      "careerist"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Social commentary, economics, and 1980s culture.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0058",
+    "word": "yurt",
+    "pronunciation": "/jɜːt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A round, portable tent used by nomadic peoples of Central Asia.",
+    "bengaliMeaning": "মধ্য এশিয়ার যাযাবরদের গোলাকার তাঁবু",
+    "detailedExplanation": "A yurt is a circular dwelling of felt or canvas stretched over a wooden frame, easy to pack and carry. Nomadic herders in Mongolia and Central Asia still use them.",
+    "example": "They slept in a yurt on the steppe.",
+    "sentenceExplanation": "They passed the night in a round nomadic tent on the grassland.",
+    "synonyms": [
+      "tent",
+      "dwelling",
+      "ger"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Nomadic culture, travel, and Central Asian geography.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

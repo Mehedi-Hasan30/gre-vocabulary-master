@@ -1,0 +1,22 @@
+{
+  "name": "gre-vocabulary-master",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A mobile-first GRE vocabulary learning app with spaced repetition, quizzes and offline support.",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "serve": "node scripts/serve.js",
+    "merge": "node scripts/merge-parts.js",
+    "validate": "node scripts/validate-vocabulary.js",
+    "build": "node scripts/build-index.js",
+    "shell": "node scripts/build-shell.js",
+    "shell:check": "node scripts/build-shell.js --check",
+    "data": "node scripts/merge-parts.js && node scripts/validate-vocabulary.js && node scripts/build-index.js && node scripts/database-report.js",
+    "report": "node scripts/database-report.js",
+    "verify": "node scripts/verify-vocabulary.js",
+    "check": "node scripts/check-syntax.js",
+    "smoke": "node scripts/smoke-test.js",
+    "test": "node --test \"tests/*.test.js\""
+  }
+}

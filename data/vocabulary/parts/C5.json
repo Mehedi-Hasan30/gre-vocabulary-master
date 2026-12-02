@@ -1,0 +1,417 @@
+[
+  {
+    "id": "w-c-0301",
+    "word": "ceramic",
+    "pronunciation": "/səˈræmɪk/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A hard object made from baked clay, or relating to such material.",
+    "bengaliMeaning": "মাটির তৈরি বস্তু; সিরামিক",
+    "detailedExplanation": "Ceramic refers to pottery and other articles made by firing clay or similar materials, and to the material itself. The word covers tiles, cups, and industrial components.",
+    "example": "The museum displays ceramic bowls from the region.",
+    "sentenceExplanation": "The museum shows clay bowls from the area.",
+    "synonyms": [
+      "pottery",
+      "earthenware",
+      "porcelain",
+      "clay"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Art, archaeology, and manufacturing.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0302",
+    "word": "cerebral",
+    "pronunciation": "/ˈserəbrəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the brain, or intellectual rather than emotional.",
+    "bengaliMeaning": "মস্তিষ্কসংক্রান্ত; বুদ্ধিবৃত্তিক",
+    "detailedExplanation": "Cerebral means connected with the brain, or describing art and thought that appeal to intellect rather than feeling. It can sound cold when applied to people.",
+    "example": "The film is a cerebral drama about memory.",
+    "sentenceExplanation": "The movie is an intellectual drama about memory.",
+    "synonyms": [
+      "intellectual",
+      "analytical",
+      "brainy",
+      "rational"
+    ],
+    "antonyms": [
+      "emotional",
+      "visceral"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, art criticism, and intellectual life.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0303",
+    "word": "chafe",
+    "pronunciation": "/tʃeɪf/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To rub and make sore, or to become irritated.",
+    "bengaliMeaning": "ঘষে ক্ষত করা; বিরক্ত হওয়া",
+    "detailedExplanation": "To chafe is to wear away skin by rubbing, or to feel irritated by a restriction. The physical and emotional senses both involve friction.",
+    "example": "The strap began to chafe his shoulder.",
+    "sentenceExplanation": "The strap started rubbing his shoulder sore.",
+    "synonyms": [
+      "rub",
+      "abrade",
+      "irritate",
+      "fret"
+    ],
+    "antonyms": [
+      "soothe"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Clothing, skin, and irritation with rules.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0304",
+    "word": "chaff",
+    "pronunciation": "/tʃæf/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The husks of grain, or light teasing.",
+    "bengaliMeaning": "ধানের তুষ; হালকা ঠাট্টা",
+    "detailedExplanation": "Chaff is the dry outer covering of seeds, separated during threshing, or good-natured teasing. As a verb it means to tease playfully.",
+    "example": "The farmer separated the chaff from the wheat.",
+    "sentenceExplanation": "The farmer removed the husks from the grain.",
+    "synonyms": [
+      "husk",
+      "bran",
+      "teasing",
+      "banter"
+    ],
+    "antonyms": [
+      "grain"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Agriculture, milling, and playful teasing.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0305",
+    "word": "chalice",
+    "pronunciation": "/ˈtʃælɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large decorative cup used in religious ceremonies.",
+    "bengaliMeaning": "ধর্মীয় অনুষ্ঠানের বড় পেয়ালা",
+    "detailedExplanation": "A chalice is a goblet, especially the cup used in the Christian Eucharist to hold wine. The word suggests ceremony, precious metal, and antiquity.",
+    "example": "The priest lifted the silver chalice.",
+    "sentenceExplanation": "The priest raised the silver ceremonial cup.",
+    "synonyms": [
+      "goblet",
+      "cup",
+      "vessel",
+      "grail"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, ceremony, and antique silver.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0306",
+    "word": "chaperone",
+    "pronunciation": "/ˈʃæpəroʊn/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An adult who supervises young people, or to accompany as a guardian.",
+    "bengaliMeaning": "তত্ত্বাবধায়ক; সঙ্গী অভিভাবক",
+    "detailedExplanation": "A chaperone is a responsible adult who accompanies and supervises younger people at social events, or a guide for a group. As a verb it means to act in that role.",
+    "example": "A teacher chaperoned the students at the dance.",
+    "sentenceExplanation": "A teacher supervised the students at the dance.",
+    "synonyms": [
+      "escort",
+      "guardian",
+      "supervisor",
+      "companion"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Schools, social events, and youth travel.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0307",
+    "word": "chassis",
+    "pronunciation": "/ˈʃæsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The frame and running gear of a vehicle.",
+    "bengaliMeaning": "যানবাহনের মূল কাঠামো",
+    "detailedExplanation": "A chassis is the base frame of a car, truck, or aircraft, supporting the body and mechanical parts. The word also describes the frame of an electronic device.",
+    "example": "The mechanic checked the chassis for rust.",
+    "sentenceExplanation": "The mechanic inspected the vehicle's frame for rust.",
+    "synonyms": [
+      "frame",
+      "structure",
+      "undercarriage",
+      "skeleton"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Automotive repair, engineering, and design.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0308",
+    "word": "chattel",
+    "pronunciation": "/ˈtʃætəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A movable possession, or historically an enslaved person.",
+    "bengaliMeaning": "অস্থাবর সম্পত্তি; দাস",
+    "detailedExplanation": "Chattel is legal term for movable property such as livestock or furniture. Historically, enslaved people were treated as chattel, a usage that marks extreme injustice.",
+    "example": "The estate included land, livestock, and other chattel.",
+    "sentenceExplanation": "The property included land, animals, and movable goods.",
+    "synonyms": [
+      "property",
+      "possession",
+      "goods",
+      "belongings"
+    ],
+    "antonyms": [
+      "real estate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, property, and histories of slavery.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0309",
+    "word": "chisel",
+    "pronunciation": "/ˈtʃɪzəl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A cutting tool with a bevelled edge, or to cheat someone.",
+    "bengaliMeaning": "ছেনি; প্রতারণা করা",
+    "detailedExplanation": "A chisel is a hand tool for cutting wood, stone, or metal. Informally, as a verb, it means to swindle or get something by deception.",
+    "example": "The sculptor used a chisel to shape the marble.",
+    "sentenceExplanation": "The sculptor used a cutting tool to shape the marble.",
+    "synonyms": [
+      "gouge",
+      "carve",
+      "tool",
+      "cheat"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Sculpture, carpentry, and informal cheating.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0310",
+    "word": "chivalry",
+    "pronunciation": "/ˈʃɪvəlri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The medieval code of knightly honor, or courteous behavior.",
+    "bengaliMeaning": "নাইটদের সম্মানবোধ; ভদ্রতা",
+    "detailedExplanation": "Chivalry was the code of conduct of medieval knights, emphasizing courage, loyalty, and protection of the weak. In modern use it means courteous, gallant behavior.",
+    "example": "The story celebrates the chivalry of the old knights.",
+    "sentenceExplanation": "The tale praises the honorable conduct of the old knights.",
+    "synonyms": [
+      "gallantry",
+      "honor",
+      "courtesy",
+      "nobility"
+    ],
+    "antonyms": [
+      "rudeness",
+      "cowardice"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medieval history, literature, and etiquette.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0311",
+    "word": "chorus",
+    "pronunciation": "/ˈkɔːrəs/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A group of singers, or a repeated part of a song.",
+    "bengaliMeaning": "কোরাস; সমস্বরে গাওয়া দল",
+    "detailedExplanation": "A chorus is a group of performers singing together, the refrain of a song, or a simultaneous utterance by many people. As a verb it means to say or sing together.",
+    "example": "The chorus sang the final refrain.",
+    "sentenceExplanation": "The group of singers performed the closing repeated part.",
+    "synonyms": [
+      "choir",
+      "ensemble",
+      "refrain",
+      "company"
+    ],
+    "antonyms": [
+      "solo"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, theater, and group speech.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0312",
+    "word": "churn",
+    "pronunciation": "/tʃɜːrn/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To stir milk to make butter, or to move in a restless way.",
+    "bengaliMeaning": "মাখন তোলার জন্য মন্থন করা; আলোড়িত হওয়া",
+    "detailedExplanation": "To churn is to agitate milk into butter, or to move violently and repeatedly, as a stomach or crowd might. The noun is a machine or container for churning.",
+    "example": "The storm churned the sea into white foam.",
+    "sentenceExplanation": "The storm stirred the sea into white foam.",
+    "synonyms": [
+      "agitate",
+      "stir",
+      "swirl",
+      "roil"
+    ],
+    "antonyms": [
+      "calm",
+      "settle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Dairy farming, rough water, and uneasy feelings.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0313",
+    "word": "cicada",
+    "pronunciation": "/sɪˈkeɪdə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large insect known for the loud buzzing song of the male.",
+    "bengaliMeaning": "ঝিঁঝিঁ পোকা",
+    "detailedExplanation": "A cicada is a stout insect with transparent wings, famous for the piercing drone of males in summer. Some species emerge in vast numbers after years underground.",
+    "example": "The cicada filled the evening air with sound.",
+    "sentenceExplanation": "The loud insect filled the evening air with its noise.",
+    "synonyms": [
+      "insect",
+      "cricket",
+      "locust"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Entomology, summer landscapes, and noise.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0314",
+    "word": "cistern",
+    "pronunciation": "/ˈsɪstərn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A tank for storing water, often underground.",
+    "bengaliMeaning": "পানির আধার; ট্যাংক",
+    "detailedExplanation": "A cistern is a waterproof container or underground reservoir for collecting and storing water, especially rainwater. The word is common in plumbing and architecture.",
+    "example": "The old house collects rainwater in a stone cistern.",
+    "sentenceExplanation": "The old house gathers rain in a stone water tank.",
+    "synonyms": [
+      "tank",
+      "reservoir",
+      "container",
+      "well"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Plumbing, architecture, and water storage.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0315",
+    "word": "clammy",
+    "pronunciation": "/ˈklæmi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unpleasantly damp, sticky, and cold.",
+    "bengaliMeaning": "আঠালো ও ঠান্ডা স্যাঁতসেঁতে",
+    "detailedExplanation": "Clammy describes skin or air that feels damp, cold, and slightly sticky, often because of illness or fear. The word suggests discomfort rather than refreshing moisture.",
+    "example": "His clammy hands betrayed how nervous he was.",
+    "sentenceExplanation": "His cold, damp hands showed how nervous he felt.",
+    "synonyms": [
+      "damp",
+      "sticky",
+      "moist",
+      "sweaty"
+    ],
+    "antonyms": [
+      "dry",
+      "warm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Illness, fear, and weather description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

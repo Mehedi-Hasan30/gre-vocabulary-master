@@ -1,0 +1,558 @@
+[
+  {
+    "id": "w-y-0059",
+    "word": "yabber",
+    "pronunciation": "/ˈjæbər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To talk rapidly and noisily, or such talk.",
+    "bengaliMeaning": "দ্রুত ও হৈচৈ করে কথা বলা",
+    "detailedExplanation": "Yabber is Australian informal speech for chattering or talking at length, often with little substance. The noun means noisy talk or gossip.",
+    "example": "They yabber on the phone for hours every night.",
+    "sentenceExplanation": "They chatter on the phone for hours each night.",
+    "synonyms": [
+      "chatter",
+      "jabber",
+      "prattle",
+      "babble"
+    ],
+    "antonyms": [
+      "silence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Australian informal speech and friendly teasing.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0060",
+    "word": "yabby",
+    "pronunciation": "/ˈjæbi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small freshwater crayfish found in Australia.",
+    "bengaliMeaning": "অস্ট্রেলিয়ার মিঠাপানির চিংড়ি",
+    "detailedExplanation": "A yabby is a burrowing freshwater crayfish native to Australia, caught for food and used as bait. The word is regional and informal.",
+    "example": "The children caught a yabby in the creek.",
+    "sentenceExplanation": "The children caught a small freshwater crayfish in the stream.",
+    "synonyms": [
+      "crayfish",
+      "crustacean",
+      "yabbie"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Australian wildlife, fishing, and cooking.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0061",
+    "word": "yachting",
+    "pronunciation": "/ˈjɒtɪŋ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The sport or activity of sailing or racing yachts.",
+    "bengaliMeaning": "ইয়ট চালানোর খেলা",
+    "detailedExplanation": "Yachting is the leisure activity or sport of sailing yachts, including racing and cruising. It is often associated with wealthy coastal communities.",
+    "example": "They spent the summer yachting off the coast.",
+    "sentenceExplanation": "They passed the summer sailing small boats off the coast.",
+    "synonyms": [
+      "sailing",
+      "boating",
+      "cruising"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, leisure, and coastal life.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0062",
+    "word": "yachtsman",
+    "pronunciation": "/ˈjɒtsmən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who sails or owns a yacht.",
+    "bengaliMeaning": "ইয়ট চালানো ব্যক্তি",
+    "detailedExplanation": "A yachtsman is someone skilled in sailing yachts, whether for sport or pleasure. The word traditionally implies experience and often wealth.",
+    "example": "The yachtsman guided the boat into harbor.",
+    "sentenceExplanation": "The experienced sailor steered the boat into the harbor.",
+    "synonyms": [
+      "sailor",
+      "boater",
+      "mariner"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Sailing, sport, and coastal recreation.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0063",
+    "word": "yager",
+    "pronunciation": "/ˈjeɪɡər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A huntsman or rifleman, especially in German-speaking armies.",
+    "bengaliMeaning": "শিকারি; জার্মান রাইফেলধারী সৈনিক",
+    "detailedExplanation": "A yager was a German huntsman or a light infantryman armed with a rifle. The word is historical and also spelled jaeger.",
+    "example": "The museum displays the uniform of a nineteenth-century yager.",
+    "sentenceExplanation": "The museum shows the outfit of a historical German rifleman.",
+    "synonyms": [
+      "hunter",
+      "rifleman",
+      "soldier"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Military history and historical fiction.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0064",
+    "word": "yah",
+    "pronunciation": "/jɑː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An exclamation expressing derision, disgust, or dismissal.",
+    "bengaliMeaning": "অবজ্ঞা বা বিরক্তির ধ্বনি",
+    "detailedExplanation": "Yah is an informal interjection used to express scorn or distaste, or to urge someone on. It appears mainly in dialogue and informal writing.",
+    "example": "He answered their jeers with a loud yah.",
+    "sentenceExplanation": "He replied to their mockery with a loud shout of scorn.",
+    "synonyms": [
+      "boo",
+      "hiss",
+      "scoff"
+    ],
+    "antonyms": [
+      "cheer"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dialogue, informal speech, and crowd noise.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0065",
+    "word": "yahoo",
+    "pronunciation": "/ˈjɑːhuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A rude, noisy, or brutish person.",
+    "bengaliMeaning": "রুক্ষ ও অমার্জিত ব্যক্তি",
+    "detailedExplanation": "A yahoo is a crude, loud, and unpleasant person, named after the brutish creatures in Gulliver's Travels. The word is strongly critical.",
+    "example": "The yahoo shouted at the waiter for no reason.",
+    "sentenceExplanation": "The rude man yelled at the waiter for no reason.",
+    "synonyms": [
+      "lout",
+      "boor",
+      "barbarian",
+      "brute"
+    ],
+    "antonyms": [
+      "gentleman"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of rude behavior and literary allusion.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0066",
+    "word": "yajna",
+    "pronunciation": "/ˈjʌdʒnə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A Vedic ritual of sacrifice performed before a sacred fire.",
+    "bengaliMeaning": "বৈদিক যজ্ঞ",
+    "detailedExplanation": "A yajna is a Hindu ritual involving offerings made into a consecrated fire, often accompanied by chanting. It is central to Vedic religious practice.",
+    "example": "The family performed a yajna for prosperity.",
+    "sentenceExplanation": "The family carried out a Vedic fire ritual for prosperity.",
+    "synonyms": [
+      "sacrifice",
+      "ritual",
+      "offering"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Hinduism, Vedic studies, and religious practice.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0067",
+    "word": "yakka",
+    "pronunciation": "/ˈjækə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Hard work, especially physical labor.",
+    "bengaliMeaning": "কঠোর পরিশ্রম",
+    "detailedExplanation": "Yakka is Australian informal speech for work, particularly strenuous manual labor. It appears in the phrase 'hard yakka'.",
+    "example": "Fencing the paddock was hard yakka.",
+    "sentenceExplanation": "Building the fence around the field was hard work.",
+    "synonyms": [
+      "labor",
+      "toil",
+      "work",
+      "effort"
+    ],
+    "antonyms": [
+      "rest",
+      "leisure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Australian informal speech and manual work.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0068",
+    "word": "yale",
+    "pronunciation": "/jeɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A heraldic beast resembling an antelope with curved horns.",
+    "bengaliMeaning": "বাঁকা শিংওয়ালা কাল্পনিক পশু",
+    "detailedExplanation": "A yale is a mythical heraldic animal, usually shown as an antelope with swivelling horns, used in coats of arms. It is distinct from the university of the same name.",
+    "example": "The family crest featured a golden yale.",
+    "sentenceExplanation": "The family emblem showed a golden mythical beast.",
+    "synonyms": [
+      "beast",
+      "emblem",
+      "heraldic animal"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Heraldry, mythology, and family crests.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0069",
+    "word": "yamen",
+    "pronunciation": "/ˈjɑːmən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The office and residence of a Chinese official.",
+    "bengaliMeaning": "চীনা কর্মকর্তার কার্যালয় ও বাসভবন",
+    "detailedExplanation": "A yamen was the government office and official residence of a magistrate in imperial China. The word appears in historical and travel writing about East Asia.",
+    "example": "The magistrate received petitioners at the yamen.",
+    "sentenceExplanation": "The official met people bringing requests at his office.",
+    "synonyms": [
+      "office",
+      "residence",
+      "court"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Chinese history, administration, and historical fiction.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0070",
+    "word": "yap",
+    "pronunciation": "/jæp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To bark sharply, or to talk noisily and foolishly.",
+    "bengaliMeaning": "তীক্ষ্ণ চিৎকার করা; বকবক করা",
+    "detailedExplanation": "To yap is to give a short, high bark, or informally to chatter annoyingly. The noun means a sharp bark or such chatter.",
+    "example": "The small dog began to yap at the postman.",
+    "sentenceExplanation": "The little dog started barking sharply at the postman.",
+    "synonyms": [
+      "bark",
+      "yelp",
+      "chatter",
+      "jabber"
+    ],
+    "antonyms": [
+      "hush"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Dogs, informal talk, and noisy complaints.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0071",
+    "word": "yardage",
+    "pronunciation": "/ˈjɑːrdɪdʒ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Distance or length measured in yards.",
+    "bengaliMeaning": "গজে মাপা দূরত্ব",
+    "detailedExplanation": "Yardage is the amount of something measured in yards, especially the distance a ball travels in American football or golf. It is a sports and textile term.",
+    "example": "The quarterback gained forty yards of yardage on the play.",
+    "sentenceExplanation": "The player advanced forty yards of measured distance on the play.",
+    "synonyms": [
+      "distance",
+      "length",
+      "measure"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "American football, golf, and fabric measurement.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0072",
+    "word": "yardarm",
+    "pronunciation": "/ˈjɑːrdɑːrm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Either end of a horizontal spar that supports a square sail.",
+    "bengaliMeaning": "পালের আড়কাঠের প্রান্ত",
+    "detailedExplanation": "A yardarm is the outer end of a yard on a square-rigged sailing ship, used for spreading sails and signaling. It appears in nautical language and sea stories.",
+    "example": "The sailor climbed out along the yardarm.",
+    "sentenceExplanation": "The sailor moved out to the end of the horizontal sail support.",
+    "synonyms": [
+      "spar",
+      "boom",
+      "mast"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Sailing, naval history, and maritime fiction.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0073",
+    "word": "yardbird",
+    "pronunciation": "/ˈjɑːrdbɜːrd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A soldier confined to barracks as punishment, or a prison inmate.",
+    "bengaliMeaning": "শাস্তিস্বরূপ ব্যারাকে আবদ্ধ সৈনিক; কারাবন্দি",
+    "detailedExplanation": "Yardbird is military or prison slang for someone restricted to the yard or barracks as punishment, or more broadly an inmate. The term is informal and regional.",
+    "example": "He spent the weekend as a yardbird for missing roll call.",
+    "sentenceExplanation": "He was confined to barracks for the weekend for missing roll call.",
+    "synonyms": [
+      "prisoner",
+      "inmate",
+      "detainee"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Military slang, prison writing, and informal speech.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0074",
+    "word": "yashmak",
+    "pronunciation": "/ˈjæʃmæk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A veil covering the face below the eyes, worn by some Muslim women.",
+    "bengaliMeaning": "মুখ ঢাকার ওড়না; ইয়াশমাক",
+    "detailedExplanation": "A yashmak is a veil that covers the lower face, traditionally worn by women in parts of the Middle East and South Asia. The spelling 'yashmac' also occurs.",
+    "example": "She adjusted her yashmak before entering the courtyard.",
+    "sentenceExplanation": "She straightened her face veil before going into the courtyard.",
+    "synonyms": [
+      "veil",
+      "covering",
+      "scarf"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Clothing, cultural description, and travel writing.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0075",
+    "word": "yataghan",
+    "pronunciation": "/ˈjætəɡæn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A curved Turkish sword with a single edge.",
+    "bengaliMeaning": "তুর্কি বাঁকা তলোয়ার",
+    "detailedExplanation": "A yataghan is a short, curved sabre of Ottoman origin, widening toward the tip and lacking a guard. It is a historical weapon studied in arms collections.",
+    "example": "The warrior carried a silver-mounted yataghan.",
+    "sentenceExplanation": "The fighter carried a curved Turkish sword with silver fittings.",
+    "synonyms": [
+      "sword",
+      "sabre",
+      "blade"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, antiques, and Ottoman culture.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0076",
+    "word": "yatter",
+    "pronunciation": "/ˈjætər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To chatter continuously and pointlessly.",
+    "bengaliMeaning": "অবিরাম বকবক করা",
+    "detailedExplanation": "To yatter is to talk at length about trivial things, often in a cheerful or irritating way. The word is informal and chiefly British or dialectal.",
+    "example": "The children yatter all the way to school.",
+    "sentenceExplanation": "The children chatter the whole way to school.",
+    "synonyms": [
+      "chatter",
+      "prattle",
+      "jabber",
+      "babble"
+    ],
+    "antonyms": [
+      "silence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal speech and descriptions of idle talk.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0077",
+    "word": "yaud",
+    "pronunciation": "/jɔːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An old, worn-out horse, especially a mare.",
+    "bengaliMeaning": "বৃদ্ধা ও ক্লান্ত ঘোড়া",
+    "detailedExplanation": "A yaud is a dialect word for an old or tired horse, usually a mare. It survives mainly in northern English and Scottish speech and in literary dialect.",
+    "example": "The farmer hitched the old yaud to the cart.",
+    "sentenceExplanation": "The farmer tied the old mare to the cart.",
+    "synonyms": [
+      "nag",
+      "mare",
+      "hack",
+      "horse"
+    ],
+    "antonyms": [
+      "stallion"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dialect writing and rural description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0078",
+    "word": "yauld",
+    "pronunciation": "/jɔːld/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Active, strong, or vigorous, especially in Scottish use.",
+    "bengaliMeaning": "সক্রিয় ও সবল",
+    "detailedExplanation": "Yauld is a Scots adjective meaning active, brisk, or in good health. It is rare outside Scottish literature and dialect speech.",
+    "example": "The yauld old farmer still worked the fields.",
+    "sentenceExplanation": "The strong old farmer still worked in the fields.",
+    "synonyms": [
+      "vigorous",
+      "active",
+      "robust",
+      "sturdy"
+    ],
+    "antonyms": [
+      "frail",
+      "weak"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Scottish literature, dialect, and character description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-y-0079",
+    "word": "yawing",
+    "pronunciation": "/ˈjɔːɪŋ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "The act of turning off course, especially of a ship or aircraft.",
+    "bengaliMeaning": "পথ থেকে বিচ্যুত হয়ে ঘোরা",
+    "detailedExplanation": "Yawing is a rotation around a vertical axis, causing a vessel or aircraft to swing off its heading. It is a technical term in navigation and flight.",
+    "example": "The yawing of the boat made everyone feel sick.",
+    "sentenceExplanation": "The sideways turning of the boat made everyone ill.",
+    "synonyms": [
+      "turning",
+      "swerving",
+      "veering"
+    ],
+    "antonyms": [
+      "steadying"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Navigation, aviation, and motion description.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

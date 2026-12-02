@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Page-to-page navigation
+   --------------------------------------------------------------------------
+   Layered on top of the crossfade in base.css:
+
+     - the header and mobile tab bar get their own snapshots, so they stay
+       pinned while the page body moves;
+     - forward / back / same-section transitions come from
+       assets/js/nav-transition.js, which sets data-nav-direction before the
+       first paint of the incoming document;
+     - browsers without cross-document View Transitions keep the instant
+       navigation and the crossfade from base.css.
+
+   This file must load after base.css and components.css.
+   ========================================================================== */
+
+@view-transition {
+  navigation: auto;
+}
+
+/* The shared chrome gets its own snapshot. It is identical on both sides of a
+   navigation, so it stays visually pinned while the page body moves. */
+.site-header {
+  view-transition-name: site-header;
+}
+
+.mobile-nav {
+  view-transition-name: mobile-nav;
+}
+
+::view-transition-group(site-header),
+::view-transition-group(mobile-nav) {
+  animation: none;
+}
+
+/* Show the live destination chrome immediately. The old snapshot is hidden so
+   the header never cross-fades against itself. */
+::view-transition-old(site-header),
+::view-transition-old(mobile-nav) {
+  animation: none;
+  opacity: 0;
+}
+
+::view-transition-new(site-header),
+::view-transition-new(mobile-nav) {
+  animation: none;
+}
+
+/* Directional body movement -------------------------------------------------
+   Forward: old body drifts left, new body arrives from the right.
+   Back:    the mirror image.
+   Same section: a plain, short fade.
+   The distance is deliberately small (14px) so it reads as motion, not slide. */
+
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root) {
+    animation: gvm-nav-out-forward 110ms var(--ease) both;
+  }
+
+  ::view-transition-new(root) {
+    animation: gvm-nav-in-forward 190ms 30ms var(--ease) both;
+  }
+
+  html[data-nav-direction="back"] ::view-transition-old(root) {
+    animation-name: gvm-nav-out-back;
+  }
+
+  html[data-nav-direction="back"] ::view-transition-new(root) {
+    animation-name: gvm-nav-in-back;
+  }
+
+  html[data-nav-direction="none"] ::view-transition-old(root),
+  html[data-nav-direction="same"] ::view-transition-old(root) {
+    animation-name: gvm-nav-fade-out;
+  }
+
+  html[data-nav-direction="none"] ::view-transition-new(root),
+  html[data-nav-direction="same"] ::view-transition-new(root) {
+    animation-name: gvm-nav-fade-in;
+  }
+}
+
+@keyframes gvm-nav-out-forward {
+  to {
+    opacity: 0;
+    transform: translateX(-14px);
+  }
+}
+
+@keyframes gvm-nav-in-forward {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+}
+
+@keyframes gvm-nav-out-back {
+  to {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+}
+
+@keyframes gvm-nav-in-back {
+  from {
+    opacity: 0;
+    transform: translateX(-14px);
+  }
+}
+
+@keyframes gvm-nav-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes gvm-nav-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* A user who asks for less motion gets the new page immediately. */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

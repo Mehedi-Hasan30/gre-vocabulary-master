@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "w-s-0261",
+    "word": "sabbatical",
+    "pronunciation": "/səˈbætɪkəl/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A period of paid leave granted for study or travel.",
+    "bengaliMeaning": "অধ্যাপনার বিরতি; দীর্ঘ ছুটি",
+    "detailedExplanation": "A sabbatical is an extended break from normal duties, especially for academics, to research, write, or travel. The word derives from the biblical sabbath year of rest.",
+    "example": "She spent her sabbatical studying in Nepal.",
+    "sentenceExplanation": "She used her long study leave to live and learn in Nepal.",
+    "synonyms": [
+      "leave",
+      "break",
+      "hiatus",
+      "recess"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Academia, careers, and extended leave.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0262",
+    "word": "sabotage",
+    "pronunciation": "/ˈsæbətɑːʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Deliberate damage to equipment or a plan.",
+    "bengaliMeaning": "ইচ্ছাকৃত ধ্বংসসাধন",
+    "detailedExplanation": "Sabotage is intentional disruption or destruction, often by an insider, to hinder an organization or operation. As a verb it means to carry out such damage.",
+    "example": "The inquiry found evidence of sabotage at the plant.",
+    "sentenceExplanation": "The investigation found evidence of deliberate damage at the factory.",
+    "synonyms": [
+      "vandalism",
+      "destruction",
+      "subversion",
+      "tampering"
+    ],
+    "antonyms": [
+      "repair",
+      "protection"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Industry, warfare, and internal conflict.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0263",
+    "word": "saccharine",
+    "pronunciation": "/ˈsækəriːn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessively sweet or sentimental.",
+    "bengaliMeaning": "অতিমাত্রায় মিষ্টি বা ভাবালু",
+    "detailedExplanation": "Saccharine describes something cloyingly sweet in taste or, more often, falsely sentimental in tone. It is a criticism of insincerity.",
+    "example": "The film's saccharine ending felt dishonest.",
+    "sentenceExplanation": "The movie's overly sentimental ending felt insincere.",
+    "synonyms": [
+      "sentimental",
+      "cloying",
+      "mawkish",
+      "syrupy"
+    ],
+    "antonyms": [
+      "bittersweet",
+      "unsentimental"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of tone, taste, and sentimentality.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0264",
+    "word": "sacrosanct",
+    "pronunciation": "/ˈsækroʊsæŋkt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Too sacred or important to be changed or interfered with.",
+    "bengaliMeaning": "অলঙ্ঘনীয়; পবিত্র",
+    "detailedExplanation": "Sacrosanct describes a principle, place, or right regarded as beyond question or alteration. It is often used to challenge the idea that something should remain untouchable.",
+    "example": "The editor treated the author's text as sacrosanct.",
+    "sentenceExplanation": "The editor treated the author's text as too important to change.",
+    "synonyms": [
+      "inviolable",
+      "sacred",
+      "untouchable",
+      "hallowed"
+    ],
+    "antonyms": [
+      "profane",
+      "changeable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Tradition, religion, and institutional rules.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0265",
+    "word": "sagacious",
+    "pronunciation": "/səˈɡeɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Wise and showing keen practical judgment.",
+    "bengaliMeaning": "বিচক্ষণ; প্রজ্ঞাবান",
+    "detailedExplanation": "Sagacious describes a person or decision marked by deep insight and sound judgment, especially in practical affairs. It is a formal compliment.",
+    "example": "The sagacious judge saw through the false alibi.",
+    "sentenceExplanation": "The wise judge saw through the false excuse.",
+    "synonyms": [
+      "wise",
+      "shrewd",
+      "astute",
+      "perspicacious"
+    ],
+    "antonyms": [
+      "foolish",
+      "naive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Judgment, leadership, and formal praise.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0266",
+    "word": "salient",
+    "pronunciation": "/ˈseɪliənt/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Most noticeable or important.",
+    "bengaliMeaning": "প্রধান; লক্ষণীয়",
+    "detailedExplanation": "Salient describes the features that stand out most and matter most in an argument or situation. As a noun, a salient is a projecting part of a fortification or territory.",
+    "example": "The report summarizes the salient points of the case.",
+    "sentenceExplanation": "The report summarizes the most important points of the case.",
+    "synonyms": [
+      "prominent",
+      "key",
+      "notable",
+      "conspicuous"
+    ],
+    "antonyms": [
+      "minor",
+      "obscure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Analysis, summaries, and military geography.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0267",
+    "word": "sallow",
+    "pronunciation": "/ˈsæloʊ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having an unhealthy yellowish complexion.",
+    "bengaliMeaning": "রোগা ও পাণ্ডুবর্ণ",
+    "detailedExplanation": "Sallow describes skin that looks pale yellow or sickly, often from illness, fatigue, or poor light. It is a descriptive term rather than a diagnosis.",
+    "example": "His sallow face suggested weeks without sleep.",
+    "sentenceExplanation": "His pale, unhealthy face suggested weeks without sleep.",
+    "synonyms": [
+      "pale",
+      "jaundiced",
+      "wan",
+      "sickly"
+    ],
+    "antonyms": [
+      "ruddy",
+      "glowing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Appearance, illness, and character description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0268",
+    "word": "salubrious",
+    "pronunciation": "/səˈluːbriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Health-giving or pleasant to live in.",
+    "bengaliMeaning": "স্বাস্থ্যকর",
+    "detailedExplanation": "Salubrious describes conditions, climates, or places that promote health and well-being. It can sound formal or slightly ironic when applied to a modest area.",
+    "example": "They moved to a more salubrious climate by the sea.",
+    "sentenceExplanation": "They moved to a healthier climate by the sea.",
+    "synonyms": [
+      "healthy",
+      "wholesome",
+      "invigorating",
+      "beneficial"
+    ],
+    "antonyms": [
+      "unhealthy",
+      "noxious"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, climate, and neighborhood description.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0269",
+    "word": "salutary",
+    "pronunciation": "/ˈsæljəteri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Beneficial, especially as a warning or lesson.",
+    "bengaliMeaning": "শিক্ষণীয় ও উপকারী",
+    "detailedExplanation": "Salutary describes an experience that improves or warns, often through a shock or failure. A salutary lesson is painful but useful.",
+    "example": "The defeat was a salutary reminder of their weaknesses.",
+    "sentenceExplanation": "The loss was a useful warning about their weaknesses.",
+    "synonyms": [
+      "beneficial",
+      "instructive",
+      "valuable",
+      "wholesome"
+    ],
+    "antonyms": [
+      "harmful",
+      "damaging"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Lessons, health, and beneficial outcomes.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0270",
+    "word": "sanctimonious",
+    "pronunciation": "/ˌsæŋktɪˈmoʊniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Making a show of being morally superior.",
+    "bengaliMeaning": "ভণ্ড ধার্মিক; আত্মপ্রশংসাকারী",
+    "detailedExplanation": "Sanctimonious describes someone who pretends to be pious or morally superior, usually while being hypocritical. It is a sharp criticism of self-righteousness.",
+    "example": "His sanctimonious lecture annoyed even his allies.",
+    "sentenceExplanation": "His self-righteous lecture annoyed even his supporters.",
+    "synonyms": [
+      "self-righteous",
+      "hypocritical",
+      "pious",
+      "priggish"
+    ],
+    "antonyms": [
+      "humble",
+      "sincere"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of hypocrisy and moral posturing.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0271",
+    "word": "sanguine",
+    "pronunciation": "/ˈsæŋɡwɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Optimistic and confident, especially in a difficult situation.",
+    "bengaliMeaning": "আশাবাদী; প্রফুল্ল",
+    "detailedExplanation": "Sanguine describes a cheerful, confident outlook, often about future success. It can sound naive if the optimism is not justified by events.",
+    "example": "Despite the delays, she remained sanguine about the launch.",
+    "sentenceExplanation": "Despite the delays, she remained optimistic about the launch.",
+    "synonyms": [
+      "optimistic",
+      "hopeful",
+      "buoyant",
+      "confident"
+    ],
+    "antonyms": [
+      "pessimistic",
+      "gloomy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Outlook, forecasts, and temperament.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0272",
+    "word": "sardonic",
+    "pronunciation": "/sɑːrˈdɒnɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Mocking in a grim or cynical way.",
+    "bengaliMeaning": "ব্যঙ্গাত্মক; রূঢ়ভাবে উপহাসকারী",
+    "detailedExplanation": "Sardonic describes humour or remarks that are bitterly mocking, often showing disdain rather than warmth. It is harsher than playful irony.",
+    "example": "He gave a sardonic laugh at the official explanation.",
+    "sentenceExplanation": "He gave a bitterly mocking laugh at the official explanation.",
+    "synonyms": [
+      "sarcastic",
+      "mocking",
+      "cynical",
+      "derisive"
+    ],
+    "antonyms": [
+      "genial",
+      "sincere"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Humour, criticism, and dialogue.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0273",
+    "word": "satiate",
+    "pronunciation": "/ˈseɪʃieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To satisfy fully, sometimes to excess.",
+    "bengaliMeaning": "পূর্ণ তৃপ্ত করা; অতৃপ্তি মেটানো",
+    "detailedExplanation": "To satiate is to fill a need or appetite completely, often so that desire disappears. It can imply overindulgence rather than healthy satisfaction.",
+    "example": "The huge meal satiated even the hungriest guests.",
+    "sentenceExplanation": "The huge meal fully satisfied even the hungriest guests.",
+    "synonyms": [
+      "satisfy",
+      "glut",
+      "sate",
+      "fill"
+    ],
+    "antonyms": [
+      "starve",
+      "deprive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Appetite, desire, and overindulgence.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0274",
+    "word": "saturnine",
+    "pronunciation": "/ˈsætərnaɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Gloomy, taciturn, and forbidding in temperament.",
+    "bengaliMeaning": "বিষণ্ণ ও রুক্ষ স্বভাবের",
+    "detailedExplanation": "Saturnine describes a person who is dark, brooding, and slow to smile, traditionally associated with the planet Saturn. It suggests a cold, serious disposition.",
+    "example": "The saturnine guard answered only in monosyllables.",
+    "sentenceExplanation": "The gloomy guard answered only with single words.",
+    "synonyms": [
+      "gloomy",
+      "morose",
+      "taciturn",
+      "brooding"
+    ],
+    "antonyms": [
+      "cheerful",
+      "genial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Character description and literary portraiture.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0275",
+    "word": "saunter",
+    "pronunciation": "/ˈsɔːntər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To walk in a slow, relaxed way.",
+    "bengaliMeaning": "আরামসে হাঁটা",
+    "detailedExplanation": "To saunter is to stroll without hurry, often with an air of confidence or leisure. The noun means such a walk.",
+    "example": "They saunter along the promenade every evening.",
+    "sentenceExplanation": "They walk slowly and casually along the promenade every evening.",
+    "synonyms": [
+      "stroll",
+      "amble",
+      "meander",
+      "wander"
+    ],
+    "antonyms": [
+      "hurry",
+      "rush"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Leisure, walking, and relaxed movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0276",
+    "word": "scapegoat",
+    "pronunciation": "/ˈskeɪpɡoʊt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A person blamed for the faults of others.",
+    "bengaliMeaning": "বলির পাঁঠা; অন্যায়ভাবে দোষারোপের শিকার",
+    "detailedExplanation": "A scapegoat is someone made to bear blame for a failure that is not theirs alone, often to protect those truly responsible. As a verb it means to blame in this way.",
+    "example": "The junior clerk was made a scapegoat for the loss.",
+    "sentenceExplanation": "The junior clerk was blamed for the loss to protect others.",
+    "synonyms": [
+      "fall guy",
+      "victim",
+      "patsy",
+      "dupe"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Organizational blame, politics, and psychology.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0277",
+    "word": "scathing",
+    "pronunciation": "/ˈskeɪðɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Severely critical and harsh.",
+    "bengaliMeaning": "তীব্র সমালোচনামূলক",
+    "detailedExplanation": "Scathing describes criticism or remarks that are bitterly severe, often causing humiliation. It is much stronger than merely negative.",
+    "example": "The review was scathing about the director's latest film.",
+    "sentenceExplanation": "The review was bitterly critical of the director's latest film.",
+    "synonyms": [
+      "devastating",
+      "caustic",
+      "brutal",
+      "mordant"
+    ],
+    "antonyms": [
+      "flattering",
+      "complimentary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reviews, criticism, and public condemnation.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0278",
+    "word": "schism",
+    "pronunciation": "/ˈskɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A split within a group, especially a church.",
+    "bengaliMeaning": "দলছুট বিভাজন; ধর্মীয় বিচ্ছেদ",
+    "detailedExplanation": "A schism is a division caused by disagreement, usually within a religious body or political party. It implies a formal break rather than a minor quarrel.",
+    "example": "The debate over reform caused a schism in the church.",
+    "sentenceExplanation": "The argument about reform split the church.",
+    "synonyms": [
+      "split",
+      "division",
+      "rift",
+      "separation"
+    ],
+    "antonyms": [
+      "unity",
+      "reconciliation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, politics, and organizational conflict.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0279",
+    "word": "scoff",
+    "pronunciation": "/skɒf/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To mock or speak scornfully, or to eat greedily.",
+    "bengaliMeaning": "উপহাস করা; গোগ্রাসে খাওয়া",
+    "detailedExplanation": "To scoff is to express contempt or ridicule, or informally to eat something quickly and greedily. The noun means a mocking remark.",
+    "example": "Critics scoff at the plan as unworkable.",
+    "sentenceExplanation": "Critics mock the plan as impractical.",
+    "synonyms": [
+      "mock",
+      "jeer",
+      "deride",
+      "gobble"
+    ],
+    "antonyms": [
+      "praise",
+      "respect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Ridicule, criticism, and informal eating.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0280",
+    "word": "scrupulous",
+    "pronunciation": "/ˈskruːpjələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very careful about doing what is right, or extremely thorough.",
+    "bengaliMeaning": "নীতিনিষ্ঠ; অত্যন্ত সতর্ক",
+    "detailedExplanation": "Scrupulous describes a person who is conscientious about moral correctness, or work done with great attention to detail. It is a strong compliment.",
+    "example": "The auditor was scrupulous about checking every receipt.",
+    "sentenceExplanation": "The auditor was very careful about checking every receipt.",
+    "synonyms": [
+      "meticulous",
+      "conscientious",
+      "principled",
+      "careful"
+    ],
+    "antonyms": [
+      "careless",
+      "unscrupulous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Ethics, accuracy, and professional conduct.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0281",
+    "word": "scrutinize",
+    "pronunciation": "/ˈskruːtənaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To examine something very closely and critically.",
+    "bengaliMeaning": "খুঁটিয়ে পরীক্ষা করা",
+    "detailedExplanation": "To scrutinize is to inspect something with careful attention, looking for flaws or details. It suggests a searching, sometimes suspicious gaze.",
+    "example": "Lawyers will scrutinize the contract before signing.",
+    "sentenceExplanation": "Lawyers will examine the contract closely before signing.",
+    "synonyms": [
+      "inspect",
+      "examine",
+      "study",
+      "analyze"
+    ],
+    "antonyms": [
+      "ignore",
+      "skim"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, research, and close inspection.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0282",
+    "word": "scurrilous",
+    "pronunciation": "/ˈskɜːrələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Making grossly abusive or false claims.",
+    "bengaliMeaning": "অশ্লীল ও কুৎসাপূর্ণ",
+    "detailedExplanation": "Scurrilous describes language or accusations that are insulting, vulgar, and often untrue. It is used for attacks on reputation rather than fair criticism.",
+    "example": "The paper was sued for its scurrilous allegations.",
+    "sentenceExplanation": "The newspaper was sued for its abusive and false claims.",
+    "synonyms": [
+      "defamatory",
+      "abusive",
+      "slanderous",
+      "vulgar"
+    ],
+    "antonyms": [
+      "respectful",
+      "complimentary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Defamation, journalism, and personal attacks.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0283",
+    "word": "sedulous",
+    "pronunciation": "/ˈsedʒələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing dedication and persistent effort.",
+    "bengaliMeaning": "পরিশ্রমী ও অধ্যবসায়ী",
+    "detailedExplanation": "Sedulous describes careful, persistent attention to a task, often over a long period. It is a formal word for diligent and painstaking.",
+    "example": "Her sedulous research uncovered a forgotten archive.",
+    "sentenceExplanation": "Her diligent research uncovered a forgotten archive.",
+    "synonyms": [
+      "diligent",
+      "assiduous",
+      "industrious",
+      "persistent"
+    ],
+    "antonyms": [
+      "lazy",
+      "negligent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Research, work ethic, and formal praise.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0284",
+    "word": "seethe",
+    "pronunciation": "/siːð/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To be extremely angry, or to bubble and churn.",
+    "bengaliMeaning": "ক্রোধে ফুটতে থাকা; টগবগ করা",
+    "detailedExplanation": "To seethe is to boil with anger that is barely contained, or literally to churn like boiling liquid. The figurative sense is far more common.",
+    "example": "The crowd began to seethe with anger.",
+    "sentenceExplanation": "The crowd began to boil with anger.",
+    "synonyms": [
+      "fume",
+      "boil",
+      "rage",
+      "simmer"
+    ],
+    "antonyms": [
+      "calm",
+      "soothe"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Anger, crowds, and churning liquids.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0285",
+    "word": "seminal",
+    "pronunciation": "/ˈsemɪnəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Highly original and influential in shaping later work.",
+    "bengaliMeaning": "অত্যন্ত প্রভাবশালী ও মূলগত",
+    "detailedExplanation": "Seminal describes a work, idea, or event that strongly influences later development in a field. It does not simply mean early, but foundational and generative.",
+    "example": "Her seminal paper changed the study of memory.",
+    "sentenceExplanation": "Her influential early paper changed the study of memory.",
+    "synonyms": [
+      "pioneering",
+      "influential",
+      "foundational",
+      "groundbreaking"
+    ],
+    "antonyms": [
+      "derivative",
+      "minor"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Research, art, and intellectual history.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0286",
+    "word": "serendipity",
+    "pronunciation": "/ˌserənˈdɪpəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The chance occurrence of a happy discovery.",
+    "bengaliMeaning": "আকস্মিক সুখকর আবিষ্কার",
+    "detailedExplanation": "Serendipity is the luck of finding something valuable or pleasant while not looking for it. It combines chance with a fortunate outcome.",
+    "example": "By pure serendipity they found the missing letter in a junk shop.",
+    "sentenceExplanation": "By pure chance they found the missing letter in a junk shop.",
+    "synonyms": [
+      "chance",
+      "luck",
+      "fortune",
+      "fluke"
+    ],
+    "antonyms": [
+      "misfortune"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Discovery, travel, and fortunate accidents.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0287",
+    "word": "servile",
+    "pronunciation": "/ˈsɜːrvaɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessively eager to please or obey.",
+    "bengaliMeaning": "অতিমাত্রায় বশ্যতা স্বীকারকারী",
+    "detailedExplanation": "Servile describes behaviour that is slavishly submissive, lacking independence or self-respect. It is a criticism even when the person is trying to be helpful.",
+    "example": "His servile manner made his colleagues uncomfortable.",
+    "sentenceExplanation": "His overly obedient manner made his colleagues uncomfortable.",
+    "synonyms": [
+      "subservient",
+      "obsequious",
+      "submissive",
+      "fawning"
+    ],
+    "antonyms": [
+      "assertive",
+      "independent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Workplace dynamics, power, and character criticism.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0288",
+    "word": "shirk",
+    "pronunciation": "/ʃɜːrk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To avoid a duty or responsibility.",
+    "bengaliMeaning": "দায়িত্ব এড়ানো",
+    "detailedExplanation": "To shirk is to evade work or obligation that one should undertake. It implies deliberate avoidance rather than incapacity.",
+    "example": "He was accused of shirking his share of the work.",
+    "sentenceExplanation": "He was accused of avoiding his share of the work.",
+    "synonyms": [
+      "evade",
+      "dodge",
+      "avoid",
+      "neglect"
+    ],
+    "antonyms": [
+      "fulfill",
+      "shoulder"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work, duty, and moral responsibility.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0289",
+    "word": "shrewd",
+    "pronunciation": "/ʃruːd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having sharp practical judgment, often about people's motives.",
+    "bengaliMeaning": "চতুর; বিচক্ষণ",
+    "detailedExplanation": "Shrewd describes a person who understands situations quickly and acts to their advantage, especially in business or politics. It can imply a touch of cunning.",
+    "example": "The shrewd trader bought before the price rose.",
+    "sentenceExplanation": "The sharp trader bought before the price rose.",
+    "synonyms": [
+      "astute",
+      "canny",
+      "sharp",
+      "perceptive"
+    ],
+    "antonyms": [
+      "naive",
+      "foolish"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Business, politics, and practical judgment.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0290",
+    "word": "shun",
+    "pronunciation": "/ʃʌn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To avoid someone or something deliberately.",
+    "bengaliMeaning": "এড়িয়ে চলা; পরিহার করা",
+    "detailedExplanation": "To shun is to keep away from a person, place, or activity on purpose, often because of disapproval. It is stronger than simply not choosing.",
+    "example": "The villagers shun anyone who breaks the old customs.",
+    "sentenceExplanation": "The villagers deliberately avoid anyone who breaks the old customs.",
+    "synonyms": [
+      "avoid",
+      "evade",
+      "spurn",
+      "ostracize"
+    ],
+    "antonyms": [
+      "embrace",
+      "welcome"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Social exclusion, disapproval, and avoidance.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0291",
+    "word": "sinecure",
+    "pronunciation": "/ˈsaɪnɪkjʊr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A paid position requiring little or no work.",
+    "bengaliMeaning": "বিনা পরিশ্রমে বেতনভোগী পদ",
+    "detailedExplanation": "A sinecure is a job that provides income without demanding real duties, often granted through patronage. The word is critical of unearned privilege.",
+    "example": "The post was a sinecure for a retired politician.",
+    "sentenceExplanation": "The post was an easy paid job for a retired politician.",
+    "synonyms": [
+      "cushy job",
+      "post",
+      "position",
+      "benefice"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, employment, and privilege.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0292",
+    "word": "skeptic",
+    "pronunciation": "/ˈskeptɪk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who doubts accepted beliefs or claims.",
+    "bengaliMeaning": "সংশয়বাদী",
+    "detailedExplanation": "A skeptic questions claims that lack evidence, rather than accepting them by default. The word can be neutral or mildly critical depending on context.",
+    "example": "He remained a skeptic about the company's bold promises.",
+    "sentenceExplanation": "He continued to doubt the company's bold promises.",
+    "synonyms": [
+      "doubter",
+      "cynic",
+      "questioner",
+      "unbeliever"
+    ],
+    "antonyms": [
+      "believer",
+      "devotee"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, debate, and critical thinking.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0293",
+    "word": "skirmish",
+    "pronunciation": "/ˈskɜːrmɪʃ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A minor fight or brief conflict.",
+    "bengaliMeaning": "ছোটখাটো সংঘর্ষ",
+    "detailedExplanation": "A skirmish is a short, small-scale clash between opposing forces or groups, less significant than a battle. It can also describe a brief argument.",
+    "example": "A skirmish broke out near the border village.",
+    "sentenceExplanation": "A small fight broke out near the border village.",
+    "synonyms": [
+      "clash",
+      "scuffle",
+      "brush",
+      "encounter"
+    ],
+    "antonyms": [
+      "truce",
+      "peace"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, protests, and minor disputes.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0294",
+    "word": "slander",
+    "pronunciation": "/ˈslændər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A false spoken statement that damages someone's reputation.",
+    "bengaliMeaning": "মৌখিক কুৎসা; অপবাদ",
+    "detailedExplanation": "Slander is defamation made orally, as opposed to libel in writing. As a verb it means to make such false statements.",
+    "example": "The actor sued the presenter for slander.",
+    "sentenceExplanation": "The actor sued the presenter for false spoken statements.",
+    "synonyms": [
+      "defamation",
+      "libel",
+      "calumny",
+      "smear"
+    ],
+    "antonyms": [
+      "praise",
+      "truth"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, reputation, and public speech.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-s-0295",
+    "word": "sublime",
+    "pronunciation": "/səˈblaɪm/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Of the highest excellence, or inspiring awe.",
+    "bengaliMeaning": "মহান; বিস্ময়করভাবে উৎকৃষ্ট",
+    "detailedExplanation": "Sublime describes something so excellent or overwhelming that it lifts the mind beyond the ordinary, often used of art, nature, or sacrifice. The noun means such grandeur.",
+    "example": "The view from the summit was sublime.",
+    "sentenceExplanation": "The view from the top was awe-inspiring and beautiful.",
+    "synonyms": [
+      "magnificent",
+      "exalted",
+      "transcendent",
+      "awe-inspiring"
+    ],
+    "antonyms": [
+      "ordinary",
+      "base"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, nature, and elevated praise.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

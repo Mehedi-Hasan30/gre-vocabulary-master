@@ -1,0 +1,565 @@
+[
+  {
+    "id": "w-z-0012",
+    "word": "zaftig",
+    "pronunciation": "/ˈzɑːftɪɡ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having a full, rounded, and attractive figure.",
+    "bengaliMeaning": "ভরাট ও আকর্ষণীয় গড়নের",
+    "detailedExplanation": "Zaftig is a descriptive word, borrowed from Yiddish, for a woman with a pleasantly plump or curvaceous figure. It is generally appreciative rather than critical.",
+    "example": "The costume was designed for a zaftig actress.",
+    "sentenceExplanation": "The outfit was made for an actress with a full, rounded figure.",
+    "synonyms": [
+      "plump",
+      "curvy",
+      "voluptuous",
+      "rounded"
+    ],
+    "antonyms": [
+      "gaunt",
+      "skinny",
+      "emaciated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of body shape, fashion, and portraiture.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0013",
+    "word": "zap",
+    "pronunciation": "/zæp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To strike or destroy suddenly, especially with electricity.",
+    "bengaliMeaning": "হঠাৎ আঘাত করা; বিদ্যুতের ঝটকা",
+    "detailedExplanation": "To zap is to hit or eliminate something quickly, often with a burst of energy. In informal use it can mean to change television channels rapidly or to energize food.",
+    "example": "The surge threatened to zap the computer's memory.",
+    "sentenceExplanation": "The sudden electrical burst could destroy the computer's memory.",
+    "synonyms": [
+      "strike",
+      "blast",
+      "electrify",
+      "destroy"
+    ],
+    "antonyms": [
+      "protect",
+      "spare"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Electricity, informal action, and sudden destruction.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0014",
+    "word": "zebra",
+    "pronunciation": "/ˈziːbrə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An African wild horse with black-and-white stripes.",
+    "bengaliMeaning": "জেব্রা",
+    "detailedExplanation": "A zebra is a horse-like mammal known for its distinctive striped coat. The stripes are unique to each animal and are thought to confuse predators and insects.",
+    "example": "A zebra grazed beside the dusty road.",
+    "sentenceExplanation": "A striped African animal ate grass next to the dusty road.",
+    "synonyms": [
+      "equine",
+      "stallion",
+      "mare"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Wildlife, African landscapes, and zoology.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0015",
+    "word": "zebu",
+    "pronunciation": "/ˈziːbuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A humped domesticated ox from South Asia.",
+    "bengaliMeaning": "জেবু; কুঁজওয়ালা গরু",
+    "detailedExplanation": "A zebu is a breed of cattle with a prominent hump and loose skin, kept in South Asia and parts of Africa for milk and labor. It is adapted to hot climates.",
+    "example": "The farmer harnessed a zebu to the wooden cart.",
+    "sentenceExplanation": "The farmer tied a humped ox to the wooden cart.",
+    "synonyms": [
+      "ox",
+      "cattle",
+      "bovine"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Agriculture, South Asian rural life, and animal husbandry.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0016",
+    "word": "zeitgeist",
+    "pronunciation": "/ˈzaɪtɡaɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The general spirit or mood of a particular period.",
+    "bengaliMeaning": "সময়ের চেতনা; যুগের মেজাজ",
+    "detailedExplanation": "Zeitgeist is the dominant set of ideas and attitudes of an era, especially as reflected in art and culture. It is a German loanword used in intellectual writing.",
+    "example": "The novel captured the zeitgeist of the post-war years.",
+    "sentenceExplanation": "The novel expressed the mood of the period after the war.",
+    "synonyms": [
+      "mood",
+      "spirit",
+      "climate",
+      "ethos"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Cultural criticism, history, and discussions of art.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0017",
+    "word": "zenithal",
+    "pronunciation": "/ˈzenɪθəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the point directly overhead, or to a highest point.",
+    "bengaliMeaning": "শীর্ষবিন্দুসংক্রান্ত; সর্বোচ্চ",
+    "detailedExplanation": "Zenithal describes the zenith, the point in the sky directly above an observer, or figuratively a highest point. It is used in astronomy and formal description.",
+    "example": "The telescope was aimed at a zenithal star.",
+    "sentenceExplanation": "The telescope pointed at a star directly overhead.",
+    "synonyms": [
+      "overhead",
+      "topmost",
+      "summit",
+      "peak"
+    ],
+    "antonyms": [
+      "nadir",
+      "lowest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Astronomy, navigation, and formal descriptions of height.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0018",
+    "word": "zeolite",
+    "pronunciation": "/ˈziːəlaɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A mineral used to soften water and filter chemicals.",
+    "bengaliMeaning": "জিওলাইট খনিজ",
+    "detailedExplanation": "Zeolite is a group of porous minerals that can trap and exchange ions, used in water softening, purification, and catalysis. The word is technical but appears in environmental writing.",
+    "example": "The filter contains a layer of zeolite.",
+    "sentenceExplanation": "The filter has a layer of a porous mineral that traps chemicals.",
+    "synonyms": [
+      "mineral",
+      "aluminosilicate",
+      "absorbent"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Chemistry, water treatment, and geology.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0019",
+    "word": "zephyrean",
+    "pronunciation": "/zəˈfɪriən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a gentle breeze; mild and airy.",
+    "bengaliMeaning": "মৃদু বাতাসসংক্রান্ত; কোমল",
+    "detailedExplanation": "Zephyrean means connected with a soft, gentle wind, and by extension something light or delicate. It is a literary adjective rarely used outside descriptive prose.",
+    "example": "A zephyrean breeze stirred the curtains.",
+    "sentenceExplanation": "A gentle breeze moved the curtains slightly.",
+    "synonyms": [
+      "breezy",
+      "airy",
+      "gentle",
+      "mild"
+    ],
+    "antonyms": [
+      "stormy",
+      "violent",
+      "stifling"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary nature writing and poetic description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0020",
+    "word": "zeppelin",
+    "pronunciation": "/ˈzepəlɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large rigid airship supported by gas.",
+    "bengaliMeaning": "জেপেলিন; বায়ুযান",
+    "detailedExplanation": "A zeppelin is a rigid airship with a metal frame and gas-filled compartments, used for passenger travel and bombing in the early twentieth century. The name comes from its inventor.",
+    "example": "The zeppelin drifted slowly over the harbor.",
+    "sentenceExplanation": "The large airship floated slowly above the harbor.",
+    "synonyms": [
+      "airship",
+      "dirigible",
+      "balloon"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Aviation history and early twentieth-century travel.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0021",
+    "word": "zero",
+    "pronunciation": "/ˈzɪəroʊ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "The number nothing, or to set a device to nothing.",
+    "bengaliMeaning": "শূন্য; শূন্যে নামানো",
+    "detailedExplanation": "Zero is the numerical symbol for nothing and, as an adjective, means none at all. As a verb it means to adjust an instrument to a baseline or to eliminate something.",
+    "example": "The temperature dropped below zero overnight.",
+    "sentenceExplanation": "The temperature fell below the freezing mark during the night.",
+    "synonyms": [
+      "nought",
+      "nil",
+      "nothing",
+      "none"
+    ],
+    "antonyms": [
+      "everything",
+      "maximum"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Mathematics, weather, and measurement.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0022",
+    "word": "zestless",
+    "pronunciation": "/ˈzestləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lacking enthusiasm, energy, or flavor.",
+    "bengaliMeaning": "উৎসাহহীন; স্বাদহীন",
+    "detailedExplanation": "Zestless describes someone or something without zest: dull, flat, or uninspired. It can refer to a person's mood, a performance, or even food lacking sharpness.",
+    "example": "The zestless performance failed to excite the audience.",
+    "sentenceExplanation": "The dull performance did not make the audience enthusiastic.",
+    "synonyms": [
+      "listless",
+      "lifeless",
+      "bland",
+      "apathetic"
+    ],
+    "antonyms": [
+      "energetic",
+      "lively",
+      "zesty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of performances, moods, and flavor.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0023",
+    "word": "zesty",
+    "pronunciation": "/ˈzesti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Full of energy and enthusiasm, or sharply flavored.",
+    "bengaliMeaning": "প্রাণবন্ত; ঝাঁঝালো",
+    "detailedExplanation": "Zesty can describe lively, spirited behavior or food with a sharp, refreshing taste. The word is positive and conveys vigor.",
+    "example": "She gave a zesty account of her travels.",
+    "sentenceExplanation": "She told the story of her travels in a lively, enthusiastic way.",
+    "synonyms": [
+      "lively",
+      "spirited",
+      "piquant",
+      "tangy"
+    ],
+    "antonyms": [
+      "dull",
+      "bland",
+      "listless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food writing, personality description, and reviews.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0024",
+    "word": "zigzag",
+    "pronunciation": "/ˈzɪɡzæɡ/",
+    "partOfSpeech": [
+      "noun",
+      "verb",
+      "adjective"
+    ],
+    "englishMeaning": "A line with sharp turns, or to move in such a pattern.",
+    "bengaliMeaning": "আঁকাবাঁকা রেখা; এদিক-ওদিক চলা",
+    "detailedExplanation": "A zigzag is a series of sharp alternating turns, and as a verb it means to follow such a path. It often describes mountain roads or erratic movement.",
+    "example": "The path zigzagged up the steep hill.",
+    "sentenceExplanation": "The path turned sharply left and right as it went up the hill.",
+    "synonyms": [
+      "crank",
+      "twist",
+      "weave",
+      "serpentine"
+    ],
+    "antonyms": [
+      "straight",
+      "direct"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Roads, patterns, and erratic movement.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0025",
+    "word": "zilch",
+    "pronunciation": "/zɪltʃ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Nothing at all; zero.",
+    "bengaliMeaning": "কিছুই না; শূন্য",
+    "detailedExplanation": "Zilch is informal slang for nothing, often used when a person expects something and receives none. It emphasizes total absence rather than a small amount.",
+    "example": "We searched the drawer and found zilch.",
+    "sentenceExplanation": "We looked in the drawer and found nothing at all.",
+    "synonyms": [
+      "nothing",
+      "nil",
+      "none",
+      "zero"
+    ],
+    "antonyms": [
+      "everything",
+      "plenty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal speech and disappointed expectations.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0026",
+    "word": "zillion",
+    "pronunciation": "/ˈzɪliən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "An extremely large but unspecified number.",
+    "bengaliMeaning": "অসংখ্য; বিপুল সংখ্যা",
+    "detailedExplanation": "Zillion is an informal word for a huge, exaggerated number, used when precision is unnecessary or impossible. It is not a real mathematical term.",
+    "example": "She has a zillion photos on her phone.",
+    "sentenceExplanation": "She has a very large number of photos on her phone.",
+    "synonyms": [
+      "millions",
+      "myriad",
+      "countless",
+      "umpteen"
+    ],
+    "antonyms": [
+      "few",
+      "none"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal exaggeration and casual counting.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0027",
+    "word": "zinc",
+    "pronunciation": "/zɪŋk/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A bluish-white metal used to coat iron and in batteries.",
+    "bengaliMeaning": "দস্তা; জিংক",
+    "detailedExplanation": "Zinc is a metallic element that resists corrosion and is used in alloys, batteries, and protective coatings. As a verb it means to coat something with zinc.",
+    "example": "The gate was coated with zinc to prevent rust.",
+    "sentenceExplanation": "The gate was covered with a metal layer to stop rust.",
+    "synonyms": [
+      "metal",
+      "element",
+      "galvanize"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Chemistry, construction, and manufacturing.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0028",
+    "word": "zing",
+    "pronunciation": "/zɪŋ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Energy, liveliness, or a sharp high-pitched sound.",
+    "bengaliMeaning": "প্রাণশক্তি; তীক্ষ্ণ শব্দ",
+    "detailedExplanation": "Zing is informal for vitality and appeal, or a sharp humming sound such as a passing bullet. As a verb it means to move rapidly with such a sound.",
+    "example": "The new slogan has a lot of zing.",
+    "sentenceExplanation": "The new slogan is full of energy and appeal.",
+    "synonyms": [
+      "vitality",
+      "sparkle",
+      "punch",
+      "hum"
+    ],
+    "antonyms": [
+      "dullness",
+      "flatness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Marketing, informal praise, and sound description.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0029",
+    "word": "zinnia",
+    "pronunciation": "/ˈzɪniə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A colorful garden flower with many petals.",
+    "bengaliMeaning": "জিনিয়া ফুল",
+    "detailedExplanation": "A zinnia is a hardy annual plant with bright, daisy-like blooms, popular in gardens for its long flowering season. The word is a common gardening term.",
+    "example": "The garden was bright with red zinnia blooms.",
+    "sentenceExplanation": "The garden was full of bright red flowers of that kind.",
+    "synonyms": [
+      "flower",
+      "bloom",
+      "blossom"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Gardening, flowers, and landscape description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0030",
+    "word": "zip",
+    "pronunciation": "/zɪp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move quickly, or a fastener for clothes and bags.",
+    "bengaliMeaning": "দ্রুত চলা; জিপ",
+    "detailedExplanation": "To zip is to move rapidly with a sharp sound, and a zip is a sliding fastener. The word is common in everyday descriptions of speed and clothing.",
+    "example": "The cyclist zipped past the slow bus.",
+    "sentenceExplanation": "The cyclist moved very quickly past the slow bus.",
+    "synonyms": [
+      "dash",
+      "speed",
+      "whiz",
+      "fastener"
+    ],
+    "antonyms": [
+      "crawl",
+      "dawdle"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Movement, clothing, and informal descriptions of speed.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-z-0031",
+    "word": "zircon",
+    "pronunciation": "/ˈzɜːrkɒn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hard mineral sometimes used as a gemstone.",
+    "bengaliMeaning": "জির্কন রত্ন",
+    "detailedExplanation": "Zircon is a durable mineral found in many rocks, valued as a gem and used in geology to date ancient materials. It is often confused with synthetic cubic zirconia.",
+    "example": "The ring was set with a pale blue zircon.",
+    "sentenceExplanation": "The ring held a light blue gemstone made of that mineral.",
+    "synonyms": [
+      "gem",
+      "gemstone",
+      "crystal",
+      "mineral"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Jewelry, geology, and mineralogy.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

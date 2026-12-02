@@ -1,0 +1,430 @@
+[
+  {
+    "id": "w-v-0071",
+    "word": "vaunted",
+    "pronunciation": "/ˈvɔːntɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Praised too highly, often without good reason.",
+    "bengaliMeaning": "অতিরিক্ত প্রশংসিত; দাম্ভিকভাবে প্রচারিত",
+    "detailedExplanation": "Vaunted describes something that has been boasted about, often with the implication that the praise is exaggerated. It is frequently used critically.",
+    "example": "The vaunted new system crashed on its first day.",
+    "sentenceExplanation": "The much-praised new system failed on the day it started.",
+    "synonyms": [
+      "celebrated",
+      "boasted",
+      "trumpeted",
+      "acclaimed"
+    ],
+    "antonyms": [
+      "unheralded",
+      "modest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Marketing, politics, and criticism of hype.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0072",
+    "word": "veer",
+    "pronunciation": "/vɪr/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To change direction suddenly.",
+    "bengaliMeaning": "হঠাৎ দিক পরিবর্তন করা",
+    "detailedExplanation": "To veer is to turn sharply or change course, literally or figuratively. It often describes wind, vehicles, or a conversation moving unexpectedly.",
+    "example": "The car veered off the road.",
+    "sentenceExplanation": "The vehicle turned suddenly and left the road.",
+    "synonyms": [
+      "swerve",
+      "turn",
+      "deviate",
+      "shift"
+    ],
+    "antonyms": [
+      "continue",
+      "straighten"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Driving, wind, and changing opinions.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0073",
+    "word": "vegetable",
+    "pronunciation": "/ˈvedʒtəbəl/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A plant grown for food, or relating to plants.",
+    "bengaliMeaning": "সবজি; উদ্ভিজ্জ",
+    "detailedExplanation": "A vegetable is an edible plant or part of one, used in cooking. The word is everyday and foundational rather than specialized.",
+    "example": "She added fresh vegetables to the soup.",
+    "sentenceExplanation": "She put newly picked plants into the soup.",
+    "synonyms": [
+      "produce",
+      "greens",
+      "plant"
+    ],
+    "antonyms": [
+      "meat"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Food, cooking, nutrition, and farming.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0074",
+    "word": "vegetation",
+    "pronunciation": "/ˌvedʒəˈteɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Plants in general, especially those covering an area.",
+    "bengaliMeaning": "উদ্ভিদসমূহ; গাছপালা",
+    "detailedExplanation": "Vegetation refers to the plant life of a region, often described by type or density. It is a collective and ecological term.",
+    "example": "Dense vegetation covered the hillside.",
+    "sentenceExplanation": "Thick plant growth covered the side of the hill.",
+    "synonyms": [
+      "plants",
+      "flora",
+      "greenery",
+      "foliage"
+    ],
+    "antonyms": [
+      "barrenness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Ecology, geography, and landscape description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0075",
+    "word": "vehemence",
+    "pronunciation": "/ˈviːəməns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Intensity of feeling or force in expression.",
+    "bengaliMeaning": "তীব্রতা; আবেগের প্রাবল্য",
+    "detailedExplanation": "Vehemence is the strength of emotion behind a statement or action. It can be admirable or alarming, depending on whether the force seems justified.",
+    "example": "She denied the accusation with unexpected vehemence.",
+    "sentenceExplanation": "She rejected the charge with surprisingly strong feeling.",
+    "synonyms": [
+      "intensity",
+      "fervor",
+      "passion",
+      "force"
+    ],
+    "antonyms": [
+      "mildness",
+      "apathy",
+      "calm"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Arguments, speeches, and emotional confrontations.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0076",
+    "word": "veil",
+    "pronunciation": "/veɪl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A piece of cloth worn to cover the face, or to conceal something.",
+    "bengaliMeaning": "ঘোমটা; আবরণ; ঢেকে রাখা",
+    "detailedExplanation": "A veil is a covering cloth, and as a verb it means to hide or obscure. Figuratively, it can describe secrecy or a thin layer that disguises reality.",
+    "example": "A thin veil of mist covered the valley.",
+    "sentenceExplanation": "A light layer of mist hid the valley.",
+    "synonyms": [
+      "cover",
+      "screen",
+      "shroud",
+      "cloak"
+    ],
+    "antonyms": [
+      "reveal",
+      "expose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Clothing, weather, and figurative concealment.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0077",
+    "word": "vein",
+    "pronunciation": "/veɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A tube that carries blood, or a distinct style or mood.",
+    "bengaliMeaning": "শিরা; বিশেষ ধারা বা মেজাজ",
+    "detailedExplanation": "A vein is a blood vessel returning blood to the heart, but the word also describes a layer of mineral in rock or a particular tone in writing. Context makes the sense clear.",
+    "example": "The doctor found a suitable vein in his arm.",
+    "sentenceExplanation": "The doctor located a blood vessel in his arm that could be used.",
+    "synonyms": [
+      "blood vessel",
+      "streak",
+      "layer",
+      "mood"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Anatomy, geology, and descriptions of style.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0078",
+    "word": "velocity",
+    "pronunciation": "/vəˈlɒsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The speed of something moving in a particular direction.",
+    "bengaliMeaning": "বেগ; গতিবেগ",
+    "detailedExplanation": "Velocity is speed combined with direction, a technical term in physics. In everyday writing it often means simply speed, especially of fast movement.",
+    "example": "The velocity of the river increased after the rain.",
+    "sentenceExplanation": "The river flowed faster after the rainfall.",
+    "synonyms": [
+      "speed",
+      "pace",
+      "rate",
+      "momentum"
+    ],
+    "antonyms": [
+      "stillness",
+      "slowness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physics, traffic, and descriptions of fast movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0079",
+    "word": "velvet",
+    "pronunciation": "/ˈvelvɪt/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A soft fabric with a thick pile, or something soft like it.",
+    "bengaliMeaning": "মখমল; কোমল",
+    "detailedExplanation": "Velvet is a rich fabric with a smooth, dense surface. The word often suggests luxury and softness, and can describe textures or tones that feel similarly smooth.",
+    "example": "The curtains were made of deep red velvet.",
+    "sentenceExplanation": "The window coverings were made from a soft, thick red cloth.",
+    "synonyms": [
+      "plush",
+      "silk",
+      "fabric",
+      "softness"
+    ],
+    "antonyms": [
+      "roughness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fashion, interiors, and descriptions of texture.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0080",
+    "word": "venality",
+    "pronunciation": "/vɪˈnæləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Willingness to be bribed or to act dishonestly for money.",
+    "bengaliMeaning": "ঘুষখোরতা; অর্থের বিনিময়ে অসাধুতা",
+    "detailedExplanation": "Venality is the quality of being open to bribery or corrupt gain. It usually criticizes officials or institutions that can be bought.",
+    "example": "The investigation exposed venality among local officials.",
+    "sentenceExplanation": "The inquiry revealed that local officials could be bribed.",
+    "synonyms": [
+      "corruption",
+      "bribery",
+      "dishonesty",
+      "mercenariness"
+    ],
+    "antonyms": [
+      "integrity",
+      "honesty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, law, and official corruption.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0081",
+    "word": "vend",
+    "pronunciation": "/vend/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To sell goods, especially in a small shop or machine.",
+    "bengaliMeaning": "বিক্রি করা; বিক্রয় করা",
+    "detailedExplanation": "To vend is to sell, often in a formal or commercial context. It appears in words like vendor and vending machine.",
+    "example": "Local farmers vend their produce at the market.",
+    "sentenceExplanation": "Local farmers sell their crops at the market.",
+    "synonyms": [
+      "sell",
+      "market",
+      "retail",
+      "peddle"
+    ],
+    "antonyms": [
+      "buy",
+      "purchase"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Retail, markets, and commercial transactions.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0082",
+    "word": "vendor",
+    "pronunciation": "/ˈvendər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or company that sells something.",
+    "bengaliMeaning": "বিক্রেতা; সরবরাহকারী",
+    "detailedExplanation": "A vendor sells goods or services, often at a market, event, or as a business supplier. It is a neutral commercial term.",
+    "example": "The vendor sold fresh bread from a small stall.",
+    "sentenceExplanation": "The seller offered newly baked bread from a little stand.",
+    "synonyms": [
+      "seller",
+      "supplier",
+      "merchant",
+      "trader"
+    ],
+    "antonyms": [
+      "buyer",
+      "customer"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Markets, procurement, and business contracts.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0083",
+    "word": "vengeance",
+    "pronunciation": "/ˈvendʒəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Punishment inflicted in return for a wrong.",
+    "bengaliMeaning": "প্রতিশোধ; প্রতিহিংসা",
+    "detailedExplanation": "Vengeance is retaliation for harm, often driven by anger rather than justice. It is stronger and more personal than punishment imposed by law.",
+    "example": "He sought vengeance for his brother's death.",
+    "sentenceExplanation": "He wanted to punish those responsible for his brother's death.",
+    "synonyms": [
+      "revenge",
+      "retribution",
+      "reprisal",
+      "retaliation"
+    ],
+    "antonyms": [
+      "forgiveness",
+      "mercy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Conflict, crime, and dramatic narratives.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0084",
+    "word": "vengeful",
+    "pronunciation": "/ˈvendʒfəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Eager to punish someone for a wrong.",
+    "bengaliMeaning": "প্রতিশোধপরায়ণ",
+    "detailedExplanation": "A vengeful person wants to hurt those who have harmed them. The word is critical and suggests that the desire for retaliation has become a consuming motive.",
+    "example": "The vengeful king ordered the village burned.",
+    "sentenceExplanation": "The king, wanting revenge, commanded that the village be set on fire.",
+    "synonyms": [
+      "revengeful",
+      "spiteful",
+      "retaliatory",
+      "bitter"
+    ],
+    "antonyms": [
+      "forgiving",
+      "merciful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Character descriptions, conflict, and fiction.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0085",
+    "word": "venison",
+    "pronunciation": "/ˈvenɪsən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The meat of a deer.",
+    "bengaliMeaning": "হরিণের মাংস",
+    "detailedExplanation": "Venison is deer meat used as food, especially in hunting and traditional cooking. It is a specific culinary term rather than a general word for meat.",
+    "example": "The restaurant serves venison with wild berries.",
+    "sentenceExplanation": "The restaurant offers deer meat accompanied by wild fruit.",
+    "synonyms": [
+      "deer meat",
+      "game",
+      "meat"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Cooking, hunting, and restaurant menus.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

@@ -1,0 +1,553 @@
+[
+  {
+    "id": "w-k-0080",
+    "word": "kettle",
+    "pronunciation": "/ˈketəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A metal pot used for boiling water.",
+    "bengaliMeaning": "কেটলি; জলের পাত্র",
+    "detailedExplanation": "A kettle is a covered vessel with a spout and handle, used to boil water for tea or cooking. In geology, a kettle is a hollow left by a melted block of ice.",
+    "example": "She filled the kettle for a pot of tea.",
+    "sentenceExplanation": "She put water in the pot to make tea.",
+    "synonyms": [
+      "pot",
+      "boiler",
+      "cauldron"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Kitchens, tea making, and geology.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0081",
+    "word": "keyhole",
+    "pronunciation": "/ˈkiːhoʊl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The hole through which a key is inserted into a lock.",
+    "bengaliMeaning": "চাবির ছিদ্র; চাবির গর্ত",
+    "detailedExplanation": "A keyhole is the opening in a lock that admits a key. The word also appears in phrases about spying or narrow views, as in 'peeping through the keyhole'.",
+    "example": "The key would not fit into the rusty keyhole.",
+    "sentenceExplanation": "The key did not enter the old opening in the lock.",
+    "synonyms": [
+      "opening",
+      "slot",
+      "hole"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Locks, doors, and descriptions of narrow views.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0082",
+    "word": "khaki",
+    "pronunciation": "/ˈkɑːki/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A dull yellowish-brown color, or cloth of that color.",
+    "bengaliMeaning": "খাকি রঙ; ধূসর-বাদামি",
+    "detailedExplanation": "Khaki is a dusty yellowish-brown colour used for military uniforms and casual trousers. The word comes from Urdu and Persian terms for dust-coloured.",
+    "example": "The soldiers wore khaki uniforms in the desert.",
+    "sentenceExplanation": "The soldiers had dusty brown outfits in the desert.",
+    "synonyms": [
+      "brown",
+      "tan",
+      "beige",
+      "drab"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Military dress, fashion, and color description.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0083",
+    "word": "khan",
+    "pronunciation": "/kɑːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A title for a ruler or noble in Central Asia, or a caravanserai.",
+    "bengaliMeaning": "মধ্য এশিয়ার শাসক; সরাইখানা",
+    "detailedExplanation": "Khan was the title of Mongol and Turkic rulers, and in some regions it also means a roadside inn for travelers. Context tells whether a person or a building is meant.",
+    "example": "The khan ruled the valley for thirty years.",
+    "sentenceExplanation": "The Central Asian ruler governed the valley for thirty years.",
+    "synonyms": [
+      "ruler",
+      "lord",
+      "chief",
+      "inn"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Central Asian history, titles, and travel.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0084",
+    "word": "kibble",
+    "pronunciation": "/ˈkɪbəl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Dry pet food formed into small pellets, or to grind grain coarsely.",
+    "bengaliMeaning": "শুকনো পশুখাদ্য; মোটা করে গুঁড়ো করা",
+    "detailedExplanation": "Kibble is commercially prepared dry food for dogs or cats, shaped into pellets. As a verb it means to grind grain into coarse meal, or in mining to hoist material in a bucket.",
+    "example": "She poured kibble into the dog's bowl.",
+    "sentenceExplanation": "She put dry pet food into the dog's bowl.",
+    "synonyms": [
+      "pet food",
+      "pellets",
+      "meal"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Pet care, milling, and mining.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0085",
+    "word": "kibitz",
+    "pronunciation": "/ˈkɪbɪts/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To watch a game or activity and offer unwanted advice.",
+    "bengaliMeaning": "অনধিকার হস্তক্ষেপ করে পরামর্শ দেওয়া",
+    "detailedExplanation": "To kibitz is to watch others, especially at cards or chess, and comment or advise without being asked. The word is informal and mildly critical.",
+    "example": "He likes to kibitz while his friends play chess.",
+    "sentenceExplanation": "He enjoys giving unwanted advice while his friends play chess.",
+    "synonyms": [
+      "meddle",
+      "interfere",
+      "comment",
+      "advise"
+    ],
+    "antonyms": [
+      "observe",
+      "refrain"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Games, spectators, and informal interference.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0086",
+    "word": "kidney",
+    "pronunciation": "/ˈkɪdni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "One of the pair of organs that filter waste from the blood.",
+    "bengaliMeaning": "বৃক্ক; কিডনি",
+    "detailedExplanation": "A kidney is a bean-shaped organ that filters blood and produces urine. The word can also describe a kind or temperament, as in 'of that kidney'.",
+    "example": "He donated a kidney to his sister.",
+    "sentenceExplanation": "He gave one of his blood-filtering organs to his sister.",
+    "synonyms": [
+      "organ",
+      "vitals",
+      "bean"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Medicine, anatomy, and organ donation.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0087",
+    "word": "kilometer",
+    "pronunciation": "/ˈkɪləmiːtər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A unit of distance equal to one thousand meters.",
+    "bengaliMeaning": "কিলোমিটার",
+    "detailedExplanation": "A kilometer is a metric unit of length equal to 1,000 meters, about 0.62 miles. It is the standard unit for road distances in most countries.",
+    "example": "The village is one kilometer from the river.",
+    "sentenceExplanation": "The village is a thousand meters from the river.",
+    "synonyms": [
+      "unit",
+      "distance",
+      "measure"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Travel, maps, and metric measurement.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0088",
+    "word": "kilt",
+    "pronunciation": "/kɪlt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A pleated skirt traditionally worn by Scottish men.",
+    "bengaliMeaning": "স্কটল্যান্ডের পুরুষদের পোশাক",
+    "detailedExplanation": "A kilt is a knee-length pleated garment, usually tartan, traditionally worn by men in Scotland. It is a symbol of clan identity and formal dress.",
+    "example": "He wore a tartan kilt to the wedding.",
+    "sentenceExplanation": "He had on a pleated Scottish skirt for the wedding.",
+    "synonyms": [
+      "skirt",
+      "garment",
+      "tartan"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Scottish culture, formal dress, and fashion.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0089",
+    "word": "kindergarten",
+    "pronunciation": "/ˈkɪndərɡɑːrtən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A school or class for young children before primary school.",
+    "bengaliMeaning": "শিশুবিদ্যালয়; কিন্ডারগার্টেন",
+    "detailedExplanation": "Kindergarten is an early childhood education setting for children around five years old, emphasizing play, social skills, and basic literacy. The word is German for 'children's garden'.",
+    "example": "Their daughter started kindergarten this autumn.",
+    "sentenceExplanation": "Their daughter began early school this autumn.",
+    "synonyms": [
+      "nursery",
+      "preschool",
+      "playschool"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Education, parenting, and early childhood.",
+    "greRelevance": "Low",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0090",
+    "word": "kinfolk",
+    "pronunciation": "/ˈkɪnfoʊk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person's relatives, especially those in the same extended family.",
+    "bengaliMeaning": "আত্মীয়স্বজন",
+    "detailedExplanation": "Kinfolk means relatives or family members, often used in a warm, rural, or traditional tone. It is more informal and affectionate than 'relatives'.",
+    "example": "The whole kinfolk gathered for the harvest supper.",
+    "sentenceExplanation": "The entire family group met for the harvest meal.",
+    "synonyms": [
+      "relatives",
+      "family",
+      "kin",
+      "relations"
+    ],
+    "antonyms": [
+      "strangers"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Family gatherings and rural or traditional speech.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0091",
+    "word": "kingdom",
+    "pronunciation": "/ˈkɪŋdəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A country ruled by a king or queen, or a major category in nature.",
+    "bengaliMeaning": "রাজ্য; জীবজগতের শ্রেণি",
+    "detailedExplanation": "A kingdom is a monarchy or a realm under a ruler. In biology it is a broad classification of life, such as animals, plants, or fungi.",
+    "example": "The kingdom lasted for three centuries.",
+    "sentenceExplanation": "The monarchy endured for three hundred years.",
+    "synonyms": [
+      "realm",
+      "monarchy",
+      "domain",
+      "empire"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "History, politics, and biological classification.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0092",
+    "word": "kingly",
+    "pronunciation": "/ˈkɪŋli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having the dignity or qualities of a king.",
+    "bengaliMeaning": "রাজকীয়; রাজার মতো",
+    "detailedExplanation": "Kingly describes noble, dignified, or generous behavior worthy of a king. It is a formal word of praise, often used of bearing rather than actual royalty.",
+    "example": "He showed a kingly generosity to his rivals.",
+    "sentenceExplanation": "He was generous to his rivals in a way fit for a king.",
+    "synonyms": [
+      "royal",
+      "majestic",
+      "noble",
+      "regal"
+    ],
+    "antonyms": [
+      "servile",
+      "mean"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Praise of character, literature, and formal description.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0093",
+    "word": "kinkajou",
+    "pronunciation": "/ˈkɪŋkədʒuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A nocturnal tree-dwelling mammal of Central and South America.",
+    "bengaliMeaning": "মধ্য আমেরিকার রাতচরা স্তন্যপায়ী",
+    "detailedExplanation": "A kinkajou is a small, golden-brown rainforest mammal with a prehensile tail, related to raccoons. It is also called the honey bear because it eats fruit and nectar.",
+    "example": "The kinkajou curled its tail around the branch.",
+    "sentenceExplanation": "The small tree-dwelling animal wrapped its tail around the branch.",
+    "synonyms": [
+      "mammal",
+      "raccoon",
+      "honey bear"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Rainforest wildlife and zoology.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0094",
+    "word": "kinsman",
+    "pronunciation": "/ˈkɪnzmən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A male relative.",
+    "bengaliMeaning": "পুরুষ আত্মীয়",
+    "detailedExplanation": "A kinsman is a male member of one's family or extended kin group. The word is formal or literary, with 'kinswoman' as the female equivalent.",
+    "example": "He appealed to a distant kinsman for help.",
+    "sentenceExplanation": "He asked a far-off male relative for help.",
+    "synonyms": [
+      "relative",
+      "relation",
+      "kin",
+      "cousin"
+    ],
+    "antonyms": [
+      "stranger"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Family history, literature, and formal kinship.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0095",
+    "word": "kipper",
+    "pronunciation": "/ˈkɪpər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A herring preserved by salting and smoking.",
+    "bengaliMeaning": "লবণ ও ধোঁয়ায় সংরক্ষিত মাছ",
+    "detailedExplanation": "A kipper is a herring that has been split, salted, and smoked, commonly eaten at breakfast in Britain. As a verb it means to cure fish in this way.",
+    "example": "He ate a kipper with toast for breakfast.",
+    "sentenceExplanation": "He had a smoked herring with toast for breakfast.",
+    "synonyms": [
+      "herring",
+      "smoked fish",
+      "fish"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "British food, breakfast, and fish curing.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0096",
+    "word": "kirtle",
+    "pronunciation": "/ˈkɜːrtəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long gown or tunic worn in the Middle Ages.",
+    "bengaliMeaning": "মধ্যযুগীয় লম্বা পোশাক",
+    "detailedExplanation": "A kirtle was a simple long gown or tunic worn by men and women in medieval Europe, often under a cloak or over a shirt. The word survives mainly in historical writing.",
+    "example": "The museum displayed a woollen kirtle.",
+    "sentenceExplanation": "The museum showed a long medieval gown made of wool.",
+    "synonyms": [
+      "gown",
+      "tunic",
+      "dress"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medieval history, costume, and historical fiction.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0097",
+    "word": "kite",
+    "pronunciation": "/kaɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A toy flown on a string, a bird of prey, or to write a fraudulent cheque.",
+    "bengaliMeaning": "ঘুড়ি; শিকারি পাখি; জাল চেক লেখা",
+    "detailedExplanation": "A kite is a light frame covered with paper or fabric flown in the wind, or a hawk-like bird. Informally, as a verb, it means to pass a worthless cheque or raise money dishonestly.",
+    "example": "The children flew a kite on the beach.",
+    "sentenceExplanation": "The children launched a wind-borne toy on the beach.",
+    "synonyms": [
+      "toy",
+      "hawk",
+      "glider"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Play, birds, and financial fraud.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0098",
+    "word": "kiwi",
+    "pronunciation": "/ˈkiːwiː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A flightless New Zealand bird, or the fruit of a climbing vine.",
+    "bengaliMeaning": "কিউই পাখি; কিউই ফল",
+    "detailedExplanation": "A kiwi is a small nocturnal bird native to New Zealand, or a fuzzy brown fruit with green flesh. Informally it also means a New Zealander.",
+    "example": "The kiwi is a symbol of New Zealand.",
+    "sentenceExplanation": "The flightless bird represents New Zealand.",
+    "synonyms": [
+      "bird",
+      "fruit",
+      "New Zealander"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Wildlife, food, and national symbols.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0099",
+    "word": "klaxon",
+    "pronunciation": "/ˈklæksən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A loud electric horn or warning device.",
+    "bengaliMeaning": "উচ্চ শব্দের বৈদ্যুতিক হর্ন",
+    "detailedExplanation": "A klaxon is a powerful electric horn used on vehicles, in factories, or as an alarm. The word often suggests urgent, repetitive noise.",
+    "example": "The factory klaxon warned of the fire drill.",
+    "sentenceExplanation": "The loud factory alarm announced the fire practice.",
+    "synonyms": [
+      "horn",
+      "siren",
+      "alarm",
+      "buzzer"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Factories, vehicles, and emergency alarms.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-k-0100",
+    "word": "klutz",
+    "pronunciation": "/klʌts/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A clumsy, awkward person.",
+    "bengaliMeaning": "আনাড়ি; হাতুড়ে",
+    "detailedExplanation": "A klutz is someone who is habitually clumsy or awkward, often dropping or bumping into things. The word is informal and usually teasing rather than cruel.",
+    "example": "The klutz knocked over the entire display.",
+    "sentenceExplanation": "The clumsy person upset the whole display.",
+    "synonyms": [
+      "clumsy",
+      "oaf",
+      "bungler",
+      "lout"
+    ],
+    "antonyms": [
+      "athlete",
+      "grace"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal teasing and descriptions of clumsiness.",
+    "greRelevance": "Low",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

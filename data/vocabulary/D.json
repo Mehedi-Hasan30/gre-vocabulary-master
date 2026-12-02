@@ -1,0 +1,3840 @@
+[
+  {
+    "id": "w-d-0001",
+    "word": "dabble",
+    "pronunciation": "/ˈdæbl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take part in an activity casually rather than seriously.",
+    "bengaliMeaning": "শখের বশে হালকাভাবে করা",
+    "detailedExplanation": "To dabble is to dip into something without commitment, like a hobby or a field of study. It often carries a mild suggestion of amateurism rather than expertise.",
+    "example": "He dabbled in photography before deciding to study design.",
+    "sentenceExplanation": "He tried photography casually before choosing a more serious path.",
+    "synonyms": [
+      "tinker",
+      "experiment",
+      "flirt",
+      "trifle"
+    ],
+    "antonyms": [
+      "specialise",
+      "commit",
+      "master"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for hobbies, side projects, and shallow involvement in a field.",
+    "greRelevance": "Low",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0101",
+    "word": "dachshund",
+    "pronunciation": "/ˈdækshʊnd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small dog with a long body and very short legs.",
+    "bengaliMeaning": "লম্বা শরীর ও ছোট পায়ের কুকুর",
+    "detailedExplanation": "A dachshund is a German breed with a long body, short legs, and floppy ears, originally bred to hunt badgers. The word means 'badger dog'.",
+    "example": "The dachshund trotted along the pavement.",
+    "sentenceExplanation": "The long, short-legged dog walked along the pavement.",
+    "synonyms": [
+      "hound",
+      "dog",
+      "terrier"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Dog breeds, pets, and domestic life.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0102",
+    "word": "dactyl",
+    "pronunciation": "/ˈdæktɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A metrical foot of one stressed syllable followed by two unstressed ones.",
+    "bengaliMeaning": "এক ভারী ও দুই হালকা অক্ষরের ছন্দ",
+    "detailedExplanation": "A dactyl is a poetic foot with one long or stressed syllable followed by two short or unstressed syllables, as in 'merrily'. It is common in classical epic poetry.",
+    "example": "The line opens with a dactyl before the caesura.",
+    "sentenceExplanation": "The verse begins with a stressed beat followed by two lighter ones.",
+    "synonyms": [
+      "foot",
+      "meter",
+      "rhythm"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Poetry, prosody, and classical literature.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0103",
+    "word": "daffodil",
+    "pronunciation": "/ˈdæfədɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A spring flower with a yellow trumpet-shaped centre.",
+    "bengaliMeaning": "হলুদ বসন্তফুল; ড্যাফোডিল",
+    "detailedExplanation": "A daffodil is a bulbous plant that blooms in early spring with yellow or white trumpet-shaped flowers. It is a common symbol of renewal.",
+    "example": "The garden was full of yellow daffodil blooms.",
+    "sentenceExplanation": "The garden was full of yellow spring flowers.",
+    "synonyms": [
+      "flower",
+      "narcissus",
+      "bloom"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Gardening, spring, and nature description.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0002",
+    "word": "daft",
+    "pronunciation": "/dɑːft/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Silly, foolish, or slightly mad.",
+    "bengaliMeaning": "বোকা; হাস্যকরভাবে বোকা",
+    "detailedExplanation": "Daft is an informal British word for foolish behaviour that is often harmless or endearing. It is gentler than 'stupid' and frequently used with a tone of affection.",
+    "example": "It was a daft idea to cycle home in the middle of a storm.",
+    "sentenceExplanation": "Cycling home during the storm was a foolish decision.",
+    "synonyms": [
+      "silly",
+      "foolish",
+      "absurd",
+      "crazed"
+    ],
+    "antonyms": [
+      "sensible",
+      "prudent",
+      "wise"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Informal British speech for foolish but usually harmless behaviour.",
+    "greRelevance": "Low",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0104",
+    "word": "dagger",
+    "pronunciation": "/ˈdæɡər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A short knife with a pointed blade used as a weapon.",
+    "bengaliMeaning": "ছোট ছুরি; খঞ্জর",
+    "detailedExplanation": "A dagger is a short, pointed blade designed for thrusting, carried as a weapon or ceremonial object. It appears often in historical and dramatic contexts.",
+    "example": "The guard carried a dagger at his belt.",
+    "sentenceExplanation": "The guard had a short knife at his belt.",
+    "synonyms": [
+      "knife",
+      "blade",
+      "poniard",
+      "stiletto"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Weapons, history, and dramatic literature.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0105",
+    "word": "dahlia",
+    "pronunciation": "/ˈdeɪliə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A garden plant with brightly coloured, many-petalled flowers.",
+    "bengaliMeaning": "ডালিয়া ফুল",
+    "detailedExplanation": "A dahlia is a tuberous plant grown for its showy, layered blooms in late summer and autumn. It is popular with gardeners and flower exhibitors.",
+    "example": "The dahlia won first prize at the flower show.",
+    "sentenceExplanation": "The brightly petalled flower won first prize at the show.",
+    "synonyms": [
+      "flower",
+      "bloom",
+      "tuber"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Gardening, flower shows, and horticulture.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0003",
+    "word": "dainty",
+    "pronunciation": "/ˈdeɪnti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Delicately small, pretty, and often fussy about quality.",
+    "bengaliMeaning": "সুন্দর ও সূক্ষ্ম; খুঁতখুঁতে",
+    "detailedExplanation": "Dainty describes something small and elegant, from a pastry to a movement. Applied to a person, it can suggest excessive delicacy or pickiness, so the tone can shift from admiring to critical.",
+    "example": "She arranged the dainty cakes on a silver tray.",
+    "sentenceExplanation": "She placed the small, delicate cakes carefully on the tray.",
+    "synonyms": [
+      "delicate",
+      "exquisite",
+      "petite",
+      "fastidious"
+    ],
+    "antonyms": [
+      "coarse",
+      "clumsy",
+      "robust"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for food, decoration, movement, and occasionally fussy people.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0106",
+    "word": "dais",
+    "pronunciation": "/ˈdeɪɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A raised platform for a speaker or honoured guests.",
+    "bengaliMeaning": "উঁচু মঞ্চ; আসনবেদি",
+    "detailedExplanation": "A dais is a low raised platform at the front of a hall, used for a lectern, throne, or head table. It gives prominence to those on it.",
+    "example": "The speaker stepped onto the dais to begin.",
+    "sentenceExplanation": "The speaker climbed onto the raised platform to start.",
+    "synonyms": [
+      "platform",
+      "podium",
+      "stage",
+      "rostrum"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ceremonies, lectures, and formal events.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0107",
+    "word": "dale",
+    "pronunciation": "/deɪl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A valley, especially in northern England.",
+    "bengaliMeaning": "উপত্যকা",
+    "detailedExplanation": "A dale is a broad valley, especially one in the north of England, often used in place names and rural description. It is a literary and regional word.",
+    "example": "The village lay in a green dale between hills.",
+    "sentenceExplanation": "The village sat in a green valley between hills.",
+    "synonyms": [
+      "valley",
+      "glen",
+      "vale",
+      "dell"
+    ],
+    "antonyms": [
+      "hill",
+      "ridge"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Landscape description and northern English place names.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0108",
+    "word": "dalliance",
+    "pronunciation": "/ˈdæliəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A casual romantic involvement, or wasting time.",
+    "bengaliMeaning": "হালকা প্রেমালাপ; সময় নষ্ট",
+    "detailedExplanation": "Dalliance is a brief or unserious romantic relationship, or the act of wasting time on a trivial activity. The word often implies a lack of commitment.",
+    "example": "Their summer dalliance ended when the holiday finished.",
+    "sentenceExplanation": "Their casual summer romance ended when the holiday was over.",
+    "synonyms": [
+      "flirtation",
+      "affair",
+      "trifling",
+      "dawdling"
+    ],
+    "antonyms": [
+      "commitment",
+      "diligence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Relationships, leisure, and criticism of idleness.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0041",
+    "word": "dally",
+    "pronunciation": "/ˈdæli/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To waste time or act more slowly than necessary.",
+    "bengaliMeaning": "সময় নষ্ট করা; গড়িমসি করা",
+    "detailedExplanation": "To dally is to linger or delay instead of getting on with something. The word often suggests pleasant but wasteful idleness.",
+    "example": "They dallied at the café and missed the train.",
+    "sentenceExplanation": "They lingered too long in the coffee shop and failed to catch their train.",
+    "synonyms": [
+      "dawdle",
+      "loiter",
+      "linger",
+      "delay"
+    ],
+    "antonyms": [
+      "hurry",
+      "hasten",
+      "rush"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of wasted time in travel and daily life.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0109",
+    "word": "damask",
+    "pronunciation": "/ˈdæməsk/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A rich fabric with a reversible woven pattern, often silk or linen.",
+    "bengaliMeaning": "নকশাদার বোনা কাপড় (সিল্ক বা লিনেন)",
+    "detailedExplanation": "Damask is a woven fabric, originally silk, with a pattern visible on both sides, used for tablecloths, curtains, and upholstery. The word also describes the deep red colour associated with it.",
+    "example": "The table was covered with a white damask cloth.",
+    "sentenceExplanation": "The table had a patterned white cloth on it.",
+    "synonyms": [
+      "fabric",
+      "textile",
+      "brocade",
+      "linen"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Textiles, interiors, and formal dining.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0004",
+    "word": "dampen",
+    "pronunciation": "/ˈdæmpən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something slightly wet, or to reduce its strength.",
+    "bengaliMeaning": "ভিজিয়ে দেওয়া; কমিয়ে দেওয়া",
+    "detailedExplanation": "Dampen can be literal, as when water moistens cloth, or figurative, as when bad news dampens enthusiasm. In both cases the intensity of something is reduced.",
+    "example": "The unexpected cost dampened the team's enthusiasm for the trip.",
+    "sentenceExplanation": "The extra expense made the team much less excited about the trip.",
+    "synonyms": [
+      "moisten",
+      "reduce",
+      "lessen",
+      "curb"
+    ],
+    "antonyms": [
+      "dry",
+      "heighten",
+      "boost"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for moisture and for reducing moods, sound, or momentum.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0110",
+    "word": "dandelion",
+    "pronunciation": "/ˈdændɪlaɪən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A common yellow wildflower that turns into a ball of seeds.",
+    "bengaliMeaning": "ড্যান্ডেলিয়ন; হলুদ বুনো ফুল",
+    "detailedExplanation": "A dandelion is a hardy plant with a yellow flower that develops into a spherical head of wind-borne seeds. It is often treated as a weed but is also edible.",
+    "example": "A dandelion grew through a crack in the path.",
+    "sentenceExplanation": "A yellow wild plant pushed up through a crack in the path.",
+    "synonyms": [
+      "weed",
+      "wildflower",
+      "blowball"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Gardens, wildflowers, and childhood play.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0111",
+    "word": "dander",
+    "pronunciation": "/ˈdændər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Tiny flakes of skin shed by animals, or anger.",
+    "bengaliMeaning": "পশুর চামড়ার ছোট কণা; রাগ",
+    "detailedExplanation": "Dander is microscopic flakes of skin shed by pets and people, a common allergen. Informally, 'to get one's dander up' means to become angry.",
+    "example": "Her allergy is triggered by cat dander.",
+    "sentenceExplanation": "Her allergy is caused by tiny skin flakes from cats.",
+    "synonyms": [
+      "flakes",
+      "allergen",
+      "irritation",
+      "temper"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Allergies, pet care, and informal anger.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0112",
+    "word": "dandy",
+    "pronunciation": "/ˈdændi/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A man overly concerned with his appearance, or something excellent.",
+    "bengaliMeaning": "সাজসজ্জাপ্রিয় পুরুষ; চমৎকার",
+    "detailedExplanation": "A dandy is a man who dresses elaborately and cares greatly about fashion. As an adjective, especially in older slang, it means excellent or first-rate.",
+    "example": "The dandy spent an hour polishing his boots.",
+    "sentenceExplanation": "The fashion-conscious man spent an hour polishing his boots.",
+    "synonyms": [
+      "fop",
+      "beau",
+      "excellent",
+      "fine"
+    ],
+    "antonyms": [
+      "slob"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fashion history, character description, and old slang.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0113",
+    "word": "dangle",
+    "pronunciation": "/ˈdæŋɡəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To hang or swing loosely, or to offer something temptingly.",
+    "bengaliMeaning": "ঝুলে থাকা; প্রলোভন দেখানো",
+    "detailedExplanation": "To dangle is to hang loosely and swing, or to offer an incentive in order to tempt someone. The figurative sense often implies manipulation.",
+    "example": "Keys dangle from a hook by the door.",
+    "sentenceExplanation": "Keys hang loosely from a hook near the door.",
+    "synonyms": [
+      "hang",
+      "swing",
+      "suspend",
+      "entice"
+    ],
+    "antonyms": [
+      "raise",
+      "lift"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physical hanging, temptation, and negotiation.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0042",
+    "word": "dank",
+    "pronunciation": "/dæŋk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unpleasantly damp and cold.",
+    "bengaliMeaning": "স্যাঁতসেঁতে ও ঠান্ডা",
+    "detailedExplanation": "A dank place is moist in a way that feels unhealthy, often with a stale smell. The word is common in descriptions of cellars and old buildings.",
+    "example": "The cellar was dank and smelled of mould.",
+    "sentenceExplanation": "The underground room was cold, wet, and had a musty odour.",
+    "synonyms": [
+      "damp",
+      "musty",
+      "clammy",
+      "humid"
+    ],
+    "antonyms": [
+      "dry",
+      "airy",
+      "warm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of buildings, weather, and unhealthy interiors.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0005",
+    "word": "dapper",
+    "pronunciation": "/ˈdæpə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Neat, stylish, and well dressed, usually said of a man.",
+    "bengaliMeaning": "সুন্দরভাবে সাজানো; পরিপাটি",
+    "detailedExplanation": "Dapper describes a tidy, slightly formal appearance, often with a touch of old-fashioned elegance. It is a compliment about presentation rather than character.",
+    "example": "The dapper accountant wore a pressed suit and polished shoes.",
+    "sentenceExplanation": "The accountant looked neat and stylish in his formal clothes.",
+    "synonyms": [
+      "smart",
+      "spruce",
+      "natty",
+      "well-groomed"
+    ],
+    "antonyms": [
+      "scruffy",
+      "untidy",
+      "slovenly"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used admiringly for men's formal or smart-casual dress.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0006",
+    "word": "dappled",
+    "pronunciation": "/ˈdæpld/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Marked with small patches of light, colour, or shade.",
+    "bengaliMeaning": "ছোপ ছোপ দাগযুক্ত",
+    "detailedExplanation": "Dappled describes a pattern of uneven spots, especially sunlight filtering through leaves. It is a visual, often poetic word that suggests softness and movement.",
+    "example": "They sat in the dappled shade of an old oak tree.",
+    "sentenceExplanation": "They sat where patches of light and shadow fell through the oak leaves.",
+    "synonyms": [
+      "mottled",
+      "speckled",
+      "patchy",
+      "flecked"
+    ],
+    "antonyms": [
+      "uniform",
+      "plain",
+      "solid"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary description of light, animal coats, and textured surfaces.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0114",
+    "word": "dare",
+    "pronunciation": "/der/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To be brave enough to do something, or to challenge someone.",
+    "bengaliMeaning": "সাহস করা; চ্যালেঞ্জ করা",
+    "detailedExplanation": "To dare is to have the courage to attempt something risky, or to challenge someone to act. The noun means a challenge, often playful.",
+    "example": "She did not dare to open the letter.",
+    "sentenceExplanation": "She did not have the courage to open the letter.",
+    "synonyms": [
+      "venture",
+      "risk",
+      "challenge",
+      "defy"
+    ],
+    "antonyms": [
+      "fear",
+      "shrink"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Courage, challenges, and childhood games.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0115",
+    "word": "dart",
+    "pronunciation": "/dɑːrt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A small pointed missile, or to move quickly.",
+    "bengaliMeaning": "ছোট তীর; দ্রুত ছুটে চলা",
+    "detailedExplanation": "A dart is a slender pointed object thrown in games or used as a weapon, and as a verb it means to move suddenly and quickly. It can also mean a tapered tuck in clothing.",
+    "example": "The lizard can dart into a crevice in a second.",
+    "sentenceExplanation": "The lizard can move quickly into a crack in a second.",
+    "synonyms": [
+      "dash",
+      "bolt",
+      "arrow",
+      "flit"
+    ],
+    "antonyms": [
+      "crawl",
+      "linger"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Games, swift movement, and tailoring.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0116",
+    "word": "dashing",
+    "pronunciation": "/ˈdæʃɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Attractive, stylish, and confident in manner.",
+    "bengaliMeaning": "আকর্ষণীয় ও রুচিশীল",
+    "detailedExplanation": "Dashing describes a person, especially a man, who is stylish, lively, and confident, often in a romantic or old-fashioned way. It can also mean vigorous or spirited.",
+    "example": "She arrived with a dashing young pilot.",
+    "sentenceExplanation": "She came with a handsome, confident young pilot.",
+    "synonyms": [
+      "stylish",
+      "gallant",
+      "debonair",
+      "spirited"
+    ],
+    "antonyms": [
+      "drab",
+      "dull"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of appearance, romance, and style.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0043",
+    "word": "dastardly",
+    "pronunciation": "/ˈdæstədli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Wicked and cowardly.",
+    "bengaliMeaning": "কাপুরুষোচিত ও নিষ্ঠুর",
+    "detailedExplanation": "A dastardly act is both cruel and base, often committed against someone defenceless. The word is slightly old-fashioned and dramatic.",
+    "example": "The film's villain hatches a dastardly plot.",
+    "sentenceExplanation": "The movie's evil character plans a cruel and cowardly scheme.",
+    "synonyms": [
+      "villainous",
+      "cowardly",
+      "base",
+      "despicable"
+    ],
+    "antonyms": [
+      "honourable",
+      "brave",
+      "noble"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dramatic narrative, moral condemnation, and informal outrage.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0117",
+    "word": "daub",
+    "pronunciation": "/dɔːb/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To spread a substance roughly on a surface, or a crude smear of paint.",
+    "bengaliMeaning": "মোটা করে লেপা; রঙের দাগ",
+    "detailedExplanation": "To daub is to coat or smear a surface with paint, mud, or another substance in a careless way. The noun means a patch or smear of such material.",
+    "example": "The children daub paint onto large sheets of paper.",
+    "sentenceExplanation": "The children smear paint onto big sheets of paper.",
+    "synonyms": [
+      "smear",
+      "smudge",
+      "coat",
+      "plaster"
+    ],
+    "antonyms": [
+      "wipe"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Painting, craft, and careless application.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0007",
+    "word": "daunt",
+    "pronunciation": "/dɔːnt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone feel intimidated or less confident.",
+    "bengaliMeaning": "ভয় দেখানো; সাহস কমিয়ে দেওয়া",
+    "detailedExplanation": "To daunt is to discourage someone through the scale or difficulty of a task. It often appears in the phrase 'nothing daunted', meaning someone refused to be frightened off.",
+    "example": "The size of the task did not daunt the small volunteer team.",
+    "sentenceExplanation": "The team was not frightened by how much work lay ahead.",
+    "synonyms": [
+      "intimidate",
+      "discourage",
+      "overawe",
+      "dismay"
+    ],
+    "antonyms": [
+      "encourage",
+      "embolden",
+      "reassure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for challenges, authority figures, and intimidating situations.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0008",
+    "word": "dawdle",
+    "pronunciation": "/ˈdɔːdl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To waste time or move slowly without purpose.",
+    "bengaliMeaning": "সময় নষ্ট করা; ধীরে চলা",
+    "detailedExplanation": "To dawdle is to delay through idleness or distraction, not through careful thought. It often carries mild irritation, as when someone makes others wait.",
+    "example": "We dawdled in the market and missed the last bus.",
+    "sentenceExplanation": "We wasted time browsing and therefore missed our bus.",
+    "synonyms": [
+      "linger",
+      "loiter",
+      "dally",
+      "delay"
+    ],
+    "antonyms": [
+      "hurry",
+      "rush",
+      "hasten"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday speech about wasting time or walking too slowly.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0118",
+    "word": "daze",
+    "pronunciation": "/deɪz/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A state of confusion or shock, or to stun someone.",
+    "bengaliMeaning": "হতবুদ্ধি অবস্থা; স্তম্ভিত করা",
+    "detailedExplanation": "A daze is a stunned, unfocused condition after a blow or shock. As a verb it means to make someone unable to think clearly, often by a physical impact.",
+    "example": "He walked around in a daze after the accident.",
+    "sentenceExplanation": "He wandered about confused after the accident.",
+    "synonyms": [
+      "stupor",
+      "trance",
+      "stun",
+      "bewilder"
+    ],
+    "antonyms": [
+      "alertness",
+      "clarity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Injury, shock, and confused states.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0119",
+    "word": "dazzle",
+    "pronunciation": "/ˈdæzəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To blind with light or impress greatly.",
+    "bengaliMeaning": "চোখ ধাঁধানো; মুগ্ধ করা",
+    "detailedExplanation": "To dazzle is to overwhelm the eyes with bright light or to impress someone with brilliance or skill. The noun refers to the effect of such brightness.",
+    "example": "The headlights dazzle drivers on the narrow road.",
+    "sentenceExplanation": "The headlights blind drivers on the narrow road.",
+    "synonyms": [
+      "blind",
+      "bedazzle",
+      "impress",
+      "overwhelm"
+    ],
+    "antonyms": [
+      "dim",
+      "bore"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Light, performance, and strong impressions.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0120",
+    "word": "deadlock",
+    "pronunciation": "/ˈdedlɒk/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A situation where no progress is possible because neither side will yield.",
+    "bengaliMeaning": "অচলাবস্থা",
+    "detailedExplanation": "A deadlock is a complete standstill in negotiations or a contest, with neither party able to move forward. As a verb it means to bring about such a stalemate.",
+    "example": "The talks ended in deadlock after two days.",
+    "sentenceExplanation": "The negotiations stopped with no progress after two days.",
+    "synonyms": [
+      "stalemate",
+      "impasse",
+      "standstill",
+      "gridlock"
+    ],
+    "antonyms": [
+      "breakthrough",
+      "agreement"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, negotiations, and sport.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0009",
+    "word": "deadpan",
+    "pronunciation": "/ˈdedpæn/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "Showing no emotion, especially while making a joke.",
+    "bengaliMeaning": "ভাবলেশহীন; নিরুত্তাপ মুখভঙ্গি",
+    "detailedExplanation": "Deadpan humour depends on a deliberately blank expression that makes absurd words seem serious. The contrast between content and delivery is the source of the joke.",
+    "example": "She delivered the ridiculous excuse in a deadpan voice.",
+    "sentenceExplanation": "She said something absurd while keeping her face completely serious.",
+    "synonyms": [
+      "expressionless",
+      "impassive",
+      "straight-faced",
+      "blank"
+    ],
+    "antonyms": [
+      "expressive",
+      "animated",
+      "emotional"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for comedy, acting, and deliberately unemotional delivery.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0010",
+    "word": "dearth",
+    "pronunciation": "/dɜːθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A serious lack or scarcity of something.",
+    "bengaliMeaning": "তীব্র অভাব",
+    "detailedExplanation": "Dearth means an inadequate supply, often of something valuable such as evidence, talent, or food. It is more formal than 'shortage' and suggests that the absence is a problem.",
+    "example": "The report noted a dearth of reliable data on rural employment.",
+    "sentenceExplanation": "There was not enough trustworthy information about rural jobs.",
+    "synonyms": [
+      "scarcity",
+      "shortage",
+      "paucity",
+      "lack"
+    ],
+    "antonyms": [
+      "abundance",
+      "plenty",
+      "surplus"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about missing resources, evidence, or talent.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0011",
+    "word": "debacle",
+    "pronunciation": "/deɪˈbɑːkl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A complete and humiliating failure.",
+    "bengaliMeaning": "চরম ব্যর্থতা; বিপর্যয়",
+    "detailedExplanation": "A debacle is a collapse that is public, messy, and embarrassing. It usually involves an organisation or plan rather than a private mistake.",
+    "example": "The product launch turned into a debacle when the app crashed immediately.",
+    "sentenceExplanation": "The launch failed badly and publicly because the app stopped working.",
+    "synonyms": [
+      "fiasco",
+      "catastrophe",
+      "disaster",
+      "flop"
+    ],
+    "antonyms": [
+      "success",
+      "triumph",
+      "achievement"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalistic and political writing about public failures.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0044",
+    "word": "debar",
+    "pronunciation": "/dɪˈbɑː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To exclude someone officially from something.",
+    "bengaliMeaning": "বহিষ্কার করা; নিষিদ্ধ করা",
+    "detailedExplanation": "To debar is to prevent someone from taking part or holding a position. The word is legal and formal.",
+    "example": "The rules debar anyone with a criminal conviction.",
+    "sentenceExplanation": "The regulations prevent people convicted of crimes from applying.",
+    "synonyms": [
+      "exclude",
+      "bar",
+      "disqualify",
+      "preclude"
+    ],
+    "antonyms": [
+      "admit",
+      "include",
+      "qualify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, professional rules, and formal eligibility.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0012",
+    "word": "debase",
+    "pronunciation": "/dɪˈbeɪs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To lower the quality, value, or dignity of something.",
+    "bengaliMeaning": "মূল্য বা মান কমিয়ে দেওয়া",
+    "detailedExplanation": "To debase is to bring something down from a higher standard, whether a currency, a language, or a person's character. It implies a loss of worth that may be gradual but is serious.",
+    "example": "Critics argued that the advertisements debased the newspaper's reputation.",
+    "sentenceExplanation": "The critics believed the ads lowered the newspaper's dignity and quality.",
+    "synonyms": [
+      "degrade",
+      "cheapen",
+      "demean",
+      "corrupt"
+    ],
+    "antonyms": [
+      "elevate",
+      "ennoble",
+      "improve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for language, art, money, and moral standards.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0045",
+    "word": "debauch",
+    "pronunciation": "/dɪˈbɔːtʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To corrupt someone morally or lead them into excess.",
+    "bengaliMeaning": "নৈতিকভাবে ভ্রষ্ট করা; লাম্পট্যে লিপ্ত করা",
+    "detailedExplanation": "To debauch is to ruin someone's morals through indulgence. The word is literary and often implies sex, drink, or reckless pleasure.",
+    "example": "Critics say the sport has been debauched by money.",
+    "sentenceExplanation": "Commentators argue that wealth has corrupted the values of the game.",
+    "synonyms": [
+      "corrupt",
+      "deprave",
+      "seduce",
+      "degrade"
+    ],
+    "antonyms": [
+      "purify",
+      "reform",
+      "improve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Moral criticism, literature, and historical description.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0013",
+    "word": "debilitate",
+    "pronunciation": "/dɪˈbɪlɪteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone or something physically or mentally weak.",
+    "bengaliMeaning": "দুর্বল করে দেওয়া",
+    "detailedExplanation": "To debilitate is to drain strength, often through illness, heat, or prolonged stress. It is stronger than 'tire' and usually describes a lasting loss of capacity.",
+    "example": "The long illness debilitated him for months after the fever ended.",
+    "sentenceExplanation": "The illness left him weak for a long time even after he recovered.",
+    "synonyms": [
+      "weaken",
+      "enfeeble",
+      "incapacitate",
+      "sap"
+    ],
+    "antonyms": [
+      "strengthen",
+      "invigorate",
+      "fortify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medical and formal writing about illness, exhaustion, and weakness.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0046",
+    "word": "debonair",
+    "pronunciation": "/ˌdebəˈneə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Confident, charming, and stylish in manner.",
+    "bengaliMeaning": "সুদর্শন ও আত্মবিশ্বাসী; রসিক",
+    "detailedExplanation": "A debonair person is relaxed, well-dressed, and socially graceful. The word is a compliment, though it can suggest superficial charm.",
+    "example": "The debonair host charmed every guest.",
+    "sentenceExplanation": "The elegant and confident host made all the visitors feel welcome.",
+    "synonyms": [
+      "suave",
+      "charming",
+      "urbane",
+      "jaunty"
+    ],
+    "antonyms": [
+      "awkward",
+      "uncouth",
+      "gauche"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of manners, dress, and social confidence.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0121",
+    "word": "debris",
+    "pronunciation": "/ˈdebriː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Scattered pieces of waste or remains after destruction.",
+    "bengaliMeaning": "ধ্বংসাবশেষ; আবর্জনা",
+    "detailedExplanation": "Debris is the broken fragments and rubbish left after a disaster, explosion, or demolition. The word implies scattered, disordered remains rather than neat waste.",
+    "example": "Workers cleared the debris from the collapsed wall.",
+    "sentenceExplanation": "Workers removed the broken pieces from the fallen wall.",
+    "synonyms": [
+      "rubble",
+      "wreckage",
+      "remains",
+      "litter"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Disasters, demolition, and cleanup work.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0014",
+    "word": "debunk",
+    "pronunciation": "/diːˈbʌŋk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To show that a belief or claim is false.",
+    "bengaliMeaning": "ভুল প্রমাণ করা; মিথ্যা ধরা",
+    "detailedExplanation": "To debunk is to expose a myth or false claim with evidence. It is common in science communication and journalism, where a popular belief is carefully dismantled.",
+    "example": "The study debunked the idea that we only use ten percent of our brains.",
+    "sentenceExplanation": "The study proved that the popular ten-percent claim is false.",
+    "synonyms": [
+      "disprove",
+      "expose",
+      "refute",
+      "demystify"
+    ],
+    "antonyms": [
+      "prove",
+      "confirm",
+      "validate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in science, journalism, and fact-checking.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0122",
+    "word": "debut",
+    "pronunciation": "/ˈdeɪbjuː/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A first public appearance or performance.",
+    "bengaliMeaning": "প্রথম প্রকাশ্য উপস্থিতি",
+    "detailedExplanation": "A debut is the first appearance of a performer, athlete, or product before the public. As a verb it means to make such a first appearance.",
+    "example": "The singer made her debut at a small club.",
+    "sentenceExplanation": "The singer gave her first public performance at a small club.",
+    "synonyms": [
+      "premiere",
+      "launch",
+      "introduction",
+      "first"
+    ],
+    "antonyms": [
+      "farewell",
+      "finale"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Performance, sport, and product launches.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0015",
+    "word": "decadent",
+    "pronunciation": "/ˈdekədənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Characterised by luxury, pleasure, and moral decline.",
+    "bengaliMeaning": "বিলাসবহুল ও নৈতিকভাবে ক্ষয়িষ্ণু",
+    "detailedExplanation": "Decadent describes a society or taste that has become overly devoted to pleasure and display. It can be a moral criticism or, in food writing, a knowing compliment about rich indulgence.",
+    "example": "The novel depicts a decadent court obsessed with parties and appearance.",
+    "sentenceExplanation": "The novel shows a wealthy court more interested in pleasure than duty.",
+    "synonyms": [
+      "luxurious",
+      "self-indulgent",
+      "dissolute",
+      "opulent"
+    ],
+    "antonyms": [
+      "austere",
+      "restrained",
+      "virtuous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for societies, art movements, desserts, and lifestyles.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0123",
+    "word": "decapitate",
+    "pronunciation": "/dɪˈkæpɪteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cut off the head of a person or animal.",
+    "bengaliMeaning": "শিরশ্ছেদ করা",
+    "detailedExplanation": "To decapitate is to sever the head from the body, historically by execution or in battle. The word is also used figuratively for removing a leader or top part.",
+    "example": "The rebels threatened to decapitate the statue.",
+    "sentenceExplanation": "The rebels threatened to cut the head off the statue.",
+    "synonyms": [
+      "behead",
+      "guillotine",
+      "execute",
+      "truncate"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "History, execution, and figurative removal of leadership.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0124",
+    "word": "deceive",
+    "pronunciation": "/dɪˈsiːv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone believe something that is not true.",
+    "bengaliMeaning": "প্রতারণা করা",
+    "detailedExplanation": "To deceive is to cause someone to accept a false idea, often deliberately and for personal gain. It covers lies, tricks, and misleading appearances.",
+    "example": "He tried to deceive the inspector with false papers.",
+    "sentenceExplanation": "He tried to trick the inspector with forged papers.",
+    "synonyms": [
+      "trick",
+      "mislead",
+      "dupe",
+      "delude"
+    ],
+    "antonyms": [
+      "reveal",
+      "enlighten"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Dishonesty, fraud, and broken trust.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0125",
+    "word": "decibel",
+    "pronunciation": "/ˈdesɪbel/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A unit for measuring the loudness of sound.",
+    "bengaliMeaning": "শব্দের তীব্রতা মাপার একক",
+    "detailedExplanation": "A decibel is a logarithmic unit used to express sound intensity or electrical power. Normal conversation is about sixty decibels, while very loud noise can damage hearing.",
+    "example": "The concert reached over a hundred decibels in the front row.",
+    "sentenceExplanation": "The concert was extremely loud in the front row.",
+    "synonyms": [
+      "unit",
+      "measure",
+      "loudness"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Acoustics, hearing safety, and engineering.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0126",
+    "word": "deciduous",
+    "pronunciation": "/dɪˈsɪdʒuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shedding leaves annually, as certain trees do.",
+    "bengaliMeaning": "যে গাছ প্রতি বছর পাতা ঝরায়",
+    "detailedExplanation": "Deciduous describes trees and shrubs that lose their leaves each autumn, unlike evergreens. The word can also mean temporary or not lasting.",
+    "example": "The deciduous trees turned gold in October.",
+    "sentenceExplanation": "The trees that lose their leaves turned gold in October.",
+    "synonyms": [
+      "leaf-shedding",
+      "seasonal",
+      "temporary"
+    ],
+    "antonyms": [
+      "evergreen",
+      "permanent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, forestry, and seasonal landscapes.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0016",
+    "word": "decimate",
+    "pronunciation": "/ˈdesɪmeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To destroy a large proportion of something.",
+    "bengaliMeaning": "ব্যাপকভাবে ধ্বংস করা",
+    "detailedExplanation": "Decimate historically meant to kill one in ten, but modern usage means to devastate a large part of a group or system. It is stronger than 'reduce' and implies severe, often sudden loss.",
+    "example": "The disease decimated the island's bird population within a year.",
+    "sentenceExplanation": "The disease killed a very large share of the island's birds.",
+    "synonyms": [
+      "devastate",
+      "ravage",
+      "wipe out",
+      "destroy"
+    ],
+    "antonyms": [
+      "preserve",
+      "protect",
+      "restore"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for populations, armies, forests, and economies.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0127",
+    "word": "decipher",
+    "pronunciation": "/dɪˈsaɪfər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To decode something difficult to read or understand.",
+    "bengaliMeaning": "পাঠোদ্ধার করা; ব্যাখ্যা করা",
+    "detailedExplanation": "To decipher is to work out the meaning of unclear writing, a code, or a confusing situation. It implies effort and gradual understanding.",
+    "example": "Scholars finally deciphered the ancient inscription.",
+    "sentenceExplanation": "Scholars finally worked out the meaning of the ancient carving.",
+    "synonyms": [
+      "decode",
+      "interpret",
+      "unravel",
+      "solve"
+    ],
+    "antonyms": [
+      "encode",
+      "obscure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Languages, codes, and difficult texts.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0047",
+    "word": "declaim",
+    "pronunciation": "/dɪˈkleɪm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To speak forcefully and rhetorically.",
+    "bengaliMeaning": "আবেগপূর্ণ ভাষণ দেওয়া; জোরালোভাবে বলা",
+    "detailedExplanation": "To declaim is to deliver words as a performance, often with strong feeling. The word can criticise speech that is more theatrical than sincere.",
+    "example": "The senator declaimed against the new tax.",
+    "sentenceExplanation": "The politician spoke passionately and dramatically in opposition to the tax.",
+    "synonyms": [
+      "orate",
+      "proclaim",
+      "rant",
+      "recite"
+    ],
+    "antonyms": [
+      "murmur",
+      "whisper",
+      "mumble"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, theatre, and criticism of pompous speech.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0048",
+    "word": "declivity",
+    "pronunciation": "/dɪˈklɪvəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A downward slope.",
+    "bengaliMeaning": "ঢাল; নিম্নমুখী ভূমি",
+    "detailedExplanation": "A declivity is a surface that slopes down, as opposed to an acclivity. The word is technical and mostly used in geography.",
+    "example": "The house stands on a steep declivity above the river.",
+    "sentenceExplanation": "The building is positioned on a sharp downward slope overlooking the water.",
+    "synonyms": [
+      "slope",
+      "incline",
+      "descent",
+      "gradient"
+    ],
+    "antonyms": [
+      "acclivity",
+      "ascent",
+      "uphill"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Geography, geology, and formal landscape description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0017",
+    "word": "decorous",
+    "pronunciation": "/ˈdekərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Polite, proper, and socially appropriate.",
+    "bengaliMeaning": "শোভন; ভদ্র ও যথাযথ",
+    "detailedExplanation": "Decorous behaviour follows the expected standards of a formal setting. It is about propriety rather than warmth, so a decorous reply can be correct and still emotionally cold.",
+    "example": "The guests maintained a decorous silence during the ceremony.",
+    "sentenceExplanation": "The guests stayed politely quiet in a way that suited the formal event.",
+    "synonyms": [
+      "proper",
+      "seemly",
+      "polite",
+      "tasteful"
+    ],
+    "antonyms": [
+      "indecorous",
+      "rude",
+      "improper"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about ceremonies, manners, and public behaviour.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0049",
+    "word": "decorum",
+    "pronunciation": "/dɪˈkɔːrəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Proper and dignified behaviour.",
+    "bengaliMeaning": "শোভন আচরণ; মার্জিত ভঙ্গি",
+    "detailedExplanation": "Decorum is the standard of polite, restrained conduct expected in a setting. The word is common in discussions of courts, parliaments, and ceremonies.",
+    "example": "The judge demanded decorum in the courtroom.",
+    "sentenceExplanation": "The judge insisted that everyone behave in a quiet and respectful way.",
+    "synonyms": [
+      "propriety",
+      "etiquette",
+      "dignity",
+      "decorousness"
+    ],
+    "antonyms": [
+      "impropriety",
+      "rudeness",
+      "disorder"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal settings, law, and social etiquette.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0128",
+    "word": "decoy",
+    "pronunciation": "/ˈdiːkɔɪ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A person or object used to lure someone into a trap.",
+    "bengaliMeaning": "ফাঁদে টানার প্রতারক বস্তু",
+    "detailedExplanation": "A decoy is a fake or lure used to attract animals or people away from their real target. As a verb it means to entice by such means.",
+    "example": "The police car was a decoy to draw the thieves out.",
+    "sentenceExplanation": "The police car was a lure to bring the thieves out.",
+    "synonyms": [
+      "lure",
+      "bait",
+      "trap",
+      "sham"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Hunting, policing, and military tactics.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0129",
+    "word": "decree",
+    "pronunciation": "/dɪˈkriː/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An official order issued by a ruler or authority.",
+    "bengaliMeaning": "আদেশ; ফরমান",
+    "detailedExplanation": "A decree is a formal order with the force of law, issued by a sovereign, court, or governing body. As a verb it means to order something officially.",
+    "example": "The king issued a decree banning the trade.",
+    "sentenceExplanation": "The king gave an official order banning the trade.",
+    "synonyms": [
+      "order",
+      "edict",
+      "mandate",
+      "ruling"
+    ],
+    "antonyms": [
+      "request"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, monarchy, and government.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0050",
+    "word": "decrepit",
+    "pronunciation": "/dɪˈkrepɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Worn out by age or long use.",
+    "bengaliMeaning": "জীর্ণ; ভগ্নপ্রায়",
+    "detailedExplanation": "Decrepit describes people or things weakened by age and neglect. The word is stronger than 'old' and often implies fragility.",
+    "example": "The decrepit bridge was closed to traffic.",
+    "sentenceExplanation": "The badly worn bridge was shut because it was no longer safe for vehicles.",
+    "synonyms": [
+      "ramshackle",
+      "dilapidated",
+      "feeble",
+      "worn-out"
+    ],
+    "antonyms": [
+      "sturdy",
+      "robust",
+      "sound"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of old buildings, bodies, and equipment.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0018",
+    "word": "decry",
+    "pronunciation": "/dɪˈkraɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To publicly condemn something as wrong or harmful.",
+    "bengaliMeaning": "প্রকাশ্যে নিন্দা করা",
+    "detailedExplanation": "To decry is to speak out strongly against something, often in public debate. It suggests moral concern and a desire to persuade others, not just private dislike.",
+    "example": "Teachers decried the plan to cut arts funding.",
+    "sentenceExplanation": "Teachers publicly criticised the proposal to reduce money for the arts.",
+    "synonyms": [
+      "condemn",
+      "denounce",
+      "criticise",
+      "disparage"
+    ],
+    "antonyms": [
+      "praise",
+      "endorse",
+      "commend"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in public statements, editorials, and political debate.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0130",
+    "word": "dedicate",
+    "pronunciation": "/ˈdedɪkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To devote time or effort to a purpose, or to inscribe a work to someone.",
+    "bengaliMeaning": "উৎসর্গ করা; নিবেদিত করা",
+    "detailedExplanation": "To dedicate is to commit oneself or a resource to a cause, or to inscribe a book or monument in someone's honour. It implies serious commitment.",
+    "example": "She decided to dedicate her career to rural health.",
+    "sentenceExplanation": "She decided to give her working life to rural health.",
+    "synonyms": [
+      "devote",
+      "commit",
+      "consecrate",
+      "inscribe"
+    ],
+    "antonyms": [
+      "withhold"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work, art, and personal commitment.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0051",
+    "word": "deface",
+    "pronunciation": "/dɪˈfeɪs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To spoil the surface or appearance of something.",
+    "bengaliMeaning": "বিকৃত করা; চেহারা বা পৃষ্ঠ নষ্ট করা",
+    "detailedExplanation": "To deface is to damage something visible, especially public property or a document. The word implies deliberate vandalism.",
+    "example": "Vandals defaced the memorial with paint.",
+    "sentenceExplanation": "People deliberately damaged the monument by covering it with paint.",
+    "synonyms": [
+      "vandalise",
+      "disfigure",
+      "mar",
+      "damage"
+    ],
+    "antonyms": [
+      "restore",
+      "preserve",
+      "beautify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime reporting, heritage protection, and vandalism.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0052",
+    "word": "defame",
+    "pronunciation": "/dɪˈfeɪm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To damage someone's reputation with false statements.",
+    "bengaliMeaning": "কুৎসা রটানো; মানহানি করা",
+    "detailedExplanation": "To defame is to attack a person's good name through lies or malicious claims. The word is central to libel and slander law.",
+    "example": "The actor sued the paper for defaming him.",
+    "sentenceExplanation": "The performer took legal action because the newspaper had damaged his reputation.",
+    "synonyms": [
+      "slander",
+      "libel",
+      "malign",
+      "vilify"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "vindicate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, journalism, and reputation disputes.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0019",
+    "word": "deference",
+    "pronunciation": "/ˈdefərəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Respectful submission to another person's judgment or authority.",
+    "bengaliMeaning": "শ্রদ্ধাপূর্বক বাধ্যতা; সম্মান",
+    "detailedExplanation": "Deference is the choice to yield to someone else's experience, rank, or wishes. It can be a virtue of good manners, but excessive deference may look like a failure to think independently.",
+    "example": "Out of deference to the senior judge, the younger lawyers stayed silent.",
+    "sentenceExplanation": "The younger lawyers kept quiet because they respected the senior judge's authority.",
+    "synonyms": [
+      "respect",
+      "regard",
+      "submission",
+      "homage"
+    ],
+    "antonyms": [
+      "disrespect",
+      "defiance",
+      "insolence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in law, diplomacy, and descriptions of hierarchy.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0020",
+    "word": "defiant",
+    "pronunciation": "/dɪˈfaɪənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Openly refusing to obey or be discouraged.",
+    "bengaliMeaning": "প্রতিবাদী; অমান্যকারী",
+    "detailedExplanation": "Defiant describes a refusal that is visible and deliberate, often in the face of power. It can be admirable or reckless depending on the cause and the consequences.",
+    "example": "The defiant workers refused to leave the factory until their pay was restored.",
+    "sentenceExplanation": "The workers openly refused to obey and stayed until their wages returned.",
+    "synonyms": [
+      "rebellious",
+      "insubordinate",
+      "unruly",
+      "obstinate"
+    ],
+    "antonyms": [
+      "obedient",
+      "compliant",
+      "submissive"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for protests, workplace disputes, and challenges to authority.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0021",
+    "word": "defile",
+    "pronunciation": "/dɪˈfaɪl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something dirty, impure, or morally unclean.",
+    "bengaliMeaning": "অপবিত্র করা; নোংরা করা",
+    "detailedExplanation": "To defile is to spoil something sacred or beautiful, whether physically or symbolically. The word carries strong moral or religious disgust, much stronger than 'dirty'.",
+    "example": "The company was accused of defiling the river with chemical waste.",
+    "sentenceExplanation": "The company was blamed for polluting and spoiling the river.",
+    "synonyms": [
+      "pollute",
+      "contaminate",
+      "desecrate",
+      "tarnish"
+    ],
+    "antonyms": [
+      "purify",
+      "cleanse",
+      "consecrate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for sacred places, nature, and moral corruption.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0053",
+    "word": "deflect",
+    "pronunciation": "/dɪˈflekt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To turn something aside or divert attention.",
+    "bengaliMeaning": "বিচ্যুত করা; অন্যদিকে সরানো",
+    "detailedExplanation": "To deflect is to make something change direction, literally or in conversation. Politicians deflect criticism by raising another issue.",
+    "example": "The minister deflected questions about the budget.",
+    "sentenceExplanation": "The minister avoided answering questions about the budget by changing the subject.",
+    "synonyms": [
+      "divert",
+      "avert",
+      "sidestep",
+      "parry"
+    ],
+    "antonyms": [
+      "confront",
+      "address",
+      "absorb"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, physics, and conversational evasion.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0054",
+    "word": "defray",
+    "pronunciation": "/dɪˈfreɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To pay part of a cost.",
+    "bengaliMeaning": "খরচের অংশ বহন করা",
+    "detailedExplanation": "To defray a cost is to cover some of the expense, often with a grant or contribution. The word is formal and financial.",
+    "example": "The grant helped defray the cost of travel.",
+    "sentenceExplanation": "The money awarded covered part of the expense of the journey.",
+    "synonyms": [
+      "cover",
+      "offset",
+      "subsidise",
+      "reimburse"
+    ],
+    "antonyms": [
+      "charge",
+      "bill",
+      "withhold"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Grants, business expenses, and formal budgeting.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0022",
+    "word": "deft",
+    "pronunciation": "/deft/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Quick and skilful in movement or handling.",
+    "bengaliMeaning": "দক্ষ ও চটপটে",
+    "detailedExplanation": "Deft describes neat, confident skill, especially with the hands or in speech. It implies ease and precision rather than mere speed.",
+    "example": "With a few deft movements, she repaired the broken hinge.",
+    "sentenceExplanation": "She fixed the hinge quickly and skilfully.",
+    "synonyms": [
+      "skilful",
+      "nimble",
+      "adroit",
+      "dexterous"
+    ],
+    "antonyms": [
+      "clumsy",
+      "inept",
+      "awkward"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for crafts, sports, surgery, and clever wording.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0023",
+    "word": "defunct",
+    "pronunciation": "/dɪˈfʌŋkt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "No longer existing, working, or in use.",
+    "bengaliMeaning": "বিলুপ্ত; অচল",
+    "detailedExplanation": "Defunct describes organisations, machines, or laws that have stopped functioning. It is a neutral, factual word, though it can carry a faint sense of neglect.",
+    "example": "The defunct railway line is now a walking path.",
+    "sentenceExplanation": "The railway no longer operates and has become a path for walkers.",
+    "synonyms": [
+      "obsolete",
+      "extinct",
+      "disused",
+      "inactive"
+    ],
+    "antonyms": [
+      "active",
+      "functioning",
+      "operative"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for closed businesses, old laws, and abandoned equipment.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0024",
+    "word": "degenerate",
+    "pronunciation": "/dɪˈdʒenəreɪt/",
+    "partOfSpeech": [
+      "verb",
+      "adjective"
+    ],
+    "englishMeaning": "To decline into a worse condition or lower moral standard.",
+    "bengaliMeaning": "অবনত হওয়া; অধঃপতিত হওয়া",
+    "detailedExplanation": "To degenerate is to become worse over time, whether physically, socially, or morally. The noun form describes a person whose behaviour is considered corrupt or depraved.",
+    "example": "The peaceful protest degenerated into a violent confrontation.",
+    "sentenceExplanation": "The protest turned into violence and lost its peaceful character.",
+    "synonyms": [
+      "deteriorate",
+      "decline",
+      "worsen",
+      "decay"
+    ],
+    "antonyms": [
+      "improve",
+      "progress",
+      "flourish"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for situations, health, art, and moral conduct.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0025",
+    "word": "degrade",
+    "pronunciation": "/dɪˈɡreɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To lower someone's dignity or reduce the quality of something.",
+    "bengaliMeaning": "মর্যাদা বা মান কমিয়ে দেওয়া",
+    "detailedExplanation": "To degrade is to treat someone as less worthy or to damage the quality of a material or environment. It can be a moral act, as in degrading treatment, or a physical process, as in plastic degrading.",
+    "example": "The guards were accused of degrading the prisoners.",
+    "sentenceExplanation": "The guards were accused of treating the prisoners without dignity.",
+    "synonyms": [
+      "demean",
+      "humiliate",
+      "debase",
+      "deteriorate"
+    ],
+    "antonyms": [
+      "dignify",
+      "honour",
+      "improve"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in human rights, materials science, and environmental writing.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0026",
+    "word": "deign",
+    "pronunciation": "/deɪn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To do something while showing that one considers it beneath oneself.",
+    "bengaliMeaning": "অনুগ্রহ করে করা; নীচে নামার ভঙ্গিতে করা",
+    "detailedExplanation": "To deign is to condescend to do something, often with a hint of arrogance. The word usually appears in negative constructions such as 'did not deign to reply'.",
+    "example": "The director did not deign to answer the intern's question.",
+    "sentenceExplanation": "The director treated the question as unworthy of a reply.",
+    "synonyms": [
+      "condescend",
+      "stoop",
+      "lower oneself",
+      "vouchsafe"
+    ],
+    "antonyms": [
+      "refuse",
+      "disdain",
+      "scorn"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and formal writing about arrogance or condescension.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0055",
+    "word": "dejected",
+    "pronunciation": "/dɪˈdʒektɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sad and dispirited.",
+    "bengaliMeaning": "বিষণ্ণ; হতাশ",
+    "detailedExplanation": "A dejected person has lost confidence or hope, often after a setback. The word describes visible low spirits rather than clinical depression.",
+    "example": "He looked dejected after the rejection letter arrived.",
+    "sentenceExplanation": "He appeared miserable when the letter saying he had failed arrived.",
+    "synonyms": [
+      "downcast",
+      "disheartened",
+      "crestfallen",
+      "gloomy"
+    ],
+    "antonyms": [
+      "elated",
+      "cheerful",
+      "hopeful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of disappointment in work, sport, and daily life.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0056",
+    "word": "delectable",
+    "pronunciation": "/dɪˈlektəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Delicious or highly enjoyable.",
+    "bengaliMeaning": "সুস্বাদু; আনন্দদায়ক",
+    "detailedExplanation": "Delectable describes food or experiences that give great pleasure. The word is literary and often used playfully.",
+    "example": "The bakery sells delectable pastries.",
+    "sentenceExplanation": "The shop makes cakes and pastries that taste extremely good.",
+    "synonyms": [
+      "delicious",
+      "delightful",
+      "luscious",
+      "scrumptious"
+    ],
+    "antonyms": [
+      "disgusting",
+      "bland",
+      "unpleasant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Food writing, reviews, and literary pleasure.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0027",
+    "word": "deleterious",
+    "pronunciation": "/ˌdeləˈtɪəriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing harm or damage, especially to health.",
+    "bengaliMeaning": "ক্ষতিকর",
+    "detailedExplanation": "Deleterious is a formal word for harmful effects that may be gradual or indirect. It is common in medicine, policy, and environmental writing, where small exposures can accumulate into serious damage.",
+    "example": "The study found that the chemical had deleterious effects on soil quality.",
+    "sentenceExplanation": "The chemical damaged the quality of the soil.",
+    "synonyms": [
+      "harmful",
+      "damaging",
+      "injurious",
+      "detrimental"
+    ],
+    "antonyms": [
+      "beneficial",
+      "harmless",
+      "helpful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal and scientific writing about health and environmental harm.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0028",
+    "word": "deliberate",
+    "pronunciation": "/dɪˈlɪbərət/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Done on purpose after careful thought; to think something over.",
+    "bengaliMeaning": "সুচিন্তিত; ইচ্ছাকৃত",
+    "detailedExplanation": "As an adjective, deliberate means intentional and often slow or careful. As a verb, it means to weigh a decision. The shared idea is controlled thought rather than impulse.",
+    "example": "The omission was deliberate, not an accident.",
+    "sentenceExplanation": "The missing information was left out on purpose.",
+    "synonyms": [
+      "intentional",
+      "considered",
+      "calculated",
+      "purposeful"
+    ],
+    "antonyms": [
+      "accidental",
+      "impulsive",
+      "hasty"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used in law, ethics, and descriptions of careful decision-making.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0029",
+    "word": "delineate",
+    "pronunciation": "/dɪˈlɪnieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To describe or mark out something precisely.",
+    "bengaliMeaning": "স্পষ্টভাবে বর্ণনা করা; রেখা টেনে চিহ্নিত করা",
+    "detailedExplanation": "To delineate is to draw a clear boundary or give a precise account. It is common in academic writing, where an argument must separate its terms carefully.",
+    "example": "The first chapter delineates the scope of the study.",
+    "sentenceExplanation": "The opening chapter clearly defines what the study will and will not cover.",
+    "synonyms": [
+      "outline",
+      "define",
+      "describe",
+      "demarcate"
+    ],
+    "antonyms": [
+      "confuse",
+      "blur",
+      "obscure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academic, legal, and technical writing about clear boundaries.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0057",
+    "word": "delirium",
+    "pronunciation": "/dɪˈlɪriəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A disturbed mental state marked by confusion and agitation.",
+    "bengaliMeaning": "প্রলাপ; বিভ্রান্তিকর মানসিক অবস্থা",
+    "detailedExplanation": "Delirium is a serious confusion often caused by fever, illness, or drugs. The word can also describe wild excitement.",
+    "example": "The fever left him in a state of delirium.",
+    "sentenceExplanation": "The high temperature made him confused and unable to think clearly.",
+    "synonyms": [
+      "confusion",
+      "frenzy",
+      "hallucination",
+      "agitation"
+    ],
+    "antonyms": [
+      "lucidity",
+      "calm",
+      "clarity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, illness, and descriptions of wild excitement.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0030",
+    "word": "delude",
+    "pronunciation": "/dɪˈluːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone believe something that is not true.",
+    "bengaliMeaning": "ভুল বিশ্বাসে ফেলা; প্রতারিত করা",
+    "detailedExplanation": "To delude is to mislead someone into a false belief, often one they want to believe. It can be self-inflicted, as in deluding oneself about a risk.",
+    "example": "He deluded himself into thinking the deadline had been extended.",
+    "sentenceExplanation": "He convinced himself of something false about the deadline.",
+    "synonyms": [
+      "deceive",
+      "mislead",
+      "fool",
+      "dupe"
+    ],
+    "antonyms": [
+      "enlighten",
+      "correct",
+      "inform"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for self-deception, scams, and false hopes.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0031",
+    "word": "deluge",
+    "pronunciation": "/ˈdeljuːdʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A great flood or an overwhelming quantity of something.",
+    "bengaliMeaning": "ভয়াবহ বন্যা; ভিড় বা বর্ষণ",
+    "detailedExplanation": "A deluge is literally a heavy flood and figuratively an overwhelming rush, such as a deluge of complaints. The word suggests that the volume is impossible to handle easily.",
+    "example": "The office received a deluge of applications after the salary was raised.",
+    "sentenceExplanation": "A very large number of applications arrived at once.",
+    "synonyms": [
+      "flood",
+      "torrent",
+      "inundation",
+      "avalanche"
+    ],
+    "antonyms": [
+      "drought",
+      "trickle",
+      "scarcity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for weather, correspondence, criticism, and data.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0032",
+    "word": "delusion",
+    "pronunciation": "/dɪˈluːʒn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A firm belief that is contradicted by reality.",
+    "bengaliMeaning": "ভ্রম; মিথ্যা বিশ্বাস",
+    "detailedExplanation": "A delusion is more than a mistake: it is a belief held despite clear evidence. In medicine it can be a symptom, while in everyday speech it describes wishful or grandiose thinking.",
+    "example": "The belief that the company could never fail was a dangerous delusion.",
+    "sentenceExplanation": "The confident belief that failure was impossible was dangerously false.",
+    "synonyms": [
+      "illusion",
+      "fallacy",
+      "misconception",
+      "fantasy"
+    ],
+    "antonyms": [
+      "reality",
+      "truth",
+      "clarity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in psychology, politics, and everyday criticism of false beliefs.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0058",
+    "word": "demagogue",
+    "pronunciation": "/ˈdeməɡɒɡ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A leader who manipulates popular emotions and prejudices.",
+    "bengaliMeaning": "জনমত উত্তেজিত করে ক্ষমতা দখলকারী নেতা",
+    "detailedExplanation": "A demagogue appeals to fear and resentment rather than reason. The word is a strong criticism in political analysis.",
+    "example": "The demagogue promised everything to everyone.",
+    "sentenceExplanation": "The manipulative leader made unrealistic promises to win support from all sides.",
+    "synonyms": [
+      "agitator",
+      "rabble-rouser",
+      "populist",
+      "firebrand"
+    ],
+    "antonyms": [
+      "statesman",
+      "diplomat",
+      "moderate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political criticism, history, and election analysis.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0033",
+    "word": "demeaning",
+    "pronunciation": "/dɪˈmiːnɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing someone to lose dignity or respect.",
+    "bengaliMeaning": "মর্যাদাহানিকর",
+    "detailedExplanation": "Demeaning describes treatment that makes people feel small or worthless. It is often used for humiliating tasks, jokes, or working conditions.",
+    "example": "The workers complained about the demeaning language used by supervisors.",
+    "sentenceExplanation": "The supervisors spoke to workers in a way that stripped them of dignity.",
+    "synonyms": [
+      "humiliating",
+      "degrading",
+      "belittling",
+      "undignified"
+    ],
+    "antonyms": [
+      "dignifying",
+      "respectful",
+      "uplifting"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in workplace, social, and human-rights discussions.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0059",
+    "word": "demeanor",
+    "pronunciation": "/dɪˈmiːnə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The way a person behaves and appears to others.",
+    "bengaliMeaning": "আচরণভঙ্গি; বাহ্যিক ভাব",
+    "detailedExplanation": "Demeanor is the outward manner that others observe, such as calm, nervous, or friendly. The word is formal and often used in descriptions of character.",
+    "example": "Her calm demeanor reassured the patients.",
+    "sentenceExplanation": "The quiet, steady way she behaved made the sick people feel safer.",
+    "synonyms": [
+      "manner",
+      "bearing",
+      "conduct",
+      "air"
+    ],
+    "antonyms": [
+      "misconduct",
+      "rudeness",
+      "agitation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biography, psychology, and formal descriptions of behaviour.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0060",
+    "word": "demented",
+    "pronunciation": "/dɪˈmentɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Mad or wildly irrational.",
+    "bengaliMeaning": "উন্মাদ; অযৌক্তিক",
+    "detailedExplanation": "Demented behaviour is frenzied and disconnected from reason. The word is informal and can be offensive when applied to people with dementia.",
+    "example": "The demented plan alarmed even his allies.",
+    "sentenceExplanation": "Even his supporters were worried by the wildly irrational scheme.",
+    "synonyms": [
+      "insane",
+      "deranged",
+      "frantic",
+      "unhinged"
+    ],
+    "antonyms": [
+      "sane",
+      "rational",
+      "calm"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal criticism and dramatic descriptions of irrationality.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0034",
+    "word": "demise",
+    "pronunciation": "/dɪˈmaɪz/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The end or failure of something; a person's death.",
+    "bengaliMeaning": "মৃত্যু; বিলুপ্তি",
+    "detailedExplanation": "Demise is a formal word for death, and by extension the end of an institution, idea, or practice. It often appears in phrases such as 'the demise of the empire'.",
+    "example": "The demise of the local newspaper left the town without daily reporting.",
+    "sentenceExplanation": "The newspaper closed, and the town lost its daily news source.",
+    "synonyms": [
+      "end",
+      "downfall",
+      "death",
+      "collapse"
+    ],
+    "antonyms": [
+      "rise",
+      "birth",
+      "revival"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about institutions, empires, and careers.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0035",
+    "word": "demur",
+    "pronunciation": "/dɪˈmɜː/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To raise a mild objection or show reluctance.",
+    "bengaliMeaning": "আপত্তি জানানো; দ্বিধা প্রকাশ করা",
+    "detailedExplanation": "To demur is to hesitate or object politely, often without refusing outright. It is more restrained than 'protest' and common in formal discussion.",
+    "example": "She demurred when asked to lead the project alone.",
+    "sentenceExplanation": "She politely showed reluctance about leading the project by herself.",
+    "synonyms": [
+      "object",
+      "protest",
+      "hesitate",
+      "balk"
+    ],
+    "antonyms": [
+      "agree",
+      "accept",
+      "consent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal meetings, legal settings, and polite disagreement.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0061",
+    "word": "demure",
+    "pronunciation": "/dɪˈmjʊə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Modest and reserved in manner or appearance.",
+    "bengaliMeaning": "লজ্জাশীল; সংযত",
+    "detailedExplanation": "A demure person is quiet and modest, often deliberately so. The word can praise restraint or hint at a carefully managed image.",
+    "example": "She gave a demure smile and said nothing.",
+    "sentenceExplanation": "She smiled in a shy, restrained way and remained silent.",
+    "synonyms": [
+      "modest",
+      "retiring",
+      "coy",
+      "unassuming"
+    ],
+    "antonyms": [
+      "brazen",
+      "flamboyant",
+      "forward"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of manner, dress, and social presentation.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0036",
+    "word": "denigrate",
+    "pronunciation": "/ˈdenɪɡreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To criticise someone or something unfairly and dismissively.",
+    "bengaliMeaning": "অপমান করা; হেয় করা",
+    "detailedExplanation": "To denigrate is to attack worth or reputation, often by suggesting that a person or achievement is unimportant. It differs from fair criticism because the aim is to diminish rather than improve.",
+    "example": "The review denigrated her research without engaging with its evidence.",
+    "sentenceExplanation": "The review dismissed her work as worthless instead of discussing its evidence.",
+    "synonyms": [
+      "disparage",
+      "belittle",
+      "defame",
+      "malign"
+    ],
+    "antonyms": [
+      "praise",
+      "extol",
+      "honour"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used in reviews, politics, and workplace conflict.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0062",
+    "word": "denizen",
+    "pronunciation": "/ˈdenɪzn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or animal that lives in a particular place.",
+    "bengaliMeaning": "বাসিন্দা; অধিবাসী",
+    "detailedExplanation": "A denizen is a habitual resident, often used of animals or of people in a distinctive environment. The word is literary and slightly formal.",
+    "example": "The owls are long-time denizens of the old barn.",
+    "sentenceExplanation": "The owls have lived in the abandoned farm building for a long time.",
+    "synonyms": [
+      "inhabitant",
+      "resident",
+      "occupant",
+      "native"
+    ],
+    "antonyms": [
+      "visitor",
+      "outsider",
+      "migrant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nature writing, urban description, and formal prose.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0063",
+    "word": "denouement",
+    "pronunciation": "/deɪˈnuːmɒ̃/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The final resolution of a plot or complicated situation.",
+    "bengaliMeaning": "কাহিনির চূড়ান্ত পরিণতি; সমাধান",
+    "detailedExplanation": "The denouement is the point at which mysteries are explained and conflicts settle. The word is used in literary criticism and, by extension, in politics.",
+    "example": "The novel's denouement ties up every mystery.",
+    "sentenceExplanation": "The ending of the book explains all the puzzling events.",
+    "synonyms": [
+      "resolution",
+      "conclusion",
+      "finale",
+      "outcome"
+    ],
+    "antonyms": [
+      "cliffhanger",
+      "beginning",
+      "complication"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism, drama, and descriptions of political endings.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0037",
+    "word": "denounce",
+    "pronunciation": "/dɪˈnaʊns/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To publicly declare something or someone to be wrong or evil.",
+    "bengaliMeaning": "প্রকাশ্যে অভিযুক্ত বা নিন্দা করা",
+    "detailedExplanation": "To denounce is to make a public accusation or condemnation, often with moral force. It is stronger and more formal than 'criticise' and usually implies that action should follow.",
+    "example": "The bishop denounced the attacks as an assault on religious freedom.",
+    "sentenceExplanation": "The bishop publicly condemned the attacks in strong moral terms.",
+    "synonyms": [
+      "condemn",
+      "decry",
+      "accuse",
+      "censure"
+    ],
+    "antonyms": [
+      "praise",
+      "defend",
+      "endorse"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used in politics, religion, journalism, and public statements.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0038",
+    "word": "deplete",
+    "pronunciation": "/dɪˈpliːt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To use up a large part of a supply or resource.",
+    "bengaliMeaning": "নিঃশেষ করা; কমিয়ে ফেলা",
+    "detailedExplanation": "To deplete is to reduce a stock until little remains, often with a sense of concern about sustainability. It is common in environmental and financial writing.",
+    "example": "Overfishing has depleted the stocks of several commercial species.",
+    "sentenceExplanation": "Too much fishing has left very few of several valuable fish species.",
+    "synonyms": [
+      "exhaust",
+      "drain",
+      "consume",
+      "diminish"
+    ],
+    "antonyms": [
+      "replenish",
+      "restore",
+      "increase"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for natural resources, savings, energy, and reserves.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0064",
+    "word": "deplorable",
+    "pronunciation": "/dɪˈplɔːrəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shockingly bad or unacceptable.",
+    "bengaliMeaning": "নিন্দনীয়; অত্যন্ত খারাপ",
+    "detailedExplanation": "Deplorable conditions or behaviour deserve strong condemnation. The word is moral as well as descriptive.",
+    "example": "The prisoners lived in deplorable conditions.",
+    "sentenceExplanation": "The inmates were kept in circumstances that were shockingly poor.",
+    "synonyms": [
+      "appalling",
+      "wretched",
+      "disgraceful",
+      "abysmal"
+    ],
+    "antonyms": [
+      "admirable",
+      "excellent",
+      "acceptable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Human rights reporting, inspections, and moral criticism.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0039",
+    "word": "deplore",
+    "pronunciation": "/dɪˈplɔː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To strongly disapprove of something and regret that it happened.",
+    "bengaliMeaning": "তীব্র নিন্দা করা; দুঃখ প্রকাশ করা",
+    "detailedExplanation": "To deplore is to condemn something while expressing sorrow or regret. It is often used in formal statements about violence, injustice, or waste.",
+    "example": "The council deplored the vandalism of the memorial.",
+    "sentenceExplanation": "The council strongly condemned the damage and regretted that it had occurred.",
+    "synonyms": [
+      "condemn",
+      "lament",
+      "regret",
+      "denounce"
+    ],
+    "antonyms": [
+      "applaud",
+      "approve",
+      "celebrate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal statements about wrongdoing, tragedy, and waste.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0040",
+    "word": "depose",
+    "pronunciation": "/dɪˈpəʊz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To remove someone from a position of power, especially a ruler.",
+    "bengaliMeaning": "ক্ষমতাচ্যুত করা",
+    "detailedExplanation": "To depose is to force a leader out of office, often through legal or military means. In legal contexts it also means to give sworn testimony, but the political sense is more common in GRE reading.",
+    "example": "The generals deposed the president in a late-night coup.",
+    "sentenceExplanation": "The military leaders forcibly removed the president from power.",
+    "synonyms": [
+      "overthrow",
+      "oust",
+      "dethrone",
+      "unseat"
+    ],
+    "antonyms": [
+      "enthrone",
+      "install",
+      "appoint"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political history, law, and reporting on coups.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0065",
+    "word": "deprave",
+    "pronunciation": "/dɪˈpreɪv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To corrupt someone morally.",
+    "bengaliMeaning": "নৈতিকভাবে কলুষিত করা",
+    "detailedExplanation": "To deprave is to make someone wicked or to ruin their moral standards. The word is strong and often used in debates about media influence.",
+    "example": "Critics claimed the film would deprave young viewers.",
+    "sentenceExplanation": "Opponents argued that the movie would damage the morals of young people.",
+    "synonyms": [
+      "corrupt",
+      "debauch",
+      "pervert",
+      "taint"
+    ],
+    "antonyms": [
+      "improve",
+      "uplift",
+      "purify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Moral panics, censorship debates, and literary criticism.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0066",
+    "word": "deprecate",
+    "pronunciation": "/ˈdeprəkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To express disapproval of something.",
+    "bengaliMeaning": "অনুমোদন না করা; নিন্দা করা",
+    "detailedExplanation": "To deprecate is to register mild or formal disapproval. The word is often confused with 'depreciate', which means to reduce in value.",
+    "example": "The board deprecated the use of company funds for parties.",
+    "sentenceExplanation": "The board formally disapproved of spending the firm's money on celebrations.",
+    "synonyms": [
+      "disapprove",
+      "condemn",
+      "object to",
+      "frown on"
+    ],
+    "antonyms": [
+      "approve",
+      "endorse",
+      "support"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal statements, policy, and criticism of conduct.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0067",
+    "word": "depreciate",
+    "pronunciation": "/dɪˈpriːʃieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To fall in value or to belittle something.",
+    "bengaliMeaning": "মূল্য কমা; তুচ্ছ করা",
+    "detailedExplanation": "Assets depreciate over time, and people depreciate achievements by making them seem small. The financial sense is more common than the insulting one.",
+    "example": "New cars depreciate quickly.",
+    "sentenceExplanation": "Vehicles lose a large part of their value soon after being bought.",
+    "synonyms": [
+      "decline",
+      "devalue",
+      "diminish",
+      "underrate"
+    ],
+    "antonyms": [
+      "appreciate",
+      "increase",
+      "value"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Finance, accounting, and belittling remarks.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0068",
+    "word": "depredation",
+    "pronunciation": "/ˌdeprəˈdeɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An act of plundering or destructive damage.",
+    "bengaliMeaning": "লুণ্ঠন; ধ্বংসযজ্ঞ",
+    "detailedExplanation": "Depredations are raids or repeated damage caused by people or animals. The word is usually plural and literary.",
+    "example": "The villagers complained of depredations by armed gangs.",
+    "sentenceExplanation": "The local people reported repeated raids and destruction by groups of gunmen.",
+    "synonyms": [
+      "plunder",
+      "ravage",
+      "pillage",
+      "devastation"
+    ],
+    "antonyms": [
+      "protection",
+      "restoration",
+      "conservation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Conflict reporting, ecology, and historical narrative.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0069",
+    "word": "deranged",
+    "pronunciation": "/dɪˈreɪndʒd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Insane or wildly disordered.",
+    "bengaliMeaning": "মানসিকভাবে ভারসাম্যহীন; উন্মত্ত",
+    "detailedExplanation": "A deranged person or plan is seriously irrational. The word is often used in crime reporting and can be stigmatising.",
+    "example": "The deranged attacker was subdued by police.",
+    "sentenceExplanation": "The mentally disturbed person who attacked others was overpowered by officers.",
+    "synonyms": [
+      "insane",
+      "unhinged",
+      "demented",
+      "frantic"
+    ],
+    "antonyms": [
+      "sane",
+      "rational",
+      "balanced"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime reporting and dramatic descriptions of irrationality.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0070",
+    "word": "derelict",
+    "pronunciation": "/ˈderəlɪkt/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Abandoned and neglected; a person without a home or job.",
+    "bengaliMeaning": "পরিত্যক্ত; অবহেলিত",
+    "detailedExplanation": "A derelict building is empty and falling into ruin. As a noun, the word describes a destitute person, a use that is now considered harsh.",
+    "example": "The derelict warehouse became a shelter for birds.",
+    "sentenceExplanation": "The abandoned storage building turned into a home for wildlife.",
+    "synonyms": [
+      "abandoned",
+      "neglected",
+      "ruined",
+      "deserted"
+    ],
+    "antonyms": [
+      "maintained",
+      "occupied",
+      "thriving"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Urban decline, property description, and social policy.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0071",
+    "word": "deride",
+    "pronunciation": "/dɪˈraɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To mock or ridicule someone or something.",
+    "bengaliMeaning": "উপহাস করা; বিদ্রূপ করা",
+    "detailedExplanation": "To deride is to laugh at something with contempt. The word is stronger than 'tease' and often appears in political and cultural criticism.",
+    "example": "Critics derided the plan as unworkable.",
+    "sentenceExplanation": "Commentators mocked the proposal, saying it could never succeed.",
+    "synonyms": [
+      "mock",
+      "ridicule",
+      "scorn",
+      "lampoon"
+    ],
+    "antonyms": [
+      "praise",
+      "respect",
+      "admire"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political criticism, reviews, and public debate.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0072",
+    "word": "derision",
+    "pronunciation": "/dɪˈrɪʒn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Contemptuous mockery.",
+    "bengaliMeaning": "উপহাস; তাচ্ছিল্য",
+    "detailedExplanation": "Derision is the laughter or scorn directed at something considered foolish. The word often describes a public reaction.",
+    "example": "The proposal was met with derision.",
+    "sentenceExplanation": "People responded to the suggestion with mocking contempt.",
+    "synonyms": [
+      "mockery",
+      "scorn",
+      "ridicule",
+      "contempt"
+    ],
+    "antonyms": [
+      "respect",
+      "approval",
+      "admiration"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Public reaction, politics, and cultural criticism.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0073",
+    "word": "derogatory",
+    "pronunciation": "/dɪˈrɒɡətri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Insulting and belittling.",
+    "bengaliMeaning": "অবমাননাকর; হেয়কারী",
+    "detailedExplanation": "A derogatory remark lowers someone's status or worth. The word is common in workplace policy and discrimination law.",
+    "example": "He was warned for making derogatory remarks.",
+    "sentenceExplanation": "He received a caution because of the insulting things he said.",
+    "synonyms": [
+      "disparaging",
+      "insulting",
+      "pejorative",
+      "belittling"
+    ],
+    "antonyms": [
+      "complimentary",
+      "flattering",
+      "respectful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Employment law, harassment policy, and social criticism.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0074",
+    "word": "desecrate",
+    "pronunciation": "/ˈdesɪkreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To treat a sacred place or thing with violent disrespect.",
+    "bengaliMeaning": "অপবিত্র করা; পবিত্রতার অবমাননা করা",
+    "detailedExplanation": "To desecrate is to violate what a community holds holy. The word is stronger than 'damage' because it adds religious outrage.",
+    "example": "The soldiers were accused of desecrating the shrine.",
+    "sentenceExplanation": "The troops were said to have shown contempt for the holy site.",
+    "synonyms": [
+      "profane",
+      "violate",
+      "defile",
+      "pollute"
+    ],
+    "antonyms": [
+      "consecrate",
+      "honour",
+      "sanctify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, conflict reporting, and heritage protection.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0075",
+    "word": "desiccate",
+    "pronunciation": "/ˈdesɪkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To dry something out thoroughly.",
+    "bengaliMeaning": "সম্পূর্ণ শুকিয়ে ফেলা",
+    "detailedExplanation": "To desiccate is to remove all moisture, often with heat or chemicals. The word is technical and can be used figuratively for emotional dryness.",
+    "example": "The sun had desiccated the soil.",
+    "sentenceExplanation": "The heat had dried the earth until almost no water remained.",
+    "synonyms": [
+      "dry",
+      "dehydrate",
+      "parch",
+      "evaporate"
+    ],
+    "antonyms": [
+      "moisten",
+      "hydrate",
+      "soak"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, agriculture, and figurative descriptions of dryness.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0076",
+    "word": "desist",
+    "pronunciation": "/dɪˈsɪst/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stop doing something.",
+    "bengaliMeaning": "বিরত হওয়া; ক্ষান্ত হওয়া",
+    "detailedExplanation": "To desist is to cease an action, often after a warning or legal order. The word is formal and frequently appears in phrases like 'desist from'.",
+    "example": "The company agreed to desist from the practice.",
+    "sentenceExplanation": "The firm promised to stop using that method.",
+    "synonyms": [
+      "cease",
+      "stop",
+      "refrain",
+      "discontinue"
+    ],
+    "antonyms": [
+      "continue",
+      "persist",
+      "resume"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legal orders, formal warnings, and official statements.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0077",
+    "word": "desolate",
+    "pronunciation": "/ˈdesələt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Empty, bleak, and without comfort.",
+    "bengaliMeaning": "জনশূন্য ও নির্জন; শোকাহত",
+    "detailedExplanation": "A desolate place is bare and lonely, and a desolate person is overwhelmed by grief. The word combines physical emptiness with emotional abandonment.",
+    "example": "The village stood desolate after the flood.",
+    "sentenceExplanation": "The settlement was empty and bleak after the water had swept through it.",
+    "synonyms": [
+      "barren",
+      "forlorn",
+      "bleak",
+      "devastated"
+    ],
+    "antonyms": [
+      "populated",
+      "lively",
+      "comforting"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Landscape writing, disaster reporting, and emotional description.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0100",
+    "word": "despoil",
+    "pronunciation": "/dɪˈspɔɪl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To plunder or strip something of value.",
+    "bengaliMeaning": "লুণ্ঠন করা; বিনষ্ট করা",
+    "detailedExplanation": "To despoil is to rob a place of its goods or beauty, often violently. The word is literary and common in environmental writing.",
+    "example": "The invaders despoiled the countryside.",
+    "sentenceExplanation": "The attacking army looted and damaged the rural area.",
+    "synonyms": [
+      "plunder",
+      "ravage",
+      "pillage",
+      "strip"
+    ],
+    "antonyms": [
+      "protect",
+      "preserve",
+      "restore"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "War, environmental damage, and literary narrative.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0078",
+    "word": "despondent",
+    "pronunciation": "/dɪˈspɒndənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "In low spirits from a loss of hope.",
+    "bengaliMeaning": "হতাশ; মনোবলহীন",
+    "detailedExplanation": "A despondent person has given up expecting improvement. The word is stronger than 'sad' and often follows repeated failure.",
+    "example": "He grew despondent after months of job hunting.",
+    "sentenceExplanation": "He became increasingly hopeless after searching for work for many months.",
+    "synonyms": [
+      "disheartened",
+      "dejected",
+      "hopeless",
+      "crestfallen"
+    ],
+    "antonyms": [
+      "hopeful",
+      "optimistic",
+      "buoyant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Mental health, job loss, and descriptions of prolonged disappointment.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0079",
+    "word": "despot",
+    "pronunciation": "/ˈdespɒt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A cruel ruler with absolute power.",
+    "bengaliMeaning": "স্বৈরাচারী শাসক",
+    "detailedExplanation": "A despot governs without legal restraint and often through fear. The word is a standard term of condemnation in political history.",
+    "example": "The despot jailed anyone who criticised him.",
+    "sentenceExplanation": "The absolute ruler imprisoned all his critics.",
+    "synonyms": [
+      "tyrant",
+      "dictator",
+      "autocrat",
+      "oppressor"
+    ],
+    "antonyms": [
+      "democrat",
+      "liberator",
+      "reformer"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political history, human rights, and foreign policy.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0080",
+    "word": "destitute",
+    "pronunciation": "/ˈdestɪtjuːt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely poor and lacking basic necessities.",
+    "bengaliMeaning": "নিঃস্ব; চরম দারিদ্র্যপীড়িত",
+    "detailedExplanation": "Destitute people have no money or possessions and depend on help. The word is stronger than 'poor' and common in humanitarian reporting.",
+    "example": "The war left thousands destitute.",
+    "sentenceExplanation": "The fighting made thousands of people lose everything they owned.",
+    "synonyms": [
+      "impoverished",
+      "penurious",
+      "penniless",
+      "indigent"
+    ],
+    "antonyms": [
+      "wealthy",
+      "prosperous",
+      "affluent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Humanitarian reporting, social policy, and economic description.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0081",
+    "word": "desultory",
+    "pronunciation": "/ˈdesəltri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lacking a plan, purpose, or enthusiasm.",
+    "bengaliMeaning": "এলোমেলো; উদ্দেশ্যহীন",
+    "detailedExplanation": "Desultory activity jumps from one thing to another without focus. The word often criticises half-hearted effort.",
+    "example": "They held a desultory conversation about the weather.",
+    "sentenceExplanation": "They talked in a random, uninterested way about unimportant things.",
+    "synonyms": [
+      "aimless",
+      "random",
+      "fitful",
+      "haphazard"
+    ],
+    "antonyms": [
+      "purposeful",
+      "systematic",
+      "focused"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of work habits, conversation, and research.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0082",
+    "word": "deterrent",
+    "pronunciation": "/dɪˈterənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something that discourages an action.",
+    "bengaliMeaning": "নিরোৎসাহক; প্রতিরোধক",
+    "detailedExplanation": "A deterrent makes people less likely to do something by threatening a cost. The word is central to debates about punishment and defence.",
+    "example": "Higher fines may act as a deterrent to speeding.",
+    "sentenceExplanation": "Larger penalties might discourage drivers from going too fast.",
+    "synonyms": [
+      "disincentive",
+      "check",
+      "obstacle",
+      "brake"
+    ],
+    "antonyms": [
+      "incentive",
+      "encouragement",
+      "inducement"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criminology, defence policy, and behaviour change.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0083",
+    "word": "detrimental",
+    "pronunciation": "/ˌdetrɪˈmentl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Harmful or damaging.",
+    "bengaliMeaning": "ক্ষতিকর",
+    "detailedExplanation": "Something detrimental causes harm to health, interests, or quality. The word is formal and often followed by 'to'.",
+    "example": "Long hours are detrimental to health.",
+    "sentenceExplanation": "Working very long days damages a person's physical and mental well-being.",
+    "synonyms": [
+      "harmful",
+      "damaging",
+      "adverse",
+      "injurious"
+    ],
+    "antonyms": [
+      "beneficial",
+      "helpful",
+      "advantageous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health advice, policy analysis, and formal warnings.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0084",
+    "word": "deviate",
+    "pronunciation": "/ˈdiːvieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To depart from an established course or standard.",
+    "bengaliMeaning": "বিচ্যুত হওয়া; পথ বদলানো",
+    "detailedExplanation": "To deviate is to move away from what is expected or planned. The word is neutral in statistics but often critical in conduct.",
+    "example": "The pilot deviated from the approved route.",
+    "sentenceExplanation": "The pilot flew a different path from the one officially agreed.",
+    "synonyms": [
+      "diverge",
+      "stray",
+      "depart",
+      "swerve"
+    ],
+    "antonyms": [
+      "follow",
+      "conform",
+      "adhere"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Navigation, rules, statistics, and behaviour.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0085",
+    "word": "devious",
+    "pronunciation": "/ˈdiːviəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cunning and dishonest; not straightforward.",
+    "bengaliMeaning": "ধূর্ত; কপট",
+    "detailedExplanation": "A devious person achieves goals through indirect or deceptive means. The word can also describe a winding route.",
+    "example": "He took a devious route to avoid detection.",
+    "sentenceExplanation": "He chose an indirect path so that nobody would notice him.",
+    "synonyms": [
+      "cunning",
+      "sly",
+      "underhand",
+      "wily"
+    ],
+    "antonyms": [
+      "honest",
+      "straightforward",
+      "open"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of dishonesty, strategy, and physical routes.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0086",
+    "word": "devolve",
+    "pronunciation": "/dɪˈvɒlv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To transfer power to a lower level or to deteriorate.",
+    "bengaliMeaning": "ক্ষমতা হস্তান্তর করা; ক্রমে অবনতি হওয়া",
+    "detailedExplanation": "Governments devolve authority to regional bodies, while a situation can devolve into chaos. The two senses share the idea of passing downward.",
+    "example": "The argument devolved into shouting.",
+    "sentenceExplanation": "The discussion deteriorated until people were yelling at each other.",
+    "synonyms": [
+      "delegate",
+      "descend",
+      "degenerate",
+      "deteriorate"
+    ],
+    "antonyms": [
+      "centralise",
+      "improve",
+      "ascend"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Constitutional law, management, and descriptions of decline.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0087",
+    "word": "devout",
+    "pronunciation": "/dɪˈvaʊt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deeply religious or sincerely devoted.",
+    "bengaliMeaning": "ধর্মপ্রাণ; গভীরভাবে নিষ্ঠাবান",
+    "detailedExplanation": "A devout person follows religious practice with seriousness. The word can extend to any deeply held loyalty.",
+    "example": "She was a devout believer all her life.",
+    "sentenceExplanation": "She remained deeply committed to her faith throughout her life.",
+    "synonyms": [
+      "pious",
+      "faithful",
+      "devoted",
+      "observant"
+    ],
+    "antonyms": [
+      "atheistic",
+      "lukewarm",
+      "irreverent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Religion, biography, and descriptions of commitment.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0088",
+    "word": "dexterous",
+    "pronunciation": "/ˈdekstrəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Skilful with the hands or mentally quick.",
+    "bengaliMeaning": "দক্ষ; হাতের কাজে পারদর্শী",
+    "detailedExplanation": "A dexterous person handles tools or ideas with ease and precision. The word is a compliment about practised skill.",
+    "example": "The surgeon's dexterous fingers saved the nerve.",
+    "sentenceExplanation": "The doctor's skilful hands prevented permanent damage to the nerve.",
+    "synonyms": [
+      "adroit",
+      "nimble",
+      "skilful",
+      "deft"
+    ],
+    "antonyms": [
+      "clumsy",
+      "awkward",
+      "inept"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Surgery, craft, sport, and praise for manual skill.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0089",
+    "word": "diabolical",
+    "pronunciation": "/ˌdaɪəˈbɒlɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Evil or fiendish; informally, extremely bad.",
+    "bengaliMeaning": "শয়তানসুলভ; অত্যন্ত নিষ্ঠুর",
+    "detailedExplanation": "Diabolical behaviour is devilishly cruel or clever. In British informal speech it can simply mean dreadful.",
+    "example": "The villain devised a diabolical trap.",
+    "sentenceExplanation": "The evil character created a cruel and cunning device to catch his enemies.",
+    "synonyms": [
+      "fiendish",
+      "devilish",
+      "wicked",
+      "atrocious"
+    ],
+    "antonyms": [
+      "angelic",
+      "virtuous",
+      "excellent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Drama, moral condemnation, and informal British criticism.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0090",
+    "word": "diaphanous",
+    "pronunciation": "/daɪˈæfənəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Light, thin, and almost transparent.",
+    "bengaliMeaning": "স্বচ্ছ ও হালকা; ঝিলমিলে",
+    "detailedExplanation": "Diaphanous fabric or wings are so fine that light passes through them. The word is literary and suggests delicacy.",
+    "example": "She wore a diaphanous scarf.",
+    "sentenceExplanation": "She had on a very thin, see-through piece of cloth around her neck.",
+    "synonyms": [
+      "sheer",
+      "gossamer",
+      "translucent",
+      "filmy"
+    ],
+    "antonyms": [
+      "opaque",
+      "thick",
+      "solid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fashion, nature writing, and poetic description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0091",
+    "word": "diatribe",
+    "pronunciation": "/ˈdaɪətraɪb/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A bitter and abusive attack in speech or writing.",
+    "bengaliMeaning": "তীব্র নিন্দামূলক বক্তব্য",
+    "detailedExplanation": "A diatribe is a long, angry denunciation rather than a balanced argument. The word is common in political and literary criticism.",
+    "example": "His article was a diatribe against modern schooling.",
+    "sentenceExplanation": "The piece was a lengthy, furious attack on contemporary education.",
+    "synonyms": [
+      "tirade",
+      "harangue",
+      "denunciation",
+      "rant"
+    ],
+    "antonyms": [
+      "tribute",
+      "praise",
+      "defence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political rhetoric, reviews, and polemical writing.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0092",
+    "word": "dichotomy",
+    "pronunciation": "/daɪˈkɒtəmi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A division between two contrasting things.",
+    "bengaliMeaning": "দ্বৈততা; দুই বিপরীত ভাগে বিভাজন",
+    "detailedExplanation": "A dichotomy sets two categories in opposition, sometimes too simply. The word is common in academic and policy analysis.",
+    "example": "The debate rests on a false dichotomy between safety and freedom.",
+    "sentenceExplanation": "The argument wrongly treats protection and liberty as if only one could be chosen.",
+    "synonyms": [
+      "division",
+      "split",
+      "polarity",
+      "contrast"
+    ],
+    "antonyms": [
+      "unity",
+      "continuum",
+      "synthesis"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academic writing, philosophy, and policy debate.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0093",
+    "word": "didactic",
+    "pronunciation": "/daɪˈdæktɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Intended to teach, often in a moralising way.",
+    "bengaliMeaning": "শিক্ষামূলক; উপদেশপ্রবণ",
+    "detailedExplanation": "Didactic writing aims to instruct, but the word often criticises art that lectures its audience. It can also neutrally describe educational method.",
+    "example": "The novel is too didactic to be enjoyable.",
+    "sentenceExplanation": "The book keeps trying to teach a lesson, which makes it less pleasurable to read.",
+    "synonyms": [
+      "instructive",
+      "moralistic",
+      "educational",
+      "preachy"
+    ],
+    "antonyms": [
+      "entertaining",
+      "subtle",
+      "suggestive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism, education, and art reviews.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0094",
+    "word": "diffident",
+    "pronunciation": "/ˈdɪfɪdənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shy and lacking self-confidence.",
+    "bengaliMeaning": "লজ্জাশীল ও আত্মবিশ্বাসহীন",
+    "detailedExplanation": "A diffident person hesitates to assert themselves. The word is milder than 'timid' and often describes quiet modesty.",
+    "example": "The diffident student rarely spoke in class.",
+    "sentenceExplanation": "The shy pupil seldom contributed to discussions.",
+    "synonyms": [
+      "shy",
+      "hesitant",
+      "unassuming",
+      "self-effacing"
+    ],
+    "antonyms": [
+      "confident",
+      "assertive",
+      "brash"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of personality in school, work, and biography.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0095",
+    "word": "diffuse",
+    "pronunciation": "/dɪˈfjuːz/",
+    "partOfSpeech": [
+      "verb",
+      "adjective"
+    ],
+    "englishMeaning": "To spread widely; wordy and lacking focus.",
+    "bengaliMeaning": "ছড়িয়ে দেওয়া; বিক্ষিপ্ত ও দীর্ঘ",
+    "detailedExplanation": "Light, scent, or ideas diffuse through a space. As an adjective, diffuse writing is spread thin and hard to follow.",
+    "example": "The smell diffused through the building.",
+    "sentenceExplanation": "The odour spread gradually through every part of the building.",
+    "synonyms": [
+      "spread",
+      "disperse",
+      "circulate",
+      "rambling"
+    ],
+    "antonyms": [
+      "concentrate",
+      "focus",
+      "condense"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physics, writing criticism, and descriptions of spread.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0096",
+    "word": "digress",
+    "pronunciation": "/daɪˈɡres/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To depart from the main subject in speech or writing.",
+    "bengaliMeaning": "মূল বিষয় থেকে সরে যাওয়া",
+    "detailedExplanation": "To digress is to wander away from the point, sometimes usefully and sometimes not. The word is common in feedback on talks and essays.",
+    "example": "The lecturer digressed for ten minutes about his dog.",
+    "sentenceExplanation": "The speaker left the topic and talked about his pet for a long time.",
+    "synonyms": [
+      "wander",
+      "stray",
+      "diverge",
+      "ramble"
+    ],
+    "antonyms": [
+      "focus",
+      "return",
+      "concentrate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academic feedback, public speaking, and writing.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0097",
+    "word": "dilapidated",
+    "pronunciation": "/dɪˈlæpɪdeɪtɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Falling apart because of neglect.",
+    "bengaliMeaning": "জরাজীর্ণ; ভাঙাচোরা",
+    "detailedExplanation": "A dilapidated building is damaged and uncared for. The word is stronger than 'old' and suggests active decay.",
+    "example": "They bought a dilapidated cottage and restored it.",
+    "sentenceExplanation": "They purchased a ruined small house and repaired it.",
+    "synonyms": [
+      "ramshackle",
+      "derelict",
+      "ruined",
+      "run-down"
+    ],
+    "antonyms": [
+      "pristine",
+      "well-kept",
+      "restored"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Property description, urban decay, and restoration.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0098",
+    "word": "dilatory",
+    "pronunciation": "/ˈdɪlətəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Slow to act and causing delay.",
+    "bengaliMeaning": "গড়িমসিপূর্ণ; বিলম্বকারী",
+    "detailedExplanation": "Dilatory behaviour wastes time and postpones decisions. The word is formal and often used in criticism of officials.",
+    "example": "The dilatory response allowed the problem to worsen.",
+    "sentenceExplanation": "The slow reply meant the difficulty grew worse before anything was done.",
+    "synonyms": [
+      "procrastinating",
+      "slow",
+      "tardy",
+      "laggard"
+    ],
+    "antonyms": [
+      "prompt",
+      "punctual",
+      "decisive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Administration, law, and criticism of delay.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-d-0099",
+    "word": "dilettante",
+    "pronunciation": "/ˌdɪləˈtænti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person with a superficial interest in a subject.",
+    "bengaliMeaning": "ভাসা-ভাসা আগ্রহী; অগভীর জ্ঞানসম্পন্ন",
+    "detailedExplanation": "A dilettante dabbles in art or learning without serious commitment. The word is critical and implies amateurishness.",
+    "example": "He was dismissed as a dilettante rather than a scholar.",
+    "sentenceExplanation": "People regarded him as an amateur enthusiast, not a serious academic.",
+    "synonyms": [
+      "dabbler",
+      "amateur",
+      "enthusiast",
+      "trifler"
+    ],
+    "antonyms": [
+      "expert",
+      "specialist",
+      "professional"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, academia, and criticism of shallow expertise.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

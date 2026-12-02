@@ -1,0 +1,429 @@
+[
+  {
+    "id": "w-v-0086",
+    "word": "vent",
+    "pronunciation": "/vent/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An opening for air or liquid, or to express strong feelings.",
+    "bengaliMeaning": "ছিদ্র; বাতাসের পথ; আবেগ প্রকাশ করা",
+    "detailedExplanation": "A vent lets air, gas, or liquid escape, and as a verb it means to release feelings or opinions. The figurative sense often implies relief rather than careful discussion.",
+    "example": "She vented her frustration to a friend.",
+    "sentenceExplanation": "She expressed her annoyance to a friend to feel better.",
+    "synonyms": [
+      "opening",
+      "outlet",
+      "release",
+      "express"
+    ],
+    "antonyms": [
+      "suppress",
+      "block"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Buildings, machinery, and emotional expression.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0087",
+    "word": "ventilate",
+    "pronunciation": "/ˈventɪleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To allow fresh air into a room or discuss an issue openly.",
+    "bengaliMeaning": "বাতাস চলাচল করানো; খোলাখুলি আলোচনা করা",
+    "detailedExplanation": "To ventilate is to supply fresh air or, figuratively, to bring an issue into open discussion. The physical sense is common in building and health contexts.",
+    "example": "Open the windows to ventilate the kitchen.",
+    "sentenceExplanation": "Open the windows so fresh air can enter the kitchen.",
+    "synonyms": [
+      "air",
+      "freshen",
+      "circulate",
+      "discuss"
+    ],
+    "antonyms": [
+      "stifle",
+      "seal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Buildings, health, and open discussion.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0088",
+    "word": "venture",
+    "pronunciation": "/ˈventʃər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A risky new project, or to dare to do something.",
+    "bengaliMeaning": "উদ্যোগ; ঝুঁকি নেওয়া",
+    "detailedExplanation": "A venture is a business or activity involving risk, and as a verb it means to dare to go or say something. It implies willingness to accept uncertainty.",
+    "example": "They launched a new venture in renewable energy.",
+    "sentenceExplanation": "They started a risky new business in clean energy.",
+    "synonyms": [
+      "enterprise",
+      "undertaking",
+      "risk",
+      "dare"
+    ],
+    "antonyms": [
+      "avoid",
+      "withdraw"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, exploration, and personal risk.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0089",
+    "word": "venue",
+    "pronunciation": "/ˈvenjuː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The place where an event happens.",
+    "bengaliMeaning": "অনুষ্ঠানের স্থান; মিলনস্থল",
+    "detailedExplanation": "A venue is the location of a concert, meeting, trial, or sports event. It is a neutral organizational word common in planning.",
+    "example": "The venue can hold two thousand people.",
+    "sentenceExplanation": "The place chosen for the event has room for two thousand people.",
+    "synonyms": [
+      "location",
+      "site",
+      "place",
+      "setting"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Events, law, sport, and event planning.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0090",
+    "word": "veranda",
+    "pronunciation": "/vəˈrændə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A covered platform attached to the outside of a house.",
+    "bengaliMeaning": "বারান্দা; ঘরের বাইরের ছাউনিযুক্ত অংশ",
+    "detailedExplanation": "A veranda is a roofed outdoor area along the side of a house, used for sitting or drying things. The spelling 'verandah' is also common.",
+    "example": "They drank tea on the veranda at sunset.",
+    "sentenceExplanation": "They had tea on the covered porch as the sun went down.",
+    "synonyms": [
+      "porch",
+      "gallery",
+      "balcony",
+      "terrace"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Architecture, homes, and warm-climate living.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0091",
+    "word": "verbal",
+    "pronunciation": "/ˈvɜːrbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to words or spoken language.",
+    "bengaliMeaning": "মৌখিক; শব্দসংক্রান্ত",
+    "detailedExplanation": "Verbal means connected with words, and often specifically spoken rather than written. In careful usage it does not mean 'wordy' or 'hostile' unless context makes that clear.",
+    "example": "They reached a verbal agreement before signing.",
+    "sentenceExplanation": "They agreed by speaking before anything was written down.",
+    "synonyms": [
+      "spoken",
+      "oral",
+      "linguistic",
+      "worded"
+    ],
+    "antonyms": [
+      "written",
+      "nonverbal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Communication, contracts, and language.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0092",
+    "word": "verbalize",
+    "pronunciation": "/ˈvɜːrbəlaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To express something in words.",
+    "bengaliMeaning": "শব্দে প্রকাশ করা",
+    "detailedExplanation": "To verbalize is to put a thought or feeling into words, especially when it was previously unspoken. It is common in psychology and communication advice.",
+    "example": "He struggled to verbalize his fear.",
+    "sentenceExplanation": "He found it hard to put his fear into words.",
+    "synonyms": [
+      "articulate",
+      "express",
+      "utter",
+      "phrase"
+    ],
+    "antonyms": [
+      "suppress",
+      "hide"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Therapy, communication, and self-expression.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0093",
+    "word": "verbatim",
+    "pronunciation": "/vɜːrˈbeɪtɪm/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "Using exactly the same words as the original.",
+    "bengaliMeaning": "হুবহু শব্দে; অবিকল",
+    "detailedExplanation": "Verbatim means word for word, without paraphrasing or summarizing. It is common in reporting, law, and transcription.",
+    "example": "The report quoted the witness verbatim.",
+    "sentenceExplanation": "The report repeated the witness's exact words.",
+    "synonyms": [
+      "word-for-word",
+      "exact",
+      "literal",
+      "faithful"
+    ],
+    "antonyms": [
+      "paraphrased",
+      "summarized"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reporting, law, transcription, and translation.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0094",
+    "word": "verdict",
+    "pronunciation": "/ˈvɜːrdɪkt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A decision reached by a jury or a considered judgment.",
+    "bengaliMeaning": "রায়; সিদ্ধান্ত",
+    "detailedExplanation": "A verdict is a formal decision, especially by a jury, or a considered opinion after evidence. It implies that a judgment has been reached.",
+    "example": "The jury returned a verdict of not guilty.",
+    "sentenceExplanation": "The jury decided that the accused was not guilty.",
+    "synonyms": [
+      "judgment",
+      "decision",
+      "ruling",
+      "finding"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Courts, investigations, and formal judgments.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0095",
+    "word": "verdure",
+    "pronunciation": "/ˈvɜːrdʒər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Green vegetation or the freshness of green plants.",
+    "bengaliMeaning": "সবুজ গাছপালা; সতেজ সবুজ",
+    "detailedExplanation": "Verdure is the green color and growth of healthy plants, often used in literary landscape description. It suggests lushness and life.",
+    "example": "The valley was covered in fresh spring verdure.",
+    "sentenceExplanation": "The valley was full of new green plant growth.",
+    "synonyms": [
+      "greenery",
+      "foliage",
+      "vegetation",
+      "lushness"
+    ],
+    "antonyms": [
+      "barrenness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary landscape description and nature writing.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0096",
+    "word": "verge",
+    "pronunciation": "/vɜːrdʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The edge of something, or to be close to a state.",
+    "bengaliMeaning": "প্রান্ত; নিকটে হওয়া",
+    "detailedExplanation": "A verge is a border or edge, and the verb 'verge on' means to come close to a particular quality or state. It often appears in phrases like 'on the verge of tears'.",
+    "example": "The company is on the verge of collapse.",
+    "sentenceExplanation": "The company is very close to failing completely.",
+    "synonyms": [
+      "edge",
+      "brink",
+      "threshold",
+      "border"
+    ],
+    "antonyms": [
+      "center",
+      "middle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Edges, thresholds, and approaching states.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0097",
+    "word": "verification",
+    "pronunciation": "/ˌverɪfɪˈkeɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The process of checking that something is true or accurate.",
+    "bengaliMeaning": "যাচাই; সত্যতা প্রমাণ",
+    "detailedExplanation": "Verification is the act of confirming facts, identities, or claims through evidence. It is central to research, security, and quality control.",
+    "example": "The agency requires verification of every application.",
+    "sentenceExplanation": "The office needs each application to be checked for accuracy.",
+    "synonyms": [
+      "confirmation",
+      "validation",
+      "proof",
+      "authentication"
+    ],
+    "antonyms": [
+      "disproof",
+      "refutation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Research, security, and quality control.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0098",
+    "word": "veritable",
+    "pronunciation": "/ˈverɪtəbəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Used to emphasize that something is truly what it is called.",
+    "bengaliMeaning": "সত্যিকার; প্রকৃত অর্থে",
+    "detailedExplanation": "Veritable is an intensifier meaning genuine or worthy of the name, often used before a metaphor. It stresses that a description is accurate rather than exaggerated.",
+    "example": "The archive is a veritable treasure house of local history.",
+    "sentenceExplanation": "The collection is genuinely a rich store of local history.",
+    "synonyms": [
+      "genuine",
+      "actual",
+      "true",
+      "real"
+    ],
+    "antonyms": [
+      "false",
+      "pretended"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Emphatic description, journalism, and literary prose.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0099",
+    "word": "vermin",
+    "pronunciation": "/ˈvɜːrmɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Small animals that are harmful or troublesome, or despised people.",
+    "bengaliMeaning": "ক্ষতিকর পোকামাকড় বা প্রাণী; ঘৃণ্য ব্যক্তি",
+    "detailedExplanation": "Vermin refers collectively to pests such as rats and insects, and can be used insultingly for people considered worthless. The figurative use is dehumanizing.",
+    "example": "The old barn was overrun with vermin.",
+    "sentenceExplanation": "The old farm building was full of harmful pests.",
+    "synonyms": [
+      "pests",
+      "parasites",
+      "rodents",
+      "scum"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Pest control, hygiene, and hostile descriptions of people.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-v-0100",
+    "word": "vermilion",
+    "pronunciation": "/vərˈmɪliən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A bright red or scarlet color.",
+    "bengaliMeaning": "উজ্জ্বল লাল; সিঁদুরলাল",
+    "detailedExplanation": "Vermilion is a vivid red pigment or color, often associated with lacquer, paint, and traditional art. It is a descriptive color word with a slightly literary feel.",
+    "example": "The temple doors were painted vermilion.",
+    "sentenceExplanation": "The doors of the temple were coated in bright red paint.",
+    "synonyms": [
+      "scarlet",
+      "crimson",
+      "red",
+      "cinnabar"
+    ],
+    "antonyms": [
+      "pale",
+      "colorless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, architecture, and vivid color description.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

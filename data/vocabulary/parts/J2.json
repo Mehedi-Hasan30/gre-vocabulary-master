@@ -1,0 +1,1236 @@
+[
+  {
+    "id": "w-j-0016",
+    "word": "jabber",
+    "pronunciation": "/ˈdʒæbər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To talk rapidly in a way that is hard to understand.",
+    "bengaliMeaning": "দ্রুত ও অস্পষ্টভাবে কথা বলা",
+    "detailedExplanation": "To jabber is to speak quickly and excitedly, often without clear meaning. The word suggests noise and confusion rather than careful communication, and it can describe both people and animals.",
+    "example": "The excited children jabbered about the trip all morning.",
+    "sentenceExplanation": "The excited children talked quickly and endlessly about the trip.",
+    "synonyms": [
+      "chatter",
+      "babble",
+      "prattle",
+      "gabble"
+    ],
+    "antonyms": [
+      "articulate",
+      "enunciate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal descriptions of fast, confused speech.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0017",
+    "word": "jagged",
+    "pronunciation": "/ˈdʒæɡɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having rough, sharp points along an edge.",
+    "bengaliMeaning": "দন্তযুক্ত; অমসৃণ ও খোঁচা প্রান্তযুক্ত",
+    "detailedExplanation": "Jagged describes an edge or outline broken by sharp points, like a torn rock or a broken bottle. The word often suggests danger or harshness, and can describe lines on a graph as well as physical shapes.",
+    "example": "The climbers edged along a jagged ridge of rock.",
+    "sentenceExplanation": "The climbers moved carefully along a sharp, uneven line of rock.",
+    "synonyms": [
+      "serrated",
+      "toothed",
+      "uneven",
+      "ragged"
+    ],
+    "antonyms": [
+      "smooth",
+      "even"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Landscapes, broken objects, and sharp outlines.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0018",
+    "word": "jamboree",
+    "pronunciation": "/ˌdʒæmbəˈriː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large, lively gathering or celebration.",
+    "bengaliMeaning": "বড় উৎসব; আনন্দময় সমাবেশ",
+    "detailedExplanation": "A jamboree is a big, noisy get-together, originally a rally of scouts. It now describes any festive gathering with music, games, and crowds, and it carries a tone of cheerful excess.",
+    "example": "The town holds a summer jamboree with music and fireworks.",
+    "sentenceExplanation": "The town hosts a big summer party with music and fireworks.",
+    "synonyms": [
+      "festival",
+      "rally",
+      "gathering",
+      "celebration"
+    ],
+    "antonyms": [
+      "quiet affair",
+      "private meeting"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Festivals, community events, and youth rallies.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0019",
+    "word": "jangle",
+    "pronunciation": "/ˈdʒæŋɡl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To make a harsh ringing sound, or to upset the nerves.",
+    "bengaliMeaning": "কর্কশ শব্দ করা; স্নায়ু বিরক্ত করা",
+    "detailedExplanation": "To jangle is to produce a discordant metallic noise, as keys or chains might. Figuratively, nerves can be jangled by stress, meaning they are left tense and irritated.",
+    "example": "The keys jangled loudly against the metal door.",
+    "sentenceExplanation": "The keys made a harsh ringing noise against the metal door.",
+    "synonyms": [
+      "clatter",
+      "rattle",
+      "clank",
+      "jar"
+    ],
+    "antonyms": [
+      "hush",
+      "soothe"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sound description and descriptions of strained nerves.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0020",
+    "word": "jarring",
+    "pronunciation": "/ˈdʒɑːrɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Harsh, discordant, or strikingly out of place.",
+    "bengaliMeaning": "কর্কশ; অসঙ্গত ও বিরক্তিকর",
+    "detailedExplanation": "Something jarring clashes with its surroundings, whether a sound, a colour, or a remark. The word implies an unpleasant shock to the senses or to expectations, and it is often used in criticism of style.",
+    "example": "The bright plastic chairs looked jarring in the old stone hall.",
+    "sentenceExplanation": "The bright plastic chairs seemed badly out of place in the old stone hall.",
+    "synonyms": [
+      "discordant",
+      "harsh",
+      "incongruous",
+      "grating"
+    ],
+    "antonyms": [
+      "harmonious",
+      "soothing",
+      "fitting"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art criticism, interior design, and descriptions of conflict.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0021",
+    "word": "jaunty",
+    "pronunciation": "/ˈdʒɔːnti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cheerful, confident, and carefree in manner.",
+    "bengaliMeaning": "প্রফুল্ল ও আত্মবিশ্বাসী; চটপটে",
+    "detailedExplanation": "A jaunty walk or hat suggests light-hearted confidence, almost a swagger. The word is usually approving but can hint at excessive casualness when seriousness is expected.",
+    "example": "He set off at a jaunty pace, whistling as he went.",
+    "sentenceExplanation": "He started walking with a cheerful, confident step while whistling.",
+    "synonyms": [
+      "sprightly",
+      "chipper",
+      "buoyant",
+      "debonair"
+    ],
+    "antonyms": [
+      "dejected",
+      "glum",
+      "leaden"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of bearing, style, and mood.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0022",
+    "word": "jaw",
+    "pronunciation": "/dʒɔː/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Either of the two bony parts forming the mouth, or to talk at length.",
+    "bengaliMeaning": "চোয়াল; দীর্ঘ আলোচনা করা",
+    "detailedExplanation": "The jaw is the bone structure that holds the teeth. As a verb, to jaw means to talk on and on, often informally and without much purpose, especially in British usage.",
+    "example": "He clenched his jaw and said nothing.",
+    "sentenceExplanation": "He tightened the bones around his mouth and stayed silent.",
+    "synonyms": [
+      "mandible",
+      "jawbone",
+      "muzzle"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Anatomy, portraits, and informal talk about talking.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0023",
+    "word": "jeer",
+    "pronunciation": "/dʒɪər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To shout mocking remarks at someone.",
+    "bengaliMeaning": "উপহাস করা; ঠাট্টা করে বিরক্ত করা",
+    "detailedExplanation": "To jeer is to taunt openly, usually from a crowd. The word suggests hostility rather than gentle teasing, and it often appears in reports of sport, politics, and public speeches.",
+    "example": "The crowd began to jeer when the referee made the call.",
+    "sentenceExplanation": "The crowd started shouting insults when the referee made the decision.",
+    "synonyms": [
+      "mock",
+      "taunt",
+      "scoff",
+      "deride"
+    ],
+    "antonyms": [
+      "cheer",
+      "applaud",
+      "praise"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, public speaking, and crowd behaviour.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0024",
+    "word": "jejune",
+    "pronunciation": "/dʒɪˈdʒuːn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Naive, dull, or lacking substance.",
+    "bengaliMeaning": "শিশুসুলভ; নীরস ও একঘেয়ে",
+    "detailedExplanation": "Jejune describes ideas or writing that are immature and thin, offering no nourishment to the mind. It can also mean blandly dull, and it is a favourite term of dismissive literary criticism.",
+    "example": "The essay offered a jejune summary of a deeply complex debate.",
+    "sentenceExplanation": "The essay gave a shallow and immature summary of a very complex debate.",
+    "synonyms": [
+      "insipid",
+      "puerile",
+      "bland",
+      "shallow"
+    ],
+    "antonyms": [
+      "profound",
+      "mature",
+      "substantial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism and reviews of weak argument.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0025",
+    "word": "jeremiad",
+    "pronunciation": "/ˌdʒerɪˈmaɪəd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long, mournful complaint or lament.",
+    "bengaliMeaning": "দীর্ঘ বিরক্তিমূলক অভিযোগ; বিলাপ",
+    "detailedExplanation": "A jeremiad is a prolonged lamentation, named after the prophet Jeremiah. It often criticises a society's decline in a sermon or editorial, and it can imply that the complaint is exaggerated.",
+    "example": "His column was a jeremiad about the decline of public manners.",
+    "sentenceExplanation": "His article was a long, gloomy complaint about how public behaviour had worsened.",
+    "synonyms": [
+      "lament",
+      "diatribe",
+      "tirade",
+      "harangue"
+    ],
+    "antonyms": [
+      "paean",
+      "celebration"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political commentary, sermons, and cultural criticism.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0026",
+    "word": "jerk",
+    "pronunciation": "/dʒɜːrk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move with a sudden sharp motion.",
+    "bengaliMeaning": "হঠাৎ ঝাঁকুনি দেওয়া",
+    "detailedExplanation": "To jerk is to pull or move abruptly, without smoothness. The noun names that sudden movement, and the word is common in descriptions of machinery, traffic, and startled reactions.",
+    "example": "The bus jerked forward as the driver released the brake.",
+    "sentenceExplanation": "The bus moved forward with a sudden sharp motion when the brake was released.",
+    "synonyms": [
+      "jolt",
+      "twitch",
+      "yank",
+      "lurch"
+    ],
+    "antonyms": [
+      "glide",
+      "ease"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Transport, physical movement, and machinery.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0027",
+    "word": "jetsam",
+    "pronunciation": "/ˈdʒetsəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Goods thrown from a ship to lighten it, or discarded things.",
+    "bengaliMeaning": "জাহাজ থেকে ফেলা মাল; পরিত্যক্ত জিনিস",
+    "detailedExplanation": "Jetsam is cargo deliberately thrown overboard to save a vessel, distinct from flotsam, which floats after a wreck. Figuratively it means anything discarded or washed up by circumstance.",
+    "example": "The beach was littered with jetsam from the wrecked freighter.",
+    "sentenceExplanation": "The shore was covered with goods thrown from the wrecked ship.",
+    "synonyms": [
+      "debris",
+      "flotsam",
+      "wreckage",
+      "refuse"
+    ],
+    "antonyms": [
+      "cargo",
+      "treasure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Maritime law, beachcombing, and figurative refuse.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0028",
+    "word": "jibe",
+    "pronunciation": "/dʒaɪb/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To agree with something, or to make a mocking remark.",
+    "bengaliMeaning": "মিলে যাওয়া; উপহাস করা",
+    "detailedExplanation": "In modern usage, to jibe means to be consistent with other facts or accounts. The word also carries an older sense of taunting, so context decides whether it means agreement or mockery.",
+    "example": "His story did not jibe with the timestamps on the video.",
+    "sentenceExplanation": "His account did not match the times recorded on the video.",
+    "synonyms": [
+      "agree",
+      "match",
+      "correspond",
+      "taunt"
+    ],
+    "antonyms": [
+      "conflict",
+      "differ"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reports of evidence, testimony, and informal mockery.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0029",
+    "word": "jilt",
+    "pronunciation": "/dʒɪlt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To reject or abandon a lover suddenly.",
+    "bengaliMeaning": "প্রেমিককে হঠাৎ প্রত্যাখ্যান করা",
+    "detailedExplanation": "To jilt someone is to end a romantic relationship abruptly, especially near a wedding. The word carries a note of betrayal and leaves the rejected person humiliated.",
+    "example": "She jilted him two days before the wedding.",
+    "sentenceExplanation": "She suddenly left him just two days before they were to marry.",
+    "synonyms": [
+      "abandon",
+      "reject",
+      "desert",
+      "ditch"
+    ],
+    "antonyms": [
+      "marry",
+      "commit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Romance, gossip, and literary plots.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0030",
+    "word": "jingle",
+    "pronunciation": "/ˈdʒɪŋɡl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "A light ringing sound, or a catchy advertising tune.",
+    "bengaliMeaning": "ঝুমঝুম শব্দ; বিজ্ঞাপনের সুর",
+    "detailedExplanation": "A jingle is a bright, repeating sound such as small bells make. In marketing it means a short, memorable tune, and as a verb it describes making that light ringing noise.",
+    "example": "The coins jingled in his pocket as he ran.",
+    "sentenceExplanation": "The coins made a light ringing sound in his pocket as he ran.",
+    "synonyms": [
+      "tinkle",
+      "chime",
+      "clink",
+      "ditty"
+    ],
+    "antonyms": [
+      "silence",
+      "hush"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Sound, advertising, and everyday description.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0031",
+    "word": "jittery",
+    "pronunciation": "/ˈdʒɪtəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Nervous and unable to relax.",
+    "bengaliMeaning": "চঞ্চল; উদ্বিগ্ন ও অস্থির",
+    "detailedExplanation": "Jittery describes a state of jumpy anxiety, as before an exam or after too much coffee. It suggests small, restless movements rather than deep fear.",
+    "example": "The candidates were jittery before the interview began.",
+    "sentenceExplanation": "The candidates felt nervous and restless before the interview started.",
+    "synonyms": [
+      "nervous",
+      "edgy",
+      "twitchy",
+      "restless"
+    ],
+    "antonyms": [
+      "calm",
+      "composed",
+      "relaxed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Exams, performances, and physical anxiety.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0032",
+    "word": "jockey",
+    "pronunciation": "/ˈdʒɒki/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A rider in horse races, or to manoeuvre for advantage.",
+    "bengaliMeaning": "ঘোড়দৌড়ের আরোহী; সুবিধার জন্য কৌশল করা",
+    "detailedExplanation": "A jockey rides racehorses professionally. As a verb, to jockey means to compete cleverly for position, as politicians jockey for influence before an election.",
+    "example": "Several advisers were jockeying for the leader's attention.",
+    "sentenceExplanation": "Several advisers were competing cleverly for the leader's attention.",
+    "synonyms": [
+      "rider",
+      "manoeuvre",
+      "compete",
+      "position"
+    ],
+    "antonyms": [
+      "yield",
+      "concede"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Horse racing and political or corporate rivalry.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0033",
+    "word": "jocose",
+    "pronunciation": "/dʒəˈkəʊs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Playful and given to joking.",
+    "bengaliMeaning": "রসিক; ঠাট্টাপ্রবণ",
+    "detailedExplanation": "Jocose describes a humorous, joking manner, often in writing or speech that is slightly formal. It is close to jocular but can sound more deliberately witty.",
+    "example": "His jocose remarks lightened the mood of the meeting.",
+    "sentenceExplanation": "His joking comments made the meeting less serious.",
+    "synonyms": [
+      "jocular",
+      "witty",
+      "facetious",
+      "merry"
+    ],
+    "antonyms": [
+      "solemn",
+      "serious",
+      "grave"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal description of humour and tone.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0034",
+    "word": "jocund",
+    "pronunciation": "/ˈdʒɒkənd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cheerful and full of good spirits.",
+    "bengaliMeaning": "আনন্দময়; প্রফুল্ল",
+    "detailedExplanation": "Jocund is a literary word for cheerful and lively. It often appears in poetry describing merry company, and it suggests open, uncomplicated happiness.",
+    "example": "The jocund crowd sang long into the night.",
+    "sentenceExplanation": "The cheerful crowd kept singing late into the night.",
+    "synonyms": [
+      "merry",
+      "cheerful",
+      "blithe",
+      "mirthful"
+    ],
+    "antonyms": [
+      "mournful",
+      "sullen",
+      "gloomy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Poetry and elevated descriptions of merriment.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0035",
+    "word": "jog",
+    "pronunciation": "/dʒɒɡ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To run slowly for exercise, or to nudge something.",
+    "bengaliMeaning": "ধীরে দৌড়ানো; হালকা ধাক্কা দেওয়া",
+    "detailedExplanation": "To jog is to run at an easy, steady pace, usually for fitness. The verb also means to nudge or to prod memory, as in jogging someone's recollection.",
+    "example": "She likes to jog along the river before breakfast.",
+    "sentenceExplanation": "She enjoys running slowly beside the river before breakfast.",
+    "synonyms": [
+      "trot",
+      "run",
+      "nudge",
+      "prod"
+    ],
+    "antonyms": [
+      "sprint",
+      "halt"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Exercise, memory, and gentle physical contact.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0036",
+    "word": "jollity",
+    "pronunciation": "/ˈdʒɒləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Lively cheerfulness and merry socialising.",
+    "bengaliMeaning": "আনন্দময় উচ্ছ্বাস; হাসিখুশি মেজাজ",
+    "detailedExplanation": "Jollity is noisy, communal cheer, the mood of a party or festival. It is warmer and more social than private happiness, and it often implies eating, drinking, and laughter.",
+    "example": "The hall was filled with music and jollity.",
+    "sentenceExplanation": "The hall was full of music and cheerful celebration.",
+    "synonyms": [
+      "merriment",
+      "conviviality",
+      "gaiety",
+      "mirth"
+    ],
+    "antonyms": [
+      "gloom",
+      "solemnity",
+      "misery"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Festive occasions and descriptions of group mood.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0037",
+    "word": "jostle",
+    "pronunciation": "/ˈdʒɒsl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To push roughly against others in a crowd.",
+    "bengaliMeaning": "ধাক্কাধাক্কি করা; ঠেলাঠেলি করা",
+    "detailedExplanation": "To jostle is to bump and shove while competing for space. Figuratively, ideas or companies jostle for attention, suggesting crowded and vigorous competition.",
+    "example": "Passengers jostled each other as the doors opened.",
+    "sentenceExplanation": "Passengers pushed against one another when the doors opened.",
+    "synonyms": [
+      "shove",
+      "elbow",
+      "bump",
+      "press"
+    ],
+    "antonyms": [
+      "yield",
+      "stand aside"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crowds, transport, and competitive markets.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0038",
+    "word": "joust",
+    "pronunciation": "/dʒaʊst/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To fight on horseback with lances, or to compete playfully.",
+    "bengaliMeaning": "বর্শা নিয়ে অশ্বারোহী যুদ্ধ; প্রতিযোগিতা করা",
+    "detailedExplanation": "A joust was a medieval contest in which two riders charged at each other with lances. The word now describes any spirited verbal or political contest.",
+    "example": "The two senators jousted over the budget for an hour.",
+    "sentenceExplanation": "The two senators argued competitively about the budget for an hour.",
+    "synonyms": [
+      "duel",
+      "contest",
+      "spar",
+      "tilt"
+    ],
+    "antonyms": [
+      "cooperate",
+      "agree"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medieval history and figurative verbal contests.",
+    "greRelevance": "Low",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0039",
+    "word": "jovial",
+    "pronunciation": "/ˈdʒəʊviəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cheerful, friendly, and good-humoured.",
+    "bengaliMeaning": "হাসিখুশি ও বন্ধুত্বপূর্ণ",
+    "detailedExplanation": "A jovial person is warm and quick to laugh, making others feel at ease. The word descends from Jove and traditionally suggested a cheerful, generous temperament.",
+    "example": "The jovial host greeted every guest by name.",
+    "sentenceExplanation": "The cheerful host welcomed each guest by name.",
+    "synonyms": [
+      "genial",
+      "merry",
+      "affable",
+      "convivial"
+    ],
+    "antonyms": [
+      "surly",
+      "morose",
+      "grumpy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Personality description and social atmosphere.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0040",
+    "word": "jubilation",
+    "pronunciation": "/ˌdʒuːbɪˈleɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A feeling or expression of great joy.",
+    "bengaliMeaning": "মহানন্দ; উল্লাস",
+    "detailedExplanation": "Jubilation is loud, public rejoicing, often after a victory or release from hardship. It is stronger and more collective than simple happiness.",
+    "example": "There was jubilation in the streets after the verdict.",
+    "sentenceExplanation": "People celebrated loudly in the streets after the decision was announced.",
+    "synonyms": [
+      "rejoicing",
+      "elation",
+      "exultation",
+      "celebration"
+    ],
+    "antonyms": [
+      "mourning",
+      "despair",
+      "gloom"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Victories, verdicts, and public celebrations.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0041",
+    "word": "jubilee",
+    "pronunciation": "/ˈdʒuːbɪliː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A special anniversary celebrated with festivity.",
+    "bengaliMeaning": "জয়ন্তী; বিশেষ বার্ষিকী উৎসব",
+    "detailedExplanation": "A jubilee marks a notable anniversary, such as fifty years of a reign or career. The word implies official celebration and public gratitude rather than a private party.",
+    "example": "The orchestra held a jubilee concert for its fiftieth year.",
+    "sentenceExplanation": "The orchestra gave a celebration concert for its fiftieth anniversary.",
+    "synonyms": [
+      "anniversary",
+      "celebration",
+      "festival",
+      "commemoration"
+    ],
+    "antonyms": [
+      "ordinary day",
+      "mourning"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Royal occasions, institutional anniversaries, and public events.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0042",
+    "word": "judder",
+    "pronunciation": "/ˈdʒʌdər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To shake with a violent, uneven motion.",
+    "bengaliMeaning": "ঝাঁকুনি খাওয়া; কম্পিত হওয়া",
+    "detailedExplanation": "To judder is to vibrate roughly, as an old engine or a braking car does. The word is chiefly British and emphasises harsh, jerky shaking rather than gentle trembling.",
+    "example": "The lift juddered and stopped between floors.",
+    "sentenceExplanation": "The lift shook violently and stopped between floors.",
+    "synonyms": [
+      "shake",
+      "vibrate",
+      "shudder",
+      "rattle"
+    ],
+    "antonyms": [
+      "glide",
+      "steady"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Machinery, vehicles, and structural vibration.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0043",
+    "word": "judgment",
+    "pronunciation": "/ˈdʒʌdʒmənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The ability to form sensible opinions, or an official decision.",
+    "bengaliMeaning": "বিচারশক্তি; রায়",
+    "detailedExplanation": "Judgment is the capacity to weigh evidence and reach a sound conclusion. It also names the formal ruling of a court, and losing it means acting foolishly under pressure.",
+    "example": "The crisis tested the judgment of every senior minister.",
+    "sentenceExplanation": "The crisis put every senior minister's ability to decide wisely to the test.",
+    "synonyms": [
+      "discernment",
+      "wisdom",
+      "verdict",
+      "ruling"
+    ],
+    "antonyms": [
+      "folly",
+      "rashness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, management, and praise or blame for decisions.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0044",
+    "word": "judicial",
+    "pronunciation": "/dʒuˈdɪʃl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to courts, judges, or the administration of justice.",
+    "bengaliMeaning": "বিচারিক; আদালত সম্পর্কিত",
+    "detailedExplanation": "Judicial describes anything belonging to the court system, such as judicial review or judicial independence. It is a neutral, technical word, unlike 'judicious', which praises good sense.",
+    "example": "The reform aimed to protect judicial independence.",
+    "sentenceExplanation": "The reform tried to safeguard the courts' freedom from political control.",
+    "synonyms": [
+      "legal",
+      "juridical",
+      "court-related",
+      "forensic"
+    ],
+    "antonyms": [
+      "executive",
+      "legislative"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, constitutional affairs, and court reporting.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0045",
+    "word": "juggernaut",
+    "pronunciation": "/ˈdʒʌɡənɔːt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A huge, powerful force that crushes everything in its path.",
+    "bengaliMeaning": "প্রচণ্ড শক্তি; যাকে থামানো যায় না",
+    "detailedExplanation": "A juggernaut is an unstoppable institution or trend, such as a giant corporation or a military advance. The word suggests momentum that individuals cannot resist.",
+    "example": "The retail juggernaut crushed dozens of small shops.",
+    "sentenceExplanation": "The giant retail company drove many small shops out of business.",
+    "synonyms": [
+      "behemoth",
+      "leviathan",
+      "colossus",
+      "powerhouse"
+    ],
+    "antonyms": [
+      "minnow",
+      "underdog"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Business, politics, and descriptions of overwhelming force.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0046",
+    "word": "juggle",
+    "pronunciation": "/ˈdʒʌɡl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To keep several objects in the air, or to manage many tasks at once.",
+    "bengaliMeaning": "হাতের কৌশলে বল ছোড়া; একসঙ্গে বহু কাজ সামলানো",
+    "detailedExplanation": "To juggle is to toss and catch objects in sequence, and by extension to balance competing demands. The figurative sense often describes busy people managing work and family.",
+    "example": "She had to juggle three jobs while studying.",
+    "sentenceExplanation": "She had to manage three jobs at the same time while studying.",
+    "synonyms": [
+      "balance",
+      "manipulate",
+      "handle",
+      "toss"
+    ],
+    "antonyms": [
+      "drop",
+      "neglect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work-life balance, circus skills, and time management.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0047",
+    "word": "jumble",
+    "pronunciation": "/ˈdʒʌmbl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An untidy mixture, or to mix things confusedly.",
+    "bengaliMeaning": "এলোমেলো মিশ্রণ; গুলিয়ে ফেলা",
+    "detailedExplanation": "A jumble is a disordered heap of mixed items, and to jumble is to mix them without order. The word often describes thoughts, clothes, or memories that are tangled together.",
+    "example": "The drawer was a jumble of old receipts and keys.",
+    "sentenceExplanation": "The drawer was a messy mix of old receipts and keys.",
+    "synonyms": [
+      "muddle",
+      "medley",
+      "clutter",
+      "tangle"
+    ],
+    "antonyms": [
+      "order",
+      "arrangement"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Household clutter, confused thinking, and mixed collections.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0048",
+    "word": "junction",
+    "pronunciation": "/ˈdʒʌŋkʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A point where roads, railways, or lines meet.",
+    "bengaliMeaning": "সংযোগস্থল; মিলনবিন্দু",
+    "detailedExplanation": "A junction is a place where routes or systems join, such as a railway junction or a road intersection. It can also mean a point of connection in a network or an argument.",
+    "example": "Turn left at the next junction and follow the signs.",
+    "sentenceExplanation": "Turn left where the roads meet and follow the signs.",
+    "synonyms": [
+      "intersection",
+      "crossroads",
+      "joint",
+      "confluence"
+    ],
+    "antonyms": [
+      "dead end",
+      "separation"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Travel directions, transport, and physical connections.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0049",
+    "word": "junta",
+    "pronunciation": "/ˈhʊntə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A group, often military, that rules a country after seizing power.",
+    "bengaliMeaning": "সামরিক জান্তা; ক্ষমতা দখলকারী গোষ্ঠী",
+    "detailedExplanation": "A junta is a small ruling clique, usually military, that takes power by force. The word is strongly negative and common in reporting on coups and authoritarian rule.",
+    "example": "The military junta banned public gatherings.",
+    "sentenceExplanation": "The military rulers who seized power forbade public meetings.",
+    "synonyms": [
+      "cabal",
+      "clique",
+      "regime",
+      "oligarchy"
+    ],
+    "antonyms": [
+      "democracy",
+      "civilian government"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Coups, authoritarian regimes, and foreign affairs reporting.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0050",
+    "word": "juridical",
+    "pronunciation": "/dʒʊəˈrɪdɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to law or the theory of law.",
+    "bengaliMeaning": "আইনসংক্রান্ত; বিধিগত",
+    "detailedExplanation": "Juridical refers to legal systems and the principles behind them, especially in academic or international contexts. It is narrower than 'judicial', which concerns courts and judges.",
+    "example": "The dispute raised juridical questions about sovereignty.",
+    "sentenceExplanation": "The disagreement raised legal questions about who held authority.",
+    "synonyms": [
+      "legal",
+      "statutory",
+      "jurisprudential",
+      "lawful"
+    ],
+    "antonyms": [
+      "illegal",
+      "unofficial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legal theory, international law, and formal documents.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0051",
+    "word": "jurist",
+    "pronunciation": "/ˈdʒʊərɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An expert in law, especially a legal scholar.",
+    "bengaliMeaning": "আইনবিদ; বিধিবিশারদ",
+    "detailedExplanation": "A jurist is a person with deep legal knowledge, often a judge or professor who writes about law. The word is more academic than 'lawyer' and implies authority in legal thought.",
+    "example": "The jurist argued that the statute was unconstitutional.",
+    "sentenceExplanation": "The legal scholar argued that the law violated the constitution.",
+    "synonyms": [
+      "legal scholar",
+      "judge",
+      "lawyer",
+      "legist"
+    ],
+    "antonyms": [
+      "layperson",
+      "amateur"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Academia, courts, and legal commentary.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0052",
+    "word": "jury",
+    "pronunciation": "/ˈdʒʊəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A group of citizens who decide a case in court.",
+    "bengaliMeaning": "জুরি; বিচারকদের প্যানেল",
+    "detailedExplanation": "A jury is a panel of ordinary people sworn to weigh evidence and reach a verdict. The word can also mean a panel judging a competition, and it implies collective rather than expert decision.",
+    "example": "The jury deliberated for two days before reaching a decision.",
+    "sentenceExplanation": "The panel of citizens discussed the case for two days before deciding.",
+    "synonyms": [
+      "panel",
+      "tribunal",
+      "bench",
+      "committee"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Trials, competitions, and civic duty.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0053",
+    "word": "just",
+    "pronunciation": "/dʒʌst/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "Fair and morally right, or only a moment ago.",
+    "bengaliMeaning": "ন্যায্য; সদ্য",
+    "detailedExplanation": "As an adjective, just means fair and deserved. As an adverb, it means exactly, barely, or very recently, as in 'just arrived'. Context makes the difference clear.",
+    "example": "The judge sought a just settlement for both families.",
+    "sentenceExplanation": "The judge looked for a fair agreement that treated both families rightly.",
+    "synonyms": [
+      "fair",
+      "righteous",
+      "equitable",
+      "exactly"
+    ],
+    "antonyms": [
+      "unfair",
+      "unjust"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Ethics, law, and everyday timing.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0054",
+    "word": "justify",
+    "pronunciation": "/ˈdʒʌstɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To show or prove that something is reasonable or right.",
+    "bengaliMeaning": "ন্যায্যতা প্রমাণ করা; সমর্থন দেওয়া",
+    "detailedExplanation": "To justify is to give reasons that defend an action or belief. It can also mean to adjust text so that both edges align, a technical sense in printing and design.",
+    "example": "Nothing can justify treating employees so badly.",
+    "sentenceExplanation": "There is no good reason that could defend treating employees so badly.",
+    "synonyms": [
+      "defend",
+      "vindicate",
+      "warrant",
+      "excuse"
+    ],
+    "antonyms": [
+      "condemn",
+      "blame"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Arguments, ethics, and document formatting.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0055",
+    "word": "jut",
+    "pronunciation": "/dʒʌt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stick out beyond a surface or edge.",
+    "bengaliMeaning": "বাইরে বেরিয়ে থাকা",
+    "detailedExplanation": "To jut is to project outward sharply, as a cliff juts over the sea. The word usually describes landforms or angular objects and suggests a conspicuous protrusion.",
+    "example": "A narrow balcony juts from the side of the building.",
+    "sentenceExplanation": "A narrow balcony sticks out from the side of the building.",
+    "synonyms": [
+      "protrude",
+      "project",
+      "bulge",
+      "extend"
+    ],
+    "antonyms": [
+      "recede",
+      "retract"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Landscapes, architecture, and physical shapes.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0056",
+    "word": "juvenile",
+    "pronunciation": "/ˈdʒuːvənaɪl/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Relating to young people, or immature in behaviour.",
+    "bengaliMeaning": "কিশোরসুলভ; অপরিপক্ব",
+    "detailedExplanation": "Juvenile means belonging to youth, and in law it refers to a person below the age of adult responsibility. Used of behaviour, it criticises silliness or immaturity.",
+    "example": "The court treated the offence as a juvenile case.",
+    "sentenceExplanation": "The court handled the crime as a matter involving a young person.",
+    "synonyms": [
+      "youthful",
+      "adolescent",
+      "childish",
+      "immature"
+    ],
+    "antonyms": [
+      "adult",
+      "mature"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, education, and criticism of immature behaviour.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-j-0057",
+    "word": "juxtaposition",
+    "pronunciation": "/ˌdʒʌkstəpəˈzɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The placing of two things side by side for contrast.",
+    "bengaliMeaning": "পাশাপাশি স্থাপন; তুলনামূলক বিন্যাস",
+    "detailedExplanation": "Juxtaposition is the arrangement of two images or ideas close together so their differences stand out. It is a basic technique in art, film editing, and persuasive writing.",
+    "example": "The film's power comes from the juxtaposition of wealth and squalor.",
+    "sentenceExplanation": "The film is powerful because it places great wealth right beside extreme poverty.",
+    "synonyms": [
+      "contrast",
+      "comparison",
+      "collocation",
+      "adjacency"
+    ],
+    "antonyms": [
+      "separation",
+      "isolation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, film, and analytical writing.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

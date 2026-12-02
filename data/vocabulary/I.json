@@ -1,0 +1,3008 @@
+[
+  {
+    "id": "w-i-0001",
+    "word": "iconoclast",
+    "pronunciation": "/aɪˈkɒnəklæst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who attacks established beliefs or traditions.",
+    "bengaliMeaning": "প্রচলিত বিশ্বাস বা রীতিনীতির বিরোধী",
+    "detailedExplanation": "An iconoclast literally breaks images and figuratively challenges sacred ideas. The word can be admiring, for a reformer, or critical, for someone who destroys without offering anything better.",
+    "example": "The young architect was an iconoclast who refused to copy classical forms.",
+    "sentenceExplanation": "The architect rejected traditional styles and insisted on doing something new.",
+    "synonyms": [
+      "rebel",
+      "dissenter",
+      "nonconformist",
+      "heretic"
+    ],
+    "antonyms": [
+      "traditionalist",
+      "conformist",
+      "conservative"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art, politics, and intellectual history.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0041",
+    "word": "idealize",
+    "pronunciation": "/aɪˈdiːəlaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To regard something as perfect or better than it really is.",
+    "bengaliMeaning": "আদর্শরূপে দেখা; অতিরিক্ত ভালো ভাবা",
+    "detailedExplanation": "To idealize is to exaggerate the virtues of a person, place, or period. The word often criticises nostalgia or romantic illusion.",
+    "example": "The memoir idealizes village life.",
+    "sentenceExplanation": "The life story presents country living as far better than it actually was.",
+    "synonyms": [
+      "romanticise",
+      "glorify",
+      "exalt",
+      "idolise"
+    ],
+    "antonyms": [
+      "criticise",
+      "debunk",
+      "demonise"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Memoir, nostalgia, and cultural criticism.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0042",
+    "word": "ideology",
+    "pronunciation": "/ˌaɪdiˈɒlədʒi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A system of beliefs that shapes political or social action.",
+    "bengaliMeaning": "ভাবাদর্শ; রাজনৈতিক বিশ্বাসব্যবস্থা",
+    "detailedExplanation": "An ideology is a connected set of ideas about how society should work. The word is central to politics, religion, and intellectual history.",
+    "example": "The party's ideology shaped every policy.",
+    "sentenceExplanation": "The political group's core beliefs influenced all its decisions.",
+    "synonyms": [
+      "doctrine",
+      "creed",
+      "worldview",
+      "belief system"
+    ],
+    "antonyms": [
+      "pragmatism",
+      "scepticism",
+      "neutrality"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, sociology, and intellectual history.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0043",
+    "word": "idiom",
+    "pronunciation": "/ˈɪdiəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An expression whose meaning is not literal, or a characteristic style.",
+    "bengaliMeaning": "বাগধারা; ভাষার বৈশিষ্ট্যপূর্ণ রীতি",
+    "detailedExplanation": "An idiom is a phrase like 'kick the bucket' whose sense cannot be guessed from the words alone. The word also describes the distinctive style of a language or artist.",
+    "example": "The idiom 'break the ice' confuses many learners.",
+    "sentenceExplanation": "The fixed phrase meaning to start a conversation is difficult for many students.",
+    "synonyms": [
+      "expression",
+      "phrase",
+      "locution",
+      "usage"
+    ],
+    "antonyms": [
+      "literal statement",
+      "plain speech",
+      "definition"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Language learning, translation, and literary style.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0002",
+    "word": "idiosyncrasy",
+    "pronunciation": "/ˌɪdiəˈsɪŋkrəsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A peculiar habit or feature specific to an individual.",
+    "bengaliMeaning": "ব্যক্তিবিশেষের অদ্ভুত অভ্যাস বা বৈশিষ্ট্য",
+    "detailedExplanation": "An idiosyncrasy is a small, distinctive oddity that makes a person or system recognisable. It is usually neutral or affectionate rather than a serious fault.",
+    "example": "One of his idiosyncrasies was alphabetising his spices twice a year.",
+    "sentenceExplanation": "A strange personal habit of his was to organise his spices in alphabetical order regularly.",
+    "synonyms": [
+      "quirk",
+      "peculiarity",
+      "eccentricity",
+      "foible"
+    ],
+    "antonyms": [
+      "norm",
+      "convention",
+      "uniformity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biography, psychology, and descriptions of character.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0003",
+    "word": "idyllic",
+    "pronunciation": "/aɪˈdɪlɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely peaceful, beautiful, and apparently perfect.",
+    "bengaliMeaning": "অত্যন্ত শান্ত ও মনোরম; আদর্শরূপে সুন্দর",
+    "detailedExplanation": "An idyllic scene looks like a perfect pastoral picture. The word often implies that the perfection is partly imagined or temporary.",
+    "example": "They spent an idyllic week in a cottage with no telephone or television.",
+    "sentenceExplanation": "Their week in the isolated cottage was peaceful and almost perfect.",
+    "synonyms": [
+      "blissful",
+      "serene",
+      "picturesque",
+      "heavenly"
+    ],
+    "antonyms": [
+      "hellish",
+      "turbulent",
+      "grim"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel writing, literature, and descriptions of rural life.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0004",
+    "word": "ignoble",
+    "pronunciation": "/ɪɡˈnəʊbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not honourable; base or shameful.",
+    "bengaliMeaning": "অসম্মানজনক; নীচ",
+    "detailedExplanation": "Ignoble actions are driven by cowardice, greed, or spite rather than principle. The word is a moral judgement and often contrasts with a noble ideal.",
+    "example": "Spreading rumours to win the election was an ignoble tactic.",
+    "sentenceExplanation": "Using gossip to win votes was a shameful and dishonourable method.",
+    "synonyms": [
+      "base",
+      "dishonourable",
+      "mean",
+      "despicable"
+    ],
+    "antonyms": [
+      "noble",
+      "honourable",
+      "admirable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Moral criticism in politics and literature.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0005",
+    "word": "ignominious",
+    "pronunciation": "/ˌɪɡnəˈmɪniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing public shame or disgrace.",
+    "bengaliMeaning": "লজ্জাজনক; অসম্মানজনকভাবে ব্যর্থ",
+    "detailedExplanation": "An ignominious defeat or exit is humiliating and widely seen. The word stresses loss of reputation, not just failure.",
+    "example": "The team suffered an ignominious defeat in front of its own supporters.",
+    "sentenceExplanation": "The team lost in a humiliating way in front of its fans.",
+    "synonyms": [
+      "humiliating",
+      "disgraceful",
+      "shameful",
+      "dishonourable"
+    ],
+    "antonyms": [
+      "glorious",
+      "honourable",
+      "triumphant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sport, politics, and historical accounts of downfall.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0044",
+    "word": "ignominy",
+    "pronunciation": "/ˈɪɡnəmɪni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Public shame and disgrace.",
+    "bengaliMeaning": "জনসমক্ষে অপমান; কলঙ্ক",
+    "detailedExplanation": "Ignominy is humiliation that damages reputation, often after a public failure. The word is formal and stronger than 'embarrassment'.",
+    "example": "The minister resigned in ignominy.",
+    "sentenceExplanation": "The minister left office in disgrace after public shame.",
+    "synonyms": [
+      "disgrace",
+      "shame",
+      "humiliation",
+      "dishonour"
+    ],
+    "antonyms": [
+      "honour",
+      "glory",
+      "respect"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, history, and formal descriptions of disgrace.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0045",
+    "word": "illegible",
+    "pronunciation": "/ɪˈledʒəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Impossible or very difficult to read.",
+    "bengaliMeaning": "অপাঠ্য; পড়া যায় না এমন",
+    "detailedExplanation": "Illegible handwriting or print cannot be deciphered. The word is common in exam feedback and document criticism.",
+    "example": "The signature was illegible.",
+    "sentenceExplanation": "It was impossible to make out the name that had been written.",
+    "synonyms": [
+      "unreadable",
+      "indecipherable",
+      "unclear",
+      "scrawled"
+    ],
+    "antonyms": [
+      "legible",
+      "clear",
+      "readable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Documents, handwriting, and printing.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0046",
+    "word": "illegitimate",
+    "pronunciation": "/ˌɪlɪˈdʒɪtɪmət/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not allowed by law or not validly based.",
+    "bengaliMeaning": "অবৈধ; আইনসম্মত নয়",
+    "detailedExplanation": "An illegitimate action or claim lacks proper legal or moral authority. The word is used in law, politics, and criticism of power.",
+    "example": "The court ruled that the takeover was illegitimate.",
+    "sentenceExplanation": "The judges decided that the seizure of control had no legal basis.",
+    "synonyms": [
+      "unlawful",
+      "invalid",
+      "unauthorised",
+      "improper"
+    ],
+    "antonyms": [
+      "legitimate",
+      "lawful",
+      "valid"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, politics, and disputes over authority.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0047",
+    "word": "illiberal",
+    "pronunciation": "/ɪˈlɪbərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Opposed to freedom, generosity, or open debate.",
+    "bengaliMeaning": "সংকীর্ণমনা; স্বাধীনতাবিরোধী",
+    "detailedExplanation": "Illiberal policies restrict personal freedom or tolerate little dissent. The word is a strong criticism in political analysis.",
+    "example": "The law was condemned as illiberal.",
+    "sentenceExplanation": "Critics said the measure was hostile to personal freedom.",
+    "synonyms": [
+      "authoritarian",
+      "intolerant",
+      "repressive",
+      "narrow"
+    ],
+    "antonyms": [
+      "liberal",
+      "tolerant",
+      "permissive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, civil rights, and constitutional debate.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0006",
+    "word": "illicit",
+    "pronunciation": "/ɪˈlɪsɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Forbidden by law, rules, or custom.",
+    "bengaliMeaning": "অবৈধ; নিষিদ্ধ",
+    "detailedExplanation": "Illicit describes something that is not permitted, from trade to a relationship. It is not the same as 'elicit', which means to draw out.",
+    "example": "Customs officers intercepted a shipment of illicit goods.",
+    "sentenceExplanation": "Officials stopped a delivery of illegal products at the border.",
+    "synonyms": [
+      "illegal",
+      "unlawful",
+      "prohibited",
+      "clandestine"
+    ],
+    "antonyms": [
+      "legal",
+      "permitted",
+      "legitimate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, journalism, and moral discussion.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0007",
+    "word": "illuminate",
+    "pronunciation": "/ɪˈluːmɪneɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To light something up or make it easier to understand.",
+    "bengaliMeaning": "আলোকিত করা; স্পষ্ট করা",
+    "detailedExplanation": "To illuminate is to cast light, literally or intellectually. A good explanation illuminates a difficult text by making its structure visible.",
+    "example": "The commentary illuminates the historical references in the poem.",
+    "sentenceExplanation": "The notes explain the poem's historical allusions clearly.",
+    "synonyms": [
+      "clarify",
+      "enlighten",
+      "light up",
+      "elucidate"
+    ],
+    "antonyms": [
+      "obscure",
+      "darken",
+      "confuse"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Teaching, writing, and physical lighting.",
+    "greRelevance": "Low",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0008",
+    "word": "illusory",
+    "pronunciation": "/ɪˈluːsəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Based on illusion; not real despite appearing so.",
+    "bengaliMeaning": "মায়াময়; আপাতদৃষ্টিতে সত্য কিন্তু অবাস্তব",
+    "detailedExplanation": "An illusory advantage or sense of safety looks real but disappears under scrutiny. The word often warns against false comfort.",
+    "example": "The calm at the border proved illusory when fighting resumed at dawn.",
+    "sentenceExplanation": "The quiet seemed peaceful but was not really stable, as the fighting soon returned.",
+    "synonyms": [
+      "deceptive",
+      "unreal",
+      "phantom",
+      "misleading"
+    ],
+    "antonyms": [
+      "real",
+      "genuine",
+      "substantial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Analysis of perception, politics, and economics.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0009",
+    "word": "imbroglio",
+    "pronunciation": "/ɪmˈbrəʊliəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A confused and embarrassing situation, often political.",
+    "bengaliMeaning": "জটিল ও বিব্রতকর পরিস্থিতি",
+    "detailedExplanation": "An imbroglio is a tangled dispute involving several parties and unclear blame. The word is common in reporting on diplomacy and scandal.",
+    "example": "The minister resigned after a diplomatic imbroglio over the leaked cable.",
+    "sentenceExplanation": "The minister stepped down following a confusing international dispute about the leaked document.",
+    "synonyms": [
+      "quandary",
+      "predicament",
+      "entanglement",
+      "mess"
+    ],
+    "antonyms": [
+      "clarity",
+      "resolution",
+      "order"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, diplomacy, and scandal reporting.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0048",
+    "word": "imitate",
+    "pronunciation": "/ˈɪmɪteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To copy the behaviour or appearance of something.",
+    "bengaliMeaning": "অনুকরণ করা; নকল করা",
+    "detailedExplanation": "To imitate is to reproduce someone's actions or style, either sincerely or mockingly. The word is neutral, unlike 'counterfeit'.",
+    "example": "Children imitate the speech of their parents.",
+    "sentenceExplanation": "Young people copy the way their mothers and fathers talk.",
+    "synonyms": [
+      "copy",
+      "mimic",
+      "emulate",
+      "reproduce"
+    ],
+    "antonyms": [
+      "originate",
+      "invent",
+      "differ"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Child development, art, and performance.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0010",
+    "word": "immaculate",
+    "pronunciation": "/ɪˈmækjələt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Perfectly clean or without any flaw.",
+    "bengaliMeaning": "নিখুঁত; সম্পূর্ণ পরিচ্ছন্ন",
+    "detailedExplanation": "Immaculate describes something spotless or faultless, from a uniform to a performance. The word implies an almost surprising standard of perfection.",
+    "example": "The kitchen was immaculate even at the end of the dinner service.",
+    "sentenceExplanation": "The kitchen remained completely clean even after the busy meal.",
+    "synonyms": [
+      "spotless",
+      "flawless",
+      "pristine",
+      "unblemished"
+    ],
+    "antonyms": [
+      "filthy",
+      "flawed",
+      "stained"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of cleanliness, appearance, and performance.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0011",
+    "word": "immaterial",
+    "pronunciation": "/ˌɪməˈtɪəriəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not important or relevant to the matter at hand.",
+    "bengaliMeaning": "অপ্রাসঙ্গিক; গুরুত্বহীন",
+    "detailedExplanation": "Immaterial means irrelevant rather than physically non-existent. In legal and formal argument it dismisses a point as having no bearing on the decision.",
+    "example": "Whether the driver was polite is immaterial to the question of liability.",
+    "sentenceExplanation": "The driver's politeness has no effect on who is legally responsible.",
+    "synonyms": [
+      "irrelevant",
+      "insignificant",
+      "beside the point",
+      "trivial"
+    ],
+    "antonyms": [
+      "relevant",
+      "material",
+      "significant"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, debate, and formal analysis.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0049",
+    "word": "immensity",
+    "pronunciation": "/ɪˈmensəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being extremely large.",
+    "bengaliMeaning": "বিশালতা; প্রকাণ্ডত্ব",
+    "detailedExplanation": "Immensity is vast size or scale, often beyond easy comprehension. The word is used of oceans, space, and enormous tasks.",
+    "example": "The immensity of the desert overwhelmed them.",
+    "sentenceExplanation": "The sheer size of the dry region made them feel small and awed.",
+    "synonyms": [
+      "vastness",
+      "enormity",
+      "magnitude",
+      "hugeness"
+    ],
+    "antonyms": [
+      "smallness",
+      "tininess",
+      "limitation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Landscape, astronomy, and descriptions of scale.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0012",
+    "word": "immerse",
+    "pronunciation": "/ɪˈmɜːs/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To involve oneself deeply in an activity or subject.",
+    "bengaliMeaning": "নিমজ্জিত হওয়া; গভীরভাবে মগ্ন হওয়া",
+    "detailedExplanation": "To immerse is literally to plunge into liquid and figuratively to give something full attention. Immersion language learning, for example, surrounds the learner with the language.",
+    "example": "She immersed herself in the archives for three months.",
+    "sentenceExplanation": "She spent three months completely absorbed in studying the old records.",
+    "synonyms": [
+      "engross",
+      "absorb",
+      "submerge",
+      "engulf"
+    ],
+    "antonyms": [
+      "detach",
+      "withdraw",
+      "distract"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Education, research, and descriptions of deep involvement.",
+    "greRelevance": "Low",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0050",
+    "word": "imminent",
+    "pronunciation": "/ˈɪmɪnənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "About to happen very soon.",
+    "bengaliMeaning": "আসন্ন; নিকটবর্তী",
+    "detailedExplanation": "An imminent event is likely to occur at any moment, often something threatening. The word is common in weather and news alerts.",
+    "example": "The village was warned of imminent flooding.",
+    "sentenceExplanation": "The community was told that water was likely to rise very soon.",
+    "synonyms": [
+      "impending",
+      "looming",
+      "approaching",
+      "forthcoming"
+    ],
+    "antonyms": [
+      "distant",
+      "remote",
+      "unlikely"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Disaster warnings, news, and risk description.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0051",
+    "word": "immobile",
+    "pronunciation": "/ɪˈməʊbaɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unable to move.",
+    "bengaliMeaning": "অচল; নড়তে অক্ষম",
+    "detailedExplanation": "An immobile person or object cannot be moved or move itself. The word is used in medicine and mechanics.",
+    "example": "The injury left him immobile for weeks.",
+    "sentenceExplanation": "The wound meant he could not move about for several weeks.",
+    "synonyms": [
+      "motionless",
+      "fixed",
+      "paralysed",
+      "stationary"
+    ],
+    "antonyms": [
+      "mobile",
+      "moving",
+      "active"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, machinery, and physical description.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0013",
+    "word": "immoderate",
+    "pronunciation": "/ɪˈmɒdərət/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessive; beyond reasonable limits.",
+    "bengaliMeaning": "অতিরিক্ত; মাত্রাহীন",
+    "detailedExplanation": "Immoderate behaviour or demands go beyond what is sensible or fair. The word is a criticism of excess in eating, spending, or emotion.",
+    "example": "The report warned of the immoderate use of antibiotics in farming.",
+    "sentenceExplanation": "The report criticised farmers for using far too many antibiotics.",
+    "synonyms": [
+      "excessive",
+      "extravagant",
+      "unrestrained",
+      "intemperate"
+    ],
+    "antonyms": [
+      "moderate",
+      "restrained",
+      "temperate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, finance, and moral commentary.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0014",
+    "word": "immolate",
+    "pronunciation": "/ˈɪməleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To kill or destroy something by fire, especially as a sacrifice.",
+    "bengaliMeaning": "অগ্নিতে বলি দেওয়া; উৎসর্গ করা",
+    "detailedExplanation": "To immolate is to offer a victim in sacrifice, usually by burning. The word is literary and extreme, and it can be used figuratively for destroying oneself for a cause.",
+    "example": "The novel's hero threatens to immolate himself in protest.",
+    "sentenceExplanation": "The character says he will burn himself to death as a form of protest.",
+    "synonyms": [
+      "sacrifice",
+      "burn",
+      "offer up",
+      "destroy"
+    ],
+    "antonyms": [
+      "save",
+      "spare",
+      "preserve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, history, and literary tragedy.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0052",
+    "word": "immoral",
+    "pronunciation": "/ɪˈmɒrəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not conforming to accepted moral standards.",
+    "bengaliMeaning": "অনৈতিক",
+    "detailedExplanation": "Immoral behaviour is considered wrong by ethical standards, though those standards vary. The word is stronger than 'unethical' in everyday use.",
+    "example": "The scheme was both illegal and immoral.",
+    "sentenceExplanation": "The plan broke the law and also violated ethical principles.",
+    "synonyms": [
+      "wicked",
+      "wrong",
+      "unethical",
+      "depraved"
+    ],
+    "antonyms": [
+      "moral",
+      "virtuous",
+      "ethical"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Ethics, religion, and moral criticism.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0053",
+    "word": "immortal",
+    "pronunciation": "/ɪˈmɔːtl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Living or lasting forever.",
+    "bengaliMeaning": "অমর; চিরস্থায়ী",
+    "detailedExplanation": "Immortal beings never die, and immortal works are remembered across generations. The word is used in myth, religion, and praise of art.",
+    "example": "The poet's immortal lines are still quoted.",
+    "sentenceExplanation": "The writer's lines are still repeated because they have lasted through time.",
+    "synonyms": [
+      "undying",
+      "everlasting",
+      "eternal",
+      "perpetual"
+    ],
+    "antonyms": [
+      "mortal",
+      "temporary",
+      "perishable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Mythology, religion, and literary praise.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0015",
+    "word": "immune",
+    "pronunciation": "/ɪˈmjuːn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Protected from a disease or unaffected by something harmful.",
+    "bengaliMeaning": "প্রতিরোধক্ষম; অপ্রভাবিত",
+    "detailedExplanation": "Immune can be medical or figurative. A company may be immune to a downturn, or a critic immune to flattery; the core idea is protection from an influence.",
+    "example": "No industry is immune to a prolonged shortage of energy.",
+    "sentenceExplanation": "Every industry will be affected if the energy shortage continues.",
+    "synonyms": [
+      "resistant",
+      "protected",
+      "insusceptible",
+      "exempt"
+    ],
+    "antonyms": [
+      "vulnerable",
+      "susceptible",
+      "exposed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, law, and economic analysis.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0054",
+    "word": "immunity",
+    "pronunciation": "/ɪˈmjuːnəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Protection from disease or legal punishment.",
+    "bengaliMeaning": "রোগপ্রতিরোধ ক্ষমতা; আইনি অব্যাহতি",
+    "detailedExplanation": "Immunity can be biological resistance to infection or legal exemption from prosecution. The context makes the sense clear.",
+    "example": "Vaccination gives immunity to the virus.",
+    "sentenceExplanation": "Being inoculated makes the body able to resist the infection.",
+    "synonyms": [
+      "resistance",
+      "protection",
+      "exemption",
+      "freedom"
+    ],
+    "antonyms": [
+      "susceptibility",
+      "liability",
+      "vulnerability"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, law, and diplomatic privilege.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0016",
+    "word": "immutable",
+    "pronunciation": "/ɪˈmjuːtəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Never changing and unable to be changed.",
+    "bengaliMeaning": "অপরিবর্তনীয়",
+    "detailedExplanation": "Immutable describes rules, facts, or laws that cannot be altered. In computing it means data that cannot be modified after creation.",
+    "example": "The treaty's borders were treated as immutable for over a century.",
+    "sentenceExplanation": "For more than a hundred years, the borders were regarded as impossible to change.",
+    "synonyms": [
+      "fixed",
+      "unalterable",
+      "permanent",
+      "constant"
+    ],
+    "antonyms": [
+      "changeable",
+      "mutable",
+      "variable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, philosophy, science, and technology.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0055",
+    "word": "impact",
+    "pronunciation": "/ˈɪmpækt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A strong effect or a violent collision.",
+    "bengaliMeaning": "প্রভাব; সংঘর্ষ",
+    "detailedExplanation": "Impact is the force of one thing hitting another or the influence an event has. The verb form is common in policy and business writing.",
+    "example": "The policy had a lasting impact on rural schools.",
+    "sentenceExplanation": "The measure produced a long-term effect on education in the countryside.",
+    "synonyms": [
+      "effect",
+      "influence",
+      "collision",
+      "consequence"
+    ],
+    "antonyms": [
+      "insignificance",
+      "triviality",
+      "ineffectiveness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Policy, science, and descriptions of influence.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0017",
+    "word": "impair",
+    "pronunciation": "/ɪmˈpeə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To weaken or damage a function or quality.",
+    "bengaliMeaning": "দুর্বল করা; ক্ষতিগ্রস্ত করা",
+    "detailedExplanation": "To impair is to reduce the effectiveness of something, often gradually. Alcohol impairs judgment; poor lighting impairs vision.",
+    "example": "Lack of sleep impaired his ability to concentrate.",
+    "sentenceExplanation": "Because he had not slept enough, he found it harder to focus.",
+    "synonyms": [
+      "damage",
+      "weaken",
+      "diminish",
+      "undermine"
+    ],
+    "antonyms": [
+      "improve",
+      "strengthen",
+      "enhance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, law, and descriptions of reduced capacity.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0056",
+    "word": "impalpable",
+    "pronunciation": "/ɪmˈpælpəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Too slight or subtle to be felt or grasped.",
+    "bengaliMeaning": "অস্পর্শনীয়; অতি সূক্ষ্ম",
+    "detailedExplanation": "Impalpable things cannot be detected by touch, such as a faint breeze or a subtle change. The word is literary and often describes intangible qualities.",
+    "example": "An impalpable tension filled the room.",
+    "sentenceExplanation": "A tension that could not be touched or clearly identified filled the space.",
+    "synonyms": [
+      "intangible",
+      "imperceptible",
+      "elusive",
+      "subtle"
+    ],
+    "antonyms": [
+      "tangible",
+      "obvious",
+      "palpable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description, atmosphere, and abstract qualities.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0057",
+    "word": "impart",
+    "pronunciation": "/ɪmˈpɑːt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To communicate information or give a quality.",
+    "bengaliMeaning": "জানানো; প্রদান করা",
+    "detailedExplanation": "To impart knowledge is to pass it on, and to impart flavour is to add it. The word is formal and suggests a transfer.",
+    "example": "The teacher imparted a love of history.",
+    "sentenceExplanation": "The instructor passed on an enthusiasm for the subject.",
+    "synonyms": [
+      "convey",
+      "communicate",
+      "bestow",
+      "transmit"
+    ],
+    "antonyms": [
+      "withhold",
+      "conceal",
+      "receive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Teaching, advice, and formal communication.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0018",
+    "word": "impartial",
+    "pronunciation": "/ɪmˈpɑːʃl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Treating all sides equally and without bias.",
+    "bengaliMeaning": "নিরপেক্ষ; পক্ষপাতহীন",
+    "detailedExplanation": "An impartial judge or observer has no personal stake in the outcome. The word is central to law, journalism, and research ethics.",
+    "example": "The inquiry was led by an impartial retired judge.",
+    "sentenceExplanation": "A former judge with no connection to the case conducted the investigation.",
+    "synonyms": [
+      "neutral",
+      "unbiased",
+      "fair",
+      "disinterested"
+    ],
+    "antonyms": [
+      "biased",
+      "partisan",
+      "prejudiced"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, journalism, and research.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0019",
+    "word": "impasse",
+    "pronunciation": "/ˈæmpɑːs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A situation in which no progress is possible.",
+    "bengaliMeaning": "অচলাবস্থা; যেখানে এগোনো সম্ভব নয়",
+    "detailedExplanation": "An impasse is a deadlock where neither side will move. It is common in negotiations, legislation, and personal disputes.",
+    "example": "Talks reached an impasse over the question of wage increases.",
+    "sentenceExplanation": "The discussions stopped making progress because the two sides could not agree on pay.",
+    "synonyms": [
+      "deadlock",
+      "stalemate",
+      "standstill",
+      "gridlock"
+    ],
+    "antonyms": [
+      "breakthrough",
+      "agreement",
+      "progress"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Diplomacy, industrial relations, and politics.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0058",
+    "word": "impassioned",
+    "pronunciation": "/ɪmˈpæʃnd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Filled with strong feeling.",
+    "bengaliMeaning": "আবেগপূর্ণ; তীব্র অনুভূতিসম্পন্ন",
+    "detailedExplanation": "An impassioned speech or appeal expresses intense conviction. The word is a compliment when sincerity is admired and a criticism when emotion replaces reason.",
+    "example": "She made an impassioned plea for the refugees.",
+    "sentenceExplanation": "She appealed for the displaced people with great emotional force.",
+    "synonyms": [
+      "fervent",
+      "passionate",
+      "ardent",
+      "emotional"
+    ],
+    "antonyms": [
+      "apathetic",
+      "cool",
+      "detached"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, advocacy, and reviews of speeches.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0020",
+    "word": "impassive",
+    "pronunciation": "/ɪmˈpæsɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing no emotion or reaction.",
+    "bengaliMeaning": "ভাবলেশহীন; নির্বিকার",
+    "detailedExplanation": "An impassive face reveals nothing, whether from self-control or coldness. The word describes the surface and does not say what the person actually feels.",
+    "example": "The judge listened to the confession with an impassive expression.",
+    "sentenceExplanation": "The judge's face showed no reaction as she heard the admission.",
+    "synonyms": [
+      "expressionless",
+      "stoic",
+      "inscrutable",
+      "unemotional"
+    ],
+    "antonyms": [
+      "expressive",
+      "emotional",
+      "animated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of manner in law, politics, and crisis.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0059",
+    "word": "impatient",
+    "pronunciation": "/ɪmˈpeɪʃnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unable to wait calmly or tolerate delay.",
+    "bengaliMeaning": "অধৈর্য; অধীর",
+    "detailedExplanation": "An impatient person is restless when kept waiting or when others are slow. The word can also describe eagerness to begin.",
+    "example": "The crowd grew impatient as the train was delayed.",
+    "sentenceExplanation": "The people waiting became restless when the service did not arrive on time.",
+    "synonyms": [
+      "restless",
+      "intolerant",
+      "eager",
+      "testy"
+    ],
+    "antonyms": [
+      "patient",
+      "calm",
+      "forbearing"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, queues, and descriptions of irritability.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0021",
+    "word": "impeach",
+    "pronunciation": "/ɪmˈpiːtʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To charge a public official with misconduct in office.",
+    "bengaliMeaning": "অভিশংসন করা; ক্ষমতাধর ব্যক্তির বিরুদ্ধে আনুষ্ঠানিক অভিযোগ",
+    "detailedExplanation": "To impeach is to bring formal charges against a public official, not simply to remove them. The word also means to challenge the credibility of a witness or evidence.",
+    "example": "The legislature voted to impeach the governor over the misuse of funds.",
+    "sentenceExplanation": "Lawmakers formally accused the governor of wrongdoing in office.",
+    "synonyms": [
+      "charge",
+      "indict",
+      "accuse",
+      "discredit"
+    ],
+    "antonyms": [
+      "exonerate",
+      "acquit",
+      "vindicate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Constitutional law and political reporting.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0022",
+    "word": "impeccable",
+    "pronunciation": "/ɪmˈpekəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Without any fault or error.",
+    "bengaliMeaning": "নিখুঁত; ত্রুটিহীন",
+    "detailedExplanation": "Impeccable describes standards, manners, or timing that cannot be faulted. It is a strong compliment but usually applies to execution rather than moral character.",
+    "example": "Her timing during the negotiation was impeccable.",
+    "sentenceExplanation": "She chose exactly the right moments to speak and act during the talks.",
+    "synonyms": [
+      "flawless",
+      "faultless",
+      "exemplary",
+      "perfect"
+    ],
+    "antonyms": [
+      "flawed",
+      "careless",
+      "defective"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Praise for performance, manners, and presentation.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0023",
+    "word": "impecunious",
+    "pronunciation": "/ˌɪmpɪˈkjuːniəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having very little money.",
+    "bengaliMeaning": "নিঃস্ব; অর্থকষ্টে থাকা",
+    "detailedExplanation": "Impecunious is a formal, slightly wry word for being poor. It often describes artists or scholars whose lack of money is a practical inconvenience rather than destitution.",
+    "example": "The impecunious poet survived on loans from friends.",
+    "sentenceExplanation": "The poet had almost no money and depended on help from friends.",
+    "synonyms": [
+      "penniless",
+      "impoverished",
+      "destitute",
+      "penurious"
+    ],
+    "antonyms": [
+      "wealthy",
+      "affluent",
+      "prosperous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and formal descriptions of poverty.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0024",
+    "word": "impede",
+    "pronunciation": "/ɪmˈpiːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To delay or block progress.",
+    "bengaliMeaning": "বাধা দেওয়া; গতি রোধ করা",
+    "detailedExplanation": "To impede is to make something slower or harder without necessarily stopping it. The word is common in formal descriptions of obstacles.",
+    "example": "Fog impeded the rescue effort for most of the morning.",
+    "sentenceExplanation": "The thick mist slowed down the rescue work.",
+    "synonyms": [
+      "hinder",
+      "obstruct",
+      "hamper",
+      "retard"
+    ],
+    "antonyms": [
+      "facilitate",
+      "assist",
+      "accelerate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Logistics, law, and formal writing about obstacles.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0060",
+    "word": "impel",
+    "pronunciation": "/ɪmˈpel/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To drive or urge someone to act.",
+    "bengaliMeaning": "প্রেরণা দেওয়া; চালিত করা",
+    "detailedExplanation": "To impel is to push someone into action by strong feeling or circumstance. The word is formal and often used in explanations of motive.",
+    "example": "Hunger impelled them to leave the shelter.",
+    "sentenceExplanation": "The need for food forced them to go out from the refuge.",
+    "synonyms": [
+      "compel",
+      "drive",
+      "prompt",
+      "urge"
+    ],
+    "antonyms": [
+      "deter",
+      "restrain",
+      "discourage"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Motive, psychology, and formal narrative.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0025",
+    "word": "impending",
+    "pronunciation": "/ɪmˈpendɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "About to happen, often something unwelcome.",
+    "bengaliMeaning": "আসন্ন; নিকটবর্তী (সাধারণত অশুভ)",
+    "detailedExplanation": "Impending describes an event that looms close, such as a storm, crisis, or deadline. The word usually carries a sense of threat.",
+    "example": "The animals seemed to sense the impending storm.",
+    "sentenceExplanation": "The animals behaved as if they knew a storm was about to arrive.",
+    "synonyms": [
+      "imminent",
+      "looming",
+      "approaching",
+      "forthcoming"
+    ],
+    "antonyms": [
+      "distant",
+      "remote",
+      "past"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, politics, and crisis warning.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0061",
+    "word": "imperative",
+    "pronunciation": "/ɪmˈperətɪv/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Absolutely necessary, or a command.",
+    "bengaliMeaning": "অত্যাবশ্যক; আদেশ",
+    "detailedExplanation": "An imperative action must be taken, and an imperative in grammar is a command. The word is common in policy and management.",
+    "example": "It is imperative that the leak be repaired.",
+    "sentenceExplanation": "Fixing the hole is absolutely necessary.",
+    "synonyms": [
+      "essential",
+      "vital",
+      "crucial",
+      "command"
+    ],
+    "antonyms": [
+      "optional",
+      "unnecessary",
+      "secondary"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Policy, safety, grammar, and urgent recommendations.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0062",
+    "word": "imperceptible",
+    "pronunciation": "/ˌɪmpəˈseptəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Too slight to be noticed.",
+    "bengaliMeaning": "অলক্ষ্য; এতই সূক্ষ্ম যে বোঝা যায় না",
+    "detailedExplanation": "An imperceptible change is so gradual or faint that the senses cannot detect it. The word is common in science and literary description.",
+    "example": "The movement was almost imperceptible.",
+    "sentenceExplanation": "The motion was so slight that it could hardly be seen.",
+    "synonyms": [
+      "subtle",
+      "invisible",
+      "undetectable",
+      "faint"
+    ],
+    "antonyms": [
+      "obvious",
+      "noticeable",
+      "pronounced"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, observation, and descriptions of gradual change.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0063",
+    "word": "imperial",
+    "pronunciation": "/ɪmˈpɪəriəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to an empire or its ruler.",
+    "bengaliMeaning": "সাম্রাজ্যিক; সম্রাটসংক্রান্ত",
+    "detailedExplanation": "Imperial power belongs to an emperor or empire, and imperial attitudes suggest dominance. The word is common in history and political criticism.",
+    "example": "The imperial palace dominated the city.",
+    "sentenceExplanation": "The residence of the emperor stood above the rest of the urban landscape.",
+    "synonyms": [
+      "royal",
+      "sovereign",
+      "regal",
+      "colonial"
+    ],
+    "antonyms": [
+      "republican",
+      "local",
+      "subordinate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "History, monarchy, and colonial politics.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0064",
+    "word": "imperil",
+    "pronunciation": "/ɪmˈperəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To put something at risk of harm.",
+    "bengaliMeaning": "বিপদে ফেলা; ঝুঁকিতে ফেলা",
+    "detailedExplanation": "To imperil is to endanger something valuable. The word is formal and often used in environmental and political contexts.",
+    "example": "The dam could imperil the downstream villages.",
+    "sentenceExplanation": "The barrier across the river might put the settlements below it in danger.",
+    "synonyms": [
+      "endanger",
+      "jeopardise",
+      "threaten",
+      "risk"
+    ],
+    "antonyms": [
+      "protect",
+      "secure",
+      "safeguard"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Environment, policy, and formal warnings.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0026",
+    "word": "imperious",
+    "pronunciation": "/ɪmˈpɪəriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Arrogantly commanding and expecting obedience.",
+    "bengaliMeaning": "প্রভুত্বপরায়ণ; আদেশমূলক ভঙ্গির",
+    "detailedExplanation": "An imperious manner treats others as subordinates. It is stronger than 'assertive' because it assumes the right to command.",
+    "example": "The imperious director refused to hear any alternative to his plan.",
+    "sentenceExplanation": "The director expected everyone to obey him and would not consider other ideas.",
+    "synonyms": [
+      "domineering",
+      "overbearing",
+      "dictatorial",
+      "peremptory"
+    ],
+    "antonyms": [
+      "humble",
+      "deferential",
+      "collaborative"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of leadership and personality.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0065",
+    "word": "impersonate",
+    "pronunciation": "/ɪmˈpɜːsəneɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To pretend to be another person.",
+    "bengaliMeaning": "অন্য কারও ছদ্মবেশ ধারণ করা",
+    "detailedExplanation": "To impersonate is to imitate someone's identity, often for fraud or entertainment. The word is common in law and performance.",
+    "example": "He was arrested for impersonating a police officer.",
+    "sentenceExplanation": "He was taken into custody for pretending to be a member of the police force.",
+    "synonyms": [
+      "mimic",
+      "pose as",
+      "imitate",
+      "masquerade"
+    ],
+    "antonyms": [
+      "reveal oneself",
+      "be authentic",
+      "confess"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, comedy, and identity fraud.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0027",
+    "word": "impertinent",
+    "pronunciation": "/ɪmˈpɜːtɪnənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Rude and disrespectful, especially toward a superior.",
+    "bengaliMeaning": "ধৃষ্ট; অশিষ্ট",
+    "detailedExplanation": "Impertinent remarks go beyond the bounds of proper respect. The word can also mean irrelevant, but the personal sense is more common.",
+    "example": "The clerk's impertinent question about the manager's salary shocked the room.",
+    "sentenceExplanation": "The employee rudely asked about the manager's pay, which was inappropriate.",
+    "synonyms": [
+      "insolent",
+      "impudent",
+      "disrespectful",
+      "cheeky"
+    ],
+    "antonyms": [
+      "polite",
+      "respectful",
+      "deferential"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Workplace and social criticism of rudeness.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0066",
+    "word": "imperturbable",
+    "pronunciation": "/ˌɪmpəˈtɜːbəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unable to be upset or excited.",
+    "bengaliMeaning": "অবিচলিত; শান্ত থাকা যায় এমন",
+    "detailedExplanation": "An imperturbable person remains calm under pressure or provocation. The word is a compliment about extraordinary composure.",
+    "example": "The negotiator remained imperturbable throughout the crisis.",
+    "sentenceExplanation": "The person handling the talks stayed completely calm during the emergency.",
+    "synonyms": [
+      "composed",
+      "unflappable",
+      "serene",
+      "unshakeable"
+    ],
+    "antonyms": [
+      "excitable",
+      "agitated",
+      "touchy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Leadership, diplomacy, and descriptions of composure.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0028",
+    "word": "impervious",
+    "pronunciation": "/ɪmˈpɜːviəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unable to be affected or penetrated.",
+    "bengaliMeaning": "অভেদ্য; প্রভাবমুক্ত",
+    "detailedExplanation": "Impervious literally means water cannot pass through, and figuratively that criticism or persuasion has no effect. It often appears with 'to'.",
+    "example": "He seemed impervious to the criticism that had silenced his colleagues.",
+    "sentenceExplanation": "The criticism that quietened others had no effect on him.",
+    "synonyms": [
+      "immune",
+      "resistant",
+      "unaffected",
+      "impenetrable"
+    ],
+    "antonyms": [
+      "susceptible",
+      "vulnerable",
+      "responsive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Materials science and descriptions of stubbornness.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0029",
+    "word": "impetuous",
+    "pronunciation": "/ɪmˈpetʃuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Acting quickly and rashly without thinking.",
+    "bengaliMeaning": "আবেগবশে দ্রুত সিদ্ধান্তগ্রহণকারী; হঠকারী",
+    "detailedExplanation": "An impetuous decision is driven by sudden feeling rather than careful judgment. The word suggests energy but criticises the lack of restraint.",
+    "example": "His impetuous purchase of the farm left him with no savings.",
+    "sentenceExplanation": "He bought the farm suddenly and without thinking, and then had no money left.",
+    "synonyms": [
+      "rash",
+      "hasty",
+      "reckless",
+      "impulsive"
+    ],
+    "antonyms": [
+      "cautious",
+      "deliberate",
+      "prudent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of character and decision-making.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0067",
+    "word": "impinge",
+    "pronunciation": "/ɪmˈpɪndʒ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To encroach on something or have an effect on it.",
+    "bengaliMeaning": "সীমা লঙ্ঘন করা; প্রভাব ফেলা",
+    "detailedExplanation": "To impinge on rights or space is to interfere with them. The word is formal and often appears in legal and political discussion.",
+    "example": "The new law may impinge on free speech.",
+    "sentenceExplanation": "The fresh regulation might interfere with people's ability to speak freely.",
+    "synonyms": [
+      "encroach",
+      "infringe",
+      "affect",
+      "intrude"
+    ],
+    "antonyms": [
+      "respect",
+      "preserve",
+      "withdraw"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, rights, and formal descriptions of interference.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0068",
+    "word": "impious",
+    "pronunciation": "/ˈɪmpiəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing a lack of respect for religion or sacred things.",
+    "bengaliMeaning": "ধর্মভীরুতা-বিরোধী; অশ্রদ্ধাশীল",
+    "detailedExplanation": "Impious words or actions treat religion with contempt. The word is stronger and more old-fashioned than 'irreverent'.",
+    "example": "The play was attacked for its impious humour.",
+    "sentenceExplanation": "Critics condemned the drama for making jokes about sacred matters.",
+    "synonyms": [
+      "irreverent",
+      "sacrilegious",
+      "profane",
+      "godless"
+    ],
+    "antonyms": [
+      "pious",
+      "reverent",
+      "devout"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, censorship, and moral criticism.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0030",
+    "word": "implacable",
+    "pronunciation": "/ɪmˈplækəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unable to be appeased or softened.",
+    "bengaliMeaning": "অপ্রশম্য; শান্ত করা যায় না এমন",
+    "detailedExplanation": "Implacable hostility or opposition cannot be reduced by apology or compromise. The word suggests a determination that is almost inhuman in its persistence.",
+    "example": "The two families remained implacable enemies for three generations.",
+    "sentenceExplanation": "The families stayed bitter enemies and would not reconcile for over a hundred years.",
+    "synonyms": [
+      "unrelenting",
+      "inexorable",
+      "unforgiving",
+      "relentless"
+    ],
+    "antonyms": [
+      "forgiving",
+      "conciliatory",
+      "appeasable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Conflict, literature, and descriptions of fixed hostility.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0069",
+    "word": "implausible",
+    "pronunciation": "/ɪmˈplɔːzəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Difficult to believe or accept.",
+    "bengaliMeaning": "অবিশ্বাস্য; অবিশ্বাসযোগ্য",
+    "detailedExplanation": "An implausible story or explanation seems unlikely to be true. The word is common in criticism of arguments and fiction.",
+    "example": "The defence offered an implausible explanation.",
+    "sentenceExplanation": "The legal team gave a reason that was hard to believe.",
+    "synonyms": [
+      "unlikely",
+      "improbable",
+      "far-fetched",
+      "doubtful"
+    ],
+    "antonyms": [
+      "plausible",
+      "believable",
+      "convincing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Argument, law, and literary criticism.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0031",
+    "word": "implement",
+    "pronunciation": "/ˈɪmplɪment/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To put a plan or decision into effect; a tool.",
+    "bengaliMeaning": "বাস্তবায়ন করা; যন্ত্রপাতি",
+    "detailedExplanation": "To implement is to turn a policy or design into action. As a noun, an implement is a simple tool, especially in farming or craft.",
+    "example": "The school implemented the new timetable at the start of term.",
+    "sentenceExplanation": "The school began using the new schedule when the term began.",
+    "synonyms": [
+      "execute",
+      "apply",
+      "carry out",
+      "enact"
+    ],
+    "antonyms": [
+      "abandon",
+      "suspend",
+      "neglect"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Management, policy, and project delivery.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0032",
+    "word": "implicate",
+    "pronunciation": "/ˈɪmplɪkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To show that someone is involved in wrongdoing.",
+    "bengaliMeaning": "জড়িত থাকার প্রমাণ দেওয়া; অভিযুক্ত করা",
+    "detailedExplanation": "To implicate is to connect a person to a crime or scandal, often through evidence or testimony. It does not by itself prove guilt.",
+    "example": "The emails implicated two officials in the cover-up.",
+    "sentenceExplanation": "The messages showed that two officials had taken part in hiding the truth.",
+    "synonyms": [
+      "involve",
+      "incriminate",
+      "connect",
+      "entangle"
+    ],
+    "antonyms": [
+      "exonerate",
+      "clear",
+      "absolve"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, journalism, and investigations.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0033",
+    "word": "implicit",
+    "pronunciation": "/ɪmˈplɪsɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Suggested but not directly stated; absolute and unquestioning.",
+    "bengaliMeaning": "অন্তর্নিহিত; অব্যক্ত",
+    "detailedExplanation": "An implicit assumption is built into a statement without being spelled out. The word can also mean complete trust, as in implicit faith.",
+    "example": "The contract contained an implicit promise to maintain the service.",
+    "sentenceExplanation": "The agreement did not say so directly, but it suggested the service would continue.",
+    "synonyms": [
+      "implied",
+      "unspoken",
+      "inherent",
+      "tacit"
+    ],
+    "antonyms": [
+      "explicit",
+      "stated",
+      "open"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, linguistics, and argument analysis.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0034",
+    "word": "implore",
+    "pronunciation": "/ɪmˈplɔː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To beg someone urgently and emotionally.",
+    "bengaliMeaning": "মিনতি করা; অনুনয় করা",
+    "detailedExplanation": "To implore is to plead with deep feeling, often from a position of weakness. It is stronger and more formal than 'ask'.",
+    "example": "The residents implored the council to stop the eviction.",
+    "sentenceExplanation": "The residents begged the council emotionally to prevent them being forced out.",
+    "synonyms": [
+      "beg",
+      "beseech",
+      "entreat",
+      "plead"
+    ],
+    "antonyms": [
+      "demand",
+      "command",
+      "order"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal, literary, and humanitarian appeals.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0070",
+    "word": "imply",
+    "pronunciation": "/ɪmˈplaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To suggest something without stating it directly.",
+    "bengaliMeaning": "ইঙ্গিত করা; পরোক্ষভাবে বোঝানো",
+    "detailedExplanation": "To imply is to convey a meaning indirectly, leaving the listener to infer it. The word is often confused with 'infer', which is what the listener does.",
+    "example": "Her tone implied that she disagreed.",
+    "sentenceExplanation": "The way she spoke suggested disagreement without saying so outright.",
+    "synonyms": [
+      "suggest",
+      "hint",
+      "insinuate",
+      "indicate"
+    ],
+    "antonyms": [
+      "state",
+      "declare",
+      "specify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Conversation, argument, and literary interpretation.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0071",
+    "word": "importune",
+    "pronunciation": "/ˌɪmpɔːˈtjuːn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To ask someone persistently and annoyingly.",
+    "bengaliMeaning": "বারবার অনুরোধ করা; বিরক্ত করা",
+    "detailedExplanation": "To importune is to press someone with repeated requests until they give in. The word is formal and often suggests desperation.",
+    "example": "Beginners importuned the manager for a second chance.",
+    "sentenceExplanation": "The unsuccessful applicants repeatedly asked the supervisor to reconsider.",
+    "synonyms": [
+      "pester",
+      "beg",
+      "beseech",
+      "press"
+    ],
+    "antonyms": [
+      "leave alone",
+      "accept",
+      "refrain"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Petitioning, negotiation, and formal narrative.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0035",
+    "word": "impose",
+    "pronunciation": "/ɪmˈpəʊz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To force something on others; to take unfair advantage.",
+    "bengaliMeaning": "আরোপ করা; চাপিয়ে দেওয়া",
+    "detailedExplanation": "Governments impose taxes, and people impose on others' time or hospitality. The word implies that the burden is not freely chosen by the receiver.",
+    "example": "The city imposed new limits on vehicle emissions.",
+    "sentenceExplanation": "The city forced drivers to follow stricter rules about pollution.",
+    "synonyms": [
+      "enforce",
+      "inflict",
+      "levy",
+      "burden"
+    ],
+    "antonyms": [
+      "lift",
+      "remove",
+      "exempt"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Law, taxation, and social obligations.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0072",
+    "word": "impound",
+    "pronunciation": "/ɪmˈpaʊnd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To seize and hold something legally.",
+    "bengaliMeaning": "জব্দ করা; আটক করা",
+    "detailedExplanation": "To impound is to take possession of goods, vehicles, or animals under authority. The word is common in law enforcement.",
+    "example": "Police impounded the vehicle after the accident.",
+    "sentenceExplanation": "Officers took and held the car following the crash.",
+    "synonyms": [
+      "seize",
+      "confiscate",
+      "detain",
+      "appropriate"
+    ],
+    "antonyms": [
+      "release",
+      "return",
+      "restore"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law enforcement, customs, and animal control.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0073",
+    "word": "impoverish",
+    "pronunciation": "/ɪmˈpɒvərɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone poor or to reduce quality.",
+    "bengaliMeaning": "দরিদ্র করা; দুর্বল করে দেওয়া",
+    "detailedExplanation": "To impoverish is to deprive someone of wealth or resources. The word can also describe soil or culture being drained of richness.",
+    "example": "The war impoverished the region for decades.",
+    "sentenceExplanation": "The fighting left the area without resources for many years.",
+    "synonyms": [
+      "pauperize",
+      "beggar",
+      "deplete",
+      "ruin"
+    ],
+    "antonyms": [
+      "enrich",
+      "strengthen",
+      "develop"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Economics, war, and environmental decline.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0074",
+    "word": "impractical",
+    "pronunciation": "/ɪmˈpræktɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not sensible or possible to put into practice.",
+    "bengaliMeaning": "অব্যবহারিক; বাস্তবসম্মত নয়",
+    "detailedExplanation": "An impractical plan may be attractive in theory but cannot work in reality. The word criticises a lack of practical judgement.",
+    "example": "The proposal was impractical given the budget.",
+    "sentenceExplanation": "The suggestion could not realistically be carried out with the money available.",
+    "synonyms": [
+      "unworkable",
+      "unrealistic",
+      "unfeasible",
+      "utopian"
+    ],
+    "antonyms": [
+      "practical",
+      "feasible",
+      "realistic"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Planning, policy, and criticism of unrealistic ideas.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0075",
+    "word": "imprecise",
+    "pronunciation": "/ˌɪmprɪˈsaɪs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not exact or clearly stated.",
+    "bengaliMeaning": "অস্পষ্ট; অযথাযথ",
+    "detailedExplanation": "Imprecise language or measurement lacks accuracy. The word is common in academic feedback and scientific criticism.",
+    "example": "The instructions were imprecise and caused confusion.",
+    "sentenceExplanation": "The directions were not exact, which led to misunderstanding.",
+    "synonyms": [
+      "vague",
+      "inexact",
+      "loose",
+      "ambiguous"
+    ],
+    "antonyms": [
+      "precise",
+      "exact",
+      "specific"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Research, instructions, and writing criticism.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0076",
+    "word": "impregnable",
+    "pronunciation": "/ɪmˈpreɡnəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Too strong to be broken into or defeated.",
+    "bengaliMeaning": "অভেদ্য; অজেয়",
+    "detailedExplanation": "An impregnable fortress or defence cannot be overcome. The word can also describe an unshakeable argument or reputation.",
+    "example": "The castle was considered impregnable.",
+    "sentenceExplanation": "People believed the stronghold could not be captured.",
+    "synonyms": [
+      "invulnerable",
+      "unassailable",
+      "impenetrable",
+      "secure"
+    ],
+    "antonyms": [
+      "vulnerable",
+      "weak",
+      "exposed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, security, and argument.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0077",
+    "word": "impresario",
+    "pronunciation": "/ˌɪmprəˈsɑːriəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who organises and manages public performances.",
+    "bengaliMeaning": "সাংস্কৃতিক অনুষ্ঠানের আয়োজক",
+    "detailedExplanation": "An impresario arranges concerts, theatre, or festivals and often takes financial risks. The word is associated with the entertainment industry.",
+    "example": "The impresario brought the orchestra to the city.",
+    "sentenceExplanation": "The event organiser arranged for the group of musicians to perform in the city.",
+    "synonyms": [
+      "organiser",
+      "promoter",
+      "manager",
+      "producer"
+    ],
+    "antonyms": [
+      "spectator",
+      "performer",
+      "amateur"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Music, theatre, and entertainment management.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0078",
+    "word": "impress",
+    "pronunciation": "/ɪmˈpres/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone feel admiration or respect.",
+    "bengaliMeaning": "প্রভাবিত করা; মুগ্ধ করা",
+    "detailedExplanation": "To impress is to create a strong favourable effect on someone. The word can also mean to press a mark into a surface.",
+    "example": "Her calm handling of the crisis impressed the board.",
+    "sentenceExplanation": "The directors admired the steady way she dealt with the emergency.",
+    "synonyms": [
+      "dazzle",
+      "strike",
+      "influence",
+      "inspire"
+    ],
+    "antonyms": [
+      "disappoint",
+      "bore",
+      "underwhelm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Interviews, performance, and social judgement.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0079",
+    "word": "imprint",
+    "pronunciation": "/ˈɪmprɪnt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A mark pressed into a surface, or a lasting effect.",
+    "bengaliMeaning": "ছাপ; স্থায়ী প্রভাব",
+    "detailedExplanation": "An imprint is a physical impression or a strong influence left on someone. The word is used in publishing, biology, and memory.",
+    "example": "The experience left a deep imprint on her.",
+    "sentenceExplanation": "What happened had a strong and lasting effect on her.",
+    "synonyms": [
+      "mark",
+      "impression",
+      "stamp",
+      "trace"
+    ],
+    "antonyms": [
+      "erasure",
+      "blankness",
+      "oblivion"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Publishing, psychology, and descriptions of influence.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0080",
+    "word": "imprison",
+    "pronunciation": "/ɪmˈprɪzn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To put someone in prison or confine them.",
+    "bengaliMeaning": "কারাগারে বন্দি করা",
+    "detailedExplanation": "To imprison is to lock someone away, either literally or figuratively. The word can describe being trapped by fear or circumstances.",
+    "example": "The regime imprisoned journalists who criticised it.",
+    "sentenceExplanation": "The government locked up reporters who spoke against it.",
+    "synonyms": [
+      "jail",
+      "confine",
+      "incarcerate",
+      "detain"
+    ],
+    "antonyms": [
+      "release",
+      "free",
+      "liberate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, politics, and figurative descriptions of confinement.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0036",
+    "word": "impromptu",
+    "pronunciation": "/ɪmˈprɒmptjuː/",
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "englishMeaning": "Done without preparation or rehearsal.",
+    "bengaliMeaning": "পূর্বপ্রস্তুতিহীন; হঠাৎ করা",
+    "detailedExplanation": "An impromptu speech or performance happens on the spot. It can be a sign of confidence and skill, or of a lack of planning.",
+    "example": "She gave an impromptu talk when the scheduled speaker failed to arrive.",
+    "sentenceExplanation": "She spoke without preparation because the expected speaker did not come.",
+    "synonyms": [
+      "unrehearsed",
+      "spontaneous",
+      "off-the-cuff",
+      "improvised"
+    ],
+    "antonyms": [
+      "prepared",
+      "rehearsed",
+      "planned"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Performance, meetings, and social occasions.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0081",
+    "word": "improper",
+    "pronunciation": "/ɪmˈprɒpə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not correct, acceptable, or decent.",
+    "bengaliMeaning": "অনুচিত; অনুপযুক্ত",
+    "detailedExplanation": "Improper behaviour or procedure fails to meet accepted standards. The word can range from a minor mistake to serious misconduct.",
+    "example": "The inquiry found improper use of public funds.",
+    "sentenceExplanation": "The investigation discovered that government money had been used in an unacceptable way.",
+    "synonyms": [
+      "inappropriate",
+      "wrong",
+      "unseemly",
+      "irregular"
+    ],
+    "antonyms": [
+      "proper",
+      "correct",
+      "appropriate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Conduct, procedure, and official investigations.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0037",
+    "word": "improvise",
+    "pronunciation": "/ˈɪmprəvaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To create or perform something without preparation.",
+    "bengaliMeaning": "পূর্বপ্রস্তুতি ছাড়া তৈরি করা; তাৎক্ষণিকভাবে করা",
+    "detailedExplanation": "To improvise is to invent a solution or performance in the moment, often because the planned resources are unavailable. The word can be admiring or suggest a makeshift quality.",
+    "example": "With no microphone, the teacher improvised by speaking from the doorway.",
+    "sentenceExplanation": "Since there was no microphone, the teacher found an immediate alternative.",
+    "synonyms": [
+      "extemporise",
+      "invent",
+      "make do",
+      "ad-lib"
+    ],
+    "antonyms": [
+      "plan",
+      "rehearse",
+      "prepare"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, theatre, crisis management, and everyday problem-solving.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0038",
+    "word": "imprudent",
+    "pronunciation": "/ɪmˈpruːdnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not showing care for the consequences of an action.",
+    "bengaliMeaning": "অবিবেচক; বুদ্ধিহীনভাবে ঝুঁকিপূর্ণ",
+    "detailedExplanation": "An imprudent decision ignores practical risks. It is milder than 'reckless' but still a clear criticism of judgment.",
+    "example": "It was imprudent to spend the emergency fund on a holiday.",
+    "sentenceExplanation": "Using the money saved for emergencies to pay for a trip was a careless choice.",
+    "synonyms": [
+      "unwise",
+      "rash",
+      "ill-advised",
+      "short-sighted"
+    ],
+    "antonyms": [
+      "prudent",
+      "wise",
+      "judicious"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Finance, policy, and personal advice.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0039",
+    "word": "impudent",
+    "pronunciation": "/ˈɪmpjədənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Boldly disrespectful, especially toward someone in authority.",
+    "bengaliMeaning": "ধৃষ্ট; নির্লজ্জভাবে অশিষ্ট",
+    "detailedExplanation": "Impudent behaviour shows a bold lack of respect. It differs from 'impertinent' mainly in emphasis: impudence suggests shamelessness as well as rudeness.",
+    "example": "The impudent student corrected the professor in front of the class.",
+    "sentenceExplanation": "The student boldly challenged the professor publicly, which seemed disrespectful.",
+    "synonyms": [
+      "insolent",
+      "cheeky",
+      "brazen",
+      "disrespectful"
+    ],
+    "antonyms": [
+      "respectful",
+      "deferential",
+      "polite"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "School, workplace, and social criticism.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0082",
+    "word": "impugn",
+    "pronunciation": "/ɪmˈpjuːn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To challenge the truth or honesty of something.",
+    "bengaliMeaning": "সত্যতা বা সততায় প্রশ্ন তোলা",
+    "detailedExplanation": "To impugn is to attack a statement or reputation as false or dishonourable. The word is formal and common in legal and political argument.",
+    "example": "The lawyer impugned the witness's motives.",
+    "sentenceExplanation": "The legal representative questioned whether the person giving evidence had honest reasons.",
+    "synonyms": [
+      "challenge",
+      "dispute",
+      "question",
+      "cast doubt on"
+    ],
+    "antonyms": [
+      "support",
+      "confirm",
+      "vindicate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, debate, and reputation disputes.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0040",
+    "word": "impulse",
+    "pronunciation": "/ˈɪmpʌls/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sudden urge to act without reflection.",
+    "bengaliMeaning": "আবেগের ঝোঁক; হঠাৎ প্রেরণা",
+    "detailedExplanation": "An impulse is a momentary drive that may bypass careful thought. In physics it is a force acting over time, but the everyday sense dominates.",
+    "example": "She bought the expensive coat on impulse and regretted it the next day.",
+    "sentenceExplanation": "She bought the coat suddenly without thinking, then wished she had not.",
+    "synonyms": [
+      "urge",
+      "whim",
+      "instinct",
+      "compulsion"
+    ],
+    "antonyms": [
+      "deliberation",
+      "restraint",
+      "plan"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Psychology, shopping, and descriptions of sudden action.",
+    "greRelevance": "Low",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0083",
+    "word": "impunity",
+    "pronunciation": "/ɪmˈpjuːnəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Freedom from punishment or harmful consequences.",
+    "bengaliMeaning": "শাস্তি থেকে মুক্তি; দায়মুক্তি",
+    "detailedExplanation": "Impunity is the ability to act wrongly without being held accountable. The word is common in human rights reporting.",
+    "example": "The attackers acted with impunity.",
+    "sentenceExplanation": "The people who carried out the assault faced no punishment.",
+    "synonyms": [
+      "exemption",
+      "immunity",
+      "freedom",
+      "non-accountability"
+    ],
+    "antonyms": [
+      "punishment",
+      "accountability",
+      "liability"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Human rights, law, and political criticism.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0084",
+    "word": "impute",
+    "pronunciation": "/ɪmˈpjuːt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To attribute a quality or fault to someone.",
+    "bengaliMeaning": "আরোপ করা; দোষ চাপানো",
+    "detailedExplanation": "To impute is to assign a motive, quality, or blame to a person or thing. The word is formal and often appears in legal and academic writing.",
+    "example": "The report imputed the failure to poor planning.",
+    "sentenceExplanation": "The document blamed the collapse on inadequate preparation.",
+    "synonyms": [
+      "attribute",
+      "ascribe",
+      "assign",
+      "credit"
+    ],
+    "antonyms": [
+      "withdraw",
+      "deny",
+      "disclaim"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, academic writing, and formal blame.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0085",
+    "word": "inadvertent",
+    "pronunciation": "/ˌɪnədˈvɜːtənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done by accident rather than intention.",
+    "bengaliMeaning": "অনিচ্ছাকৃত; ভুলবশত",
+    "detailedExplanation": "An inadvertent mistake happens because attention was elsewhere. The word is formal and often used to excuse or explain errors.",
+    "example": "The omission was inadvertent.",
+    "sentenceExplanation": "The missing item had been left out by accident.",
+    "synonyms": [
+      "accidental",
+      "unintentional",
+      "unwitting",
+      "careless"
+    ],
+    "antonyms": [
+      "deliberate",
+      "intentional",
+      "planned"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Apologies, reports, and legal explanation.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0086",
+    "word": "inane",
+    "pronunciation": "/ɪˈneɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Silly and lacking meaning or substance.",
+    "bengaliMeaning": "অর্থহীন; নির্বোধ",
+    "detailedExplanation": "Inane remarks or activities are empty of sense and often irritating. The word is a strong criticism of triviality.",
+    "example": "The interview was full of inane questions.",
+    "sentenceExplanation": "The conversation contained many foolish questions with no real point.",
+    "synonyms": [
+      "silly",
+      "vacuous",
+      "pointless",
+      "fatuous"
+    ],
+    "antonyms": [
+      "profound",
+      "sensible",
+      "meaningful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Media criticism, conversation, and reviews.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0087",
+    "word": "inarticulate",
+    "pronunciation": "/ˌɪnɑːˈtɪkjələt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unable to express ideas clearly in words.",
+    "bengaliMeaning": "অস্পষ্টভাষী; ভাষায় প্রকাশে অক্ষম",
+    "detailedExplanation": "An inarticulate person struggles to put thoughts into coherent speech. The word can describe a temporary failure or a general inability.",
+    "example": "He became inarticulate with anger.",
+    "sentenceExplanation": "His rage made it impossible for him to speak clearly.",
+    "synonyms": [
+      "tongue-tied",
+      "halting",
+      "mumbling",
+      "unclear"
+    ],
+    "antonyms": [
+      "articulate",
+      "eloquent",
+      "fluent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Speech, interviews, and descriptions of expression.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0088",
+    "word": "inaugurate",
+    "pronunciation": "/ɪˈnɔːɡjureɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To begin something officially or admit someone to office.",
+    "bengaliMeaning": "শুভারম্ভ করা; আনুষ্ঠানিকভাবে শুরু করা",
+    "detailedExplanation": "To inaugurate is to open a new period, building, or role with ceremony. The word is common in politics and institutional history.",
+    "example": "The mayor inaugurated the new library.",
+    "sentenceExplanation": "The civic leader officially opened the recently built place for books.",
+    "synonyms": [
+      "launch",
+      "initiate",
+      "commence",
+      "install"
+    ],
+    "antonyms": [
+      "close",
+      "end",
+      "abolish"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, ceremonies, and institutional openings.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0089",
+    "word": "incandescent",
+    "pronunciation": "/ˌɪnkænˈdesnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Glowing with heat, or brilliantly intense.",
+    "bengaliMeaning": "তপ্ত হয়ে আলোকিত; অত্যন্ত উজ্জ্বল",
+    "detailedExplanation": "An incandescent object glows because it is very hot. Figuratively, incandescent anger or brilliance is extremely intense.",
+    "example": "The incandescent bulb gave a warm light.",
+    "sentenceExplanation": "The glowing lamp produced a gentle brightness.",
+    "synonyms": [
+      "glowing",
+      "radiant",
+      "luminous",
+      "blazing"
+    ],
+    "antonyms": [
+      "dark",
+      "dim",
+      "cool"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Physics, lighting, and figurative intensity.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0090",
+    "word": "incantation",
+    "pronunciation": "/ˌɪnkænˈteɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Words spoken as a magic spell.",
+    "bengaliMeaning": "মন্ত্র; জাদুমন্ত্র",
+    "detailedExplanation": "An incantation is a ritual formula believed to have magical power. The word is used in fantasy, anthropology, and poetry.",
+    "example": "The priestess recited an incantation.",
+    "sentenceExplanation": "The religious woman spoke a set of words believed to have magical force.",
+    "synonyms": [
+      "spell",
+      "charm",
+      "mantra",
+      "conjuration"
+    ],
+    "antonyms": [
+      "prayer",
+      "plain speech",
+      "silence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Magic, religion, and fantasy literature.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0091",
+    "word": "incapacitate",
+    "pronunciation": "/ˌɪnkəˈpæsɪteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To deprive someone of the ability to act.",
+    "bengaliMeaning": "অক্ষম করা; কর্মক্ষমতা কেড়ে নেওয়া",
+    "detailedExplanation": "To incapacitate is to disable someone physically or legally. The word is common in medicine, law, and military reporting.",
+    "example": "The illness incapacitated him for a month.",
+    "sentenceExplanation": "The sickness left him unable to function for about four weeks.",
+    "synonyms": [
+      "disable",
+      "paralyse",
+      "weaken",
+      "debilitate"
+    ],
+    "antonyms": [
+      "enable",
+      "strengthen",
+      "restore"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, law, and conflict reporting.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0092",
+    "word": "incarcerate",
+    "pronunciation": "/ɪnˈkɑːsəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To imprison someone.",
+    "bengaliMeaning": "কারারুদ্ধ করা",
+    "detailedExplanation": "To incarcerate is to confine someone in prison or another institution. The word is formal and often used in human rights contexts.",
+    "example": "The regime incarcerated thousands of dissidents.",
+    "sentenceExplanation": "The government locked up thousands of people who opposed it.",
+    "synonyms": [
+      "imprison",
+      "jail",
+      "confine",
+      "detain"
+    ],
+    "antonyms": [
+      "release",
+      "liberate",
+      "free"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, human rights, and political history.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0093",
+    "word": "incendiary",
+    "pronunciation": "/ɪnˈsendiəri/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Designed to start a fire, or likely to provoke conflict.",
+    "bengaliMeaning": "অগ্নিসংযোগকারী; উত্তেজনা সৃষ্টিকারী",
+    "detailedExplanation": "An incendiary device causes fire, while incendiary speech stirs up anger or violence. The word is common in security and political reporting.",
+    "example": "The incendiary remarks inflamed the crowd.",
+    "sentenceExplanation": "The provocative comments made the crowd much more angry and volatile.",
+    "synonyms": [
+      "provocative",
+      "inflammatory",
+      "subversive",
+      "explosive"
+    ],
+    "antonyms": [
+      "conciliatory",
+      "soothing",
+      "calming"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, security, and media analysis.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0094",
+    "word": "incentive",
+    "pronunciation": "/ɪnˈsentɪv/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something that encourages a person to act.",
+    "bengaliMeaning": "প্রণোদনা; উৎসাহ",
+    "detailedExplanation": "An incentive is a reward or advantage that motivates behaviour. The word is central to economics, management, and public policy.",
+    "example": "Tax breaks provide an incentive to invest.",
+    "sentenceExplanation": "Reductions in charges encourage people to put money into projects.",
+    "synonyms": [
+      "motivation",
+      "inducement",
+      "stimulus",
+      "encouragement"
+    ],
+    "antonyms": [
+      "deterrent",
+      "disincentive",
+      "obstacle"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Economics, management, and behaviour policy.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0095",
+    "word": "inception",
+    "pronunciation": "/ɪnˈsepʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The beginning or establishment of something.",
+    "bengaliMeaning": "সূচনা; প্রতিষ্ঠার শুরু",
+    "detailedExplanation": "The inception of an organisation or project is its starting point. The word is formal and common in histories and reports.",
+    "example": "The company has grown since its inception.",
+    "sentenceExplanation": "The business has expanded since the time it was first set up.",
+    "synonyms": [
+      "beginning",
+      "origin",
+      "start",
+      "commencement"
+    ],
+    "antonyms": [
+      "end",
+      "conclusion",
+      "termination"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Institutional history, projects, and formal reports.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0096",
+    "word": "incessant",
+    "pronunciation": "/ɪnˈsesnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Continuing without pause and often annoyingly.",
+    "bengaliMeaning": "অবিরাম; নিরন্তর",
+    "detailedExplanation": "Incessant noise or demands never stop and become exhausting. The word is stronger than 'frequent' and usually critical.",
+    "example": "The incessant drilling made work impossible.",
+    "sentenceExplanation": "The non-stop boring noise prevented people from concentrating.",
+    "synonyms": [
+      "constant",
+      "relentless",
+      "unending",
+      "ceaseless"
+    ],
+    "antonyms": [
+      "intermittent",
+      "occasional",
+      "brief"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Noise, complaints, and descriptions of relentless activity.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0097",
+    "word": "incipient",
+    "pronunciation": "/ɪnˈsɪpiənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Beginning to develop or appear.",
+    "bengaliMeaning": "প্রাথমিক; সদ্য শুরু হওয়া",
+    "detailedExplanation": "An incipient problem or movement is just starting and may not yet be obvious. The word is formal and common in analysis.",
+    "example": "The doctor detected incipient signs of the disease.",
+    "sentenceExplanation": "The physician noticed early indications that the illness was beginning.",
+    "synonyms": [
+      "emerging",
+      "nascent",
+      "initial",
+      "budding"
+    ],
+    "antonyms": [
+      "developed",
+      "advanced",
+      "mature"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, economics, and early-stage analysis.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0098",
+    "word": "incisive",
+    "pronunciation": "/ɪnˈsaɪsɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Clear, sharp, and penetrating in thought or expression.",
+    "bengaliMeaning": "তীক্ষ্ণ ও স্পষ্ট; ভেদী",
+    "detailedExplanation": "Incisive analysis gets to the heart of a matter with clarity and force. The word is a compliment in criticism and debate.",
+    "example": "Her incisive questions exposed the weakness of the plan.",
+    "sentenceExplanation": "The sharp and clear questions she asked revealed the proposal's flaws.",
+    "synonyms": [
+      "penetrating",
+      "sharp",
+      "astute",
+      "trenchant"
+    ],
+    "antonyms": [
+      "vague",
+      "superficial",
+      "dull"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, academic criticism, and debate.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0099",
+    "word": "inclination",
+    "pronunciation": "/ˌɪnklɪˈneɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A natural tendency or a slight slope.",
+    "bengaliMeaning": "ঝোঁক; প্রবণতা",
+    "detailedExplanation": "An inclination is a tendency to prefer or do something, or a physical slant. The word is common in psychology and geography.",
+    "example": "She has an inclination to argue.",
+    "sentenceExplanation": "She has a natural tendency to dispute things.",
+    "synonyms": [
+      "tendency",
+      "leaning",
+      "preference",
+      "slope"
+    ],
+    "antonyms": [
+      "aversion",
+      "dislike",
+      "flatness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Personality, preferences, and physical description.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-i-0100",
+    "word": "incongruous",
+    "pronunciation": "/ɪnˈkɒŋɡruəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Out of place or inconsistent with surroundings.",
+    "bengaliMeaning": "বেমানান; অসঙ্গত",
+    "detailedExplanation": "An incongruous element does not fit with the rest of a scene or argument. The word often describes jarring combinations.",
+    "example": "A modern tower looked incongruous among the old houses.",
+    "sentenceExplanation": "The contemporary high building seemed out of place beside the historic homes.",
+    "synonyms": [
+      "inappropriate",
+      "jarring",
+      "discordant",
+      "out of place"
+    ],
+    "antonyms": [
+      "harmonious",
+      "consistent",
+      "fitting"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Design, literary criticism, and descriptions of mismatch.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

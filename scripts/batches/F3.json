@@ -1,0 +1,526 @@
+{
+  "letter": "f",
+  "start": 101,
+  "out": "F3.json",
+  "entries": [
+    {
+      "w": "fable",
+      "p": "/ˈfeɪbəl/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A short story with a moral, often about animals.",
+      "b": "নীতিকথামূলক গল্প",
+      "d": "A fable is a brief fictional tale, usually with animal characters, that teaches a moral lesson. The word can also mean a false story or myth.",
+      "e": "The teacher read a fable about a clever fox.",
+      "se": "The teacher read a moral story about a clever fox.",
+      "syn": [
+        "parable",
+        "tale",
+        "allegory",
+        "myth"
+      ],
+      "ant": [
+        "fact"
+      ],
+      "diff": "Beginner",
+      "u": "Literature, moral teaching, and storytelling.",
+      "g": "Low",
+      "c": "Literature & Arts"
+    },
+    {
+      "w": "fabulous",
+      "p": "/ˈfæbjələs/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Extremely good, or imaginary and mythical.",
+      "b": "অসাধারণ; কল্পিত",
+      "d": "Fabulous means wonderful or excellent in informal use, or belonging to fable and myth in older usage. Context decides whether praise or fantasy is meant.",
+      "e": "They had a fabulous time at the festival.",
+      "se": "They had a wonderful time at the festival.",
+      "syn": [
+        "wonderful",
+        "marvellous",
+        "fantastic",
+        "mythical"
+      ],
+      "ant": [
+        "ordinary",
+        "real"
+      ],
+      "diff": "Intermediate",
+      "u": "Praise, celebration, and mythology.",
+      "g": "Low",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "facile",
+      "p": "/ˈfæsaɪl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Appearing neat but too simple, or easily achieved.",
+      "b": "সহজ কিন্তু অতিসরল; অনায়াস",
+      "d": "Facile describes an explanation or solution that sounds clever but ignores complexity, or something achieved with little effort. It often carries criticism of superficiality.",
+      "e": "The article offered a facile answer to a complex problem.",
+      "se": "The article gave a too-simple answer to a complex problem.",
+      "syn": [
+        "simplistic",
+        "superficial",
+        "effortless",
+        "glib"
+      ],
+      "ant": [
+        "profound",
+        "laborious"
+      ],
+      "diff": "Advanced",
+      "u": "Criticism of shallow reasoning and easy success.",
+      "g": "High",
+      "c": "Mind & Thought"
+    },
+    {
+      "w": "fallacy",
+      "p": "/ˈfæləsi/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A mistaken belief or a flaw in reasoning.",
+      "b": "ভ্রান্ত ধারণা; যুক্তিদোষ",
+      "d": "A fallacy is a false belief or an error in logic that makes an argument invalid. The word is central to critical thinking and debate.",
+      "e": "The idea that money guarantees happiness is a fallacy.",
+      "se": "The belief that money guarantees happiness is mistaken.",
+      "syn": [
+        "misconception",
+        "error",
+        "delusion",
+        "sophism"
+      ],
+      "ant": [
+        "truth",
+        "validity"
+      ],
+      "diff": "Advanced",
+      "u": "Logic, debate, and critical thinking.",
+      "g": "High",
+      "c": "Argument & Logic"
+    },
+    {
+      "w": "famine",
+      "p": "/ˈfæmɪn/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A severe shortage of food over a wide area.",
+      "b": "দুর্ভিক্ষ",
+      "d": "A famine is an extreme and widespread scarcity of food, causing hunger and death. It usually results from crop failure, war, or failed distribution rather than a single cause.",
+      "e": "The drought led to famine across the region.",
+      "se": "The dry weather caused severe food shortages across the region.",
+      "syn": [
+        "starvation",
+        "hunger",
+        "dearth",
+        "scarcity"
+      ],
+      "ant": [
+        "abundance",
+        "plenty"
+      ],
+      "diff": "Intermediate",
+      "u": "Humanitarian crises, agriculture, and history.",
+      "g": "High",
+      "c": "Society & Politics"
+    },
+    {
+      "w": "fascinate",
+      "p": "/ˈfæsɪneɪt/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To attract and hold someone's intense interest.",
+      "b": "মুগ্ধ করা; আকর্ষণ করা",
+      "d": "To fascinate is to capture attention so strongly that someone wants to keep looking or learning. It is stronger than merely interesting.",
+      "e": "Ancient maps fascinate the young historian.",
+      "se": "Old maps hold the young historian's attention completely.",
+      "syn": [
+        "captivate",
+        "enthrall",
+        "intrigue",
+        "absorb"
+      ],
+      "ant": [
+        "bore",
+        "repel"
+      ],
+      "diff": "Intermediate",
+      "u": "Curiosity, learning, and strong interest.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "fateful",
+      "p": "/ˈfeɪtfəl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Having important, often bad, consequences.",
+      "b": "ভাগ্যনির্ধারক; পরিণতিগর্ভ",
+      "d": "Fateful describes a decision or moment that decisively shapes the future, usually with a sense of doom or gravity. It is stronger than simply important.",
+      "e": "That fateful meeting changed both their lives.",
+      "se": "That decisive meeting altered both their lives.",
+      "syn": [
+        "decisive",
+        "momentous",
+        "critical",
+        "ominous"
+      ],
+      "ant": [
+        "trivial",
+        "unimportant"
+      ],
+      "diff": "Advanced",
+      "u": "Turning points, history, and dramatic narrative.",
+      "g": "High",
+      "c": "Time & Order"
+    },
+    {
+      "w": "fatigue",
+      "p": "/fəˈtiːɡ/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "Extreme tiredness, or to make someone tired.",
+      "b": "ক্লান্তি",
+      "d": "Fatigue is a deep, persistent tiredness that may come from exertion, illness, or stress. As a verb it means to exhaust someone.",
+      "e": "The long march left the soldiers with severe fatigue.",
+      "se": "The long march left the soldiers extremely tired.",
+      "syn": [
+        "exhaustion",
+        "weariness",
+        "tiredness",
+        "lethargy"
+      ],
+      "ant": [
+        "energy",
+        "vigor"
+      ],
+      "diff": "Intermediate",
+      "u": "Health, work, and physical exertion.",
+      "g": "Medium",
+      "c": "Health & Body"
+    },
+    {
+      "w": "felony",
+      "p": "/ˈfeləni/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A serious crime punishable by imprisonment.",
+      "b": "গুরুতর অপরাধ",
+      "d": "A felony is a crime of a serious nature, such as robbery or murder, typically carrying a heavy penalty. The distinction from a misdemeanour varies by legal system.",
+      "e": "He was charged with a felony after the break-in.",
+      "se": "He was charged with a serious crime after the break-in.",
+      "syn": [
+        "crime",
+        "offence",
+        "misdeed"
+      ],
+      "ant": [
+        "misdemeanour"
+      ],
+      "diff": "Advanced",
+      "u": "Criminal law, courts, and sentencing.",
+      "g": "High",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "ferocity",
+      "p": "/fəˈrɒsəti/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The quality of being fierce and violent.",
+      "b": "হিংস্রতা; প্রখরতা",
+      "d": "Ferocity is savage intensity in attack, opposition, or feeling. It can describe animals, battles, or even the force of an argument.",
+      "e": "The storm struck the coast with unexpected ferocity.",
+      "se": "The storm hit the coast with surprising violence.",
+      "syn": [
+        "fierceness",
+        "savagery",
+        "intensity",
+        "brutality"
+      ],
+      "ant": [
+        "gentleness",
+        "mildness"
+      ],
+      "diff": "Advanced",
+      "u": "Conflict, weather, and intense emotions.",
+      "g": "High",
+      "c": "Conflict & Power"
+    },
+    {
+      "w": "fervor",
+      "p": "/ˈfɜːrvər/",
+      "pos": [
+        "noun"
+      ],
+      "m": "Intense and passionate feeling.",
+      "b": "প্রগাঢ় আবেগ; উৎসাহ",
+      "d": "Fervor is warm, intense enthusiasm or devotion, often for a cause, belief, or person. It suggests emotional heat rather than calm commitment.",
+      "e": "The crowd sang with religious fervor.",
+      "se": "The crowd sang with intense religious feeling.",
+      "syn": [
+        "passion",
+        "zeal",
+        "ardor",
+        "intensity"
+      ],
+      "ant": [
+        "apathy",
+        "indifference"
+      ],
+      "diff": "Advanced",
+      "u": "Religion, politics, and passionate belief.",
+      "g": "High",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "festive",
+      "p": "/ˈfestɪv/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Cheerful and celebrating a special occasion.",
+      "b": "উৎসবমুখর",
+      "d": "Festive describes the happy, decorated atmosphere of a celebration such as a holiday or party. It implies shared enjoyment and a break from routine.",
+      "e": "The street looked festive with lights and ribbons.",
+      "se": "The street looked cheerful with lights and ribbons for the celebration.",
+      "syn": [
+        "celebratory",
+        "joyful",
+        "merry",
+        "carnival"
+      ],
+      "ant": [
+        "somber",
+        "mournful"
+      ],
+      "diff": "Intermediate",
+      "u": "Holidays, parties, and public celebrations.",
+      "g": "Low",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "feud",
+      "p": "/fjuːd/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A long and bitter quarrel between people or groups.",
+      "b": "দীর্ঘস্থায়ী বিরোধ",
+      "d": "A feud is a prolonged state of hostility, often between families or factions, marked by repeated acts of retaliation. As a verb it means to carry on such a quarrel.",
+      "e": "The two families carried on a feud for generations.",
+      "se": "The two families kept up a bitter quarrel for generations.",
+      "syn": [
+        "vendetta",
+        "quarrel",
+        "dispute",
+        "strife"
+      ],
+      "ant": [
+        "peace",
+        "reconciliation"
+      ],
+      "diff": "Intermediate",
+      "u": "Family conflict, politics, and history.",
+      "g": "High",
+      "c": "Conflict & Power"
+    },
+    {
+      "w": "fiend",
+      "p": "/fiːnd/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A cruel or wicked person, or a demon.",
+      "b": "দুষ্ট ব্যক্তি; অপদেবতা",
+      "d": "A fiend is an evil spirit or a person of extreme cruelty, though informally it can mean an obsessive enthusiast, as in a fitness fiend. The tone depends on context.",
+      "e": "The villain was portrayed as a fiend.",
+      "se": "The villain was shown as a wicked person.",
+      "syn": [
+        "demon",
+        "monster",
+        "villain",
+        "devil"
+      ],
+      "ant": [
+        "angel",
+        "saint"
+      ],
+      "diff": "Advanced",
+      "u": "Literature, morality, and informal enthusiasm.",
+      "g": "Medium",
+      "c": "Behavior & Character"
+    },
+    {
+      "w": "filch",
+      "p": "/fɪltʃ/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To steal something small or of little value.",
+      "b": "ছোটখাটো জিনিস চুরি করা",
+      "d": "To filch is to steal something in a sneaky, petty way, often a small item. It is less serious than robbery and often used humorously.",
+      "e": "He tried to filch a biscuit from the tin.",
+      "se": "He tried to steal a biscuit from the tin.",
+      "syn": [
+        "pilfer",
+        "steal",
+        "snatch",
+        "purloin"
+      ],
+      "ant": [
+        "return"
+      ],
+      "diff": "Advanced",
+      "u": "Petty theft, humour, and informal description.",
+      "g": "Medium",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "finale",
+      "p": "/fɪˈnɑːli/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The last part of a performance or event.",
+      "b": "শেষাংশ; সমাপ্তি",
+      "d": "A finale is the concluding section of a show, piece of music, or series, often designed to be dramatic or satisfying. It implies a deliberate, emphatic ending.",
+      "e": "The fireworks formed a spectacular finale.",
+      "se": "The fireworks made a spectacular ending.",
+      "syn": [
+        "climax",
+        "ending",
+        "conclusion",
+        "culmination"
+      ],
+      "ant": [
+        "opening",
+        "premiere"
+      ],
+      "diff": "Intermediate",
+      "u": "Performance, music, and event planning.",
+      "g": "Medium",
+      "c": "Literature & Arts"
+    },
+    {
+      "w": "fizzle",
+      "p": "/ˈfɪzəl/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To end weakly or fail after a promising start.",
+      "b": "শেষে গিয়ে ব্যর্থ হওয়া",
+      "d": "To fizzle is to fade out feebly, especially after initial energy or excitement. It often appears as 'fizzle out' and implies disappointment rather than dramatic failure.",
+      "e": "The protest began loudly but soon fizzled.",
+      "se": "The protest started loudly but soon faded away weakly.",
+      "syn": [
+        "dwindle",
+        "fail",
+        "sputter",
+        "peter out"
+      ],
+      "ant": [
+        "succeed",
+        "flourish"
+      ],
+      "diff": "Advanced",
+      "u": "Projects, events, and gradual failure.",
+      "g": "Medium",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "fluster",
+      "p": "/ˈflʌstər/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To make someone nervous and confused, or such a state.",
+      "b": "বিভ্রান্ত ও উদ্বিগ্ন করা",
+      "d": "To fluster is to upset someone's composure so that they become hurried and confused. The noun means a state of nervous agitation.",
+      "e": "The unexpected question seemed to fluster the speaker.",
+      "se": "The surprise question seemed to make the speaker nervous and confused.",
+      "syn": [
+        "agitate",
+        "rattle",
+        "perturb",
+        "disconcert"
+      ],
+      "ant": [
+        "calm",
+        "compose"
+      ],
+      "diff": "Advanced",
+      "u": "Public speaking, pressure, and embarrassment.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "foible",
+      "p": "/ˈfɔɪbəl/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A minor weakness or eccentric habit.",
+      "b": "ছোটখাটো দুর্বলতা",
+      "d": "A foible is a small, harmless flaw in character, such as a fondness for gossip or an odd habit. It is gentler than a vice and often affectionate.",
+      "e": "His foible was quoting poetry at every meal.",
+      "se": "His small odd habit was quoting poetry at every meal.",
+      "syn": [
+        "weakness",
+        "quirk",
+        "idiosyncrasy",
+        "failing"
+      ],
+      "ant": [
+        "strength"
+      ],
+      "diff": "Advanced",
+      "u": "Character description and personality.",
+      "g": "High",
+      "c": "Behavior & Character"
+    },
+    {
+      "w": "folly",
+      "p": "/ˈfɒli/",
+      "pos": [
+        "noun"
+      ],
+      "m": "Foolishness, or a foolish act or building.",
+      "b": "মূর্খতা; নির্বুদ্ধিতা",
+      "d": "Folly is lack of good sense, or a costly foolish undertaking. In architecture it can mean a decorative building with no practical purpose.",
+      "e": "They regretted the folly of ignoring the warnings.",
+      "se": "They regretted the foolishness of ignoring the warnings.",
+      "syn": [
+        "foolishness",
+        "absurdity",
+        "imprudence",
+        "madness"
+      ],
+      "ant": [
+        "wisdom",
+        "prudence"
+      ],
+      "diff": "Advanced",
+      "u": "Judgment, history, and criticism of bad decisions.",
+      "g": "High",
+      "c": "Mind & Thought"
+    }
+  ]
+}

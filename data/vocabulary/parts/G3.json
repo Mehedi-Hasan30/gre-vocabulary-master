@@ -1,0 +1,702 @@
+[
+  {
+    "id": "w-g-0101",
+    "word": "gabble",
+    "pronunciation": "/ˈɡæbəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To talk rapidly and indistinctly.",
+    "bengaliMeaning": "দ্রুত ও অস্পষ্টভাবে কথা বলা",
+    "detailedExplanation": "To gabble is to speak so quickly that words run together and become hard to follow, often from excitement or nervousness. The noun means such speech.",
+    "example": "The nervous witness began to gabble his answers.",
+    "sentenceExplanation": "The nervous witness started speaking too fast and unclearly.",
+    "synonyms": [
+      "jabber",
+      "babble",
+      "chatter",
+      "prattle"
+    ],
+    "antonyms": [
+      "articulate",
+      "enunciate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nervous speech, children, and unclear talk.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0102",
+    "word": "gadget",
+    "pronunciation": "/ˈɡædʒɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small useful device or tool.",
+    "bengaliMeaning": "ছোট যন্ত্র; গ্যাজেট",
+    "detailedExplanation": "A gadget is a compact mechanical or electronic device designed for a practical purpose, often clever but not essential. The word can suggest novelty rather than necessity.",
+    "example": "He bought a gadget that peels fruit in seconds.",
+    "sentenceExplanation": "He bought a small device that peels fruit in seconds.",
+    "synonyms": [
+      "device",
+      "contraption",
+      "appliance",
+      "tool"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Technology, kitchen tools, and consumer goods.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0103",
+    "word": "gala",
+    "pronunciation": "/ˈɡɑːlə/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A festive public event, often with performances.",
+    "bengaliMeaning": "উৎসব; আনন্দানুষ্ঠান",
+    "detailedExplanation": "A gala is a grand social occasion with entertainment, often held to celebrate or raise money. As an adjective it describes something festive or spectacular.",
+    "example": "The charity gala raised a record sum.",
+    "sentenceExplanation": "The charity celebration raised a record amount.",
+    "synonyms": [
+      "festival",
+      "celebration",
+      "fete",
+      "function"
+    ],
+    "antonyms": [
+      "funeral"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fundraising, celebrations, and social events.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0104",
+    "word": "gallop",
+    "pronunciation": "/ˈɡæləp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "The fastest pace of a horse, or to move very quickly.",
+    "bengaliMeaning": "ঘোড়ার দ্রুততম দৌড়",
+    "detailedExplanation": "To gallop is to run at a horse's fastest four-beat gait, or to move ahead rapidly. The noun names that pace or a fast ride.",
+    "example": "The rider let the horse gallop across the field.",
+    "sentenceExplanation": "The rider let the horse run at full speed across the field.",
+    "synonyms": [
+      "sprint",
+      "race",
+      "dash",
+      "canter"
+    ],
+    "antonyms": [
+      "walk",
+      "crawl"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Horse riding, speed, and rapid progress.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0105",
+    "word": "galore",
+    "pronunciation": "/ɡəˈlɔːr/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "In great numbers or abundance.",
+    "bengaliMeaning": "প্রচুর পরিমাণে",
+    "detailedExplanation": "Galore means plentiful, and is used after the noun it describes, as in 'bargains galore'. It has a lively, slightly old-fashioned or promotional tone.",
+    "example": "The market had fruit galore in late summer.",
+    "sentenceExplanation": "The market had plenty of fruit in late summer.",
+    "synonyms": [
+      "plentiful",
+      "abundant",
+      "copious",
+      "ample"
+    ],
+    "antonyms": [
+      "scarce"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Markets, promotions, and abundant supplies.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0106",
+    "word": "gangrene",
+    "pronunciation": "/ˈɡæŋɡriːn/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The death of body tissue caused by infection or lost blood supply.",
+    "bengaliMeaning": "পচনশীল ক্ষত; গ্যাংগ্রিন",
+    "detailedExplanation": "Gangrene is the decay of tissue when its blood supply is cut off or infection sets in. It is a serious medical condition that may require surgery.",
+    "example": "The wound turned black as gangrene set in.",
+    "sentenceExplanation": "The wound went black as the tissue began to die.",
+    "synonyms": [
+      "necrosis",
+      "decay",
+      "mortification",
+      "rot"
+    ],
+    "antonyms": [
+      "healing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, surgery, and wound care.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0107",
+    "word": "garrison",
+    "pronunciation": "/ˈɡærɪsən/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Troops stationed in a town or fort, or to station them there.",
+    "bengaliMeaning": "সেনানিবাস; সৈন্য মোতায়েন",
+    "detailedExplanation": "A garrison is a body of soldiers defending a town or fortress, or the place where they are based. As a verb it means to station troops for defence.",
+    "example": "The garrison held out for three weeks.",
+    "sentenceExplanation": "The stationed troops held on for three weeks.",
+    "synonyms": [
+      "troops",
+      "soldiers",
+      "outpost",
+      "fortress"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, fortifications, and defence.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0108",
+    "word": "gauntlet",
+    "pronunciation": "/ˈɡɔːntlət/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A heavy glove, or a challenge to fight or compete.",
+    "bengaliMeaning": "লোহার দস্তানা; চ্যালেঞ্জ",
+    "detailedExplanation": "A gauntlet is a protective armoured glove, or figuratively a challenge, as in 'throw down the gauntlet'. 'Run the gauntlet' means to face a series of attacks.",
+    "example": "The knight removed his steel gauntlet.",
+    "sentenceExplanation": "The knight took off his armored glove.",
+    "synonyms": [
+      "glove",
+      "challenge",
+      "defiance",
+      "ordeal"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medieval warfare, challenge, and ordeal.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0109",
+    "word": "gazette",
+    "pronunciation": "/ɡəˈzet/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An official journal or newspaper, or to announce officially.",
+    "bengaliMeaning": "সরকারি পত্রিকা; ঘোষণা করা",
+    "detailedExplanation": "A gazette is a publication, especially an official one listing appointments, promotions, or legal notices. As a verb it means to announce something in such a journal.",
+    "example": "The appointment was published in the official gazette.",
+    "sentenceExplanation": "The appointment was printed in the official journal.",
+    "synonyms": [
+      "journal",
+      "newspaper",
+      "bulletin",
+      "announce"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Government notices, journalism, and official records.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0110",
+    "word": "generosity",
+    "pronunciation": "/ˌdʒenəˈrɒsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Willingness to give freely or be kind.",
+    "bengaliMeaning": "উদারতা",
+    "detailedExplanation": "Generosity is the quality of giving time, money, or help freely and without expecting return. It also covers a generous spirit in judging others.",
+    "example": "Her generosity paid for the whole trip.",
+    "sentenceExplanation": "Her willingness to give paid for the entire trip.",
+    "synonyms": [
+      "liberality",
+      "bounty",
+      "kindness",
+      "charity"
+    ],
+    "antonyms": [
+      "stinginess",
+      "selfishness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Charity, kindness, and personal character.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0111",
+    "word": "genocide",
+    "pronunciation": "/ˈdʒenəsaɪd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The deliberate killing of a whole people or ethnic group.",
+    "bengaliMeaning": "গণহত্যা",
+    "detailedExplanation": "Genocide is the systematic destruction of a national, ethnic, racial, or religious group. The term is legal and carries the gravest moral condemnation.",
+    "example": "The tribunal was asked to rule on the genocide charge.",
+    "sentenceExplanation": "The court was asked to decide on the charge of mass killing of a people.",
+    "synonyms": [
+      "massacre",
+      "atrocity",
+      "extermination",
+      "holocaust"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Human rights, international law, and history.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0112",
+    "word": "gentility",
+    "pronunciation": "/dʒenˈtɪləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Refined manners or high social class.",
+    "bengaliMeaning": "ভদ্রতা; অভিজাত শ্রেণি",
+    "detailedExplanation": "Gentility is the quality of being refined and well-bred, or the upper class as a group. The word can sound old-fashioned and sometimes ironic.",
+    "example": "The old house suggested faded gentility.",
+    "sentenceExplanation": "The old house hinted at a refined but declining upper-class life.",
+    "synonyms": [
+      "refinement",
+      "breeding",
+      "politeness",
+      "aristocracy"
+    ],
+    "antonyms": [
+      "vulgarity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Social class, manners, and historical description.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0113",
+    "word": "geyser",
+    "pronunciation": "/ˈɡaɪzər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hot spring that shoots water and steam into the air.",
+    "bengaliMeaning": "উষ্ণ প্রস্রবণ; গিজার",
+    "detailedExplanation": "A geyser is a natural hot spring that intermittently erupts, sending a column of water and steam upward. The word comes from a famous Icelandic spring.",
+    "example": "The geyser erupted every twenty minutes.",
+    "sentenceExplanation": "The hot spring shot water into the air every twenty minutes.",
+    "synonyms": [
+      "spring",
+      "fountain",
+      "spout",
+      "thermal spring"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Geology, travel, and geothermal features.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0114",
+    "word": "gigantic",
+    "pronunciation": "/dʒaɪˈɡæntɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely large in size or scale.",
+    "bengaliMeaning": "বিশাল; দৈত্যাকার",
+    "detailedExplanation": "Gigantic describes something of enormous size, far beyond ordinary scale. It is stronger than 'big' and often used for dramatic emphasis.",
+    "example": "A gigantic wave struck the harbour wall.",
+    "sentenceExplanation": "An enormous wave hit the harbour wall.",
+    "synonyms": [
+      "huge",
+      "colossal",
+      "enormous",
+      "immense"
+    ],
+    "antonyms": [
+      "tiny",
+      "minute"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Size, scale, and dramatic description.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0115",
+    "word": "gild",
+    "pronunciation": "/ɡɪld/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cover with gold, or to make something seem better than it is.",
+    "bengaliMeaning": "সোনার প্রলেপ দেওয়া; চাকচিক্যময় করা",
+    "detailedExplanation": "To gild is to coat an object with a thin layer of gold. Figuratively, it means to give a deceptive shine to something ordinary, as in 'gild the lily'.",
+    "example": "The frame was gilded by a specialist craftworker.",
+    "sentenceExplanation": "The frame was covered with gold by a skilled craftworker.",
+    "synonyms": [
+      "gold-plate",
+      "adorn",
+      "embellish",
+      "gloss"
+    ],
+    "antonyms": [
+      "tarnish"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Craft, decoration, and deceptive polish.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0116",
+    "word": "gird",
+    "pronunciation": "/ɡɜːrd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To encircle, or to prepare oneself for action.",
+    "bengaliMeaning": "ঘিরে ধরা; প্রস্তুত হওয়া",
+    "detailedExplanation": "To gird is to bind or surround something with a belt, or figuratively to prepare for effort or danger. The phrase 'gird one's loins' means to get ready for a challenge.",
+    "example": "The city girded itself for the coming storm.",
+    "sentenceExplanation": "The city prepared itself for the approaching storm.",
+    "synonyms": [
+      "encircle",
+      "bind",
+      "brace",
+      "prepare"
+    ],
+    "antonyms": [
+      "relax"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Preparation, fortification, and literary style.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0117",
+    "word": "girth",
+    "pronunciation": "/ɡɜːrθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The distance around something thick, or a strap around a horse.",
+    "bengaliMeaning": "পরিধি; ঘোড়ার পেটের বেল্ট",
+    "detailedExplanation": "Girth is the measurement around a bulky object, such as a tree trunk or a person's waist. It also means the strap that secures a saddle.",
+    "example": "The oak's girth suggested it was centuries old.",
+    "sentenceExplanation": "The oak's circumference suggested it was centuries old.",
+    "synonyms": [
+      "circumference",
+      "bulk",
+      "width",
+      "belt"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Trees, body shape, and horse tack.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0118",
+    "word": "gleam",
+    "pronunciation": "/ɡliːm/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A faint or brief shine, or to shine softly.",
+    "bengaliMeaning": "মৃদু দীপ্তি",
+    "detailedExplanation": "A gleam is a small, subdued light or a brief flash of an emotion, and as a verb it means to shine faintly. It suggests something partly hidden.",
+    "example": "A gleam of light showed under the door.",
+    "sentenceExplanation": "A faint shine of light appeared under the door.",
+    "synonyms": [
+      "glint",
+      "shimmer",
+      "flicker",
+      "glow"
+    ],
+    "antonyms": [
+      "darkness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Light, emotion, and subtle description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0119",
+    "word": "glee",
+    "pronunciation": "/ɡliː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great delight, often at someone else's misfortune.",
+    "bengaliMeaning": "আনন্দ; পরানন্দ",
+    "detailedExplanation": "Glee is lively joy, sometimes with a spiteful edge when enjoyed at another's failure. The word suggests open, almost childlike pleasure.",
+    "example": "The children shouted with glee at the snowfall.",
+    "sentenceExplanation": "The children shouted with delight at the snowfall.",
+    "synonyms": [
+      "delight",
+      "joy",
+      "merriment",
+      "jubilation"
+    ],
+    "antonyms": [
+      "sorrow",
+      "gloom"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Celebration, childhood, and spiteful enjoyment.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0120",
+    "word": "glimpse",
+    "pronunciation": "/ɡlɪmps/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A brief look at something, or to see it briefly.",
+    "bengaliMeaning": "এক ঝলক দেখা",
+    "detailedExplanation": "A glimpse is a quick, partial view, and as a verb it means to catch such a sight. Figuratively, it can mean a brief understanding of something.",
+    "example": "She caught a glimpse of the singer through the crowd.",
+    "sentenceExplanation": "She briefly saw the singer through the crowd.",
+    "synonyms": [
+      "glance",
+      "peek",
+      "sighting",
+      "flash"
+    ],
+    "antonyms": [
+      "stare"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Observation, crowds, and fleeting views.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0121",
+    "word": "glisten",
+    "pronunciation": "/ˈɡlɪsən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To shine with a wet or oily sparkle.",
+    "bengaliMeaning": "ভেজা অবস্থায় চকচক করা",
+    "detailedExplanation": "To glisten is to reflect light from a damp surface, as dew on grass or sweat on skin. It implies moisture rather than a hard, dry shine.",
+    "example": "The leaves glisten after the rain.",
+    "sentenceExplanation": "The leaves shine with moisture after the rain.",
+    "synonyms": [
+      "sparkle",
+      "shimmer",
+      "gleam",
+      "glitter"
+    ],
+    "antonyms": [
+      "dull"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Rain, sweat, and wet surfaces.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0122",
+    "word": "glitter",
+    "pronunciation": "/ˈɡlɪtər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To sparkle with many small flashes, or such sparkle.",
+    "bengaliMeaning": "ঝিকমিক করা",
+    "detailedExplanation": "To glitter is to shine with bright, flickering points of light, as jewels or frost do. The noun means that sparkle or the decorative material producing it.",
+    "example": "The chandelier glittered above the guests.",
+    "sentenceExplanation": "The chandelier sparkled above the guests.",
+    "synonyms": [
+      "sparkle",
+      "twinkle",
+      "shimmer",
+      "flash"
+    ],
+    "antonyms": [
+      "dullness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Jewels, lights, and festive decoration.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0123",
+    "word": "gloom",
+    "pronunciation": "/ɡluːm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Darkness, or a feeling of sadness and hopelessness.",
+    "bengaliMeaning": "অন্ধকার; বিষণ্নতা",
+    "detailedExplanation": "Gloom is partial darkness, or a mood of despondency and pessimism. The word often links physical shadow with emotional heaviness.",
+    "example": "A deep gloom settled over the empty house.",
+    "sentenceExplanation": "A heavy darkness and sadness settled over the empty house.",
+    "synonyms": [
+      "darkness",
+      "gloominess",
+      "melancholy",
+      "despondency"
+    ],
+    "antonyms": [
+      "light",
+      "cheerfulness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, mood, and atmospheric description.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0124",
+    "word": "glorify",
+    "pronunciation": "/ˈɡlɔːrɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To praise highly or make something seem more splendid.",
+    "bengaliMeaning": "গৌরবান্বিত করা; মহিমান্বিত করা",
+    "detailedExplanation": "To glorify is to honour and praise, or to present something as better or nobler than it is. The word can warn against romanticizing harmful behaviour.",
+    "example": "The film seems to glorify reckless driving.",
+    "sentenceExplanation": "The movie seems to make reckless driving look admirable.",
+    "synonyms": [
+      "exalt",
+      "magnify",
+      "celebrate",
+      "idealize"
+    ],
+    "antonyms": [
+      "condemn",
+      "belittle"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Praise, media criticism, and religion.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-g-0125",
+    "word": "glossary",
+    "pronunciation": "/ˈɡlɒsəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A list of terms with their meanings, usually at the end of a book.",
+    "bengaliMeaning": "পরিভাষা তালিকা",
+    "detailedExplanation": "A glossary is an alphabetical list of specialised words and definitions, often appended to a textbook or report. It helps readers understand technical vocabulary.",
+    "example": "The glossary explains the legal terms used in the report.",
+    "sentenceExplanation": "The word list explains the legal terms used in the report.",
+    "synonyms": [
+      "word list",
+      "lexicon",
+      "dictionary",
+      "index"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Books, education, and technical writing.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

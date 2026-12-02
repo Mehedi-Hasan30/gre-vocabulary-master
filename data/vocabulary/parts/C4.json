@@ -1,0 +1,539 @@
+[
+  {
+    "id": "w-c-0281",
+    "word": "canter",
+    "pronunciation": "/ˈkæntər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A pace of a horse faster than a trot but slower than a gallop.",
+    "bengaliMeaning": "ঘোড়ার মাঝারি গতি",
+    "detailedExplanation": "A canter is a smooth, three-beat gait of a horse, comfortable for long rides. As a verb it means to ride or move at that pace.",
+    "example": "The rider urged the horse into a canter.",
+    "sentenceExplanation": "The rider pushed the horse into a steady, medium pace.",
+    "synonyms": [
+      "gallop",
+      "trot",
+      "pace",
+      "gait"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Horse riding, equestrian sport, and travel.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0282",
+    "word": "canyon",
+    "pronunciation": "/ˈkænjən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A deep gorge with steep sides, often with a river.",
+    "bengaliMeaning": "গভীর খাদ; ক্যানিয়ন",
+    "detailedExplanation": "A canyon is a narrow, deep valley cut by a river through rock, common in arid regions. The word evokes dramatic scale and erosion.",
+    "example": "The river carved a canyon through the plateau.",
+    "sentenceExplanation": "The river cut a deep valley through the high land.",
+    "synonyms": [
+      "gorge",
+      "ravine",
+      "chasm",
+      "valley"
+    ],
+    "antonyms": [
+      "plateau",
+      "plain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, geology, and landscape description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0283",
+    "word": "capillary",
+    "pronunciation": "/ˈkæpɪleri/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A very fine blood vessel, or relating to such tubes.",
+    "bengaliMeaning": "অতি সূক্ষ্ম রক্তনালী",
+    "detailedExplanation": "A capillary is the smallest type of blood vessel, where oxygen and nutrients pass between blood and tissue. The adjective describes narrow tubes or the forces within them.",
+    "example": "The capillary carried blood close to the skin.",
+    "sentenceExplanation": "The tiny blood vessel brought blood near the skin.",
+    "synonyms": [
+      "vessel",
+      "arteriole",
+      "venule"
+    ],
+    "antonyms": [
+      "artery",
+      "vein"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Anatomy, medicine, and physiology.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0284",
+    "word": "caprice",
+    "pronunciation": "/kəˈpriːs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sudden change of mood or behavior with no obvious reason.",
+    "bengaliMeaning": "খেয়াল; হঠাৎ মেজাজ পরিবর্তন",
+    "detailedExplanation": "A caprice is an impulsive, unpredictable decision or desire, often showing a lack of steady purpose. It can also describe a whimsical artistic work.",
+    "example": "The decision seemed to be a caprice of the manager.",
+    "sentenceExplanation": "The choice seemed to be a sudden whim of the manager.",
+    "synonyms": [
+      "whim",
+      "fancy",
+      "impulse",
+      "vagary"
+    ],
+    "antonyms": [
+      "plan",
+      "constancy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Behavior, art, and unpredictable decisions.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0285",
+    "word": "capsule",
+    "pronunciation": "/ˈkæpsuːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small container, a pill, or a spacecraft compartment.",
+    "bengaliMeaning": "ক্যাপসুল; ছোট আধার",
+    "detailedExplanation": "A capsule is a sealed container for medicine, a detachable part of a spacecraft, or a compact summary. The word implies something small that contains or protects.",
+    "example": "The astronaut returned to Earth in the capsule.",
+    "sentenceExplanation": "The space traveler came back to Earth in the small compartment.",
+    "synonyms": [
+      "container",
+      "pill",
+      "pod",
+      "compartment"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, space travel, and concise summaries.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0286",
+    "word": "carapace",
+    "pronunciation": "/ˈkærəpeɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The hard upper shell of a turtle, crab, or similar animal.",
+    "bengaliMeaning": "কচ্ছপ বা কাঁকড়ার শক্ত খোলস",
+    "detailedExplanation": "A carapace is the protective shell covering the back of crustaceans, turtles, and some other animals. It is a term in zoology and paleontology.",
+    "example": "The turtle withdrew into its patterned carapace.",
+    "sentenceExplanation": "The turtle pulled back into its hard shell.",
+    "synonyms": [
+      "shell",
+      "armor",
+      "plate",
+      "crust"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Zoology, fossils, and animal anatomy.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0287",
+    "word": "carrion",
+    "pronunciation": "/ˈkæriən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "The decaying flesh of dead animals.",
+    "bengaliMeaning": "পচা মৃত প্রাণীর মাংস",
+    "detailedExplanation": "Carrion is the rotting flesh of dead animals, eaten by scavengers such as vultures and hyenas. The word can also describe anything decayed or corrupt.",
+    "example": "Vultures circled above the carrion.",
+    "sentenceExplanation": "Vultures flew above the rotting dead animal.",
+    "synonyms": [
+      "carcass",
+      "decay",
+      "rot",
+      "remains"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ecology, scavengers, and decay.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0288",
+    "word": "cartography",
+    "pronunciation": "/kɑːrˈtɒɡrəfi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The art and science of making maps.",
+    "bengaliMeaning": "মানচিত্র অঙ্কনবিদ্যা",
+    "detailedExplanation": "Cartography is the study and practice of drawing maps, including projection, scale, and symbol design. It combines geography, mathematics, and graphic skill.",
+    "example": "Her work in cartography improved flood maps.",
+    "sentenceExplanation": "Her mapmaking work made flood maps better.",
+    "synonyms": [
+      "mapmaking",
+      "surveying",
+      "geography"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Geography, navigation, and map design.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0289",
+    "word": "casserole",
+    "pronunciation": "/ˈkæsəroʊl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A deep dish for baking food, or the dish cooked in it.",
+    "bengaliMeaning": "রান্নার গভীর পাত্র; সেই পাত্রে রান্না খাবার",
+    "detailedExplanation": "A casserole is a heavy, deep cooking dish, or a meal of meat, vegetables, and sauce baked in one. The word suggests hearty, slow-cooked home food.",
+    "example": "She prepared a vegetable casserole for dinner.",
+    "sentenceExplanation": "She made a baked vegetable dish for dinner.",
+    "synonyms": [
+      "stew",
+      "bake",
+      "dish",
+      "pot"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Cooking, family meals, and kitchen equipment.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0290",
+    "word": "catacomb",
+    "pronunciation": "/ˈkætəkoʊm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An underground cemetery with tunnels and burial chambers.",
+    "bengaliMeaning": "ভূগর্ভস্থ সমাধিক্ষেত্র",
+    "detailedExplanation": "A catacomb is a subterranean network of passages used for burial, especially by early Christians in Rome. The word suggests dark, labyrinthine antiquity.",
+    "example": "The tour descended into the ancient catacomb.",
+    "sentenceExplanation": "The tour went down into the old underground burial place.",
+    "synonyms": [
+      "tomb",
+      "crypt",
+      "cemetery",
+      "vault"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Archaeology, religious history, and travel.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0291",
+    "word": "cataract",
+    "pronunciation": "/ˈkætərækt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large waterfall, or a clouding of the eye's lens.",
+    "bengaliMeaning": "বিশাল জলপ্রপাত; চোখের ছানি",
+    "detailedExplanation": "A cataract is a powerful waterfall or a medical condition in which the eye's lens becomes cloudy, impairing vision. Context distinguishes the landscape from the disease.",
+    "example": "The cataract thundered into the gorge below.",
+    "sentenceExplanation": "The large waterfall roared into the valley below.",
+    "synonyms": [
+      "waterfall",
+      "cascade",
+      "falls",
+      "opacity"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Geography, medicine, and eye health.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0292",
+    "word": "catechism",
+    "pronunciation": "/ˈkætəkɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A summary of religious doctrine in question-and-answer form.",
+    "bengaliMeaning": "প্রশ্নোত্তরে ধর্মীয় শিক্ষা",
+    "detailedExplanation": "A catechism is a manual of religious instruction, usually structured as questions and answers for teaching children or converts. The word can also mean a set of fixed beliefs.",
+    "example": "The children memorized the catechism before confirmation.",
+    "sentenceExplanation": "The children learned the question-and-answer religious lessons before confirmation.",
+    "synonyms": [
+      "doctrine",
+      "creed",
+      "instruction",
+      "manual"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Religious education and church history.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0293",
+    "word": "caterwaul",
+    "pronunciation": "/ˈkætərwɔːl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To make a loud, unpleasant wailing sound.",
+    "bengaliMeaning": "কর্কশ চিৎকার করা",
+    "detailedExplanation": "To caterwaul is to wail or screech harshly, like a cat in heat or a person making an ugly noise. The word is strongly critical of the sound.",
+    "example": "The cats caterwaul in the alley every night.",
+    "sentenceExplanation": "The cats make loud, unpleasant cries in the alley each night.",
+    "synonyms": [
+      "wail",
+      "screech",
+      "howl",
+      "shriek"
+    ],
+    "antonyms": [
+      "whisper"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Noise, cats, and harsh criticism of singing.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0294",
+    "word": "caviar",
+    "pronunciation": "/ˈkæviɑːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The salted roe of sturgeon, eaten as a luxury food.",
+    "bengaliMeaning": "স্টার্জন মাছের ডিম; ক্যাভিয়ার",
+    "detailedExplanation": "Caviar is salted fish roe, traditionally from sturgeon, served as an expensive delicacy. The word symbolizes luxury and refined taste.",
+    "example": "The guests were served caviar with toast.",
+    "sentenceExplanation": "The guests were given salted fish eggs with toast.",
+    "synonyms": [
+      "roe",
+      "delicacy",
+      "luxury"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Fine dining, luxury goods, and cuisine.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0295",
+    "word": "cavern",
+    "pronunciation": "/ˈkævərn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large cave or underground chamber.",
+    "bengaliMeaning": "বিশাল গুহা",
+    "detailedExplanation": "A cavern is a large, deep cave, often with dramatic rock formations. The word suggests vastness and darkness rather than a small shelter.",
+    "example": "The explorers entered a vast limestone cavern.",
+    "sentenceExplanation": "The explorers went into a huge cave of limestone.",
+    "synonyms": [
+      "cave",
+      "grotto",
+      "cavity",
+      "hollow"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, exploration, and dramatic settings.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0296",
+    "word": "cavity",
+    "pronunciation": "/ˈkævəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hollow space, especially a hole in a tooth.",
+    "bengaliMeaning": "গহ্বর; দাঁতের ক্ষয়ের গর্ত",
+    "detailedExplanation": "A cavity is an empty space within something, such as a body cavity or a decayed hole in a tooth. The dental sense is the most common in daily life.",
+    "example": "The dentist filled a cavity in her molar.",
+    "sentenceExplanation": "The dentist repaired a hole in her back tooth.",
+    "synonyms": [
+      "hollow",
+      "hole",
+      "cave",
+      "pit"
+    ],
+    "antonyms": [
+      "solid"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Dentistry, anatomy, and enclosed spaces.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0297",
+    "word": "celibate",
+    "pronunciation": "/ˈselɪbət/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Abstaining from sexual activity, often for religious reasons.",
+    "bengaliMeaning": "ব্রহ্মচারী; যৌনসংযমী",
+    "detailedExplanation": "Celibate describes a person who refrains from sexual relations, especially as a religious vow or personal choice. As a noun it means such a person.",
+    "example": "The monks live a celibate life in the monastery.",
+    "sentenceExplanation": "The monks live without sexual relationships in the monastery.",
+    "synonyms": [
+      "chaste",
+      "abstinent",
+      "pure",
+      "unmarried"
+    ],
+    "antonyms": [
+      "promiscuous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, vows, and personal lifestyle.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0298",
+    "word": "cemetery",
+    "pronunciation": "/ˈseməteri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place where dead people are buried.",
+    "bengaliMeaning": "কবরস্থান",
+    "detailedExplanation": "A cemetery is a burial ground, often landscaped and outside a church, containing graves or tombs. It is a neutral term, unlike the more literary 'graveyard'.",
+    "example": "They visited the cemetery on the anniversary.",
+    "sentenceExplanation": "They went to the burial ground on the anniversary.",
+    "synonyms": [
+      "graveyard",
+      "burial ground",
+      "necropolis",
+      "churchyard"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Funerals, memorials, and local history.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0299",
+    "word": "census",
+    "pronunciation": "/ˈsensəs/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An official count of a population.",
+    "bengaliMeaning": "জনগণনা",
+    "detailedExplanation": "A census is a systematic count of people, often recording age, occupation, and housing, used for planning and research. As a verb it means to conduct such a count.",
+    "example": "The census recorded a rise in the city's population.",
+    "sentenceExplanation": "The official count showed that more people lived in the city.",
+    "synonyms": [
+      "count",
+      "survey",
+      "enumeration",
+      "tally"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Government, demography, and statistics.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-c-0300",
+    "word": "centaur",
+    "pronunciation": "/ˈsentɔːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A mythical creature with a human upper body and horse lower body.",
+    "bengaliMeaning": "অশ্বমানব; সেন্টর",
+    "detailedExplanation": "A centaur is a creature of Greek mythology, combining a human torso with the body and legs of a horse. Centaurs often symbolize wildness and untamed nature.",
+    "example": "The painting shows a centaur drawing a bow.",
+    "sentenceExplanation": "The picture shows a half-human, half-horse creature shooting an arrow.",
+    "synonyms": [
+      "mythical creature",
+      "half-horse",
+      "beast"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Mythology, art, and fantasy literature.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

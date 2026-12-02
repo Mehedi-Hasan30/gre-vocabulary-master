@@ -1,0 +1,1115 @@
+{
+  "letter": "j",
+  "start": 16,
+  "out": "J2.json",
+  "entries": [
+    {
+      "w": "jabber",
+      "p": "/ˈdʒæbər/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To talk rapidly in a way that is hard to understand.",
+      "b": "দ্রুত ও অস্পষ্টভাবে কথা বলা",
+      "d": "To jabber is to speak quickly and excitedly, often without clear meaning. The word suggests noise and confusion rather than careful communication, and it can describe both people and animals.",
+      "e": "The excited children jabbered about the trip all morning.",
+      "se": "The excited children talked quickly and endlessly about the trip.",
+      "syn": [
+        "chatter",
+        "babble",
+        "prattle",
+        "gabble"
+      ],
+      "ant": [
+        "articulate",
+        "enunciate"
+      ],
+      "diff": "Intermediate",
+      "u": "Informal descriptions of fast, confused speech.",
+      "g": "Low",
+      "c": "Communication"
+    },
+    {
+      "w": "jagged",
+      "p": "/ˈdʒæɡɪd/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Having rough, sharp points along an edge.",
+      "b": "দন্তযুক্ত; অমসৃণ ও খোঁচা প্রান্তযুক্ত",
+      "d": "Jagged describes an edge or outline broken by sharp points, like a torn rock or a broken bottle. The word often suggests danger or harshness, and can describe lines on a graph as well as physical shapes.",
+      "e": "The climbers edged along a jagged ridge of rock.",
+      "se": "The climbers moved carefully along a sharp, uneven line of rock.",
+      "syn": [
+        "serrated",
+        "toothed",
+        "uneven",
+        "ragged"
+      ],
+      "ant": [
+        "smooth",
+        "even"
+      ],
+      "diff": "Intermediate",
+      "u": "Landscapes, broken objects, and sharp outlines.",
+      "g": "Medium",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "jamboree",
+      "p": "/ˌdʒæmbəˈriː/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A large, lively gathering or celebration.",
+      "b": "বড় উৎসব; আনন্দময় সমাবেশ",
+      "d": "A jamboree is a big, noisy get-together, originally a rally of scouts. It now describes any festive gathering with music, games, and crowds, and it carries a tone of cheerful excess.",
+      "e": "The town holds a summer jamboree with music and fireworks.",
+      "se": "The town hosts a big summer party with music and fireworks.",
+      "syn": [
+        "festival",
+        "rally",
+        "gathering",
+        "celebration"
+      ],
+      "ant": [
+        "quiet affair",
+        "private meeting"
+      ],
+      "diff": "Intermediate",
+      "u": "Festivals, community events, and youth rallies.",
+      "g": "Low",
+      "c": "Society & Politics"
+    },
+    {
+      "w": "jangle",
+      "p": "/ˈdʒæŋɡl/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To make a harsh ringing sound, or to upset the nerves.",
+      "b": "কর্কশ শব্দ করা; স্নায়ু বিরক্ত করা",
+      "d": "To jangle is to produce a discordant metallic noise, as keys or chains might. Figuratively, nerves can be jangled by stress, meaning they are left tense and irritated.",
+      "e": "The keys jangled loudly against the metal door.",
+      "se": "The keys made a harsh ringing noise against the metal door.",
+      "syn": [
+        "clatter",
+        "rattle",
+        "clank",
+        "jar"
+      ],
+      "ant": [
+        "hush",
+        "soothe"
+      ],
+      "diff": "Intermediate",
+      "u": "Sound description and descriptions of strained nerves.",
+      "g": "Medium",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "jarring",
+      "p": "/ˈdʒɑːrɪŋ/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Harsh, discordant, or strikingly out of place.",
+      "b": "কর্কশ; অসঙ্গত ও বিরক্তিকর",
+      "d": "Something jarring clashes with its surroundings, whether a sound, a colour, or a remark. The word implies an unpleasant shock to the senses or to expectations, and it is often used in criticism of style.",
+      "e": "The bright plastic chairs looked jarring in the old stone hall.",
+      "se": "The bright plastic chairs seemed badly out of place in the old stone hall.",
+      "syn": [
+        "discordant",
+        "harsh",
+        "incongruous",
+        "grating"
+      ],
+      "ant": [
+        "harmonious",
+        "soothing",
+        "fitting"
+      ],
+      "diff": "Advanced",
+      "u": "Art criticism, interior design, and descriptions of conflict.",
+      "g": "High",
+      "c": "Criticism & Judgment"
+    },
+    {
+      "w": "jaunty",
+      "p": "/ˈdʒɔːnti/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Cheerful, confident, and carefree in manner.",
+      "b": "প্রফুল্ল ও আত্মবিশ্বাসী; চটপটে",
+      "d": "A jaunty walk or hat suggests light-hearted confidence, almost a swagger. The word is usually approving but can hint at excessive casualness when seriousness is expected.",
+      "e": "He set off at a jaunty pace, whistling as he went.",
+      "se": "He started walking with a cheerful, confident step while whistling.",
+      "syn": [
+        "sprightly",
+        "chipper",
+        "buoyant",
+        "debonair"
+      ],
+      "ant": [
+        "dejected",
+        "glum",
+        "leaden"
+      ],
+      "diff": "Advanced",
+      "u": "Descriptions of bearing, style, and mood.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "jaw",
+      "p": "/dʒɔː/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "Either of the two bony parts forming the mouth, or to talk at length.",
+      "b": "চোয়াল; দীর্ঘ আলোচনা করা",
+      "d": "The jaw is the bone structure that holds the teeth. As a verb, to jaw means to talk on and on, often informally and without much purpose, especially in British usage.",
+      "e": "He clenched his jaw and said nothing.",
+      "se": "He tightened the bones around his mouth and stayed silent.",
+      "syn": [
+        "mandible",
+        "jawbone",
+        "muzzle"
+      ],
+      "ant": [],
+      "diff": "Beginner",
+      "u": "Anatomy, portraits, and informal talk about talking.",
+      "g": "Low",
+      "c": "Health & Body"
+    },
+    {
+      "w": "jeer",
+      "p": "/dʒɪər/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To shout mocking remarks at someone.",
+      "b": "উপহাস করা; ঠাট্টা করে বিরক্ত করা",
+      "d": "To jeer is to taunt openly, usually from a crowd. The word suggests hostility rather than gentle teasing, and it often appears in reports of sport, politics, and public speeches.",
+      "e": "The crowd began to jeer when the referee made the call.",
+      "se": "The crowd started shouting insults when the referee made the decision.",
+      "syn": [
+        "mock",
+        "taunt",
+        "scoff",
+        "deride"
+      ],
+      "ant": [
+        "cheer",
+        "applaud",
+        "praise"
+      ],
+      "diff": "Intermediate",
+      "u": "Sport, public speaking, and crowd behaviour.",
+      "g": "Medium",
+      "c": "Criticism & Judgment"
+    },
+    {
+      "w": "jejune",
+      "p": "/dʒɪˈdʒuːn/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Naive, dull, or lacking substance.",
+      "b": "শিশুসুলভ; নিরস ও নীরস",
+      "d": "Jejune describes ideas or writing that are immature and thin, offering no nourishment to the mind. It can also mean blandly dull, and it is a favourite term of dismissive literary criticism.",
+      "e": "The essay offered a jejune summary of a deeply complex debate.",
+      "se": "The essay gave a shallow and immature summary of a very complex debate.",
+      "syn": [
+        "insipid",
+        "puerile",
+        "bland",
+        "shallow"
+      ],
+      "ant": [
+        "profound",
+        "mature",
+        "substantial"
+      ],
+      "diff": "Advanced",
+      "u": "Literary criticism and reviews of weak argument.",
+      "g": "High",
+      "c": "Criticism & Judgment"
+    },
+    {
+      "w": "jeremiad",
+      "p": "/ˌdʒerɪˈmaɪəd/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A long, mournful complaint or lament.",
+      "b": "দীর্ঘ বিরক্তিমূলক অভিযোগ; বিলাপ",
+      "d": "A jeremiad is a prolonged lamentation, named after the prophet Jeremiah. It often criticises a society's decline in a sermon or editorial, and it can imply that the complaint is exaggerated.",
+      "e": "His column was a jeremiad about the decline of public manners.",
+      "se": "His article was a long, gloomy complaint about how public behaviour had worsened.",
+      "syn": [
+        "lament",
+        "diatribe",
+        "tirade",
+        "harangue"
+      ],
+      "ant": [
+        "paean",
+        "celebration"
+      ],
+      "diff": "Advanced",
+      "u": "Political commentary, sermons, and cultural criticism.",
+      "g": "High",
+      "c": "Criticism & Judgment"
+    },
+    {
+      "w": "jerk",
+      "p": "/dʒɜːrk/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To move with a sudden sharp motion.",
+      "b": "হঠাৎ ঝাঁকুনি দেওয়া",
+      "d": "To jerk is to pull or move abruptly, without smoothness. The noun names that sudden movement, and the word is common in descriptions of machinery, traffic, and startled reactions.",
+      "e": "The bus jerked forward as the driver released the brake.",
+      "se": "The bus moved forward with a sudden sharp motion when the brake was released.",
+      "syn": [
+        "jolt",
+        "twitch",
+        "yank",
+        "lurch"
+      ],
+      "ant": [
+        "glide",
+        "ease"
+      ],
+      "diff": "Beginner",
+      "u": "Transport, physical movement, and machinery.",
+      "g": "Low",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "jetsam",
+      "p": "/ˈdʒetsəm/",
+      "pos": [
+        "noun"
+      ],
+      "m": "Goods thrown from a ship to lighten it, or discarded things.",
+      "b": "জাহাজ থেকে ফেলা মাল; পরিত্যক্ত জিনিস",
+      "d": "Jetsam is cargo deliberately thrown overboard to save a vessel, distinct from flotsam, which floats after a wreck. Figuratively it means anything discarded or washed up by circumstance.",
+      "e": "The beach was littered with jetsam from the wrecked freighter.",
+      "se": "The shore was covered with goods thrown from the wrecked ship.",
+      "syn": [
+        "debris",
+        "flotsam",
+        "wreckage",
+        "refuse"
+      ],
+      "ant": [
+        "cargo",
+        "treasure"
+      ],
+      "diff": "Advanced",
+      "u": "Maritime law, beachcombing, and figurative refuse.",
+      "g": "Medium",
+      "c": "Nature & Science"
+    },
+    {
+      "w": "jibe",
+      "p": "/dʒaɪb/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To agree with something, or to make a mocking remark.",
+      "b": "মিলে যাওয়া; উপহাস করা",
+      "d": "In modern usage, to jibe means to be consistent with other facts or accounts. The word also carries an older sense of taunting, so context decides whether it means agreement or mockery.",
+      "e": "His story did not jibe with the timestamps on the video.",
+      "se": "His account did not match the times recorded on the video.",
+      "syn": [
+        "agree",
+        "match",
+        "correspond",
+        "taunt"
+      ],
+      "ant": [
+        "conflict",
+        "differ"
+      ],
+      "diff": "Advanced",
+      "u": "Reports of evidence, testimony, and informal mockery.",
+      "g": "Medium",
+      "c": "Argument & Logic"
+    },
+    {
+      "w": "jilt",
+      "p": "/dʒɪlt/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To reject or abandon a lover suddenly.",
+      "b": "প্রেমিককে হঠাৎ প্রত্যাখ্যান করা",
+      "d": "To jilt someone is to end a romantic relationship abruptly, especially near a wedding. The word carries a note of betrayal and leaves the rejected person humiliated.",
+      "e": "She jilted him two days before the wedding.",
+      "se": "She suddenly left him just two days before they were to marry.",
+      "syn": [
+        "abandon",
+        "reject",
+        "desert",
+        "ditch"
+      ],
+      "ant": [
+        "marry",
+        "commit"
+      ],
+      "diff": "Intermediate",
+      "u": "Romance, gossip, and literary plots.",
+      "g": "Low",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "jingle",
+      "p": "/ˈdʒɪŋɡl/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "A light ringing sound, or a catchy advertising tune.",
+      "b": "ঝুমঝুম শব্দ; বিজ্ঞাপনের সুর",
+      "d": "A jingle is a bright, repeating sound such as small bells make. In marketing it means a short, memorable tune, and as a verb it describes making that light ringing noise.",
+      "e": "The coins jingled in his pocket as he ran.",
+      "se": "The coins made a light ringing sound in his pocket as he ran.",
+      "syn": [
+        "tinkle",
+        "chime",
+        "clink",
+        "ditty"
+      ],
+      "ant": [
+        "silence",
+        "hush"
+      ],
+      "diff": "Beginner",
+      "u": "Sound, advertising, and everyday description.",
+      "g": "Low",
+      "c": "Literature & Arts"
+    },
+    {
+      "w": "jittery",
+      "p": "/ˈdʒɪtəri/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Nervous and unable to relax.",
+      "b": "চঞ্চল; উদ্বিগ্ন ও অস্থির",
+      "d": "Jittery describes a state of jumpy anxiety, as before an exam or after too much coffee. It suggests small, restless movements rather than deep fear.",
+      "e": "The candidates were jittery before the interview began.",
+      "se": "The candidates felt nervous and restless before the interview started.",
+      "syn": [
+        "nervous",
+        "edgy",
+        "twitchy",
+        "restless"
+      ],
+      "ant": [
+        "calm",
+        "composed",
+        "relaxed"
+      ],
+      "diff": "Intermediate",
+      "u": "Exams, performances, and physical anxiety.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "jockey",
+      "p": "/ˈdʒɒki/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "A rider in horse races, or to manoeuvre for advantage.",
+      "b": "ঘোড়দৌড়ের আরোহী; সুবিধার জন্য কৌশল করা",
+      "d": "A jockey rides racehorses professionally. As a verb, to jockey means to compete cleverly for position, as politicians jockey for influence before an election.",
+      "e": "Several advisers were jockeying for the leader's attention.",
+      "se": "Several advisers were competing cleverly for the leader's attention.",
+      "syn": [
+        "rider",
+        "manoeuvre",
+        "compete",
+        "position"
+      ],
+      "ant": [
+        "yield",
+        "concede"
+      ],
+      "diff": "Intermediate",
+      "u": "Horse racing and political or corporate rivalry.",
+      "g": "Medium",
+      "c": "Conflict & Power"
+    },
+    {
+      "w": "jocose",
+      "p": "/dʒəˈkəʊs/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Playful and given to joking.",
+      "b": "রসিক; ঠাট্টাপ্রবণ",
+      "d": "Jocose describes a humorous, joking manner, often in writing or speech that is slightly formal. It is close to jocular but can sound more deliberately witty.",
+      "e": "His jocose remarks lightened the mood of the meeting.",
+      "se": "His joking comments made the meeting less serious.",
+      "syn": [
+        "jocular",
+        "witty",
+        "facetious",
+        "merry"
+      ],
+      "ant": [
+        "solemn",
+        "serious",
+        "grave"
+      ],
+      "diff": "Advanced",
+      "u": "Formal description of humour and tone.",
+      "g": "Medium",
+      "c": "Behavior & Character"
+    },
+    {
+      "w": "jocund",
+      "p": "/ˈdʒɒkənd/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Cheerful and full of good spirits.",
+      "b": "আনন্দময়; প্রফুল্ল",
+      "d": "Jocund is a literary word for cheerful and lively. It often appears in poetry describing merry company, and it suggests open, uncomplicated happiness.",
+      "e": "The jocund crowd sang long into the night.",
+      "se": "The cheerful crowd kept singing late into the night.",
+      "syn": [
+        "merry",
+        "cheerful",
+        "blithe",
+        "mirthful"
+      ],
+      "ant": [
+        "mournful",
+        "sullen",
+        "gloomy"
+      ],
+      "diff": "Advanced",
+      "u": "Poetry and elevated descriptions of merriment.",
+      "g": "Low",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "jog",
+      "p": "/dʒɒɡ/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To run slowly for exercise, or to nudge something.",
+      "b": "ধীরে দৌড়ানো; হালকা ধাক্কা দেওয়া",
+      "d": "To jog is to run at an easy, steady pace, usually for fitness. The verb also means to nudge or to prod memory, as in jogging someone's recollection.",
+      "e": "She likes to jog along the river before breakfast.",
+      "se": "She enjoys running slowly beside the river before breakfast.",
+      "syn": [
+        "trot",
+        "run",
+        "nudge",
+        "prod"
+      ],
+      "ant": [
+        "sprint",
+        "halt"
+      ],
+      "diff": "Beginner",
+      "u": "Exercise, memory, and gentle physical contact.",
+      "g": "Low",
+      "c": "Health & Body"
+    },
+    {
+      "w": "jollity",
+      "p": "/ˈdʒɒləti/",
+      "pos": [
+        "noun"
+      ],
+      "m": "Lively cheerfulness and merry socialising.",
+      "b": "আনন্দময় উচ্ছ্বাস; হাসিখুশি মেজাজ",
+      "d": "Jollity is noisy, communal cheer, the mood of a party or festival. It is warmer and more social than private happiness, and it often implies eating, drinking, and laughter.",
+      "e": "The hall was filled with music and jollity.",
+      "se": "The hall was full of music and cheerful celebration.",
+      "syn": [
+        "merriment",
+        "conviviality",
+        "gaiety",
+        "mirth"
+      ],
+      "ant": [
+        "gloom",
+        "solemnity",
+        "misery"
+      ],
+      "diff": "Advanced",
+      "u": "Festive occasions and descriptions of group mood.",
+      "g": "Low",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "jostle",
+      "p": "/ˈdʒɒsl/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To push roughly against others in a crowd.",
+      "b": "ধাক্কাধাক্কি করা; ঠেলাঠেলি করা",
+      "d": "To jostle is to bump and shove while competing for space. Figuratively, ideas or companies jostle for attention, suggesting crowded and vigorous competition.",
+      "e": "Passengers jostled each other as the doors opened.",
+      "se": "Passengers pushed against one another when the doors opened.",
+      "syn": [
+        "shove",
+        "elbow",
+        "bump",
+        "press"
+      ],
+      "ant": [
+        "yield",
+        "stand aside"
+      ],
+      "diff": "Intermediate",
+      "u": "Crowds, transport, and competitive markets.",
+      "g": "Medium",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "joust",
+      "p": "/dʒaʊst/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To fight on horseback with lances, or to compete playfully.",
+      "b": "বর্শা নিয়ে অশ্বারোহী যুদ্ধ; প্রতিযোগিতা করা",
+      "d": "A joust was a medieval contest in which two riders charged at each other with lances. The word now describes any spirited verbal or political contest.",
+      "e": "The two senators jousted over the budget for an hour.",
+      "se": "The two senators argued competitively about the budget for an hour.",
+      "syn": [
+        "duel",
+        "contest",
+        "spar",
+        "tilt"
+      ],
+      "ant": [
+        "cooperate",
+        "agree"
+      ],
+      "diff": "Advanced",
+      "u": "Medieval history and figurative verbal contests.",
+      "g": "Low",
+      "c": "Conflict & Power"
+    },
+    {
+      "w": "jovial",
+      "p": "/ˈdʒəʊviəl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Cheerful, friendly, and good-humoured.",
+      "b": "হাসিখুশি ও বন্ধুত্বপূর্ণ",
+      "d": "A jovial person is warm and quick to laugh, making others feel at ease. The word descends from Jove and traditionally suggested a cheerful, generous temperament.",
+      "e": "The jovial host greeted every guest by name.",
+      "se": "The cheerful host welcomed each guest by name.",
+      "syn": [
+        "genial",
+        "merry",
+        "affable",
+        "convivial"
+      ],
+      "ant": [
+        "surly",
+        "morose",
+        "grumpy"
+      ],
+      "diff": "Intermediate",
+      "u": "Personality description and social atmosphere.",
+      "g": "Medium",
+      "c": "Behavior & Character"
+    },
+    {
+      "w": "jubilation",
+      "p": "/ˌdʒuːbɪˈleɪʃn/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A feeling or expression of great joy.",
+      "b": "মহানন্দ; উল্লাস",
+      "d": "Jubilation is loud, public rejoicing, often after a victory or release from hardship. It is stronger and more collective than simple happiness.",
+      "e": "There was jubilation in the streets after the verdict.",
+      "se": "People celebrated loudly in the streets after the decision was announced.",
+      "syn": [
+        "rejoicing",
+        "elation",
+        "exultation",
+        "celebration"
+      ],
+      "ant": [
+        "mourning",
+        "despair",
+        "gloom"
+      ],
+      "diff": "Intermediate",
+      "u": "Victories, verdicts, and public celebrations.",
+      "g": "Medium",
+      "c": "Attitude & Emotion"
+    },
+    {
+      "w": "jubilee",
+      "p": "/ˈdʒuːbɪliː/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A special anniversary celebrated with festivity.",
+      "b": "জয়ন্তী; বিশেষ বার্ষিকী উৎসব",
+      "d": "A jubilee marks a notable anniversary, such as fifty years of a reign or career. The word implies official celebration and public gratitude rather than a private party.",
+      "e": "The orchestra held a jubilee concert for its fiftieth year.",
+      "se": "The orchestra gave a celebration concert for its fiftieth anniversary.",
+      "syn": [
+        "anniversary",
+        "celebration",
+        "festival",
+        "commemoration"
+      ],
+      "ant": [
+        "ordinary day",
+        "mourning"
+      ],
+      "diff": "Intermediate",
+      "u": "Royal occasions, institutional anniversaries, and public events.",
+      "g": "Low",
+      "c": "Time & Order"
+    },
+    {
+      "w": "judder",
+      "p": "/ˈdʒʌdər/",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "m": "To shake with a violent, uneven motion.",
+      "b": "ঝাঁকুনি খাওয়া; কম্পিত হওয়া",
+      "d": "To judder is to vibrate roughly, as an old engine or a braking car does. The word is chiefly British and emphasises harsh, jerky shaking rather than gentle trembling.",
+      "e": "The lift juddered and stopped between floors.",
+      "se": "The lift shook violently and stopped between floors.",
+      "syn": [
+        "shake",
+        "vibrate",
+        "shudder",
+        "rattle"
+      ],
+      "ant": [
+        "glide",
+        "steady"
+      ],
+      "diff": "Advanced",
+      "u": "Machinery, vehicles, and structural vibration.",
+      "g": "Low",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "judgment",
+      "p": "/ˈdʒʌdʒmənt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The ability to form sensible opinions, or an official decision.",
+      "b": "বিচারশক্তি; রায়",
+      "d": "Judgment is the capacity to weigh evidence and reach a sound conclusion. It also names the formal ruling of a court, and losing it means acting foolishly under pressure.",
+      "e": "The crisis tested the judgment of every senior minister.",
+      "se": "The crisis put every senior minister's ability to decide wisely to the test.",
+      "syn": [
+        "discernment",
+        "wisdom",
+        "verdict",
+        "ruling"
+      ],
+      "ant": [
+        "folly",
+        "rashness"
+      ],
+      "diff": "Intermediate",
+      "u": "Law, management, and praise or blame for decisions.",
+      "g": "High",
+      "c": "Mind & Thought"
+    },
+    {
+      "w": "judicial",
+      "p": "/dʒuˈdɪʃl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Relating to courts, judges, or the administration of justice.",
+      "b": "বিচারিক; আদালত সম্পর্কিত",
+      "d": "Judicial describes anything belonging to the court system, such as judicial review or judicial independence. It is a neutral, technical word, unlike 'judicious', which praises good sense.",
+      "e": "The reform aimed to protect judicial independence.",
+      "se": "The reform tried to safeguard the courts' freedom from political control.",
+      "syn": [
+        "legal",
+        "juridical",
+        "court-related",
+        "forensic"
+      ],
+      "ant": [
+        "executive",
+        "legislative"
+      ],
+      "diff": "Intermediate",
+      "u": "Law, constitutional affairs, and court reporting.",
+      "g": "High",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "juggernaut",
+      "p": "/ˈdʒʌɡənɔːt/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A huge, powerful force that crushes everything in its path.",
+      "b": "প্রচণ্ড শক্তি; যাকে থামানো যায় না",
+      "d": "A juggernaut is an unstoppable institution or trend, such as a giant corporation or a military advance. The word suggests momentum that individuals cannot resist.",
+      "e": "The retail juggernaut crushed dozens of small shops.",
+      "se": "The giant retail company drove many small shops out of business.",
+      "syn": [
+        "behemoth",
+        "leviathan",
+        "colossus",
+        "powerhouse"
+      ],
+      "ant": [
+        "minnow",
+        "underdog"
+      ],
+      "diff": "Advanced",
+      "u": "Business, politics, and descriptions of overwhelming force.",
+      "g": "High",
+      "c": "Conflict & Power"
+    },
+    {
+      "w": "juggle",
+      "p": "/ˈdʒʌɡl/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To keep several objects in the air, or to manage many tasks at once.",
+      "b": "হাতের কৌশলে বল ছোড়া; একসঙ্গে বহু কাজ সামলানো",
+      "d": "To juggle is to toss and catch objects in sequence, and by extension to balance competing demands. The figurative sense often describes busy people managing work and family.",
+      "e": "She had to juggle three jobs while studying.",
+      "se": "She had to manage three jobs at the same time while studying.",
+      "syn": [
+        "balance",
+        "manipulate",
+        "handle",
+        "toss"
+      ],
+      "ant": [
+        "drop",
+        "neglect"
+      ],
+      "diff": "Intermediate",
+      "u": "Work-life balance, circus skills, and time management.",
+      "g": "Medium",
+      "c": "Economy & Work"
+    },
+    {
+      "w": "jumble",
+      "p": "/ˈdʒʌmbl/",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "m": "An untidy mixture, or to mix things confusedly.",
+      "b": "এলোমেলো মিশ্রণ; গুলিয়ে ফেলা",
+      "d": "A jumble is a disordered heap of mixed items, and to jumble is to mix them without order. The word often describes thoughts, clothes, or memories that are tangled together.",
+      "e": "The drawer was a jumble of old receipts and keys.",
+      "se": "The drawer was a messy mix of old receipts and keys.",
+      "syn": [
+        "muddle",
+        "medley",
+        "clutter",
+        "tangle"
+      ],
+      "ant": [
+        "order",
+        "arrangement"
+      ],
+      "diff": "Intermediate",
+      "u": "Household clutter, confused thinking, and mixed collections.",
+      "g": "Low",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "junction",
+      "p": "/ˈdʒʌŋkʃn/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A point where roads, railways, or lines meet.",
+      "b": "সংযোগস্থল; মিলনবিন্দু",
+      "d": "A junction is a place where routes or systems join, such as a railway junction or a road intersection. It can also mean a point of connection in a network or an argument.",
+      "e": "Turn left at the next junction and follow the signs.",
+      "se": "Turn left where the roads meet and follow the signs.",
+      "syn": [
+        "intersection",
+        "crossroads",
+        "joint",
+        "confluence"
+      ],
+      "ant": [
+        "dead end",
+        "separation"
+      ],
+      "diff": "Beginner",
+      "u": "Travel directions, transport, and physical connections.",
+      "g": "Low",
+      "c": "Change & Movement"
+    },
+    {
+      "w": "junta",
+      "p": "/ˈhʊntə/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A group, often military, that rules a country after seizing power.",
+      "b": "সামরিক জান্তা; ক্ষমতা দখলকারী গোষ্ঠী",
+      "d": "A junta is a small ruling clique, usually military, that takes power by force. The word is strongly negative and common in reporting on coups and authoritarian rule.",
+      "e": "The military junta banned public gatherings.",
+      "se": "The military rulers who seized power forbade public meetings.",
+      "syn": [
+        "cabal",
+        "clique",
+        "regime",
+        "oligarchy"
+      ],
+      "ant": [
+        "democracy",
+        "civilian government"
+      ],
+      "diff": "Advanced",
+      "u": "Coups, authoritarian regimes, and foreign affairs reporting.",
+      "g": "Medium",
+      "c": "Society & Politics"
+    },
+    {
+      "w": "juridical",
+      "p": "/dʒʊəˈrɪdɪkl/",
+      "pos": [
+        "adjective"
+      ],
+      "m": "Relating to law or the theory of law.",
+      "b": "আইনসংক্রান্ত; বিধিগত",
+      "d": "Juridical refers to legal systems and the principles behind them, especially in academic or international contexts. It is narrower than 'judicial', which concerns courts and judges.",
+      "e": "The dispute raised juridical questions about sovereignty.",
+      "se": "The disagreement raised legal questions about who held authority.",
+      "syn": [
+        "legal",
+        "statutory",
+        "jurisprudential",
+        "lawful"
+      ],
+      "ant": [
+        "illegal",
+        "unofficial"
+      ],
+      "diff": "Advanced",
+      "u": "Legal theory, international law, and formal documents.",
+      "g": "Medium",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "jurist",
+      "p": "/ˈdʒʊərɪst/",
+      "pos": [
+        "noun"
+      ],
+      "m": "An expert in law, especially a legal scholar.",
+      "b": "আইনবিদ; বিধিবিশারদ",
+      "d": "A jurist is a person with deep legal knowledge, often a judge or professor who writes about law. The word is more academic than 'lawyer' and implies authority in legal thought.",
+      "e": "The jurist argued that the statute was unconstitutional.",
+      "se": "The legal scholar argued that the law violated the constitution.",
+      "syn": [
+        "legal scholar",
+        "judge",
+        "lawyer",
+        "legist"
+      ],
+      "ant": [
+        "layperson",
+        "amateur"
+      ],
+      "diff": "Advanced",
+      "u": "Academia, courts, and legal commentary.",
+      "g": "Medium",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "jury",
+      "p": "/ˈdʒʊəri/",
+      "pos": [
+        "noun"
+      ],
+      "m": "A group of citizens who decide a case in court.",
+      "b": "জুরি; বিচারকদের প্যানেল",
+      "d": "A jury is a panel of ordinary people sworn to weigh evidence and reach a verdict. The word can also mean a panel judging a competition, and it implies collective rather than expert decision.",
+      "e": "The jury deliberated for two days before reaching a decision.",
+      "se": "The panel of citizens discussed the case for two days before deciding.",
+      "syn": [
+        "panel",
+        "tribunal",
+        "bench",
+        "committee"
+      ],
+      "ant": [],
+      "diff": "Beginner",
+      "u": "Trials, competitions, and civic duty.",
+      "g": "Medium",
+      "c": "Law & Justice"
+    },
+    {
+      "w": "just",
+      "p": "/dʒʌst/",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "m": "Fair and morally right, or only a moment ago.",
+      "b": "ন্যায্য; সদ্য",
+      "d": "As an adjective, just means fair and deserved. As an adverb, it means exactly, barely, or very recently, as in 'just arrived'. Context makes the difference clear.",
+      "e": "The judge sought a just settlement for both families.",
+      "se": "The judge looked for a fair agreement that treated both families rightly.",
+      "syn": [
+        "fair",
+        "righteous",
+        "equitable",
+        "exactly"
+      ],
+      "ant": [
+        "unfair",
+        "unjust"
+      ],
+      "diff": "Beginner",
+      "u": "Ethics, law, and everyday timing.",
+      "g": "Medium",
+      "c": "Morality & Ethics"
+    },
+    {
+      "w": "justify",
+      "p": "/ˈdʒʌstɪfaɪ/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To show or prove that something is reasonable or right.",
+      "b": "ন্যায্যতা প্রমাণ করা; সমর্থন দেওয়া",
+      "d": "To justify is to give reasons that defend an action or belief. It can also mean to adjust text so that both edges align, a technical sense in printing and design.",
+      "e": "Nothing can justify treating employees so badly.",
+      "se": "There is no good reason that could defend treating employees so badly.",
+      "syn": [
+        "defend",
+        "vindicate",
+        "warrant",
+        "excuse"
+      ],
+      "ant": [
+        "condemn",
+        "blame"
+      ],
+      "diff": "Intermediate",
+      "u": "Arguments, ethics, and document formatting.",
+      "g": "High",
+      "c": "Argument & Logic"
+    },
+    {
+      "w": "jut",
+      "p": "/dʒʌt/",
+      "pos": [
+        "verb"
+      ],
+      "m": "To stick out beyond a surface or edge.",
+      "b": "বাইরে বেরিয়ে থাকা",
+      "d": "To jut is to project outward sharply, as a cliff juts over the sea. The word usually describes landforms or angular objects and suggests a conspicuous protrusion.",
+      "e": "A narrow balcony juts from the side of the building.",
+      "se": "A narrow balcony sticks out from the side of the building.",
+      "syn": [
+        "protrude",
+        "project",
+        "bulge",
+        "extend"
+      ],
+      "ant": [
+        "recede",
+        "retract"
+      ],
+      "diff": "Intermediate",
+      "u": "Landscapes, architecture, and physical shapes.",
+      "g": "Medium",
+      "c": "Appearance & Quality"
+    },
+    {
+      "w": "juvenile",
+      "p": "/ˈdʒuːvənaɪl/",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "m": "Relating to young people, or immature in behaviour.",
+      "b": "কিশোরসুলভ; অপরিপক্ব",
+      "d": "Juvenile means belonging to youth, and in law it refers to a person below the age of adult responsibility. Used of behaviour, it criticises silliness or immaturity.",
+      "e": "The court treated the offence as a juvenile case.",
+      "se": "The court handled the crime as a matter involving a young person.",
+      "syn": [
+        "youthful",
+        "adolescent",
+        "childish",
+        "immature"
+      ],
+      "ant": [
+        "adult",
+        "mature"
+      ],
+      "diff": "Intermediate",
+      "u": "Law, education, and criticism of immature behaviour.",
+      "g": "Medium",
+      "c": "Society & Politics"
+    },
+    {
+      "w": "juxtaposition",
+      "p": "/ˌdʒʌkstəpəˈzɪʃn/",
+      "pos": [
+        "noun"
+      ],
+      "m": "The placing of two things side by side for contrast.",
+      "b": "পাশাপাশি স্থাপন; তুলনামূলক বিন্যাস",
+      "d": "Juxtaposition is the arrangement of two images or ideas close together so their differences stand out. It is a basic technique in art, film editing, and persuasive writing.",
+      "e": "The film's power comes from the juxtaposition of wealth and squalor.",
+      "se": "The film is powerful because it places great wealth right beside extreme poverty.",
+      "syn": [
+        "contrast",
+        "comparison",
+        "collocation",
+        "adjacency"
+      ],
+      "ant": [
+        "separation",
+        "isolation"
+      ],
+      "diff": "Advanced",
+      "u": "Art, film, and analytical writing.",
+      "g": "High",
+      "c": "Literature & Arts"
+    }
+  ]
+}

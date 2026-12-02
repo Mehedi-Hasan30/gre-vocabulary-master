@@ -1,0 +1,436 @@
+[
+  {
+    "id": "w-w-0086",
+    "word": "wealth",
+    "pronunciation": "/welθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large amount of money or valuable possessions.",
+    "bengaliMeaning": "সম্পদ; ধন",
+    "detailedExplanation": "Wealth is the accumulation of valuable resources, money, or property. It can also mean an abundance of something desirable, such as ideas or experience.",
+    "example": "The family's wealth came from shipping.",
+    "sentenceExplanation": "The family's great fortune came from the shipping business.",
+    "synonyms": [
+      "fortune",
+      "riches",
+      "affluence",
+      "abundance"
+    ],
+    "antonyms": [
+      "poverty",
+      "deprivation"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Economics, inheritance, and descriptions of abundance.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0087",
+    "word": "wean",
+    "pronunciation": "/wiːn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone gradually stop depending on something.",
+    "bengaliMeaning": "ধীরে ধীরে অভ্যাস ছাড়ানো; দুধ ছাড়ানো",
+    "detailedExplanation": "To wean is to accustom a baby or animal to food other than milk, or to gradually free someone from a habit or dependency. The process is always gradual.",
+    "example": "Farmers wean the calves in early autumn.",
+    "sentenceExplanation": "Farmers gradually stop feeding the young cattle on milk in early autumn.",
+    "synonyms": [
+      "detach",
+      "disengage",
+      "withdraw",
+      "separate"
+    ],
+    "antonyms": [
+      "accustom",
+      "addict"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Childcare, farming, and breaking habits.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0088",
+    "word": "weapon",
+    "pronunciation": "/ˈwepən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An object used to cause harm in fighting.",
+    "bengaliMeaning": "অস্ত্র",
+    "detailedExplanation": "A weapon is a tool or device designed to injure or defeat an opponent. The word can be figurative, as when information is called a weapon.",
+    "example": "The guards confiscated every weapon at the door.",
+    "sentenceExplanation": "The guards took away all the arms at the entrance.",
+    "synonyms": [
+      "arm",
+      "arms",
+      "gun",
+      "instrument"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Conflict, law, and figurative leverage.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0089",
+    "word": "wear",
+    "pronunciation": "/wer/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To have clothing on the body, or damage from use.",
+    "bengaliMeaning": "পরা; ক্ষয়",
+    "detailedExplanation": "To wear is to carry clothing or decoration on the body. As a noun it means clothing or the damage caused by continuous use.",
+    "example": "She decided to wear a blue coat to the interview.",
+    "sentenceExplanation": "She chose to have a blue coat on for the interview.",
+    "synonyms": [
+      "don",
+      "clothe",
+      "dress",
+      "erosion"
+    ],
+    "antonyms": [
+      "remove",
+      "undress"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Clothing, fashion, and mechanical damage.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0090",
+    "word": "wearisome",
+    "pronunciation": "/ˈwɪərisəm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing tiredness or boredom, especially over time.",
+    "bengaliMeaning": "ক্লান্তিকর; একঘেয়ে",
+    "detailedExplanation": "Wearisome describes something that exhausts patience through length or repetition. It is stronger and more formal than merely 'tiring'.",
+    "example": "The wearisome debate dragged on for hours.",
+    "sentenceExplanation": "The tiring discussion continued for hours without progress.",
+    "synonyms": [
+      "tedious",
+      "exhausting",
+      "monotonous",
+      "tiresome"
+    ],
+    "antonyms": [
+      "refreshing",
+      "engaging",
+      "brief"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Long meetings, repetitive tasks, and dull writing.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0091",
+    "word": "weather",
+    "pronunciation": "/ˈweðər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The state of the atmosphere, or to survive a difficult period.",
+    "bengaliMeaning": "আবহাওয়া; টিকে থাকা",
+    "detailedExplanation": "Weather is the condition of the air at a given time. As a verb it means to come through danger or criticism successfully.",
+    "example": "The company weathered the recession better than expected.",
+    "sentenceExplanation": "The company survived the economic downturn better than expected.",
+    "synonyms": [
+      "climate",
+      "conditions",
+      "survive",
+      "endure"
+    ],
+    "antonyms": [
+      "succumb",
+      "fail"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Meteorology, business, and surviving hardship.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0092",
+    "word": "weave",
+    "pronunciation": "/wiːv/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To make cloth by crossing threads, or to move in a winding way.",
+    "bengaliMeaning": "বোনা; আঁকাবাঁকা পথে চলা",
+    "detailedExplanation": "To weave is to form fabric from threads, or to move in and out around obstacles. Figuratively, it means to combine elements into a story.",
+    "example": "The driver weaved through the crowded market.",
+    "sentenceExplanation": "The driver moved in and out through the busy market.",
+    "synonyms": [
+      "interlace",
+      "braid",
+      "wind",
+      "thread"
+    ],
+    "antonyms": [
+      "unravel",
+      "separate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Textiles, driving, and storytelling.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0093",
+    "word": "web",
+    "pronunciation": "/web/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A network of fine threads, or a complex system of connections.",
+    "bengaliMeaning": "জাল; জটিল নেটওয়ার্ক",
+    "detailedExplanation": "A web is the silk network spun by a spider or any complex arrangement of links. It is also a common metaphor for the internet or a trap.",
+    "example": "A spider spun a web across the window.",
+    "sentenceExplanation": "A spider made a fine thread net across the window.",
+    "synonyms": [
+      "net",
+      "network",
+      "mesh",
+      "tangle"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Nature, technology, and complex systems.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0094",
+    "word": "wed",
+    "pronunciation": "/wed/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To marry, or to join two things closely.",
+    "bengaliMeaning": "বিবাহ করা; যুক্ত করা",
+    "detailedExplanation": "To wed is to marry or to unite two elements, often in a formal or literary tone. The figurative sense appears in phrases like 'wed technology to tradition'.",
+    "example": "They wed in a small village church.",
+    "sentenceExplanation": "They married in a little church in the village.",
+    "synonyms": [
+      "marry",
+      "unite",
+      "join",
+      "combine"
+    ],
+    "antonyms": [
+      "divorce",
+      "separate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Marriage, ceremonies, and figurative union.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0095",
+    "word": "wedge",
+    "pronunciation": "/wedʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A piece of material thick at one end and thin at the other, or to force apart.",
+    "bengaliMeaning": "কীলক; গোঁজা",
+    "detailedExplanation": "A wedge is a triangular tool used to split or secure things. As a verb it means to force something tightly into a narrow space.",
+    "example": "He drove a wedge into the log to split it.",
+    "sentenceExplanation": "He forced a triangular piece into the wood to break it apart.",
+    "synonyms": [
+      "chock",
+      "block",
+      "jam",
+      "force"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Carpentry, mechanics, and figurative division.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0096",
+    "word": "weed",
+    "pronunciation": "/wiːd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An unwanted plant, or to remove such plants.",
+    "bengaliMeaning": "আগাছা; আগাছা পরিষ্কার করা",
+    "detailedExplanation": "A weed is a plant growing where it is not wanted. As a verb it means to remove weeds from a garden or field.",
+    "example": "They spent the morning weeding the vegetable beds.",
+    "sentenceExplanation": "They spent the morning removing unwanted plants from the vegetable beds.",
+    "synonyms": [
+      "pest",
+      "undergrowth",
+      "clear",
+      "uproot"
+    ],
+    "antonyms": [
+      "crop",
+      "plant"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Gardening, farming, and unwanted growth.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0097",
+    "word": "weep",
+    "pronunciation": "/wiːp/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cry, usually with tears.",
+    "bengaliMeaning": "কাঁদা; অশ্রুপাত করা",
+    "detailedExplanation": "To weep is to shed tears in grief, pain, or strong emotion. It is more formal and literary than 'cry' and often suggests quiet sorrow.",
+    "example": "The mourners began to weep as the coffin passed.",
+    "sentenceExplanation": "The mourners started to cry as the coffin went by.",
+    "synonyms": [
+      "cry",
+      "sob",
+      "lament",
+      "mourn"
+    ],
+    "antonyms": [
+      "laugh",
+      "rejoice"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Grief, literature, and emotional scenes.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0098",
+    "word": "weigh",
+    "pronunciation": "/weɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To measure heaviness, or to consider something carefully.",
+    "bengaliMeaning": "ওজন করা; বিবেচনা করা",
+    "detailedExplanation": "To weigh is to find out how heavy something is, or to assess the merits of a choice. The figurative sense often appears in decisions and arguments.",
+    "example": "The nurse weighed the baby at the clinic.",
+    "sentenceExplanation": "The nurse measured how heavy the baby was at the clinic.",
+    "synonyms": [
+      "measure",
+      "assess",
+      "consider",
+      "evaluate"
+    ],
+    "antonyms": [
+      "ignore",
+      "dismiss"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, science, and decision making.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0099",
+    "word": "weight",
+    "pronunciation": "/weɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The heaviness of an object, or importance given to something.",
+    "bengaliMeaning": "ওজন; গুরুত্ব",
+    "detailedExplanation": "Weight is the measure of how heavy something is, or the influence and importance assigned to an idea. As a verb it means to hold something down.",
+    "example": "The weight of the evidence favored the defense.",
+    "sentenceExplanation": "The strength of the evidence supported the defense.",
+    "synonyms": [
+      "heaviness",
+      "mass",
+      "importance",
+      "burden"
+    ],
+    "antonyms": [
+      "lightness",
+      "triviality"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Physics, arguments, and emotional burden.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0100",
+    "word": "weird",
+    "pronunciation": "/wɪrd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strange or unusual in a way that is hard to explain.",
+    "bengaliMeaning": "অদ্ভুত; আজব",
+    "detailedExplanation": "Weird describes something that seems unnatural, eerie, or simply odd. It is informal but widely used for both unsettling and amusing strangeness.",
+    "example": "A weird noise came from the empty attic.",
+    "sentenceExplanation": "A strange sound came from the empty attic.",
+    "synonyms": [
+      "strange",
+      "odd",
+      "peculiar",
+      "eerie"
+    ],
+    "antonyms": [
+      "normal",
+      "ordinary",
+      "familiar"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday speech, mystery, and the supernatural.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

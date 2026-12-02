@@ -1,0 +1,574 @@
+[
+  {
+    "id": "w-a-0126",
+    "word": "abacus",
+    "pronunciation": "/ˈæbəkəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A frame with beads used for counting and arithmetic.",
+    "bengaliMeaning": "গণনার জন্য গুটিযুক্ত কাঠামো",
+    "detailedExplanation": "An abacus is a manual calculating tool with sliding beads on rods, used for centuries before written arithmetic. It remains common in some schools for teaching place value.",
+    "example": "The child learned to add on an abacus.",
+    "sentenceExplanation": "The child learned to count using a bead frame.",
+    "synonyms": [
+      "counting frame",
+      "calculator",
+      "device"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Mathematics education, history, and mental arithmetic.",
+    "greRelevance": "Low",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0127",
+    "word": "abashed",
+    "pronunciation": "/əˈbæʃt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Embarrassed or ashamed because of a mistake or exposure.",
+    "bengaliMeaning": "লজ্জিত ও বিব্রত",
+    "detailedExplanation": "Abashed describes the discomfort of being caught out or made to feel foolish. It is usually temporary and caused by a specific incident.",
+    "example": "He looked abashed when the teacher corrected him.",
+    "sentenceExplanation": "He seemed embarrassed when the teacher pointed out his error.",
+    "synonyms": [
+      "embarrassed",
+      "ashamed",
+      "sheepish",
+      "humiliated"
+    ],
+    "antonyms": [
+      "confident",
+      "unabashed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Social embarrassment and public mistakes.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0128",
+    "word": "abdicate",
+    "pronunciation": "/ˈæbdɪkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To give up a throne, office, or responsibility.",
+    "bengaliMeaning": "সিংহাসন বা দায়িত্ব ত্যাগ করা",
+    "detailedExplanation": "To abdicate is to renounce a position of power, especially a throne, formally and voluntarily. Figuratively, it means to shirk a duty or responsibility.",
+    "example": "The king chose to abdicate in favor of his son.",
+    "sentenceExplanation": "The king decided to give up the throne to his son.",
+    "synonyms": [
+      "renounce",
+      "relinquish",
+      "resign",
+      "surrender"
+    ],
+    "antonyms": [
+      "claim",
+      "assume",
+      "retain"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Monarchy, politics, and formal responsibility.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0129",
+    "word": "abduct",
+    "pronunciation": "/æbˈdʌkt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take someone away illegally by force or deception.",
+    "bengaliMeaning": "অপহরণ করা",
+    "detailedExplanation": "To abduct is to seize and carry off a person, often for ransom or coercion. It is a serious crime distinct from lawful custody or arrest.",
+    "example": "The gang planned to abduct the businessman.",
+    "sentenceExplanation": "The gang intended to seize the businessman and carry him away.",
+    "synonyms": [
+      "kidnap",
+      "seize",
+      "capture",
+      "snatch"
+    ],
+    "antonyms": [
+      "release",
+      "return"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime, policing, and security.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0130",
+    "word": "abet",
+    "pronunciation": "/əˈbet/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To encourage or assist someone in doing something wrong.",
+    "bengaliMeaning": "অপরাধে উৎসাহ বা সহায়তা করা",
+    "detailedExplanation": "To abet is to help or encourage an act, especially a crime, without necessarily carrying it out oneself. It appears in the legal phrase 'aid and abet'.",
+    "example": "He was accused of helping to abet the fraud.",
+    "sentenceExplanation": "He was charged with assisting the fraud.",
+    "synonyms": [
+      "assist",
+      "encourage",
+      "incite",
+      "support"
+    ],
+    "antonyms": [
+      "discourage",
+      "prevent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, crime, and moral responsibility.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0131",
+    "word": "abeyance",
+    "pronunciation": "/əˈbeɪəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A state of temporary suspension or inactivity.",
+    "bengaliMeaning": "স্থগিত অবস্থা",
+    "detailedExplanation": "In abeyance means suspended for the time being, with the expectation of later resumption. The word is formal and common in legal and administrative contexts.",
+    "example": "The project was held in abeyance until funding arrived.",
+    "sentenceExplanation": "The project was paused until money became available.",
+    "synonyms": [
+      "suspension",
+      "dormancy",
+      "pending",
+      "latency"
+    ],
+    "antonyms": [
+      "activity",
+      "resumption"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, administration, and postponed plans.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0132",
+    "word": "abiding",
+    "pronunciation": "/əˈbaɪdɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lasting for a long time and not changing.",
+    "bengaliMeaning": "স্থায়ী; দীর্ঘস্থায়ী",
+    "detailedExplanation": "Abiding describes a feeling, belief, or quality that endures, such as abiding love or an abiding interest. It suggests steady persistence rather than intensity.",
+    "example": "She has an abiding interest in ancient history.",
+    "sentenceExplanation": "She has a lasting interest in ancient history.",
+    "synonyms": [
+      "enduring",
+      "lasting",
+      "persistent",
+      "permanent"
+    ],
+    "antonyms": [
+      "fleeting",
+      "temporary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Emotions, beliefs, and long-term interests.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0133",
+    "word": "ablaze",
+    "pronunciation": "/əˈbleɪz/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Burning fiercely, or glowing with color or emotion.",
+    "bengaliMeaning": "জ্বলন্ত; আলোকিত",
+    "detailedExplanation": "Ablaze means on fire or shining brightly, and figuratively filled with strong emotion or activity. It often appears in dramatic description.",
+    "example": "The barn was ablaze before the fire crew arrived.",
+    "sentenceExplanation": "The barn was burning strongly before the firefighters came.",
+    "synonyms": [
+      "burning",
+      "flaming",
+      "glowing",
+      "alight"
+    ],
+    "antonyms": [
+      "extinguished",
+      "dark"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fire, vivid light, and emotional intensity.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0134",
+    "word": "ablution",
+    "pronunciation": "/əˈbluːʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of washing oneself, often as a religious ritual.",
+    "bengaliMeaning": "অঙ্গপ্রক্ষালন; ধর্মীয় স্নান",
+    "detailedExplanation": "Ablution is the washing of the body or parts of it, especially as a purification ritual in many religions. The word is formal and often plural.",
+    "example": "The worshippers performed their ablution before prayer.",
+    "sentenceExplanation": "The worshippers washed themselves before praying.",
+    "synonyms": [
+      "washing",
+      "cleansing",
+      "purification",
+      "bathing"
+    ],
+    "antonyms": [
+      "pollution"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, ritual purity, and formal description.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0135",
+    "word": "abnegate",
+    "pronunciation": "/ˈæbnɪɡeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To renounce or give up something, especially a right or pleasure.",
+    "bengaliMeaning": "ত্যাগ করা; অস্বীকার করা",
+    "detailedExplanation": "To abnegate is to reject or surrender something valuable, often for a principle or discipline. It implies deliberate self-denial rather than mere loss.",
+    "example": "The monk chose to abnegate worldly comforts.",
+    "sentenceExplanation": "The monk decided to give up ordinary comforts.",
+    "synonyms": [
+      "renounce",
+      "surrender",
+      "forgo",
+      "relinquish"
+    ],
+    "antonyms": [
+      "claim",
+      "indulge"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, philosophy, and self-denial.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0136",
+    "word": "abnormal",
+    "pronunciation": "/æbˈnɔːrməl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Different from what is usual or expected, often in a worrying way.",
+    "bengaliMeaning": "অস্বাভাবিক",
+    "detailedExplanation": "Abnormal describes something that deviates from the normal pattern, especially in medicine or behavior. It can be neutral or suggest a problem, depending on context.",
+    "example": "The scan showed an abnormal growth.",
+    "sentenceExplanation": "The scan revealed a growth that was not normal.",
+    "synonyms": [
+      "irregular",
+      "atypical",
+      "unusual",
+      "anomalous"
+    ],
+    "antonyms": [
+      "normal",
+      "typical",
+      "regular"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, statistics, and behavior.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0137",
+    "word": "abode",
+    "pronunciation": "/əˈboʊd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place where someone lives; a home.",
+    "bengaliMeaning": "বাসস্থান; আবাস",
+    "detailedExplanation": "Abode is a formal or literary word for a home or dwelling. It survives in legal phrases such as 'of no fixed abode'.",
+    "example": "They made their abode in a quiet coastal village.",
+    "sentenceExplanation": "They settled in a quiet village by the coast.",
+    "synonyms": [
+      "home",
+      "residence",
+      "dwelling",
+      "house"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing, law, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0138",
+    "word": "abolition",
+    "pronunciation": "/ˌæbəˈlɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The ending of a law, system, or practice.",
+    "bengaliMeaning": "বিলোপ; বাতিলকরণ",
+    "detailedExplanation": "Abolition is the formal cancellation of an institution or practice, most famously the ending of slavery. The word implies a deliberate legal or political act.",
+    "example": "The abolition of the tax was welcomed by traders.",
+    "sentenceExplanation": "The ending of the tax pleased business people.",
+    "synonyms": [
+      "elimination",
+      "repeal",
+      "cancellation",
+      "annulment"
+    ],
+    "antonyms": [
+      "establishment",
+      "introduction"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "History, law, and political reform.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0139",
+    "word": "aboriginal",
+    "pronunciation": "/ˌæbəˈrɪdʒənəl/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Belonging to the original inhabitants of a region.",
+    "bengaliMeaning": "আদিবাসী; মূল বাসিন্দা",
+    "detailedExplanation": "Aboriginal describes peoples, cultures, or species native to a land from the earliest times. Capitalized, it refers specifically to the Indigenous peoples of Australia.",
+    "example": "The museum preserves aboriginal art from the region.",
+    "sentenceExplanation": "The museum keeps the art of the area's first peoples.",
+    "synonyms": [
+      "indigenous",
+      "native",
+      "original",
+      "first"
+    ],
+    "antonyms": [
+      "settler",
+      "imported"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Anthropology, Indigenous cultures, and history.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0140",
+    "word": "abound",
+    "pronunciation": "/əˈbaʊnd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To exist in large numbers or amounts.",
+    "bengaliMeaning": "প্রচুর পরিমাণে থাকা",
+    "detailedExplanation": "To abound is to be plentiful or widespread, often followed by 'in' or 'with'. It suggests richness and abundance rather than mere presence.",
+    "example": "Wildflowers abound in the meadow each spring.",
+    "sentenceExplanation": "Many wildflowers grow in the meadow every spring.",
+    "synonyms": [
+      "teem",
+      "flourish",
+      "proliferate",
+      "swarm"
+    ],
+    "antonyms": [
+      "lack",
+      "scarce"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Nature, opportunities, and abundant resources.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0141",
+    "word": "abrasion",
+    "pronunciation": "/əˈbreɪʒən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Damage caused by scraping or rubbing, or a scraped area.",
+    "bengaliMeaning": "ঘষা লেগে ক্ষয় বা ঘা",
+    "detailedExplanation": "An abrasion is a superficial scrape or the process of wearing something down by friction. It is used in medicine for skin injuries and in geology for rock erosion.",
+    "example": "The fall left a painful abrasion on his knee.",
+    "sentenceExplanation": "The fall caused a scraped wound on his knee.",
+    "synonyms": [
+      "scrape",
+      "graze",
+      "wear",
+      "friction"
+    ],
+    "antonyms": [
+      "smoothness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, geology, and surface damage.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0142",
+    "word": "abreast",
+    "pronunciation": "/əˈbrest/",
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "englishMeaning": "Side by side, or informed about current developments.",
+    "bengaliMeaning": "পাশাপাশি; হালনাগাদ",
+    "detailedExplanation": "Abreast means positioned side by side, as in walking abreast, or keeping up with information, as in staying abreast of the news. The two senses are both common.",
+    "example": "The cyclists rode abreast along the quiet road.",
+    "sentenceExplanation": "The cyclists rode side by side along the quiet road.",
+    "synonyms": [
+      "alongside",
+      "level",
+      "informed",
+      "current"
+    ],
+    "antonyms": [
+      "behind",
+      "uninformed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Movement, teamwork, and keeping informed.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0143",
+    "word": "abscess",
+    "pronunciation": "/ˈæbses/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A painful collection of pus in the body.",
+    "bengaliMeaning": "পুঁজভরা ফোড়া",
+    "detailedExplanation": "An abscess is a localized infection that forms a swollen, pus-filled cavity, often needing drainage or antibiotics. It is a standard medical term.",
+    "example": "The dentist drained the abscess in his gum.",
+    "sentenceExplanation": "The dentist removed the pus from the swollen area in his gum.",
+    "synonyms": [
+      "boil",
+      "infection",
+      "swelling",
+      "sore"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, dentistry, and infection.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0144",
+    "word": "absence",
+    "pronunciation": "/ˈæbsəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The state of being away or not existing.",
+    "bengaliMeaning": "অনুপস্থিতি; অভাব",
+    "detailedExplanation": "Absence is the condition of being not present, or the lack of something. It can refer to a person missing from a place or a quality that is not there.",
+    "example": "His absence from the meeting was noticed.",
+    "sentenceExplanation": "People noticed that he was not at the meeting.",
+    "synonyms": [
+      "lack",
+      "nonattendance",
+      "omission",
+      "void"
+    ],
+    "antonyms": [
+      "presence",
+      "attendance"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Work, school, and descriptions of lack.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0145",
+    "word": "absolute",
+    "pronunciation": "/ˈæbsəluːt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Complete and total, or not limited by anything.",
+    "bengaliMeaning": "সম্পূর্ণ; নিরঙ্কুশ",
+    "detailedExplanation": "Absolute means total and unrestricted, as in absolute power or absolute certainty. In grammar it can describe a phrase independent of the main clause.",
+    "example": "The ruler demanded absolute obedience from his subjects.",
+    "sentenceExplanation": "The ruler demanded complete obedience from his people.",
+    "synonyms": [
+      "total",
+      "complete",
+      "unlimited",
+      "utter"
+    ],
+    "antonyms": [
+      "partial",
+      "limited",
+      "conditional"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Power, certainty, and grammar.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

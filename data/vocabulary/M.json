@@ -1,0 +1,2943 @@
+[
+  {
+    "id": "w-m-0001",
+    "word": "macabre",
+    "pronunciation": "/məˈkɑːbrə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Disturbing because it involves death or injury.",
+    "bengaliMeaning": "মৃত্যু ও ভয়াবহতা সম্পর্কিত; ভীতিকর",
+    "detailedExplanation": "Macabre describes art, humour, or events that dwell on death in a way that feels gruesome rather than merely sad. The word often appears in the phrase 'macabre curiosity'.",
+    "example": "The exhibition's macabre photographs of abandoned hospitals attracted huge crowds.",
+    "sentenceExplanation": "The show's unsettling pictures of old hospitals drew many visitors.",
+    "synonyms": [
+      "gruesome",
+      "ghastly",
+      "morbid",
+      "grisly"
+    ],
+    "antonyms": [
+      "wholesome",
+      "cheerful",
+      "pleasant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art criticism, horror writing, and reports of violent events.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0041",
+    "word": "macerate",
+    "pronunciation": "/ˈmæsəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To soften or break down something by soaking it in liquid for a long time.",
+    "bengaliMeaning": "তরলে ভিজিয়ে নরম করা বা গলে ফেলা",
+    "detailedExplanation": "Macerate is used mostly in cooking and chemistry, where solid material is left in liquid until it softens or releases flavour. Unlike a quick rinse, it implies a slow soak that changes the texture of the substance. The word can also describe tissue breaking down inside the body.",
+    "example": "She left the dried fruit to macerate in brandy overnight.",
+    "sentenceExplanation": "She soaked the dried fruit in brandy all night so that it would soften.",
+    "synonyms": [
+      "soak",
+      "steep",
+      "soften",
+      "infuse"
+    ],
+    "antonyms": [
+      "dry",
+      "harden"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Cooking, food writing, and scientific descriptions of soaking or breaking down material.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0002",
+    "word": "machination",
+    "pronunciation": "/ˌmæʃɪˈneɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A secret and cunning plot to gain power or harm others.",
+    "bengaliMeaning": "গোপন ষড়যন্ত্র; কূটকৌশল",
+    "detailedExplanation": "Machinations are the hidden manoeuvres of people seeking advantage, often in politics or business. The word is almost always plural and implies distrust of the plotters.",
+    "example": "The memoirs describe the machinations that brought down the government.",
+    "sentenceExplanation": "The book describes the secret plots that caused the government to fall.",
+    "synonyms": [
+      "scheming",
+      "intrigue",
+      "conspiracy",
+      "plotting"
+    ],
+    "antonyms": [
+      "candour",
+      "openness",
+      "honesty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political memoirs, journalism, and descriptions of intrigue.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0042",
+    "word": "maculate",
+    "pronunciation": "/ˈmækjələt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Marked with spots or stains; blemished.",
+    "bengaliMeaning": "দাগযুক্ত; কলঙ্কিত",
+    "detailedExplanation": "Maculate is a formal adjective for surfaces covered with spots or blemishes, and it is often used figuratively for reputations. It is far rarer than its negative, immaculate, which means spotless. Writers use it to suggest visible imperfections rather than moral guilt alone.",
+    "example": "The manuscript's maculate pages showed centuries of handling.",
+    "sentenceExplanation": "The old handwritten pages were covered with marks left by long use.",
+    "synonyms": [
+      "spotted",
+      "stained",
+      "blemished",
+      "blotchy"
+    ],
+    "antonyms": [
+      "spotless",
+      "immaculate",
+      "unblemished"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal description of stained surfaces, old documents, or tarnished reputations.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0043",
+    "word": "madcap",
+    "pronunciation": "/ˈmædkæp/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Wildly impulsive and amusingly reckless.",
+    "bengaliMeaning": "উদ্দাম ও হাস্যকরভাবে বেপরোয়া",
+    "detailedExplanation": "Madcap describes people or plans that are cheerfully reckless, with an emphasis on comic energy rather than real danger. A madcap scheme is foolish but entertaining, never sinister. The word suits fiction, reviews, and light journalism.",
+    "example": "Their madcap plan to cross the desert on mopeds somehow worked.",
+    "sentenceExplanation": "Their wildly foolish plan to cross the desert on small scooters surprisingly succeeded.",
+    "synonyms": [
+      "zany",
+      "reckless",
+      "impulsive",
+      "hare-brained"
+    ],
+    "antonyms": [
+      "cautious",
+      "sensible",
+      "sober"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal writing about playful, impulsive people, plans, or adventures.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0044",
+    "word": "magisterial",
+    "pronunciation": "/ˌmædʒɪˈstɪəriəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing great authority, as if commanding a court or a whole field of study.",
+    "bengaliMeaning": "প্রভুত্বপূর্ণ; কর্তৃত্বপূর্ণ",
+    "detailedExplanation": "Magisterial can praise a work of great scope and authority, or criticise a person who behaves in an overbearing, judge-like way. Context decides whether the tone is admiring or disapproving. It appears often in reviews of ambitious histories and biographies.",
+    "example": "Her magisterial history of the empire took twelve years to write.",
+    "sentenceExplanation": "Her authoritative and wide-ranging history of the empire took twelve years to complete.",
+    "synonyms": [
+      "authoritative",
+      "commanding",
+      "imposing",
+      "masterful"
+    ],
+    "antonyms": [
+      "humble",
+      "modest",
+      "submissive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reviews of ambitious scholarly works, and descriptions of a commanding or overbearing manner.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0003",
+    "word": "magnanimous",
+    "pronunciation": "/mæɡˈnænɪməs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Generous and forgiving, especially toward a rival.",
+    "bengaliMeaning": "মহানুভব; উদার ও ক্ষমাশীল",
+    "detailedExplanation": "A magnanimous winner praises the opponent or shares the credit. The word suggests greatness of spirit rather than mere politeness.",
+    "example": "The champion was magnanimous in victory and thanked the opposing team.",
+    "sentenceExplanation": "After winning, the champion generously praised the other side.",
+    "synonyms": [
+      "generous",
+      "noble",
+      "big-hearted",
+      "forgiving"
+    ],
+    "antonyms": [
+      "petty",
+      "vindictive",
+      "mean-spirited"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sport, politics, and praise for generous character.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0045",
+    "word": "magnate",
+    "pronunciation": "/ˈmæɡneɪt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A wealthy and powerful person in business or industry.",
+    "bengaliMeaning": "বড় ব্যবসায়ী বা শিল্পপতি",
+    "detailedExplanation": "A magnate is a tycoon whose wealth and influence dominate a particular industry, such as shipping or media. The word suggests established, often long-built power rather than a sudden newcomer. It is common in business journalism and historical writing.",
+    "example": "The shipping magnate owned half the docks along the coast.",
+    "sentenceExplanation": "The powerful shipping businessman owned most of the harbour facilities.",
+    "synonyms": [
+      "tycoon",
+      "mogul",
+      "industrialist",
+      "baron"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Business reporting and history, especially for powerful figures in one industry.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0046",
+    "word": "magnetism",
+    "pronunciation": "/ˈmæɡnətɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The power to attract and hold people's attention or affection.",
+    "bengaliMeaning": "ব্যক্তিত্বের আকর্ষণ; চুম্বকত্ব",
+    "detailedExplanation": "Beyond the physics of magnets, magnetism describes a personal charm that draws people in almost without effort. It suggests an effortless, sometimes physical pull rather than deliberate persuasion. Political and biographical writing use it for leaders and performers.",
+    "example": "The young singer's magnetism filled the hall before she sang a note.",
+    "sentenceExplanation": "The singer's powerful personal charm captured the audience before she began.",
+    "synonyms": [
+      "charm",
+      "allure",
+      "charisma",
+      "attraction"
+    ],
+    "antonyms": [
+      "repulsion",
+      "repellence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing charismatic performers and leaders, or the literal force of magnets.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0047",
+    "word": "magnify",
+    "pronunciation": "/ˈmæɡnɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something appear larger, or to increase its importance or intensity.",
+    "bengaliMeaning": "বিবর্ধিত করা; বড় করে দেখানো",
+    "detailedExplanation": "Magnify literally means to enlarge an image, as a lens does, and figuratively to exaggerate a problem or feeling. In argument, to magnify a flaw means to give it more weight than it deserves. The word is neutral in science and critical in everyday use.",
+    "example": "A single careless remark can magnify tensions inside a small team.",
+    "sentenceExplanation": "One careless comment can make tensions within a small team much worse.",
+    "synonyms": [
+      "enlarge",
+      "amplify",
+      "exaggerate",
+      "intensify"
+    ],
+    "antonyms": [
+      "reduce",
+      "minimize",
+      "shrink"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Scientific description of lenses, and figurative talk about exaggerating problems or feelings.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0004",
+    "word": "magnitude",
+    "pronunciation": "/ˈmæɡnɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The great size or importance of something.",
+    "bengaliMeaning": "বিশালতা; গুরুত্বের মাত্রা",
+    "detailedExplanation": "Magnitude can refer to physical size, numerical scale, or seriousness. Scientists speak of the magnitude of an earthquake; analysts speak of the magnitude of a crisis.",
+    "example": "Few people understood the magnitude of the change until years later.",
+    "sentenceExplanation": "Only much later did people realise how large and important the change was.",
+    "synonyms": [
+      "scale",
+      "extent",
+      "size",
+      "importance"
+    ],
+    "antonyms": [
+      "smallness",
+      "triviality",
+      "insignificance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, economics, and formal analysis of scale.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0048",
+    "word": "mainstay",
+    "pronunciation": "/ˈmeɪnsteɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or thing that provides essential support for something.",
+    "bengaliMeaning": "মূল ভরসা; প্রধান অবলম্বন",
+    "detailedExplanation": "A mainstay is the dependable element that keeps an organisation, family, or system steady. It implies long-term reliability rather than brilliance. Newspapers often call a senior employee, or a key industry, the mainstay of a local economy.",
+    "example": "Tourism remains the mainstay of the island's small economy.",
+    "sentenceExplanation": "Tourism is still the essential support of the island's economy.",
+    "synonyms": [
+      "pillar",
+      "backbone",
+      "anchor",
+      "support"
+    ],
+    "antonyms": [
+      "burden",
+      "liability"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing dependable people, industries, or institutions that hold something together.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0049",
+    "word": "majestic",
+    "pronunciation": "/məˈdʒestɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Impressive and dignified in size, beauty, or manner.",
+    "bengaliMeaning": "মহিমান্বিত; রাজকীয়",
+    "detailedExplanation": "Majestic praises something that inspires awe through scale or bearing, such as mountains, buildings, or a stately animal. It carries a tone of respect and wonder rather than fear. The word is common in travel writing and nature description.",
+    "example": "The majestic peaks turned pink in the last light of evening.",
+    "sentenceExplanation": "The grand and beautiful mountain tops glowed pink at sunset.",
+    "synonyms": [
+      "grand",
+      "imposing",
+      "stately",
+      "magnificent"
+    ],
+    "antonyms": [
+      "humble",
+      "ordinary",
+      "modest"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel writing, nature description, and praise for grand buildings or ceremonies.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0050",
+    "word": "maladjusted",
+    "pronunciation": "/ˌmæləˈdʒʌstɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unable to cope with normal social or emotional demands.",
+    "bengaliMeaning": "সামাজিকভাবে খাপ খাওয়াতে অক্ষম",
+    "detailedExplanation": "Maladjusted describes a person, often a child or adolescent, who struggles to fit into ordinary social expectations. The term comes from psychology and can sound clinical or judgmental. Modern writing prefers it in professional contexts rather than as a casual insult.",
+    "example": "The novel follows a maladjusted teenager who cannot settle at any school.",
+    "sentenceExplanation": "The story is about a troubled teenager who fails to adjust to any school.",
+    "synonyms": [
+      "troubled",
+      "unstable",
+      "alienated",
+      "unadapted"
+    ],
+    "antonyms": [
+      "well-adjusted",
+      "balanced",
+      "stable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Psychology, education, and social commentary about people who struggle to fit in.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0005",
+    "word": "maladroit",
+    "pronunciation": "/ˌmæləˈdrɔɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Clumsy and inept in handling situations or people.",
+    "bengaliMeaning": "অদক্ষ; আনাড়ি",
+    "detailedExplanation": "A maladroit remark or action is tactless and badly judged. The word is stronger than 'awkward' because it suggests a failure of skill, not just nerves.",
+    "example": "His maladroit handling of the complaint turned a small problem into a scandal.",
+    "sentenceExplanation": "He dealt with the complaint so clumsily that it became a major public issue.",
+    "synonyms": [
+      "clumsy",
+      "inept",
+      "tactless",
+      "bungling"
+    ],
+    "antonyms": [
+      "adroit",
+      "skilful",
+      "tactful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of diplomacy, management, and social handling.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0006",
+    "word": "malady",
+    "pronunciation": "/ˈmælədi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A disease or a serious problem in a system.",
+    "bengaliMeaning": "রোগ; সামাজিক বা প্রাতিষ্ঠানিক ব্যাধি",
+    "detailedExplanation": "Malady is a formal word for illness and is often used figuratively for deep-seated problems in institutions or societies. It implies something that needs treatment, not just a quick fix.",
+    "example": "The report diagnosed the malaise as a malady of poor management rather than funding.",
+    "sentenceExplanation": "The report concluded that the organisation's real illness was bad management, not a lack of money.",
+    "synonyms": [
+      "ailment",
+      "disease",
+      "affliction",
+      "disorder"
+    ],
+    "antonyms": [
+      "health",
+      "wellness",
+      "remedy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, social commentary, and institutional analysis.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0007",
+    "word": "malaise",
+    "pronunciation": "/məˈleɪz/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A general feeling of unease or dissatisfaction.",
+    "bengaliMeaning": "অস্বস্তি; সাধারণ অসন্তোষের ভাব",
+    "detailedExplanation": "Malaise can be physical, a vague sense of illness, or social, a widespread mood of unease. It is often used to describe a country or institution that has lost confidence.",
+    "example": "An economic malaise settled over the region after the factories closed.",
+    "sentenceExplanation": "After the factories shut, the region felt a broad sense of unease and decline.",
+    "synonyms": [
+      "unease",
+      "disquiet",
+      "restlessness",
+      "dissatisfaction"
+    ],
+    "antonyms": [
+      "well-being",
+      "confidence",
+      "vigour"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Economics, sociology, and descriptions of public mood.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0051",
+    "word": "malapropism",
+    "pronunciation": "/ˈmæləprɒpɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A comic misuse of a word that sounds similar to the intended one.",
+    "bengaliMeaning": "শব্দের হাস্যকর ভুল প্রয়োগ",
+    "detailedExplanation": "A malapropism happens when a speaker swaps a word for a similar-sounding one, producing an absurd meaning, as in calling someone insipid when insightful was meant. The error is unintentional and usually reveals a shaky vocabulary. The term comes from a character in an eighteenth-century play.",
+    "example": "Calling the professor insipid instead of insightful was a classic malapropism.",
+    "sentenceExplanation": "Using a similar-sounding but wrong word made the compliment sound absurd.",
+    "synonyms": [
+      "catachresis",
+      "verbal blunder",
+      "word error"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Language commentary, comedy, and discussion of verbal errors in speech or writing.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0052",
+    "word": "malcontent",
+    "pronunciation": "/ˈmælkəntent/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who is persistently dissatisfied with the existing order.",
+    "bengaliMeaning": "অসন্তুষ্ট ব্যক্তি; বিদ্রোহী মনের লোক",
+    "detailedExplanation": "A malcontent is not merely unhappy but habitually resentful of authority or current conditions. The word often appears in political history for restless figures who stir up trouble. As an adjective it describes the same sulking dissatisfaction.",
+    "example": "The ruler dismissed every critic as a malcontent who wanted power.",
+    "sentenceExplanation": "The ruler labelled all his critics as dissatisfied people hungry for power.",
+    "synonyms": [
+      "dissenter",
+      "complainer",
+      "agitator",
+      "grumbler"
+    ],
+    "antonyms": [
+      "supporter",
+      "loyalist",
+      "contented person"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political writing and descriptions of people who constantly resent authority.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0053",
+    "word": "malediction",
+    "pronunciation": "/ˌmælɪˈdɪkʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A curse, or the act of uttering one.",
+    "bengaliMeaning": "অভিশাপ; শাপ",
+    "detailedExplanation": "Malediction is the formal word for a spoken curse, often with a literary or biblical flavour. It is the direct opposite of benediction, a blessing. Modern use is mostly figurative, for bitter denunciations rather than magical curses.",
+    "example": "The old woman's malediction followed the villagers for generations in local legend.",
+    "sentenceExplanation": "In local stories, the old woman's curse affected the villagers for many years.",
+    "synonyms": [
+      "curse",
+      "imprecation",
+      "hex",
+      "damnation"
+    ],
+    "antonyms": [
+      "blessing",
+      "benediction"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, folklore, and formal writing about curses or bitter denunciation.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0054",
+    "word": "malefactor",
+    "pronunciation": "/ˈmælɪfæktə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who commits a crime or does deliberate harm.",
+    "bengaliMeaning": "অপরাধী; কুকর্মকারী",
+    "detailedExplanation": "Malefactor is a formal, slightly old-fashioned term for a wrongdoer, often used in legal or journalistic writing for someone guilty of serious harm. It contrasts with benefactor, a person who does good. The word implies moral blame, not just legal guilt.",
+    "example": "The court ordered the malefactor to repay every family he had cheated.",
+    "sentenceExplanation": "The court told the wrongdoer to return the money he had taken from the families.",
+    "synonyms": [
+      "wrongdoer",
+      "offender",
+      "culprit",
+      "criminal"
+    ],
+    "antonyms": [
+      "benefactor",
+      "philanthropist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal legal reporting and moral commentary on people who cause harm.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0055",
+    "word": "maleficent",
+    "pronunciation": "/məˈlefɪsnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing harm or evil, especially in a magical or literary way.",
+    "bengaliMeaning": "অনিষ্টকারী; অশুভ",
+    "detailedExplanation": "Maleficent describes a force or figure that actively works evil, and it survives mainly in fantasy and fairy-tale language. It is stronger and more theatrical than harmful. The word shares a root with malevolent but stresses the harm done rather than the ill will felt.",
+    "example": "The maleficent queen cast a spell over the entire kingdom.",
+    "sentenceExplanation": "The evil queen used magic to harm everyone in the kingdom.",
+    "synonyms": [
+      "evil",
+      "harmful",
+      "sinister",
+      "baleful"
+    ],
+    "antonyms": [
+      "benevolent",
+      "beneficent",
+      "benign"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fantasy fiction, folklore, and dramatic descriptions of harmful forces.",
+    "greRelevance": "Low",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0056",
+    "word": "malevolence",
+    "pronunciation": "/məˈlevələns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The settled wish to do harm to others.",
+    "bengaliMeaning": "অন্যের ক্ষতি করার ইচ্ছা; দ্বেষ",
+    "detailedExplanation": "Malevolence is deep-seated ill will, a settled desire that others should suffer. It is more intense and lasting than momentary anger, and it often appears in descriptions of villains or oppressive systems. The adjective form is malevolent.",
+    "example": "There was real malevolence in the way he spoke about his former partner.",
+    "sentenceExplanation": "He spoke about his former partner with a genuine wish to cause harm.",
+    "synonyms": [
+      "malice",
+      "spite",
+      "ill will",
+      "venom"
+    ],
+    "antonyms": [
+      "benevolence",
+      "goodwill",
+      "kindness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and moral description of enduring hatred or the desire to harm.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0008",
+    "word": "malevolent",
+    "pronunciation": "/məˈlevələnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Wishing harm to others; evil in intention.",
+    "bengaliMeaning": "অন্যের ক্ষতি কামনা করে এমন; দুষ্টবুদ্ধিসম্পন্ন",
+    "detailedExplanation": "Malevolent describes a deliberate desire to do harm, whether in a person, a stare, or a force. It is the opposite of benevolent.",
+    "example": "The film's villain is malevolent rather than merely ambitious.",
+    "sentenceExplanation": "The villain in the film wants to hurt people, not just gain power.",
+    "synonyms": [
+      "malicious",
+      "spiteful",
+      "hostile",
+      "evil"
+    ],
+    "antonyms": [
+      "benevolent",
+      "kind",
+      "well-meaning"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, moral description, and analysis of motive.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0009",
+    "word": "malfeasance",
+    "pronunciation": "/ˌmælˈfiːzns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Wrongdoing by a public official or person in authority.",
+    "bengaliMeaning": "ক্ষমতাবানের অসদাচরণ; কর্তব্যে অবৈধ কাজ",
+    "detailedExplanation": "Malfeasance is a legal term for the commission of an unlawful act in office, distinct from nonfeasance, which is failing to act. It appears in investigations and impeachment proceedings.",
+    "example": "The inquiry found evidence of malfeasance in the award of the contract.",
+    "sentenceExplanation": "The investigation found that officials had acted illegally when giving out the contract.",
+    "synonyms": [
+      "misconduct",
+      "wrongdoing",
+      "corruption",
+      "impropriety"
+    ],
+    "antonyms": [
+      "integrity",
+      "probity",
+      "uprightness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, public administration, and corruption reporting.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0010",
+    "word": "malicious",
+    "pronunciation": "/məˈlɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Intending to harm or upset someone.",
+    "bengaliMeaning": "বিদ্বেষপরায়ণ; ক্ষতিকর উদ্দেশ্যপ্রণোদিত",
+    "detailedExplanation": "A malicious act is deliberately harmful, whether it is a rumour, a hack, or a lie. The word stresses intent, unlike 'harmful', which can describe accidental damage.",
+    "example": "The court treated the false accusation as a malicious attack on her reputation.",
+    "sentenceExplanation": "The court saw the untrue claim as a deliberate attempt to damage her good name.",
+    "synonyms": [
+      "spiteful",
+      "malevolent",
+      "vindictive",
+      "hostile"
+    ],
+    "antonyms": [
+      "kind",
+      "benign",
+      "well-intentioned"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, online behaviour, and moral condemnation.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0057",
+    "word": "malign",
+    "pronunciation": "/məˈlaɪn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To speak about someone in a harmful and untrue way.",
+    "bengaliMeaning": "কুৎসা রটানো; অপবাদ দেওয়া",
+    "detailedExplanation": "To malign someone is to damage their reputation with false or unfair claims, usually in public. It is stronger than criticise because it implies dishonesty and intended harm. As an adjective, malign means actively evil, as in a malign influence.",
+    "example": "Anonymous posts tried to malign the doctor's reputation without any evidence.",
+    "sentenceExplanation": "Unnamed writers tried to damage the doctor's good name with baseless claims.",
+    "synonyms": [
+      "slander",
+      "defame",
+      "vilify",
+      "disparage"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "exalt"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Public disputes, journalism, and formal accusations of reputation damage.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0058",
+    "word": "malignant",
+    "pronunciation": "/məˈlɪɡnənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Growing uncontrollably and likely to cause serious harm, especially of a tumour.",
+    "bengaliMeaning": "মারাত্মক; ক্যান্সারজনিত",
+    "detailedExplanation": "In medicine, malignant describes a tumour that invades tissue and spreads, as opposed to a benign growth. Outside medicine it describes harmful forces or attitudes that spread and resist cure. The word is graver than dangerous and often carries a sense of inevitability.",
+    "example": "The biopsy showed that the growth was malignant and needed immediate treatment.",
+    "sentenceExplanation": "The tissue test revealed a cancerous growth that required urgent care.",
+    "synonyms": [
+      "cancerous",
+      "invasive",
+      "deadly",
+      "virulent"
+    ],
+    "antonyms": [
+      "benign",
+      "harmless",
+      "noncancerous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medical reporting and figurative description of spreading, destructive harm.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0059",
+    "word": "malinger",
+    "pronunciation": "/məˈlɪŋɡə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To pretend to be ill in order to avoid work or duty.",
+    "bengaliMeaning": "অসুস্থতার ভান করা; ফাঁকি দেওয়া",
+    "detailedExplanation": "Malinger points to a deliberate, sustained pretence of illness, usually to escape obligations. It is a disapproving word used in workplaces, schools, and military contexts. A single sick day is not malingering; the term suggests a pattern of evasion.",
+    "example": "His supervisor suspected he was malingering to avoid the night shift.",
+    "sentenceExplanation": "The boss thought he was faking illness to escape working at night.",
+    "synonyms": [
+      "shirk",
+      "fake illness",
+      "goldbrick",
+      "slack"
+    ],
+    "antonyms": [
+      "persevere",
+      "work diligently"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Workplace complaints, military discipline, and discussion of suspected fakery.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0011",
+    "word": "malleable",
+    "pronunciation": "/ˈmæliəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Easily shaped or influenced.",
+    "bengaliMeaning": "নমনীয়; সহজে প্রভাবিত বা আকার দেওয়া যায় এমন",
+    "detailedExplanation": "Metals are malleable when they can be hammered into shape, and people are malleable when their opinions are easily changed. The word can be neutral in materials science and critical in politics.",
+    "example": "Young voters are not as malleable as the advertisements assume.",
+    "sentenceExplanation": "Young voters do not change their views as easily as the ads suggest.",
+    "synonyms": [
+      "pliable",
+      "flexible",
+      "impressionable",
+      "ductile"
+    ],
+    "antonyms": [
+      "rigid",
+      "inflexible",
+      "resistant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Materials science, psychology, and political analysis.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0060",
+    "word": "malnutrition",
+    "pronunciation": "/ˌmælnjuːˈtrɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Poor health caused by an inadequate or unbalanced diet.",
+    "bengaliMeaning": "অপুষ্টি",
+    "detailedExplanation": "Malnutrition covers both undernourishment and diets lacking essential nutrients, so it is not simply hunger. Public-health writing uses it for populations and children affected by poverty or conflict. The word describes a medical condition, not the passing feeling of being hungry.",
+    "example": "Aid agencies warned that malnutrition was rising among children in the camp.",
+    "sentenceExplanation": "Charity groups warned that poor nutrition was increasing among children in the camp.",
+    "synonyms": [
+      "undernourishment",
+      "poor nutrition",
+      "dietary deficiency"
+    ],
+    "antonyms": [
+      "nourishment",
+      "good nutrition"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Public health, humanitarian reporting, and medical discussion of diet-related illness.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0061",
+    "word": "malodorous",
+    "pronunciation": "/ˌmælˈəʊdərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Smelling very unpleasant.",
+    "bengaliMeaning": "দুর্গন্ধযুক্ত",
+    "detailedExplanation": "Malodorous is a formal way to say something stinks, often used for chemical waste, drains, or spoiled food. It is more clinical and polite than stinking. The word can also describe a reputation that seems morally foul.",
+    "example": "The malodorous runoff from the factory turned the stream grey.",
+    "sentenceExplanation": "The foul-smelling waste water from the factory made the stream grey.",
+    "synonyms": [
+      "stinking",
+      "foul-smelling",
+      "putrid",
+      "noisome"
+    ],
+    "antonyms": [
+      "fragrant",
+      "aromatic",
+      "sweet-smelling"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Environmental reports, sanitation, and formal descriptions of bad smells.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0062",
+    "word": "maltreat",
+    "pronunciation": "/ˌmælˈtriːt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To treat a person or animal cruelly or roughly.",
+    "bengaliMeaning": "নিষ্ঠুরভাবে ব্যবহার করা; নির্যাতন করা",
+    "detailedExplanation": "Maltreat is a formal verb for repeated cruelty or neglect, especially toward those in one's care. It is common in legal and child-protection language. Unlike a single act of rudeness, it suggests a pattern of abusive treatment.",
+    "example": "The inspectors found that workers had been maltreated for years.",
+    "sentenceExplanation": "The inspectors discovered that workers had suffered cruel treatment for years.",
+    "synonyms": [
+      "abuse",
+      "mistreat",
+      "ill-treat",
+      "harm"
+    ],
+    "antonyms": [
+      "protect",
+      "cherish",
+      "care for"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legal, humanitarian, and animal-welfare writing about cruelty or neglect.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0063",
+    "word": "mammoth",
+    "pronunciation": "/ˈmæməθ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely large or demanding, like the extinct elephant.",
+    "bengaliMeaning": "বিশাল; প্রকাণ্ড",
+    "detailedExplanation": "As an adjective, mammoth describes projects, tasks, or sums that feel enormous and difficult. It comes from the huge extinct elephant and carries a slightly informal, journalistic tone. It is stronger than big but less technical than colossal.",
+    "example": "Cleaning the flooded warehouse was a mammoth task for the small team.",
+    "sentenceExplanation": "Clearing the flooded building was an enormous job for the small group.",
+    "synonyms": [
+      "enormous",
+      "colossal",
+      "huge",
+      "gigantic"
+    ],
+    "antonyms": [
+      "tiny",
+      "small",
+      "modest"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Journalism and everyday description of very large tasks, costs, or projects.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0064",
+    "word": "manacle",
+    "pronunciation": "/ˈmænəkl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A metal ring or chain fastened around the wrist or ankle.",
+    "bengaliMeaning": "হাতকড়া; শৃঙ্খল",
+    "detailedExplanation": "Manacles are restraints, usually a pair joined by a chain, used to hold prisoners. The word often appears in historical and figurative writing about oppression. As a verb it means to restrain someone in this way.",
+    "example": "The prisoner's manacles clanked against the stone floor as he walked.",
+    "sentenceExplanation": "The chains on the prisoner's wrists made a metallic sound on the stone floor.",
+    "synonyms": [
+      "shackles",
+      "handcuffs",
+      "irons",
+      "fetters"
+    ],
+    "antonyms": [
+      "freedom",
+      "liberation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Historical accounts of imprisonment and figurative writing about restraint.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0065",
+    "word": "mandarin",
+    "pronunciation": "/ˈmændərɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A powerful senior official, especially one appointed for expertise rather than elected.",
+    "bengaliMeaning": "উচ্চপদস্থ আমলা",
+    "detailedExplanation": "In modern political writing, a mandarin is a senior civil servant who wields quiet influence behind elected leaders. The term comes from imperial Chinese officials and carries a hint of aloof expertise. It is often used with mild irony about bureaucracy.",
+    "example": "The reform was quietly blocked by a senior mandarin at the treasury.",
+    "sentenceExplanation": "A powerful senior official at the finance ministry quietly stopped the reform.",
+    "synonyms": [
+      "bureaucrat",
+      "official",
+      "civil servant",
+      "functionary"
+    ],
+    "antonyms": [
+      "outsider",
+      "amateur"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political journalism and commentary on senior civil servants and bureaucracy.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0012",
+    "word": "mandate",
+    "pronunciation": "/ˈmændeɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An official authority or instruction to act.",
+    "bengaliMeaning": "আদেশ; জনগণের প্রদত্ত ক্ষমতা",
+    "detailedExplanation": "A government claims a mandate when voters have endorsed its programme, and a court can mandate a change. The word implies authority that others are expected to accept.",
+    "example": "The election gave the new mayor a clear mandate to reform transport.",
+    "sentenceExplanation": "The election result gave the mayor strong public authority to change the transport system.",
+    "synonyms": [
+      "authority",
+      "instruction",
+      "directive",
+      "commission"
+    ],
+    "antonyms": [
+      "prohibition",
+      "veto",
+      "refusal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, law, and organisational authority.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0066",
+    "word": "mania",
+    "pronunciation": "/ˈmeɪniə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An extreme enthusiasm, or a mental state of wild excitement.",
+    "bengaliMeaning": "উন্মাদনা; প্রবল আসক্তি",
+    "detailedExplanation": "Mania can mean a harmless craze, like a fashion mania, or a clinical state of elevated, uncontrolled energy. Tone and context separate the two. In psychiatry it is a serious symptom, while in journalism it usually means a passing public obsession.",
+    "example": "The city's mania for cycling produced new lanes almost overnight.",
+    "sentenceExplanation": "The city's intense enthusiasm for cycling led to new lanes very quickly.",
+    "synonyms": [
+      "craze",
+      "frenzy",
+      "obsession",
+      "fad"
+    ],
+    "antonyms": [
+      "indifference",
+      "calm",
+      "apathy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reporting on public crazes, and clinical description of extreme mental excitement.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0067",
+    "word": "maniacal",
+    "pronunciation": "/məˈnaɪəkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Wildly excited or frenzied, often in a frightening way.",
+    "bengaliMeaning": "উন্মাদপ্রায়; পাগলাটে",
+    "detailedExplanation": "Maniacal describes laughter, energy, or behaviour that seems beyond control and slightly sinister. It is stronger and darker than enthusiastic. Fiction and journalism use it for villains, crowds, and obsessive pursuit.",
+    "example": "A maniacal laugh echoed from the laboratory in the old film.",
+    "sentenceExplanation": "A wild, frightening laugh came from the laboratory in the old movie.",
+    "synonyms": [
+      "frenzied",
+      "crazed",
+      "hysterical",
+      "demented"
+    ],
+    "antonyms": [
+      "calm",
+      "sane",
+      "composed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Fiction, film reviews, and dramatic description of uncontrolled or sinister energy.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0013",
+    "word": "manifest",
+    "pronunciation": "/ˈmænɪfest/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Clear and obvious; to show or display something.",
+    "bengaliMeaning": "স্পষ্ট; প্রকাশ করা",
+    "detailedExplanation": "Something manifest is plainly visible or evident. As a verb, to manifest is to make something appear or to demonstrate a quality through action.",
+    "example": "The tension was manifest in the silence that followed his question.",
+    "sentenceExplanation": "Everyone could tell there was tension because nobody spoke after he asked.",
+    "synonyms": [
+      "evident",
+      "obvious",
+      "apparent",
+      "display"
+    ],
+    "antonyms": [
+      "hidden",
+      "concealed",
+      "latent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal writing, psychology, and descriptions of evidence.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0068",
+    "word": "manifesto",
+    "pronunciation": "/ˌmænɪˈfestəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A public statement of aims and beliefs, often political.",
+    "bengaliMeaning": "ইশতেহার; ঘোষণাপত্র",
+    "detailedExplanation": "A manifesto sets out a group's principles and promises, usually before an election or at the launch of a movement. It is written to persuade and to be quoted. The word can also describe an artist's declaration of method.",
+    "example": "The party's manifesto promised cleaner rivers and cheaper housing.",
+    "sentenceExplanation": "The party's public statement of aims promised cleaner rivers and lower housing costs.",
+    "synonyms": [
+      "declaration",
+      "platform",
+      "proclamation",
+      "statement"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, art movements, and any public declaration of principles or intentions.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0014",
+    "word": "manifold",
+    "pronunciation": "/ˈmænɪfəʊld/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Many and varied in kind.",
+    "bengaliMeaning": "বহুবিধ; নানা রকম",
+    "detailedExplanation": "Manifold problems or benefits are numerous and of different types. The word is formal and often used to emphasise complexity rather than simple quantity.",
+    "example": "The scheme brought manifold benefits to the isolated village.",
+    "sentenceExplanation": "The project helped the remote village in many different ways.",
+    "synonyms": [
+      "numerous",
+      "varied",
+      "multiple",
+      "diverse"
+    ],
+    "antonyms": [
+      "single",
+      "uniform",
+      "few"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal reports, policy writing, and academic prose.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0015",
+    "word": "manipulate",
+    "pronunciation": "/məˈnɪpjuleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To control or influence someone or something skilfully, often unfairly.",
+    "bengaliMeaning": "নিয়ন্ত্রণ করা; কৌশলে প্রভাবিত করা",
+    "detailedExplanation": "To manipulate is to handle something with skill, but in personal and political contexts it implies covert control for selfish ends. The word is neutral in surgery and critical in relationships.",
+    "example": "The report showed how the company manipulated prices to squeeze competitors.",
+    "sentenceExplanation": "The report revealed that the company secretly controlled prices to harm rivals.",
+    "synonyms": [
+      "control",
+      "exploit",
+      "influence",
+      "engineer"
+    ],
+    "antonyms": [
+      "liberate",
+      "empower",
+      "leave alone"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, psychology, markets, and personal relationships.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0069",
+    "word": "mannerism",
+    "pronunciation": "/ˈmænərɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A habitual gesture or way of speaking peculiar to one person.",
+    "bengaliMeaning": "বিশিষ্ট ভঙ্গি; অভ্যাসগত অঙ্গভঙ্গি",
+    "detailedExplanation": "A mannerism is a small, repeated habit of expression, such as tapping a pen or drawling a phrase. It is usually neutral, sometimes charming, and only becomes irritating when exaggerated. In art history, Mannerism names a stylised period, but the common sense is personal habit.",
+    "example": "His habit of adjusting his glasses before speaking became a familiar mannerism.",
+    "sentenceExplanation": "His repeated gesture of fixing his glasses before talking became a well-known personal habit.",
+    "synonyms": [
+      "quirk",
+      "habit",
+      "idiosyncrasy",
+      "affectation"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing personal habits in speech or gesture, and stylistic discussion in art.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0016",
+    "word": "mar",
+    "pronunciation": "/mɑː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To spoil or damage something that was good.",
+    "bengaliMeaning": "নষ্ট করা; কলুষিত করা",
+    "detailedExplanation": "To mar is to impair the appearance or quality of something, often slightly but noticeably. A single rude remark can mar an otherwise pleasant evening.",
+    "example": "The dispute over seating marred an otherwise successful conference.",
+    "sentenceExplanation": "An argument about where people sat spoiled an event that had gone well.",
+    "synonyms": [
+      "spoil",
+      "blemish",
+      "damage",
+      "tarnish"
+    ],
+    "antonyms": [
+      "enhance",
+      "improve",
+      "perfect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of events, surfaces, and reputations.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0070",
+    "word": "maraud",
+    "pronunciation": "/məˈrɔːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To roam in search of things to steal or people to attack.",
+    "bengaliMeaning": "লুণ্ঠন করতে ঘোরা; হানা দেওয়া",
+    "detailedExplanation": "Maraud describes groups moving through an area to raid and plunder, often in wartime or lawless conditions. It implies motion plus predation, unlike a single burglary. The noun marauder is common in history and fantasy writing.",
+    "example": "Bands of soldiers marauded through the villages after the front collapsed.",
+    "sentenceExplanation": "Groups of soldiers roamed the villages, stealing and attacking after the battle line broke.",
+    "synonyms": [
+      "plunder",
+      "pillage",
+      "raid",
+      "loot"
+    ],
+    "antonyms": [
+      "protect",
+      "guard"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, reports of lawlessness, and fantasy writing about raiders.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0071",
+    "word": "marginal",
+    "pronunciation": "/ˈmɑːdʒɪnl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Small and not important enough to matter much.",
+    "bengaliMeaning": "প্রান্তিক; নগণ্য",
+    "detailedExplanation": "Marginal describes effects or differences that are slight, often barely worth noting. In economics it refers to the extra unit at the edge of a decision, which is a technical sense. Everyday use stresses insignificance.",
+    "example": "The new policy brought only a marginal improvement in waiting times.",
+    "sentenceExplanation": "The new policy produced only a very small improvement in waiting times.",
+    "synonyms": [
+      "slight",
+      "negligible",
+      "minor",
+      "insignificant"
+    ],
+    "antonyms": [
+      "substantial",
+      "significant",
+      "major"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Economics, statistics, and everyday discussion of small or unimportant changes.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0072",
+    "word": "marital",
+    "pronunciation": "/ˈmærɪtl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to marriage or the relationship between spouses.",
+    "bengaliMeaning": "বৈবাহিক; দাম্পত্য",
+    "detailedExplanation": "Marital is a neutral adjective for anything connected to marriage, from legal status to disputes. It appears in legal, medical, and social writing. It does not imply happiness or trouble on its own; the surrounding words do that.",
+    "example": "The survey asked about marital status but not about income.",
+    "sentenceExplanation": "The questionnaire asked whether people were married but did not ask about earnings.",
+    "synonyms": [
+      "matrimonial",
+      "conjugal",
+      "wedded",
+      "spousal"
+    ],
+    "antonyms": [
+      "single",
+      "unmarried"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Legal forms, social research, and counselling contexts involving marriage.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0073",
+    "word": "maritime",
+    "pronunciation": "/ˈmærɪtaɪm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Connected with the sea, shipping, or navigation.",
+    "bengaliMeaning": "সামুদ্রিক; নৌ-সংক্রান্ত",
+    "detailedExplanation": "Maritime refers to activities and law connected with the sea, especially trade, defence, and exploration. It is a formal word found in policy and historical writing. It does not usually describe the sea's natural features, for which marine is preferred.",
+    "example": "The country's maritime trade collapsed during the blockade.",
+    "sentenceExplanation": "The nation's sea-based commerce fell apart during the blockade.",
+    "synonyms": [
+      "naval",
+      "nautical",
+      "marine",
+      "seafaring"
+    ],
+    "antonyms": [
+      "inland",
+      "terrestrial"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Policy, history, and law relating to shipping, navies, and sea trade.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0074",
+    "word": "marked",
+    "pronunciation": "/mɑːkt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very noticeable and clearly defined.",
+    "bengaliMeaning": "স্পষ্ট; লক্ষণীয়",
+    "detailedExplanation": "Marked describes a change or difference strong enough to be obvious at once. It often appears in phrases like a marked improvement or a marked contrast. The word is neutral and slightly formal, common in reports and reviews.",
+    "example": "There was a marked difference between the two candidates' answers.",
+    "sentenceExplanation": "The difference between the two candidates' replies was very clear.",
+    "synonyms": [
+      "noticeable",
+      "pronounced",
+      "distinct",
+      "conspicuous"
+    ],
+    "antonyms": [
+      "slight",
+      "faint",
+      "imperceptible"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reports and reviews describing clear changes, contrasts, or improvements.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0075",
+    "word": "marshal",
+    "pronunciation": "/ˈmɑːʃl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To arrange people or resources in an orderly way for a purpose.",
+    "bengaliMeaning": "সংগঠিত করা; সাজিয়ে আনা",
+    "detailedExplanation": "To marshal is to gather and organise forces, facts, or arguments so they can be used effectively. It suggests deliberate control rather than mere collection. The word is common in political and legal writing, as in marshalling evidence.",
+    "example": "The lawyer marshalled three witnesses and a stack of old records.",
+    "sentenceExplanation": "The lawyer organised three witnesses and many documents for the case.",
+    "synonyms": [
+      "assemble",
+      "organise",
+      "arrange",
+      "deploy"
+    ],
+    "antonyms": [
+      "scatter",
+      "disperse",
+      "disorganise"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legal argument, politics, and planning, especially when organising evidence or resources.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0076",
+    "word": "martial",
+    "pronunciation": "/ˈmɑːʃl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to war or the armed forces.",
+    "bengaliMeaning": "যুদ্ধসংক্রান্ত; সামরিক",
+    "detailedExplanation": "Martial describes military matters or a stern, soldierly quality. It appears in fixed phrases such as martial law and martial arts. It is easy to confuse with marshal, which is a person or a verb, so the spelling matters.",
+    "example": "The government imposed martial law after the protests spread.",
+    "sentenceExplanation": "The government brought in army rule after the protests grew wider.",
+    "synonyms": [
+      "military",
+      "warlike",
+      "soldierly",
+      "combative"
+    ],
+    "antonyms": [
+      "civilian",
+      "peaceful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, law, and history, especially in the phrase martial law.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0077",
+    "word": "martyr",
+    "pronunciation": "/ˈmɑːtə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who suffers or dies for a belief or cause.",
+    "bengaliMeaning": "শহীদ; আত্মত্যাগী ব্যক্তি",
+    "detailedExplanation": "A martyr accepts serious suffering or death rather than abandon a faith or principle. The word carries admiration but can be used cynically about self-pitying sacrifice. It appears in religious history and political rhetoric.",
+    "example": "The protester was remembered as a martyr for press freedom.",
+    "sentenceExplanation": "The protester was honoured for giving his life for the freedom of the press.",
+    "synonyms": [
+      "sufferer",
+      "victim",
+      "hero"
+    ],
+    "antonyms": [
+      "traitor",
+      "apostate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Religious history, political rhetoric, and discussion of sacrifice for a cause.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0078",
+    "word": "marvelous",
+    "pronunciation": "/ˈmɑːvələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely good, surprising, or wonderful.",
+    "bengaliMeaning": "বিস্ময়কর; চমৎকার",
+    "detailedExplanation": "Marvelous expresses delight and wonder, often at something impressive or fortunate. It is warmer and more personal than excellent. British spelling doubles the l, while American spelling uses only one.",
+    "example": "The choir gave a marvelous performance despite the broken piano.",
+    "sentenceExplanation": "The choir performed wonderfully even though the piano was damaged.",
+    "synonyms": [
+      "wonderful",
+      "splendid",
+      "astonishing",
+      "superb"
+    ],
+    "antonyms": [
+      "ordinary",
+      "dreadful",
+      "unremarkable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Everyday praise for impressive events, performances, or good fortune.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0079",
+    "word": "masochism",
+    "pronunciation": "/ˈmæsəkɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Enjoyment of one's own pain or humiliation.",
+    "bengaliMeaning": "নিজের যন্ত্রণা ভোগ করার প্রবণতা",
+    "detailedExplanation": "Masochism can describe a clinical sexual preference or, loosely, a habit of seeking humiliation and suffering. The looser use is common in criticism and self-mocking humour. It is a strong word and should be used with care.",
+    "example": "Reading every hostile review of his own book looked like pure masochism.",
+    "sentenceExplanation": "Reading all the unfriendly reviews of his book seemed like a desire to suffer.",
+    "synonyms": [
+      "self-punishment",
+      "self-torment",
+      "self-abasement"
+    ],
+    "antonyms": [
+      "sadism",
+      "self-care"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Psychology and informal commentary on people who seem to seek pain or humiliation.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0080",
+    "word": "masterful",
+    "pronunciation": "/ˈmɑːstəfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing great skill and control.",
+    "bengaliMeaning": "অত্যন্ত দক্ষ; নিপুণ",
+    "detailedExplanation": "Masterful praises technique that is confident and complete, as in a masterful performance. Some writers use it for domineering behaviour, but the skill sense is far more common. It differs from masterly, which only means skilful.",
+    "example": "Her masterful handling of the crisis impressed even her critics.",
+    "sentenceExplanation": "Her highly skilled management of the crisis won praise even from opponents.",
+    "synonyms": [
+      "skilful",
+      "virtuoso",
+      "accomplished",
+      "expert"
+    ],
+    "antonyms": [
+      "clumsy",
+      "inept",
+      "amateurish"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reviews and reports praising exceptional skill in performance, writing, or leadership.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0081",
+    "word": "matchless",
+    "pronunciation": "/ˈmætʃləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "So good that nothing can be compared with it.",
+    "bengaliMeaning": "অতুলনীয়; তুলনাহীন",
+    "detailedExplanation": "Matchless means without an equal, and it is usually praise for beauty, skill, or quality. It is a grander, more literary word than unmatched. Because it is absolute, it works best in enthusiastic description rather than neutral reporting.",
+    "example": "The valley is famous for its matchless autumn colours.",
+    "sentenceExplanation": "The valley is known for autumn colours that have no equal.",
+    "synonyms": [
+      "unparalleled",
+      "incomparable",
+      "unsurpassed",
+      "peerless"
+    ],
+    "antonyms": [
+      "ordinary",
+      "inferior",
+      "comparable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and promotional description of beauty, quality, or skill without equal.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0082",
+    "word": "maternal",
+    "pronunciation": "/məˈtɜːnl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to a mother, or showing a mother's protective care.",
+    "bengaliMeaning": "মাতৃসংক্রান্ত; মাতৃসুলভ",
+    "detailedExplanation": "Maternal refers to mothers by biology or manner, and it often suggests warmth and protectiveness. In medical writing it describes pregnancy and childbirth. The word can also name the mother's side of a family.",
+    "example": "Her maternal grandmother taught her to cook when she was small.",
+    "sentenceExplanation": "Her mother's mother taught her cooking when she was young.",
+    "synonyms": [
+      "motherly",
+      "nurturing",
+      "protective"
+    ],
+    "antonyms": [
+      "paternal",
+      "fatherly"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Family description, medicine, and talk about motherly care or ancestry.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0083",
+    "word": "matriarch",
+    "pronunciation": "/ˈmeɪtriɑːk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A woman who heads a family, tribe, or group.",
+    "bengaliMeaning": "গোষ্ঠীর প্রধান নারী; মাতৃপ্রধান",
+    "detailedExplanation": "A matriarch holds authority through age, lineage, or force of personality, often in a family or clan. The word can be respectful or slightly comic, depending on tone. It pairs with patriarch, the male equivalent.",
+    "example": "The family matriarch still decides who sits where at dinner.",
+    "sentenceExplanation": "The elderly woman who leads the family still chooses the seating at meals.",
+    "synonyms": [
+      "mother figure",
+      "clan head",
+      "dowager",
+      "ruler"
+    ],
+    "antonyms": [
+      "patriarch"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Family history, anthropology, and descriptions of powerful older women.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0084",
+    "word": "matriculate",
+    "pronunciation": "/məˈtrɪkjuleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To enrol formally as a student at a college or university.",
+    "bengaliMeaning": "বিশ্ববিদ্যালয়ে ভর্তি হওয়া",
+    "detailedExplanation": "Matriculate is the formal verb for being admitted and registered as a student, especially at a university. It focuses on the act of enrolment rather than on attending classes. The related noun is matriculation.",
+    "example": "She matriculated at the university a year after leaving school.",
+    "sentenceExplanation": "She officially enrolled at the university one year after finishing school.",
+    "synonyms": [
+      "enrol",
+      "register",
+      "sign up",
+      "join"
+    ],
+    "antonyms": [
+      "withdraw",
+      "drop out"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "University administration, academic history, and formal education writing.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0085",
+    "word": "matrix",
+    "pronunciation": "/ˈmeɪtrɪks/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A system or structure in which something develops or is arranged.",
+    "bengaliMeaning": "কাঠামো; ম্যাট্রিক্স",
+    "detailedExplanation": "A matrix is a framework that holds parts in relation to one another, from a grid of numbers to the social setting where an idea grows. It suggests an underlying pattern rather than a simple list. The word is common in science, mathematics, and sociology.",
+    "example": "The report describes poverty as part of a wider social matrix.",
+    "sentenceExplanation": "The report treats poverty as one element of a larger social structure.",
+    "synonyms": [
+      "framework",
+      "structure",
+      "grid",
+      "network"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Mathematics, science, and social analysis describing an underlying structure.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0086",
+    "word": "maudlin",
+    "pronunciation": "/ˈmɔːdlɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Tearfully sentimental in a weak or silly way.",
+    "bengaliMeaning": "অতিরিক্ত ভাবপ্রবণ; কান্নাকাটি করা",
+    "detailedExplanation": "Maudlin describes sentimentality that spills into self-pity, often after drinking or in bad films. It is a critical word, implying that emotion is excessive and poorly controlled. It is stronger and more dismissive than sentimental.",
+    "example": "The speech turned maudlin as he listed every friend he had lost.",
+    "sentenceExplanation": "The speech became tearfully over-sentimental as he named all his lost friends.",
+    "synonyms": [
+      "sentimental",
+      "weepy",
+      "mawkish",
+      "sappy"
+    ],
+    "antonyms": [
+      "unsentimental",
+      "restrained",
+      "stoic"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of films, speeches, or writing that is excessively and weakly emotional.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0087",
+    "word": "maul",
+    "pronunciation": "/mɔːl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To attack and injure someone with teeth or claws, or to handle roughly.",
+    "bengaliMeaning": "নখর বা দাঁতে আক্রমণ করা; রুক্ষভাবে হাতড়ানো",
+    "detailedExplanation": "Maul is used for violent animal attacks and, less formally, for rough handling that damages something. A critic can maul a performance, meaning to tear it apart. The word conveys force and mess rather than clean injury.",
+    "example": "The bear mauled the tent before rangers drove it away.",
+    "sentenceExplanation": "The bear tore at the tent with its claws before the rangers chased it off.",
+    "synonyms": [
+      "savage",
+      "claw",
+      "batter",
+      "manhandle"
+    ],
+    "antonyms": [
+      "caress",
+      "protect",
+      "handle gently"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reports of animal attacks, rough handling, and harsh criticism.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0088",
+    "word": "mausoleum",
+    "pronunciation": "/ˌmɔːsəˈliːəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large, grand building built to hold a tomb.",
+    "bengaliMeaning": "সমাধি মন্দির; বিশাল কবরস্থ ভবন",
+    "detailedExplanation": "A mausoleum is a monument built around a burial place, usually for someone important. The word suggests stone, scale, and permanence, and it comes from an ancient ruler's tomb. It can be used figuratively for any gloomy, deathly structure.",
+    "example": "Tourists queued to see the marble mausoleum beside the river.",
+    "sentenceExplanation": "Visitors lined up to view the large marble tomb building near the river.",
+    "synonyms": [
+      "tomb",
+      "crypt",
+      "sepulchre",
+      "shrine"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Architecture, history, and travel writing about grand tombs and monuments.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0017",
+    "word": "maverick",
+    "pronunciation": "/ˈmævərɪk/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "An independent-minded person who rejects group conventions.",
+    "bengaliMeaning": "স্বতন্ত্রমনা ব্যক্তি; দলীয় নিয়ম মানে না এমন",
+    "detailedExplanation": "A maverick acts on personal judgment rather than party or institutional loyalty. The word can be admiring, for an original thinker, or wary, for someone who is unreliable.",
+    "example": "The senator was a maverick who voted against his own party's budget.",
+    "sentenceExplanation": "The senator often acted independently and opposed his party's spending plan.",
+    "synonyms": [
+      "nonconformist",
+      "individualist",
+      "rebel",
+      "dissenter"
+    ],
+    "antonyms": [
+      "conformist",
+      "loyalist",
+      "traditionalist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, business, and descriptions of independent character.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0018",
+    "word": "mawkish",
+    "pronunciation": "/ˈmɔːkɪʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessively sentimental in a weak or sickly way.",
+    "bengaliMeaning": "অতিরিক্ত ভাবালু; কৃত্রিম আবেগপূর্ণ",
+    "detailedExplanation": "Mawkish writing or behaviour tries to provoke emotion but feels false or cloying. It is a criticism of sentimentality that lacks genuine feeling.",
+    "example": "The film's mawkish ending undermined the honesty of the earlier scenes.",
+    "sentenceExplanation": "The overly sentimental ending made the more truthful earlier parts seem less convincing.",
+    "synonyms": [
+      "sentimental",
+      "saccharine",
+      "cloying",
+      "treacly"
+    ],
+    "antonyms": [
+      "unsentimental",
+      "restrained",
+      "tough-minded"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and film criticism of excessive sentiment.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0089",
+    "word": "maximize",
+    "pronunciation": "/ˈmæksɪmaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something as large or as effective as possible.",
+    "bengaliMeaning": "সর্বোচ্চ করা; সর্বাধিক করা",
+    "detailedExplanation": "Maximize means to push a quantity or result to its upper limit, often in business, economics, or design. It implies deliberate optimisation rather than mere growth. The direct opposite is minimize.",
+    "example": "The new layout maximizes space in a very small kitchen.",
+    "sentenceExplanation": "The new arrangement makes the best possible use of a tiny kitchen.",
+    "synonyms": [
+      "optimize",
+      "increase",
+      "boost",
+      "exploit"
+    ],
+    "antonyms": [
+      "minimize",
+      "reduce",
+      "limit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, economics, design, and everyday planning for the best possible result.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0090",
+    "word": "mayhem",
+    "pronunciation": "/ˈmeɪhem/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Violent disorder or chaotic confusion.",
+    "bengaliMeaning": "ভয়ানক হাঙ্গামা; বিশৃঙ্খলা",
+    "detailedExplanation": "Mayhem originally meant the crime of maiming someone, but it now means wild, destructive chaos. It suits brawls, storms, and failed events. Journalism uses it freely, so it has become slightly less formal than chaos.",
+    "example": "The sudden power cut caused mayhem at the railway station.",
+    "sentenceExplanation": "The unexpected loss of electricity created chaotic disorder at the station.",
+    "synonyms": [
+      "chaos",
+      "turmoil",
+      "pandemonium",
+      "bedlam"
+    ],
+    "antonyms": [
+      "order",
+      "calm",
+      "tranquility"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "News reporting and vivid description of violent disorder or chaotic situations.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0019",
+    "word": "meager",
+    "pronunciation": "/ˈmiːɡə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Small in amount and inadequate.",
+    "bengaliMeaning": "অপ্রতুল; খুবই কম",
+    "detailedExplanation": "Meager describes resources, portions, or results that fall short of what is needed. It often carries a tone of disappointment or hardship.",
+    "example": "The family survived on a meager income from seasonal work.",
+    "sentenceExplanation": "The family lived on a very small amount of money earned only at certain times of year.",
+    "synonyms": [
+      "scanty",
+      "sparse",
+      "insufficient",
+      "paltry"
+    ],
+    "antonyms": [
+      "ample",
+      "abundant",
+      "generous"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Poverty, budgets, and descriptions of scarcity.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0091",
+    "word": "meander",
+    "pronunciation": "/miˈændə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To follow a winding route, or to wander without a clear purpose.",
+    "bengaliMeaning": "আঁকাবাঁকা পথে চলা; ঘুরে বেড়ানো",
+    "detailedExplanation": "Meander literally describes a river's winding course and figuratively a speech or journey that drifts. It can be neutral or mildly critical, suggesting a lack of direction. The word comes from a twisting river in ancient Anatolia.",
+    "example": "The path meanders through orchards before reaching the lake.",
+    "sentenceExplanation": "The trail winds through fruit gardens before it reaches the lake.",
+    "synonyms": [
+      "wind",
+      "wander",
+      "ramble",
+      "snake"
+    ],
+    "antonyms": [
+      "straighten",
+      "beeline"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing rivers, roads, walks, and talks that wander without direction.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0020",
+    "word": "meddle",
+    "pronunciation": "/ˈmedl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To interfere in something that is not one's concern.",
+    "bengaliMeaning": "অনধিকার হস্তক্ষেপ করা",
+    "detailedExplanation": "To meddle is to involve oneself unwanted in other people's affairs, often causing disruption. The word is always critical of the interference.",
+    "example": "Neighbours complained that the council was meddling in private disputes.",
+    "sentenceExplanation": "Residents said the council was interfering in arguments that did not concern it.",
+    "synonyms": [
+      "interfere",
+      "intrude",
+      "pry",
+      "tamper"
+    ],
+    "antonyms": [
+      "abstain",
+      "respect",
+      "leave alone"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Social criticism, politics, and privacy debates.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0092",
+    "word": "meddlesome",
+    "pronunciation": "/ˈmedlsəm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Inclined to interfere in other people's affairs without being asked.",
+    "bengaliMeaning": "অনধিকার হস্তক্ষেপকারী",
+    "detailedExplanation": "Meddlesome describes a person who intrudes where they are not wanted, often out of idle curiosity or false helpfulness. It is milder than intrusive but clearly disapproving. It suits neighbours, relatives, and officials who overstep.",
+    "example": "A meddlesome neighbour reported every small change to the landlord.",
+    "sentenceExplanation": "An interfering neighbour told the landlord about every minor alteration.",
+    "synonyms": [
+      "interfering",
+      "intrusive",
+      "nosy",
+      "officious"
+    ],
+    "antonyms": [
+      "unobtrusive",
+      "respectful",
+      "discreet"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Everyday and literary description of people who interfere in others' business.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0021",
+    "word": "mediate",
+    "pronunciation": "/ˈmiːdieɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To help two sides reach an agreement.",
+    "bengaliMeaning": "মধ্যস্থতা করা; সমঝোতা করানো",
+    "detailedExplanation": "To mediate is to act as a neutral go-between in a dispute. The mediator does not impose a solution but helps the parties find one themselves.",
+    "example": "A retired judge was asked to mediate between the university and the students.",
+    "sentenceExplanation": "A former judge was invited to help the university and students settle their disagreement.",
+    "synonyms": [
+      "arbitrate",
+      "negotiate",
+      "conciliate",
+      "intercede"
+    ],
+    "antonyms": [
+      "aggravate",
+      "provoke",
+      "divide"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Diplomacy, workplace disputes, and legal settlement.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0022",
+    "word": "mediocre",
+    "pronunciation": "/ˌmiːdiˈəʊkə/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Of only average or rather poor quality.",
+    "bengaliMeaning": "মাঝারি মানের; সাধারণ",
+    "detailedExplanation": "Mediocre is a negative judgement: it means not good enough, not merely average in a neutral sense. The word is common in reviews and performance assessments.",
+    "example": "The food was expensive but mediocre.",
+    "sentenceExplanation": "The meal cost a lot but was not very good.",
+    "synonyms": [
+      "ordinary",
+      "unremarkable",
+      "second-rate",
+      "indifferent"
+    ],
+    "antonyms": [
+      "excellent",
+      "outstanding",
+      "superb"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews, education, and performance appraisal.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0093",
+    "word": "mediocrity",
+    "pronunciation": "/ˌmiːdiˈɒkrəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being only average or second-rate.",
+    "bengaliMeaning": "মধ্যমমান; সাধারণত্ব",
+    "detailedExplanation": "Mediocrity names a state of being unremarkable, and it usually carries disapproval, as if more were possible. It can describe a person, a performance, or an institution. The tone is milder than failure but more critical than average.",
+    "example": "The critic blamed the school's mediocrity on low expectations.",
+    "sentenceExplanation": "The reviewer said the school's average quality came from expecting too little.",
+    "synonyms": [
+      "averageness",
+      "ordinariness",
+      "second-rateness"
+    ],
+    "antonyms": [
+      "excellence",
+      "distinction",
+      "brilliance"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of institutions, art, or performance that settles for average quality.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0094",
+    "word": "meditate",
+    "pronunciation": "/ˈmedɪteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To focus the mind quietly, or to think deeply about something.",
+    "bengaliMeaning": "ধ্যান করা; গভীরভাবে ভাবা",
+    "detailedExplanation": "Meditate can mean the disciplined practice of calming the mind, or simply pondering a question at length. The object is usually abstract, as in meditating on death or revenge. It is quieter and more sustained than think.",
+    "example": "He meditates for twenty minutes before starting work each morning.",
+    "sentenceExplanation": "He spends twenty quiet minutes focusing his mind before work every morning.",
+    "synonyms": [
+      "contemplate",
+      "ponder",
+      "reflect",
+      "ruminate"
+    ],
+    "antonyms": [
+      "ignore",
+      "disregard"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Wellness writing about mental practice, and formal writing about deep thought.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0095",
+    "word": "meek",
+    "pronunciation": "/miːk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Quiet, gentle, and unwilling to assert oneself.",
+    "bengaliMeaning": "বিনয়ী; নম্র ও সহনশীল",
+    "detailedExplanation": "Meek describes a mild, submissive temperament that avoids confrontation. It can be a compliment in religious writing but often suggests weakness or being easily pushed around. The word is stronger than shy and carries a social judgment.",
+    "example": "The meek clerk never objected when others took credit for his work.",
+    "sentenceExplanation": "The gentle clerk said nothing when colleagues claimed credit for his work.",
+    "synonyms": [
+      "submissive",
+      "docile",
+      "humble",
+      "compliant"
+    ],
+    "antonyms": [
+      "assertive",
+      "bold",
+      "defiant"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing quiet, non-assertive people, often with a hint of criticism.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0096",
+    "word": "melancholy",
+    "pronunciation": "/ˈmelənkəli/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A feeling of deep and lasting sadness.",
+    "bengaliMeaning": "বিষণ্নতা; গভীর দুঃখ",
+    "detailedExplanation": "Melancholy is a reflective, lingering sadness rather than sharp grief. It can be a mood, a quality in art, or a temperament, and it often carries a hint of beauty or thoughtfulness. It is more literary than depression.",
+    "example": "A quiet melancholy settled over the house after the funeral.",
+    "sentenceExplanation": "A deep, quiet sadness filled the house after the funeral.",
+    "synonyms": [
+      "sadness",
+      "sorrow",
+      "gloom",
+      "dejection"
+    ],
+    "antonyms": [
+      "joy",
+      "cheerfulness",
+      "elation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary writing, art criticism, and description of lingering sadness or mood.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0023",
+    "word": "mellifluous",
+    "pronunciation": "/meˈlɪfluəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sweet-sounding and pleasant to hear.",
+    "bengaliMeaning": "মধুরসুর; শ্রুতিমধুর",
+    "detailedExplanation": "Mellifluous describes a voice or piece of music that flows smoothly and sweetly. It is almost always a compliment about sound, not about the truth of what is said.",
+    "example": "The radio host's mellifluous voice made even the traffic report soothing.",
+    "sentenceExplanation": "The presenter's pleasant voice made a boring update feel calming.",
+    "synonyms": [
+      "melodious",
+      "honeyed",
+      "dulcet",
+      "smooth"
+    ],
+    "antonyms": [
+      "harsh",
+      "grating",
+      "discordant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Music criticism and descriptions of voices.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0097",
+    "word": "memento",
+    "pronunciation": "/məˈmentəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An object kept as a reminder of a person or event.",
+    "bengaliMeaning": "স্মৃতিচিহ্ন; মনে রাখার বস্তু",
+    "detailedExplanation": "A memento is a small physical keepsake, such as a ticket or a photograph, that preserves a memory. It is more concrete than memory and more personal than souvenir. The plural is mementos or mementoes.",
+    "example": "She kept the concert ticket as a memento of that summer.",
+    "sentenceExplanation": "She saved the concert ticket to remember that summer.",
+    "synonyms": [
+      "keepsake",
+      "souvenir",
+      "token",
+      "reminder"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Personal writing about keepsakes, travel, and objects that preserve memory.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0098",
+    "word": "memoir",
+    "pronunciation": "/ˈmemwɑː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A written account of one's own life, usually focused on particular experiences.",
+    "bengaliMeaning": "আত্মজীবনীমূলক রচনা; স্মৃতিকথা",
+    "detailedExplanation": "A memoir is a personal narrative built from memory, often centred on a theme or period rather than a whole life. It differs from an autobiography, which usually covers a full life in order. Memoirs are valued for voice and reflection.",
+    "example": "Her memoir about growing up above a bakery became a bestseller.",
+    "sentenceExplanation": "Her personal account of childhood above a bakery sold extremely well.",
+    "synonyms": [
+      "autobiography",
+      "reminiscence",
+      "life story",
+      "chronicle"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Publishing, literary criticism, and discussion of personal life writing.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0099",
+    "word": "menace",
+    "pronunciation": "/ˈmenəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or thing likely to cause harm, or a threatening quality.",
+    "bengaliMeaning": "হুমকি; বিপদের সম্ভাবনা",
+    "detailedExplanation": "A menace is a serious threat, either a dangerous person or an atmosphere of threat. It is stronger than annoyance and often used in public-safety language. As a verb it means to threaten.",
+    "example": "Loose tiles on the roof were a menace to everyone below.",
+    "sentenceExplanation": "The unfastened tiles on the roof were a danger to all the people underneath.",
+    "synonyms": [
+      "threat",
+      "danger",
+      "peril",
+      "hazard"
+    ],
+    "antonyms": [
+      "safety",
+      "protection",
+      "reassurance"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Public-safety reporting, fiction, and formal warnings about serious threats.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0100",
+    "word": "menagerie",
+    "pronunciation": "/məˈnædʒəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A collection of wild animals kept for display, or a varied mixture of things.",
+    "bengaliMeaning": "বন্য পশুর সংগ্রহশালা; নানা রকমের মিশ্রণ",
+    "detailedExplanation": "A menagerie was historically a private collection of exotic animals, and the word still suggests a strange, crowded gathering. Figuratively it describes a colourful mix of people or objects. It often carries a hint of disorder.",
+    "example": "The old estate housed a menagerie of peacocks, monkeys, and rare deer.",
+    "sentenceExplanation": "The old property kept a collection of exotic animals including peacocks, monkeys, and deer.",
+    "synonyms": [
+      "zoo",
+      "collection",
+      "assemblage",
+      "assortment"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Historical writing about exotic animal collections, and figurative description of odd mixtures.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0024",
+    "word": "mendacious",
+    "pronunciation": "/menˈdeɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Often lying or telling untruths.",
+    "bengaliMeaning": "মিথ্যাবাদী; অসত্যবাদী",
+    "detailedExplanation": "Mendacious describes a person, statement, or account that is habitually untruthful. It is a formal and serious accusation, stronger than 'misleading'.",
+    "example": "The inquiry described the official account as mendacious and self-serving.",
+    "sentenceExplanation": "The investigation called the official version untrue and designed to protect the people involved.",
+    "synonyms": [
+      "dishonest",
+      "untruthful",
+      "deceitful",
+      "false"
+    ],
+    "antonyms": [
+      "truthful",
+      "honest",
+      "candid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, journalism, and formal condemnation of dishonesty.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0025",
+    "word": "mercurial",
+    "pronunciation": "/mɜːˈkjʊəriəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Changing mood or behaviour suddenly and unpredictably.",
+    "bengaliMeaning": "চঞ্চলমনা; দ্রুত মেজাজ বদলায় এমন",
+    "detailedExplanation": "A mercurial person can be brilliant and charming one moment and distant the next. The word comes from the fast-moving planet Mercury and often describes artists or leaders.",
+    "example": "His mercurial temperament made him difficult to work with.",
+    "sentenceExplanation": "His moods changed so quickly that colleagues found him hard to deal with.",
+    "synonyms": [
+      "volatile",
+      "capricious",
+      "erratic",
+      "unpredictable"
+    ],
+    "antonyms": [
+      "steady",
+      "consistent",
+      "placid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biography, psychology, and descriptions of temperament.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0026",
+    "word": "meretricious",
+    "pronunciation": "/ˌmerəˈtrɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Attractive in a cheap, showy, or deceptive way.",
+    "bengaliMeaning": "চটকদার কিন্তু মূল্যহীন; বাহ্যিকভাবে আকর্ষণীয়",
+    "detailedExplanation": "Meretricious praise or design looks impressive but is false or superficial. The word is a strong criticism of glamour that hides a lack of substance.",
+    "example": "The building's meretricious glass facade concealed poor construction.",
+    "sentenceExplanation": "The shiny outside of the building hid the fact that it was badly built.",
+    "synonyms": [
+      "tawdry",
+      "specious",
+      "showy",
+      "gaudy"
+    ],
+    "antonyms": [
+      "genuine",
+      "substantial",
+      "tasteful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Architecture, art criticism, and moral judgement.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0027",
+    "word": "meticulous",
+    "pronunciation": "/məˈtɪkjələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely careful about small details.",
+    "bengaliMeaning": "অত্যন্ত সূক্ষ্মদর্শী; খুঁটিনাটি বিষয়ে যত্নশীল",
+    "detailedExplanation": "Meticulous work is precise and thoroughly checked. The word is a compliment, though it can hint at obsessive attention when used wryly.",
+    "example": "The restoration required meticulous attention to the original paint.",
+    "sentenceExplanation": "The repair job demanded very careful study of the old paintwork.",
+    "synonyms": [
+      "thorough",
+      "painstaking",
+      "scrupulous",
+      "precise"
+    ],
+    "antonyms": [
+      "careless",
+      "slapdash",
+      "sloppy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Craft, research, and praise for careful work.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0028",
+    "word": "mettle",
+    "pronunciation": "/ˈmetl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Courage and resilience in facing difficulty.",
+    "bengaliMeaning": "সাহস ও দৃঢ়তা; কর্মোদ্যম",
+    "detailedExplanation": "Mettle is the quality shown under pressure, especially in competition or hardship. The phrase 'to prove one's mettle' means to demonstrate one's strength of character.",
+    "example": "The final set tested the young player's mettle.",
+    "sentenceExplanation": "The last part of the match showed whether the young player had real courage and stamina.",
+    "synonyms": [
+      "courage",
+      "fortitude",
+      "spirit",
+      "resilience"
+    ],
+    "antonyms": [
+      "cowardice",
+      "weakness",
+      "timidity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sport, military writing, and praise for character.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0029",
+    "word": "misanthrope",
+    "pronunciation": "/ˈmɪsənθrəʊp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who dislikes or distrusts other people.",
+    "bengaliMeaning": "মনুষ্যবিদ্বেষী; মানুষ অপছন্দকারী",
+    "detailedExplanation": "A misanthrope avoids society and expects the worst of people. The word can be literary and comic, as with characters who grumble about humanity while secretly caring.",
+    "example": "The old misanthrope lived alone but left his fortune to the village school.",
+    "sentenceExplanation": "The man who disliked company lived by himself but gave his money to the local school.",
+    "synonyms": [
+      "cynic",
+      "recluse",
+      "hermit",
+      "people-hater"
+    ],
+    "antonyms": [
+      "philanthropist",
+      "altruist",
+      "socialite"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature and descriptions of reclusive character.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0030",
+    "word": "miserly",
+    "pronunciation": "/ˈmaɪzəli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely unwilling to spend money or share resources.",
+    "bengaliMeaning": "কৃপণ; অতি ব্যয়কুণ্ঠ",
+    "detailedExplanation": "A miserly person hoards money and gives as little as possible. The word is a moral criticism of stinginess, not a neutral description of thrift.",
+    "example": "The miserly owner refused to repair the heating in the staff room.",
+    "sentenceExplanation": "The owner was so unwilling to spend that he would not fix the heating for his workers.",
+    "synonyms": [
+      "stingy",
+      "parsimonious",
+      "tight-fisted",
+      "mean"
+    ],
+    "antonyms": [
+      "generous",
+      "liberal",
+      "open-handed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Moral criticism of spending and generosity.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0031",
+    "word": "mitigate",
+    "pronunciation": "/ˈmɪtɪɡeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make something bad less severe.",
+    "bengaliMeaning": "উপশম করা; তীব্রতা কমানো",
+    "detailedExplanation": "To mitigate is to reduce the harmful effects of something, not to remove it entirely. The word is common in law, climate policy, and risk management.",
+    "example": "Planting trees can mitigate some of the effects of urban heat.",
+    "sentenceExplanation": "Trees can reduce, though not eliminate, the heat in cities.",
+    "synonyms": [
+      "alleviate",
+      "lessen",
+      "ease",
+      "moderate"
+    ],
+    "antonyms": [
+      "aggravate",
+      "worsen",
+      "intensify"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, environmental policy, and risk management.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0032",
+    "word": "mollify",
+    "pronunciation": "/ˈmɒlɪfaɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To calm someone's anger or make them less upset.",
+    "bengaliMeaning": "শান্ত করা; রাগ কমানো",
+    "detailedExplanation": "To mollify is to soften an angry person with apology, explanation, or concessions. It implies that the anger was real and needed careful handling.",
+    "example": "The manager tried to mollify the customers by offering a full refund.",
+    "sentenceExplanation": "The manager tried to calm the angry customers by giving their money back.",
+    "synonyms": [
+      "appease",
+      "pacify",
+      "soothe",
+      "placate"
+    ],
+    "antonyms": [
+      "provoke",
+      "inflame",
+      "anger"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Customer service, diplomacy, and conflict resolution.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0033",
+    "word": "momentous",
+    "pronunciation": "/məˈmentəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very important because of its long-term effects.",
+    "bengaliMeaning": "অত্যন্ত গুরুত্বপূর্ণ; যুগান্তকারী",
+    "detailedExplanation": "A momentous event changes the course of things, such as a treaty or a discovery. The word is stronger than 'important' and suggests historical significance.",
+    "example": "The court's decision was momentous for the entire industry.",
+    "sentenceExplanation": "The court's ruling had huge and lasting importance for the whole industry.",
+    "synonyms": [
+      "historic",
+      "significant",
+      "consequential",
+      "weighty"
+    ],
+    "antonyms": [
+      "trivial",
+      "minor",
+      "insignificant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "History, politics, and descriptions of turning points.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0034",
+    "word": "monotony",
+    "pronunciation": "/məˈnɒtəni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A dull lack of variety.",
+    "bengaliMeaning": "একঘেয়েমি; বৈচিত্র্যহীনতা",
+    "detailedExplanation": "Monotony is the tedium of repetition, whether in work, scenery, or a voice. The word stresses the psychological effect of sameness.",
+    "example": "The monotony of the production line made workers careless.",
+    "sentenceExplanation": "The repetitive nature of the factory work caused employees to lose concentration.",
+    "synonyms": [
+      "tedium",
+      "sameness",
+      "dullness",
+      "repetition"
+    ],
+    "antonyms": [
+      "variety",
+      "diversity",
+      "excitement"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work, travel writing, and descriptions of routine.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0035",
+    "word": "morose",
+    "pronunciation": "/məˈrəʊs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Silent, gloomy, and bad-tempered.",
+    "bengaliMeaning": "বিষণ্ন ও রুক্ষ; গোমড়ামুখো",
+    "detailedExplanation": "A morose person is withdrawn and irritable rather than openly angry. The word often describes a mood that affects everyone nearby.",
+    "example": "He became morose after the project was cancelled without explanation.",
+    "sentenceExplanation": "He grew silent and gloomy when the project was stopped for no stated reason.",
+    "synonyms": [
+      "sullen",
+      "glum",
+      "surly",
+      "dour"
+    ],
+    "antonyms": [
+      "cheerful",
+      "sunny",
+      "genial"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of mood and personality.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0036",
+    "word": "mundane",
+    "pronunciation": "/mʌnˈdeɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Ordinary, dull, and concerned with everyday matters.",
+    "bengaliMeaning": "সাধারণ; নিত্যনৈমিত্তিক ও একঘেয়ে",
+    "detailedExplanation": "Mundane tasks are routine and unexciting, such as filing or cleaning. The word can be neutral or dismissive, depending on whether the ordinary is being valued or criticised.",
+    "example": "The job involved mundane paperwork rather than the research she had expected.",
+    "sentenceExplanation": "The role was mostly boring administrative work instead of the investigation she wanted.",
+    "synonyms": [
+      "ordinary",
+      "routine",
+      "banal",
+      "humdrum"
+    ],
+    "antonyms": [
+      "extraordinary",
+      "exciting",
+      "exceptional"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work, daily life, and literary contrast with the exceptional.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0037",
+    "word": "munificent",
+    "pronunciation": "/mjuːˈnɪfɪsnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely generous in giving.",
+    "bengaliMeaning": "অতি উদার; বিপুল দানশীল",
+    "detailedExplanation": "Munificent describes generosity on a large scale, often from a wealthy donor or institution. It is more formal and grand than 'generous'.",
+    "example": "A munificent gift from an anonymous donor saved the library.",
+    "sentenceExplanation": "A very large donation from someone who did not give their name kept the library open.",
+    "synonyms": [
+      "generous",
+      "lavish",
+      "bountiful",
+      "open-handed"
+    ],
+    "antonyms": [
+      "stingy",
+      "miserly",
+      "niggardly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Philanthropy, patronage, and formal praise.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0038",
+    "word": "mutable",
+    "pronunciation": "/ˈmjuːtəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Liable to change over time.",
+    "bengaliMeaning": "পরিবর্তনশীল; পরিবর্তনযোগ্য",
+    "detailedExplanation": "Mutable things are not fixed, from weather to public opinion. In computing the word describes data that can be altered after creation.",
+    "example": "The constitution was designed to be stable yet mutable when needed.",
+    "sentenceExplanation": "The rules were meant to last but were also open to change.",
+    "synonyms": [
+      "changeable",
+      "variable",
+      "fluid",
+      "alterable"
+    ],
+    "antonyms": [
+      "immutable",
+      "fixed",
+      "constant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Science, law, and technology, especially data that can change.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0039",
+    "word": "myopic",
+    "pronunciation": "/maɪˈɒpɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Short-sighted; unable to see long-term consequences.",
+    "bengaliMeaning": "স্বল্পদর্শী; দূরের ফলাফল দেখতে অক্ষম",
+    "detailedExplanation": "Myopic literally means near-sighted and figuratively means lacking foresight. The word criticises decisions that solve an immediate problem while creating a larger one.",
+    "example": "Cutting the maintenance budget was a myopic response to the deficit.",
+    "sentenceExplanation": "Reducing repair spending solved the immediate money problem but ignored future costs.",
+    "synonyms": [
+      "short-sighted",
+      "narrow-minded",
+      "imprudent",
+      "improvident"
+    ],
+    "antonyms": [
+      "farsighted",
+      "visionary",
+      "prudent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Policy criticism, business strategy, and medical description.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-m-0040",
+    "word": "myriad",
+    "pronunciation": "/ˈmɪriəd/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A very large number of things.",
+    "bengaliMeaning": "অসংখ্য; বহু",
+    "detailedExplanation": "Myriad means countless or extremely numerous. Traditional usage treats it as a noun, as in 'a myriad of options', but it is also widely used as an adjective.",
+    "example": "The city offers a myriad of small restaurants that never appear in guides.",
+    "sentenceExplanation": "The city has a huge number of little eateries that guidebooks ignore.",
+    "synonyms": [
+      "countless",
+      "numerous",
+      "multitude",
+      "profusion"
+    ],
+    "antonyms": [
+      "few",
+      "scarcity",
+      "handful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of abundance in travel, science, and marketing.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

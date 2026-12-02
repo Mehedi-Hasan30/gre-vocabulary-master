@@ -1,0 +1,564 @@
+[
+  {
+    "id": "w-h-0101",
+    "word": "habitat",
+    "pronunciation": "/ˈhæbɪtæt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The natural home of an animal or plant.",
+    "bengaliMeaning": "স্বাভাবিক বাসস্থান",
+    "detailedExplanation": "A habitat is the environment in which a species normally lives, providing food, shelter, and conditions for reproduction. Loss of habitat is a major cause of extinction.",
+    "example": "The marsh is an important habitat for rare birds.",
+    "sentenceExplanation": "The marsh is an important natural home for rare birds.",
+    "synonyms": [
+      "environment",
+      "home",
+      "territory",
+      "ecosystem"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Ecology, conservation, and biology.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0102",
+    "word": "habitual",
+    "pronunciation": "/həˈbɪtʃuəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done regularly as a habit, or customary.",
+    "bengaliMeaning": "অভ্যাসগত",
+    "detailedExplanation": "Habitual describes behaviour repeated so often that it has become automatic, or a person who does something regularly. It can sound neutral or critical.",
+    "example": "His habitual lateness annoyed the whole team.",
+    "sentenceExplanation": "His regular pattern of being late annoyed the whole team.",
+    "synonyms": [
+      "customary",
+      "routine",
+      "regular",
+      "chronic"
+    ],
+    "antonyms": [
+      "occasional",
+      "irregular"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Behaviour, routine, and character.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0103",
+    "word": "halfhearted",
+    "pronunciation": "/ˌhɑːfˈhɑːrtɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done without enthusiasm or real effort.",
+    "bengaliMeaning": "উদ্দীপনাহীন; আধা-মনোযোগী",
+    "detailedExplanation": "Halfhearted describes an attempt or support that lacks conviction and energy. It implies the person is going through the motions rather than committing fully.",
+    "example": "They made a halfhearted attempt to clean the kitchen.",
+    "sentenceExplanation": "They made a weak, unenthusiastic attempt to clean the kitchen.",
+    "synonyms": [
+      "lukewarm",
+      "unenthusiastic",
+      "perfunctory",
+      "indifferent"
+    ],
+    "antonyms": [
+      "wholehearted",
+      "eager"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Effort, commitment, and criticism of apathy.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0104",
+    "word": "hallucination",
+    "pronunciation": "/həˌluːsɪˈneɪʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A false perception of something not present.",
+    "bengaliMeaning": "মতিভ্রম; অলীক দর্শন",
+    "detailedExplanation": "A hallucination is a sensory experience, such as seeing or hearing something, that has no external cause. It can result from illness, drugs, or extreme stress.",
+    "example": "The fever caused a vivid hallucination.",
+    "sentenceExplanation": "The fever caused a vivid false vision.",
+    "synonyms": [
+      "illusion",
+      "delusion",
+      "vision",
+      "phantasm"
+    ],
+    "antonyms": [
+      "reality"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, psychology, and mental health.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0105",
+    "word": "halo",
+    "pronunciation": "/ˈheɪloʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A circle of light around a person or object.",
+    "bengaliMeaning": "আলোর বৃত্ত; জ্যোতির্বলয়",
+    "detailedExplanation": "A halo is a ring of light around the sun or moon, or a disc of light shown around a holy figure in art. It can also mean an aura of virtue.",
+    "example": "A pale halo surrounded the winter moon.",
+    "sentenceExplanation": "A pale ring of light surrounded the winter moon.",
+    "synonyms": [
+      "ring",
+      "aura",
+      "nimbus",
+      "glow"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Art, religion, and atmospheric optics.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0106",
+    "word": "handicap",
+    "pronunciation": "/ˈhændikæp/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A disadvantage that makes success harder, or to impose one.",
+    "bengaliMeaning": "প্রতিবন্ধকতা; অসুবিধা",
+    "detailedExplanation": "A handicap is a condition or circumstance that limits someone's ability to compete or function, and as a verb it means to place at a disadvantage. In sport it can be a deliberate equalizing burden.",
+    "example": "Poor transport is a handicap for rural businesses.",
+    "sentenceExplanation": "Weak transport is a disadvantage for rural businesses.",
+    "synonyms": [
+      "disadvantage",
+      "impediment",
+      "obstacle",
+      "burden"
+    ],
+    "antonyms": [
+      "advantage",
+      "benefit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Disability, sport, and competitive fairness.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0107",
+    "word": "hanker",
+    "pronunciation": "/ˈhæŋkər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To have a strong desire for something.",
+    "bengaliMeaning": "প্রবল আকাঙ্ক্ষা করা",
+    "detailedExplanation": "To hanker is to long persistently for something absent or past, often with a hint of nostalgia. It usually appears with 'after' or 'for'.",
+    "example": "She still hankers after the quiet life of the village.",
+    "sentenceExplanation": "She still longs for the quiet life of the village.",
+    "synonyms": [
+      "yearn",
+      "crave",
+      "long",
+      "pine"
+    ],
+    "antonyms": [
+      "reject"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nostalgia, desire, and longing.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0108",
+    "word": "hardship",
+    "pronunciation": "/ˈhɑːrdʃɪp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Severe suffering or difficult conditions.",
+    "bengaliMeaning": "কষ্ট; দুর্দশা",
+    "detailedExplanation": "Hardship is prolonged difficulty such as poverty, illness, or dangerous work. The word emphasizes endurance rather than a single painful event.",
+    "example": "The family endured years of hardship after the flood.",
+    "sentenceExplanation": "The family lived through years of suffering after the flood.",
+    "synonyms": [
+      "adversity",
+      "suffering",
+      "deprivation",
+      "difficulty"
+    ],
+    "antonyms": [
+      "comfort",
+      "ease"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Poverty, resilience, and difficult circumstances.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0109",
+    "word": "harmony",
+    "pronunciation": "/ˈhɑːrməni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Pleasant agreement or a pleasing combination of parts.",
+    "bengaliMeaning": "সামঞ্জস্য; ঐক্য",
+    "detailedExplanation": "Harmony is peaceful cooperation between people or a pleasing arrangement of sounds, colours, or elements. It implies balance rather than uniformity.",
+    "example": "The choir sang in perfect harmony.",
+    "sentenceExplanation": "The choir sang with perfectly matched voices.",
+    "synonyms": [
+      "concord",
+      "accord",
+      "unity",
+      "balance"
+    ],
+    "antonyms": [
+      "discord",
+      "conflict"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, relationships, and design.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0110",
+    "word": "harsh",
+    "pronunciation": "/hɑːrʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Unpleasantly rough, severe, or cruel.",
+    "bengaliMeaning": "কঠোর; রুক্ষ",
+    "detailedExplanation": "Harsh describes conditions, treatment, or sounds that are unpleasantly severe or rough. It can refer to weather, criticism, light, or a voice.",
+    "example": "The desert sun was harsh at midday.",
+    "sentenceExplanation": "The desert sun was unpleasantly strong at midday.",
+    "synonyms": [
+      "severe",
+      "rough",
+      "cruel",
+      "grating"
+    ],
+    "antonyms": [
+      "gentle",
+      "mild"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, criticism, and sensory description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0111",
+    "word": "haste",
+    "pronunciation": "/heɪst/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Excessive speed or urgency in acting.",
+    "bengaliMeaning": "তাড়াহুড়ো",
+    "detailedExplanation": "Haste is the quality of moving or acting too quickly, often leading to mistakes. It is close to speed but carries a warning about carelessness.",
+    "example": "In her haste she left the keys on the table.",
+    "sentenceExplanation": "Because she was in a rush, she left the keys on the table.",
+    "synonyms": [
+      "hurry",
+      "rush",
+      "urgency",
+      "speed"
+    ],
+    "antonyms": [
+      "delay",
+      "care"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Mistakes, deadlines, and hurried action.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0112",
+    "word": "headway",
+    "pronunciation": "/ˈhedweɪ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Progress toward a goal, especially against difficulty.",
+    "bengaliMeaning": "অগ্রগতি",
+    "detailedExplanation": "Headway is forward movement or progress, often used in the phrase 'make headway'. It suggests overcoming resistance rather than easy advance.",
+    "example": "The rescue team made headway through the snow.",
+    "sentenceExplanation": "The rescue team made progress through the snow.",
+    "synonyms": [
+      "progress",
+      "advance",
+      "improvement",
+      "ground"
+    ],
+    "antonyms": [
+      "setback",
+      "stagnation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Projects, travel, and problem solving.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0113",
+    "word": "hearth",
+    "pronunciation": "/hɑːrθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The floor of a fireplace, or the home as a symbol.",
+    "bengaliMeaning": "উনুনের তলা; গৃহকেন্দ্র",
+    "detailedExplanation": "A hearth is the paved area in front of a fireplace, and by extension the home and its warmth. The word carries strong associations of domestic comfort.",
+    "example": "They sat by the hearth on a cold evening.",
+    "sentenceExplanation": "They sat by the fireplace on a cold evening.",
+    "synonyms": [
+      "fireplace",
+      "fireside",
+      "home",
+      "hearthstone"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Homes, domestic life, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0114",
+    "word": "heathen",
+    "pronunciation": "/ˈhiːðən/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person who does not follow a major religion, used offensively.",
+    "bengaliMeaning": "অবিশ্বাসী; পৌত্তলিক",
+    "detailedExplanation": "Heathen is an old term for someone outside the Christian, Jewish, or Muslim faiths, and it is now usually considered offensive. It can also mean uncivilized.",
+    "example": "The missionaries described the islanders as heathen.",
+    "sentenceExplanation": "The missionaries called the islanders people without their religion.",
+    "synonyms": [
+      "pagan",
+      "unbeliever",
+      "infidel",
+      "idolater"
+    ],
+    "antonyms": [
+      "believer"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religious history, missionary writing, and offensive labels.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0115",
+    "word": "heave",
+    "pronunciation": "/hiːv/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To lift or throw with great effort, or to rise and fall.",
+    "bengaliMeaning": "ভারীভাবে তোলা; ওঠাপড়া করা",
+    "detailedExplanation": "To heave is to raise or throw something heavy with effort, or to move up and down like a ship on waves. The noun means a strong pull or throw.",
+    "example": "They had to heave the crate onto the truck.",
+    "sentenceExplanation": "They had to lift the heavy crate onto the truck.",
+    "synonyms": [
+      "lift",
+      "haul",
+      "hoist",
+      "toss"
+    ],
+    "antonyms": [
+      "lower",
+      "drop"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Heavy lifting, ships, and physical effort.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0116",
+    "word": "hefty",
+    "pronunciation": "/ˈhefti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Large, heavy, or substantial in amount.",
+    "bengaliMeaning": "ভারী ও বড়; যথেষ্ট বড়",
+    "detailedExplanation": "Hefty describes something big and weighty, or a considerable amount such as a hefty fee. The word is informal but common in business and everyday speech.",
+    "example": "They charged a hefty deposit for the room.",
+    "sentenceExplanation": "They asked for a large deposit for the room.",
+    "synonyms": [
+      "substantial",
+      "sizeable",
+      "bulky",
+      "considerable"
+    ],
+    "antonyms": [
+      "slight",
+      "small"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Costs, physical size, and informal description.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0117",
+    "word": "heifer",
+    "pronunciation": "/ˈhefər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A young cow that has not yet had a calf.",
+    "bengaliMeaning": "অপ্রসূত গাভী; তরুণী গরু",
+    "detailedExplanation": "A heifer is a female bovine before her first calving. The term is standard in farming and veterinary writing.",
+    "example": "The farmer kept every heifer for the dairy herd.",
+    "sentenceExplanation": "The farmer kept every young cow for the dairy herd.",
+    "synonyms": [
+      "cow",
+      "calf",
+      "bovine"
+    ],
+    "antonyms": [
+      "bull"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Farming, livestock, and agriculture.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0118",
+    "word": "heir",
+    "pronunciation": "/er/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who inherits property or a title.",
+    "bengaliMeaning": "উত্তরাধিকারী",
+    "detailedExplanation": "An heir is someone legally entitled to receive property, money, or a title when another person dies. The word can also mean a successor to a tradition or idea.",
+    "example": "The eldest son was the sole heir to the estate.",
+    "sentenceExplanation": "The oldest son was the only person to inherit the estate.",
+    "synonyms": [
+      "successor",
+      "inheritor",
+      "beneficiary",
+      "legatee"
+    ],
+    "antonyms": [
+      "ancestor"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Inheritance, law, and family lineage.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0119",
+    "word": "heirloom",
+    "pronunciation": "/ˈerluːm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A valuable object passed down through generations.",
+    "bengaliMeaning": "বংশানুক্রমিক সম্পদ",
+    "detailedExplanation": "An heirloom is a treasured possession, such as jewellery or furniture, handed down within a family. It carries sentimental as well as material value.",
+    "example": "The ring is a family heirloom from her grandmother.",
+    "sentenceExplanation": "The ring is a treasured object passed down from her grandmother.",
+    "synonyms": [
+      "keepsake",
+      "relic",
+      "antique",
+      "legacy"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Family history, inheritance, and antiques.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-h-0120",
+    "word": "hemisphere",
+    "pronunciation": "/ˈhemɪsfɪr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Half of a sphere, especially half of the Earth.",
+    "bengaliMeaning": "গোলার্ধ",
+    "detailedExplanation": "A hemisphere is one of two halves of a sphere, such as the northern and southern halves of the Earth or the two sides of the brain. The word appears in geography and anatomy.",
+    "example": "Australia lies in the southern hemisphere.",
+    "sentenceExplanation": "Australia is located in the southern half of the Earth.",
+    "synonyms": [
+      "half",
+      "region",
+      "zone",
+      "side"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, anatomy, and global description.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

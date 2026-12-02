@@ -1,0 +1,583 @@
+[
+  {
+    "id": "w-a-0146",
+    "word": "absolution",
+    "pronunciation": "/ˌæbsəˈluːʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Formal forgiveness of sins or release from guilt.",
+    "bengaliMeaning": "পাপমোচন; ক্ষমা",
+    "detailedExplanation": "Absolution is the declaration of forgiveness, especially in a religious context, or a formal release from blame. It implies authoritative pardon rather than personal forgetting.",
+    "example": "The priest granted absolution after confession.",
+    "sentenceExplanation": "The priest declared forgiveness after the confession.",
+    "synonyms": [
+      "forgiveness",
+      "pardon",
+      "remission",
+      "clemency"
+    ],
+    "antonyms": [
+      "condemnation",
+      "punishment"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, law, and moral guilt.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0147",
+    "word": "absorb",
+    "pronunciation": "/əbˈzɔːrb/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take in liquid, energy, or information, or to engross attention.",
+    "bengaliMeaning": "শোষণ করা; মগ্ন করা",
+    "detailedExplanation": "To absorb is to soak up a substance, take in knowledge, or hold someone's full attention. The physical and mental senses share the idea of taking something in completely.",
+    "example": "The dry soil absorbed the rain quickly.",
+    "sentenceExplanation": "The dry ground soaked up the rain quickly.",
+    "synonyms": [
+      "soak up",
+      "assimilate",
+      "engross",
+      "imbibe"
+    ],
+    "antonyms": [
+      "release",
+      "repel"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Science, learning, and focused attention.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0148",
+    "word": "abstention",
+    "pronunciation": "/əbˈstenʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The act of choosing not to do or take part in something.",
+    "bengaliMeaning": "বিরত থাকা; ভোট না দেওয়া",
+    "detailedExplanation": "Abstention is the deliberate refusal to participate, especially in a vote, or the avoidance of alcohol. It implies a conscious choice rather than inability.",
+    "example": "There were three abstentions in the committee vote.",
+    "sentenceExplanation": "Three members chose not to vote in the committee.",
+    "synonyms": [
+      "refusal",
+      "nonparticipation",
+      "avoidance",
+      "restraint"
+    ],
+    "antonyms": [
+      "participation",
+      "indulgence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Voting, alcohol, and self-restraint.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0149",
+    "word": "abstinence",
+    "pronunciation": "/ˈæbstɪnəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The practice of avoiding something enjoyable, especially alcohol or sex.",
+    "bengaliMeaning": "সংযম; বিরত থাকা",
+    "detailedExplanation": "Abstinence is voluntary self-denial from an indulgence, often for health, religious, or moral reasons. It usually refers to a sustained practice rather than a single act.",
+    "example": "He practiced abstinence from alcohol for a year.",
+    "sentenceExplanation": "He avoided alcohol for a whole year.",
+    "synonyms": [
+      "restraint",
+      "temperance",
+      "sobriety",
+      "self-denial"
+    ],
+    "antonyms": [
+      "indulgence",
+      "excess"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, religion, and personal discipline.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0150",
+    "word": "abundance",
+    "pronunciation": "/əˈbʌndəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very large quantity of something.",
+    "bengaliMeaning": "প্রাচুর্য; আধিক্য",
+    "detailedExplanation": "Abundance is a plentiful supply, more than enough for need. It can describe material wealth, natural resources, or an overflowing feeling.",
+    "example": "The region has an abundance of fresh water.",
+    "sentenceExplanation": "The area has a very large supply of fresh water.",
+    "synonyms": [
+      "plenty",
+      "profusion",
+      "wealth",
+      "plenitude"
+    ],
+    "antonyms": [
+      "scarcity",
+      "lack"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Resources, nature, and descriptions of plenty.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0151",
+    "word": "abuse",
+    "pronunciation": "/əˈbjuːz/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To use wrongly or treat cruelly, or such treatment.",
+    "bengaliMeaning": "অপব্যবহার; নির্যাতন",
+    "detailedExplanation": "To abuse is to misuse power or substances, or to treat a person or animal cruelly. The noun covers both improper use and physical or emotional harm.",
+    "example": "The report exposed abuse of power by officials.",
+    "sentenceExplanation": "The report revealed officials using their power wrongly.",
+    "synonyms": [
+      "misuse",
+      "maltreat",
+      "exploit",
+      "harm"
+    ],
+    "antonyms": [
+      "protect",
+      "respect"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, ethics, and personal relationships.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0152",
+    "word": "abut",
+    "pronunciation": "/əˈbʌt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To touch or border something at an edge.",
+    "bengaliMeaning": "সীমান্তে লাগোয়া",
+    "detailedExplanation": "To abut is to meet or border another property or area, used especially in land and architecture. It implies direct contact along a boundary.",
+    "example": "Their garden abuts the old railway line.",
+    "sentenceExplanation": "Their garden borders the old railway line.",
+    "synonyms": [
+      "border",
+      "adjoin",
+      "touch",
+      "meet"
+    ],
+    "antonyms": [
+      "separate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Property, geography, and architecture.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0153",
+    "word": "abyss",
+    "pronunciation": "/əˈbɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A very deep chasm, or a seemingly endless bad situation.",
+    "bengaliMeaning": "অতল গহ্বর; গভীর বিপদ",
+    "detailedExplanation": "An abyss is a deep, seemingly bottomless space, such as a gorge or ocean trench. Figuratively, it means a profound gap or a situation of hopeless depth.",
+    "example": "The path ended at the edge of a dark abyss.",
+    "sentenceExplanation": "The trail stopped at the rim of a deep, dark chasm.",
+    "synonyms": [
+      "chasm",
+      "gulf",
+      "void",
+      "depth"
+    ],
+    "antonyms": [
+      "peak",
+      "summit"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Geography, metaphor, and emotional despair.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0154",
+    "word": "academic",
+    "pronunciation": "/ˌækəˈdemɪk/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Relating to education and scholarship, or a university teacher.",
+    "bengaliMeaning": "শিক্ষা ও গবেষণাসংক্রান্ত; শিক্ষক",
+    "detailedExplanation": "Academic describes formal study, research, or school life, and as a noun it means a university teacher or researcher. It can also mean theoretical rather than practical.",
+    "example": "She published several academic papers on climate.",
+    "sentenceExplanation": "She published several scholarly papers on climate.",
+    "synonyms": [
+      "scholarly",
+      "educational",
+      "theoretical",
+      "professorial"
+    ],
+    "antonyms": [
+      "practical",
+      "vocational"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Universities, research, and education.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0155",
+    "word": "accent",
+    "pronunciation": "/ˈæksent/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A way of pronouncing words, or emphasis on a syllable.",
+    "bengaliMeaning": "উচ্চারণভঙ্গি; ঝোঁক",
+    "detailedExplanation": "An accent is a distinctive way of speaking associated with a region or group, or the stress placed on a syllable. As a verb it means to emphasize.",
+    "example": "She spoke English with a slight French accent.",
+    "sentenceExplanation": "She spoke English with a trace of French pronunciation.",
+    "synonyms": [
+      "pronunciation",
+      "stress",
+      "emphasis",
+      "inflection"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Language learning, speech, and regional pronunciation.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0156",
+    "word": "access",
+    "pronunciation": "/ˈækses/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The right or means to enter or use something.",
+    "bengaliMeaning": "প্রবেশাধিকার; ব্যবহারের সুযোগ",
+    "detailedExplanation": "Access is the ability or permission to reach, use, or obtain something, and as a verb it means to open or retrieve data. It is central to computing and public services.",
+    "example": "Students have free access to the library.",
+    "sentenceExplanation": "Students can use the library without charge.",
+    "synonyms": [
+      "entry",
+      "admission",
+      "availability",
+      "approach"
+    ],
+    "antonyms": [
+      "denial",
+      "exclusion"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Technology, buildings, and public services.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0157",
+    "word": "accessory",
+    "pronunciation": "/əkˈsesəri/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "An additional item that complements something, or a person who helps commit a crime.",
+    "bengaliMeaning": "সহায়ক সামগ্রী; অপরাধে সহায়তাকারী",
+    "detailedExplanation": "An accessory is a supplementary item such as a bag or scarf, or a person who assists in a crime without being the principal. The legal sense is serious.",
+    "example": "A scarf is a useful accessory in cold weather.",
+    "sentenceExplanation": "A scarf is a helpful extra item in cold weather.",
+    "synonyms": [
+      "addition",
+      "extra",
+      "accomplice",
+      "attachment"
+    ],
+    "antonyms": [
+      "essential"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fashion, equipment, and criminal law.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0158",
+    "word": "acclaim",
+    "pronunciation": "/əˈkleɪm/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To praise enthusiastically, or enthusiastic praise.",
+    "bengaliMeaning": "ভূয়সী প্রশংসা করা",
+    "detailedExplanation": "To acclaim is to welcome or praise with strong approval, often publicly. The noun means widespread praise, especially for a performance or achievement.",
+    "example": "The novel was acclaimed by critics worldwide.",
+    "sentenceExplanation": "Critics around the world praised the novel enthusiastically.",
+    "synonyms": [
+      "praise",
+      "applaud",
+      "celebrate",
+      "hail"
+    ],
+    "antonyms": [
+      "criticize",
+      "condemn"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews, awards, and public recognition.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0159",
+    "word": "accompany",
+    "pronunciation": "/əˈkʌmpəni/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To go somewhere with someone, or to play music supporting a singer.",
+    "bengaliMeaning": "সঙ্গে যাওয়া; সঙ্গীত সহায়তা করা",
+    "detailedExplanation": "To accompany is to travel with someone or to be present alongside something. In music, it means to play an instrumental part supporting a soloist.",
+    "example": "A nurse will accompany the patient to the ward.",
+    "sentenceExplanation": "A nurse will go with the patient to the ward.",
+    "synonyms": [
+      "escort",
+      "join",
+      "attend",
+      "back"
+    ],
+    "antonyms": [
+      "abandon",
+      "leave"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Travel, care, and musical performance.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0160",
+    "word": "accomplice",
+    "pronunciation": "/əˈkʌmplɪs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who helps another commit a crime.",
+    "bengaliMeaning": "অপরাধে সহযোগী",
+    "detailedExplanation": "An accomplice assists or encourages someone in committing an offence, whether present at the scene or not. The word is legal and implies shared culpability.",
+    "example": "The driver was charged as an accomplice to the robbery.",
+    "sentenceExplanation": "The driver was charged with helping in the robbery.",
+    "synonyms": [
+      "accessory",
+      "partner",
+      "confederate",
+      "abettor"
+    ],
+    "antonyms": [
+      "victim"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime, trials, and legal responsibility.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0161",
+    "word": "accord",
+    "pronunciation": "/əˈkɔːrd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An agreement, or to give or grant something.",
+    "bengaliMeaning": "চুক্তি; মঞ্জুর করা",
+    "detailedExplanation": "An accord is a formal agreement between parties, and as a verb it means to grant or to be consistent with something. It appears in diplomacy and formal writing.",
+    "example": "The two countries signed a peace accord.",
+    "sentenceExplanation": "The two nations signed a peace agreement.",
+    "synonyms": [
+      "agreement",
+      "treaty",
+      "grant",
+      "harmony"
+    ],
+    "antonyms": [
+      "disagreement",
+      "conflict"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Diplomacy, agreements, and formal grants.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0162",
+    "word": "accoutre",
+    "pronunciation": "/əˈkuːtər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To equip or dress someone with special equipment.",
+    "bengaliMeaning": "সজ্জিত করা; প্রয়োজনীয় সরঞ্জাম দেওয়া",
+    "detailedExplanation": "To accoutre is to outfit someone with clothing or equipment for a particular activity, especially military gear. The word is formal and often used in the passive.",
+    "example": "The soldiers were accoutred for mountain warfare.",
+    "sentenceExplanation": "The soldiers were equipped for fighting in the mountains.",
+    "synonyms": [
+      "equip",
+      "outfit",
+      "supply",
+      "gear"
+    ],
+    "antonyms": [
+      "strip",
+      "deprive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, exploration, and formal description.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0163",
+    "word": "accredit",
+    "pronunciation": "/əˈkredɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To officially recognize or certify an institution or person.",
+    "bengaliMeaning": "স্বীকৃতি দেওয়া; অনুমোদন করা",
+    "detailedExplanation": "To accredit is to grant official approval or recognition, especially to a school, program, or representative. It implies meeting established standards.",
+    "example": "The board agreed to accredit the new nursing program.",
+    "sentenceExplanation": "The board agreed to officially approve the new nursing course.",
+    "synonyms": [
+      "certify",
+      "authorize",
+      "recognize",
+      "license"
+    ],
+    "antonyms": [
+      "discredit",
+      "reject"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Education, diplomacy, and professional standards.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0164",
+    "word": "accretion",
+    "pronunciation": "/əˈkriːʃən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Gradual growth or accumulation of something.",
+    "bengaliMeaning": "ধীরে ধীরে বৃদ্ধি বা সঞ্চয়",
+    "detailedExplanation": "Accretion is the slow addition of layers or amounts over time, used in geology for land buildup and in finance for gradual accumulation. It contrasts with sudden change.",
+    "example": "The delta grew by the accretion of river sediment.",
+    "sentenceExplanation": "The delta expanded through the slow buildup of river mud.",
+    "synonyms": [
+      "accumulation",
+      "growth",
+      "buildup",
+      "addition"
+    ],
+    "antonyms": [
+      "erosion",
+      "depletion"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Geology, finance, and gradual growth.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-a-0165",
+    "word": "accrue",
+    "pronunciation": "/əˈkruː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To accumulate or increase over time, especially money or benefits.",
+    "bengaliMeaning": "সময়ের সঙ্গে সঞ্চিত হওয়া",
+    "detailedExplanation": "To accrue is to grow or accumulate gradually, most often used of interest, benefits, or debts. It implies an ongoing process rather than a single addition.",
+    "example": "Interest will accrue on the loan each month.",
+    "sentenceExplanation": "The loan will gradually add interest every month.",
+    "synonyms": [
+      "accumulate",
+      "build up",
+      "gather",
+      "increase"
+    ],
+    "antonyms": [
+      "diminish",
+      "decrease"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Finance, law, and gradual accumulation.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

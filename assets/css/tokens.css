@@ -1,0 +1,151 @@
+/* ==========================================================================
+   Design tokens
+   Every colour, space, radius, shadow and type size used by the app is
+   defined here. Change a value once and the whole interface follows.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Type families -------------------------------------------------------- */
+  --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino,
+    Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui,
+    -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-bengali: "Noto Sans Bengali", "Nirmala UI", "Shonar Bangla", "Vrinda",
+    "Bangla Sangam MN", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas,
+    "Liberation Mono", monospace;
+
+  /* Type scale ----------------------------------------------------------- */
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.4rem, 1.15rem + 0.9vw, 1.75rem);
+  --text-2xl: clamp(1.85rem, 1.4rem + 1.8vw, 2.5rem);
+  --text-3xl: clamp(2.35rem, 1.7rem + 2.8vw, 3.5rem);
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  /* Spacing -------------------------------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 2rem;
+  --space-8: 2.5rem;
+  --space-9: 3rem;
+  --space-10: 4rem;
+  --space-11: 5rem;
+
+  /* Layout --------------------------------------------------------------- */
+  --container: 1180px;
+  --container-narrow: 860px;
+  --reading: 68ch;
+  --header-height: 66px;
+  --mobile-nav-height: 64px;
+
+  /* Radii ---------------------------------------------------------------- */
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Colour: warm paper light theme -------------------------------------- */
+  --bg: #f6f3ec;
+  --bg-veil: rgba(246, 243, 236, 0.86);
+  --bg-elev: #fbf9f4;
+  --surface: #fffefb;
+  --surface-2: #f1ede3;
+  --surface-3: #e9e4d7;
+  --ink: #1d1c18;
+  --ink-2: #423f36;
+  --muted: #6d685b;
+  --faint: #938d7e;
+  --line: #e2dccd;
+  --line-strong: #cfc7b4;
+  --accent: #1e5a49;
+  --accent-hover: #17483b;
+  --accent-ink: #ffffff;
+  --accent-soft: #e5efe9;
+  --accent-line: #b9d3c6;
+  --gold: #9a7228;
+  --gold-soft: #f5ebd4;
+  --danger: #9e372c;
+  --danger-soft: #f8e7e4;
+  --info: #2b5d86;
+  --info-soft: #e7eff6;
+  --success: #2d6a4d;
+  --success-soft: #e5f1e9;
+  --warn: #8a5a14;
+  --warn-soft: #f8eeda;
+  --focus: #2f7d64;
+  --mark: #f3e6b8;
+
+  /* Shadows -------------------------------------------------------------- */
+  --shadow-xs: 0 1px 2px rgba(35, 31, 22, 0.06);
+  --shadow-sm: 0 2px 6px -2px rgba(35, 31, 22, 0.1);
+  --shadow-md: 0 14px 34px -20px rgba(35, 31, 22, 0.35);
+  --shadow-lg: 0 30px 70px -34px rgba(35, 31, 22, 0.42);
+
+  /* Motion --------------------------------------------------------------- */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 120ms;
+  --dur: 180ms;
+  --dur-slow: 320ms;
+
+  /* Misc ----------------------------------------------------------------- */
+  --ring: 0 0 0 3px rgba(47, 125, 100, 0.28);
+  --selection: #d9e8df;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #121310;
+  --bg-veil: rgba(18, 19, 16, 0.86);
+  --bg-elev: #171814;
+  --surface: #1b1c17;
+  --surface-2: #22241e;
+  --surface-3: #2a2c25;
+  --ink: #f0ede3;
+  --ink-2: #d2cec1;
+  --muted: #a19c8d;
+  --faint: #7e796b;
+  --line: #2c2e26;
+  --line-strong: #3b3e33;
+  --accent: #8cc9ae;
+  --accent-hover: #a5d7c1;
+  --accent-ink: #0d1a14;
+  --accent-soft: #1c2d25;
+  --accent-line: #305043;
+  --gold: #d8b271;
+  --gold-soft: #2b2417;
+  --danger: #e39083;
+  --danger-soft: #33201c;
+  --info: #93badb;
+  --info-soft: #182631;
+  --success: #93cdaa;
+  --success-soft: #182b21;
+  --warn: #d9b47a;
+  --warn-soft: #2c2417;
+  --focus: #8cc9ae;
+  --mark: #4a3f1e;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 8px -2px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 18px 40px -24px rgba(0, 0, 0, 0.8);
+  --shadow-lg: 0 34px 80px -40px rgba(0, 0, 0, 0.9);
+
+  --ring: 0 0 0 3px rgba(140, 201, 174, 0.3);
+  --selection: #24443a;
+}

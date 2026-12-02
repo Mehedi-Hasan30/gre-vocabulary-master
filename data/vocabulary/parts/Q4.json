@@ -1,0 +1,401 @@
+[
+  {
+    "id": "w-q-0074",
+    "word": "quantifier",
+    "pronunciation": "/ˈkwɒntɪfaɪər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A word or symbol that expresses quantity.",
+    "bengaliMeaning": "পরিমাণবাচক শব্দ বা প্রতীক",
+    "detailedExplanation": "A quantifier is a word such as 'all', 'some', or 'few' that indicates how much or how many, or a logical symbol expressing quantity. It is a term in grammar and logic.",
+    "example": "The quantifier 'many' changes the meaning of the sentence.",
+    "sentenceExplanation": "The quantity word 'many' alters what the sentence means.",
+    "synonyms": [
+      "measure",
+      "determiner",
+      "modifier"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Grammar, logic, and linguistic analysis.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0075",
+    "word": "quark",
+    "pronunciation": "/kwɑːrk/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A fundamental particle that makes up protons and neutrons.",
+    "bengaliMeaning": "মৌলিক কণা; কোয়ার্ক",
+    "detailedExplanation": "A quark is one of the elementary particles that combine to form hadrons such as protons and neutrons. Quarks come in six flavours and are never found alone.",
+    "example": "The physicist explained how a quark behaves inside a proton.",
+    "sentenceExplanation": "The scientist described how a fundamental particle acts inside a proton.",
+    "synonyms": [
+      "particle",
+      "elementary particle",
+      "constituent"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Particle physics and scientific explanation.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0076",
+    "word": "quarrier",
+    "pronunciation": "/ˈkwɒriər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who works in or operates a stone quarry.",
+    "bengaliMeaning": "পাথরের খনি থেকে পাথর তোলা শ্রমিক",
+    "detailedExplanation": "A quarrier is someone who extracts stone from a quarry, often using drills, wedges, and heavy machinery. The word is an occupation term in mining and construction.",
+    "example": "The quarrier split the block along a natural seam.",
+    "sentenceExplanation": "The stone worker divided the block along a natural line.",
+    "synonyms": [
+      "miner",
+      "stonecutter",
+      "worker"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Mining, construction, and traditional trades.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0077",
+    "word": "quart",
+    "pronunciation": "/kwɔːrt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A unit of liquid capacity equal to a quarter of a gallon.",
+    "bengaliMeaning": "কোয়ার্ট; এক গ্যালনের চার ভাগের এক ভাগ",
+    "detailedExplanation": "A quart is a unit of volume equal to two pints, about 0.95 litres in the US and 1.14 litres in Britain. It is common in cooking and dairy packaging.",
+    "example": "She bought a quart of milk at the shop.",
+    "sentenceExplanation": "She purchased a quarter-gallon of milk at the store.",
+    "synonyms": [
+      "measure",
+      "unit",
+      "volume"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Cooking, shopping, and measurement.",
+    "greRelevance": "Low",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0078",
+    "word": "quarter",
+    "pronunciation": "/ˈkwɔːrtər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "One of four equal parts, a district, or to divide into four.",
+    "bengaliMeaning": "এক-চতুর্থাংশ; এলাকা; চার ভাগ করা",
+    "detailedExplanation": "A quarter is one fourth of something, a specified district of a city, or a period of three months. As a verb it means to divide into four parts or to lodge soldiers.",
+    "example": "The shop is in the old quarter of the city.",
+    "sentenceExplanation": "The shop is in the historic district of the city.",
+    "synonyms": [
+      "fourth",
+      "district",
+      "section",
+      "divide"
+    ],
+    "antonyms": [
+      "whole"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Fractions, city districts, and financial periods.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0079",
+    "word": "quartet",
+    "pronunciation": "/kwɔːrˈtet/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A group of four musicians or singers, or a piece for four.",
+    "bengaliMeaning": "চারজনের সংগীতদল; চারজনের জন্য রচনা",
+    "detailedExplanation": "A quartet is an ensemble of four performers or a composition written for four instruments or voices, such as a string quartet. The word is standard in music.",
+    "example": "The string quartet played a late Beethoven work.",
+    "sentenceExplanation": "The four-person group performed a late piece by Beethoven.",
+    "synonyms": [
+      "ensemble",
+      "group",
+      "foursome"
+    ],
+    "antonyms": [
+      "solo"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Music, performance, and ensemble playing.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0080",
+    "word": "quartz",
+    "pronunciation": "/kwɔːrts/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A hard mineral used in watches, glass, and electronics.",
+    "bengaliMeaning": "কোয়ার্টজ; স্ফটিক",
+    "detailedExplanation": "Quartz is a crystalline mineral made of silicon dioxide, valued for its hardness and piezoelectric properties. It is used in timepieces, radios, and glassmaking.",
+    "example": "The watch is powered by a tiny quartz crystal.",
+    "sentenceExplanation": "The timepiece runs on a small crystal of that mineral.",
+    "synonyms": [
+      "crystal",
+      "mineral",
+      "silica"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Geology, watches, and electronics.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0081",
+    "word": "quasar",
+    "pronunciation": "/ˈkweɪzɑːr/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An extremely bright, distant object powered by a massive black hole.",
+    "bengaliMeaning": "অত্যন্ত দূরের উজ্জ্বল মহাজাগতিক বস্তু",
+    "detailedExplanation": "A quasar is an active galactic nucleus that emits enormous energy as matter falls into a supermassive black hole. Quasars are among the brightest objects in the universe.",
+    "example": "The telescope detected a quasar billions of light years away.",
+    "sentenceExplanation": "The telescope found a very bright distant object billions of light years away.",
+    "synonyms": [
+      "galaxy",
+      "black hole",
+      "astronomical object"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Astronomy, cosmology, and space science.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0082",
+    "word": "quatrain",
+    "pronunciation": "/ˈkwɒtreɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A stanza of four lines, often with alternating rhymes.",
+    "bengaliMeaning": "চার পঙক্তির পদ",
+    "detailedExplanation": "A quatrain is a four-line stanza, one of the most common forms in poetry, used in ballads, hymns, and sonnets. Rhyme schemes vary widely.",
+    "example": "The poem opens with a simple quatrain.",
+    "sentenceExplanation": "The poem begins with a four-line verse.",
+    "synonyms": [
+      "stanza",
+      "verse",
+      "couplet"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Poetry, literary analysis, and verse forms.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0083",
+    "word": "quay",
+    "pronunciation": "/kiː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A solid landing place for ships along a waterfront.",
+    "bengaliMeaning": "নৌকাঘাট; জেটি",
+    "detailedExplanation": "A quay is a paved platform beside navigable water where ships load and unload. It is a working part of a port rather than a pleasure pier.",
+    "example": "Cranes unloaded containers along the quay.",
+    "sentenceExplanation": "Machines moved cargo boxes along the landing platform.",
+    "synonyms": [
+      "wharf",
+      "dock",
+      "pier",
+      "jetty"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Ports, shipping, and waterfront description.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0084",
+    "word": "quean",
+    "pronunciation": "/kwiːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A bold or impudent woman, or a prostitute, in archaic use.",
+    "bengaliMeaning": "ধৃষ্ট নারী; পুরনো অর্থে বেশ্যা",
+    "detailedExplanation": "Quean is an archaic word for a bold, impudent woman, and historically a disparaging term for a prostitute. It survives mainly in historical and literary texts.",
+    "example": "The play's quean traded insults with the noblewoman.",
+    "sentenceExplanation": "The bold woman in the play exchanged insults with the noblewoman.",
+    "synonyms": [
+      "hussy",
+      "wench",
+      "strumpet"
+    ],
+    "antonyms": [
+      "lady"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Archaic literature, historical drama, and insult.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0085",
+    "word": "queasiness",
+    "pronunciation": "/ˈkwiːzinəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A feeling of nausea, or mild unease.",
+    "bengaliMeaning": "বমিভাব; অস্বস্তি",
+    "detailedExplanation": "Queasiness is the sensation of wanting to vomit, or a vague feeling of unease about a situation. It can be physical or metaphorical.",
+    "example": "The queasiness passed once she sat down.",
+    "sentenceExplanation": "The feeling of nausea went away after she sat down.",
+    "synonyms": [
+      "nausea",
+      "sickness",
+      "unease",
+      "discomfort"
+    ],
+    "antonyms": [
+      "comfort",
+      "wellness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Health, travel sickness, and moral unease.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0086",
+    "word": "queer",
+    "pronunciation": "/kwɪr/",
+    "partOfSpeech": [
+      "adjective",
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Strange or odd; also a term used by some LGBTQ+ people.",
+    "bengaliMeaning": "অদ্ভুত; এলজিবিটিকিউ+ পরিচয়ের শব্দ",
+    "detailedExplanation": "Queer traditionally meant strange or odd, and is now also used as an inclusive term for sexual and gender minorities. The older sense can sound dated, so context matters.",
+    "example": "The old house had a queer smell of damp wood.",
+    "sentenceExplanation": "The old house had a strange smell of wet wood.",
+    "synonyms": [
+      "odd",
+      "strange",
+      "peculiar",
+      "unusual"
+    ],
+    "antonyms": [
+      "ordinary",
+      "normal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of oddness and LGBTQ+ identity.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0087",
+    "word": "quern",
+    "pronunciation": "/kwɜːrn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A simple hand mill for grinding grain.",
+    "bengaliMeaning": "হাতে ঘোরানো শস্য পেষার যন্ত্র",
+    "detailedExplanation": "A quern consists of two circular stones rotated by hand to grind grain into flour. It is an ancient domestic tool, still used in some traditional communities.",
+    "example": "The museum displays a stone quern from the Bronze Age.",
+    "sentenceExplanation": "The museum shows an ancient hand mill for grain.",
+    "synonyms": [
+      "mill",
+      "grinder",
+      "millstone"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Archaeology, traditional agriculture, and food history.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-q-0088",
+    "word": "question",
+    "pronunciation": "/ˈkwestʃən/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A request for information, or to express doubt about something.",
+    "bengaliMeaning": "প্রশ্ন; সন্দেহ প্রকাশ করা",
+    "detailedExplanation": "A question asks for information or tests knowledge. As a verb it means to ask someone or to challenge the truth of a claim, as in questioning authority.",
+    "example": "The student asked a difficult question about gravity.",
+    "sentenceExplanation": "The student asked something difficult about gravity.",
+    "synonyms": [
+      "query",
+      "inquiry",
+      "doubt",
+      "challenge"
+    ],
+    "antonyms": [
+      "answer",
+      "certainty"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Conversation, education, and critical thinking.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

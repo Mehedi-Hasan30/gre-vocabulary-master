@@ -1,0 +1,2921 @@
+[
+  {
+    "id": "w-l-0001",
+    "word": "laborious",
+    "pronunciation": "/ləˈbɔːriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Requiring a lot of time and effort.",
+    "bengaliMeaning": "শ্রমসাধ্য; পরিশ্রমসাপেক্ষ",
+    "detailedExplanation": "A laborious task is long, repetitive, and physically or mentally demanding. The word emphasises the effort rather than the difficulty of the underlying idea.",
+    "example": "Copying the records by hand was a laborious process.",
+    "sentenceExplanation": "Writing out the records manually took a great deal of time and effort.",
+    "synonyms": [
+      "arduous",
+      "tedious",
+      "strenuous",
+      "toilsome"
+    ],
+    "antonyms": [
+      "effortless",
+      "easy",
+      "simple"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work, research, and descriptions of effort.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0002",
+    "word": "labyrinth",
+    "pronunciation": "/ˈlæbərɪnθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A complicated maze or a confusing network of paths.",
+    "bengaliMeaning": "গোলকধাঁধা; জটিল পথের জাল",
+    "detailedExplanation": "A labyrinth is designed to be difficult to escape, and the word is often used for confusing systems of rules, corridors, or bureaucracy.",
+    "example": "The tax code has become a labyrinth that few people can navigate.",
+    "sentenceExplanation": "The tax rules are so complicated that almost nobody can understand them.",
+    "synonyms": [
+      "maze",
+      "warren",
+      "tangle",
+      "network"
+    ],
+    "antonyms": [
+      "straight path",
+      "clarity",
+      "order"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Architecture, mythology, and descriptions of complexity.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0091",
+    "word": "labyrinthine",
+    "pronunciation": "/ˌlæbəˈrɪnθaɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely complicated, like a maze.",
+    "bengaliMeaning": "গোলকধাঁধার মতো জটিল",
+    "detailedExplanation": "Labyrinthine describes systems, plots, or corridors that twist and double back so that no clear route is visible. It is stronger than 'complex' because it implies the risk of getting lost.",
+    "example": "The investigation followed a labyrinthine trail of shell companies.",
+    "sentenceExplanation": "The inquiry traced a very complicated chain of fake companies.",
+    "synonyms": [
+      "intricate",
+      "convoluted",
+      "tortuous",
+      "tangled"
+    ],
+    "antonyms": [
+      "simple",
+      "straightforward"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Bureaucracy, plots, architecture, and anything hard to navigate.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0092",
+    "word": "lacerate",
+    "pronunciation": "/ˈlæsəreɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To tear or cut flesh deeply; to wound sharply.",
+    "bengaliMeaning": "ছিঁড়ে ফেলা; গভীরভাবে কাটা",
+    "detailedExplanation": "Lacerate means to make a jagged wound, and figuratively to hurt feelings with cruel words. The physical sense is medical; the figurative one appears in criticism and personal writing.",
+    "example": "Broken glass lacerated his hand as he reached into the bin.",
+    "sentenceExplanation": "Sharp pieces of glass cut his hand deeply when he put it in the bin.",
+    "synonyms": [
+      "gash",
+      "slash",
+      "tear",
+      "wound"
+    ],
+    "antonyms": [
+      "heal",
+      "mend"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medical description and figurative language about harsh words.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0005",
+    "word": "laceration",
+    "pronunciation": "/ˌlæsəˈreɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A deep cut or tear in the skin or flesh.",
+    "bengaliMeaning": "গভীর ক্ষত; ছেঁড়া ক্ষত",
+    "detailedExplanation": "A laceration is a jagged wound rather than a clean incision. The word is medical but also used figuratively for emotional injury.",
+    "example": "The cyclist suffered a deep laceration on his arm.",
+    "sentenceExplanation": "The cyclist had a serious tear in the skin on his arm.",
+    "synonyms": [
+      "gash",
+      "cut",
+      "wound",
+      "tear"
+    ],
+    "antonyms": [
+      "healing",
+      "closure"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, accident reports, and literary injury.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0003",
+    "word": "lackadaisical",
+    "pronunciation": "/ˌlækəˈdeɪzɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lacking energy, enthusiasm, or care.",
+    "bengaliMeaning": "অলস; নিরুৎসাহ",
+    "detailedExplanation": "A lackadaisical attitude is casually indifferent, as if nothing matters much. The word criticises a failure to apply proper attention.",
+    "example": "The lackadaisical approach to safety led to several near misses.",
+    "sentenceExplanation": "Their careless attitude toward safety caused several dangerous incidents.",
+    "synonyms": [
+      "indifferent",
+      "half-hearted",
+      "listless",
+      "sluggish"
+    ],
+    "antonyms": [
+      "enthusiastic",
+      "diligent",
+      "attentive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of work habits and attitude.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0093",
+    "word": "lackey",
+    "pronunciation": "/ˈlæki/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who obeys others without question, often for reward.",
+    "bengaliMeaning": "তোষামোদকারী অনুগত ব্যক্তি; চাটুকার",
+    "detailedExplanation": "A lackey is a servant of power, and the word is always contemptuous, suggesting someone who trades dignity for favour. It is used in politics for officials who carry out a leader's wishes without dissent.",
+    "example": "The minister surrounded himself with lackeys who never questioned him.",
+    "sentenceExplanation": "The minister kept obedient assistants around him who never disagreed.",
+    "synonyms": [
+      "minion",
+      "flunky",
+      "servant",
+      "sycophant"
+    ],
+    "antonyms": [
+      "leader",
+      "independent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Political criticism and descriptions of servile loyalty.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0041",
+    "word": "lackluster",
+    "pronunciation": "/ˈlækˌlʌstər/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lacking energy, enthusiasm, or brightness; dull and uninspired.",
+    "bengaliMeaning": "নিরুৎসাহ; প্রাণহীন; অনুজ্জ্বল",
+    "detailedExplanation": "Lackluster describes effort, performance, or appearance that fails to excite because it shows no spark. It is common in reviews and appraisals, where a lackluster result is not a disaster but simply flat and forgettable.",
+    "example": "The team's lackluster effort in the second half cost them the match.",
+    "sentenceExplanation": "The team played without energy after the break, and they lost.",
+    "synonyms": [
+      "dull",
+      "uninspired",
+      "flat",
+      "sluggish",
+      "mediocre"
+    ],
+    "antonyms": [
+      "vibrant",
+      "spirited",
+      "dazzling"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Reviews, performances, and descriptions of effort that feels flat or uninspired.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0004",
+    "word": "laconic",
+    "pronunciation": "/ləˈkɒnɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Using very few words.",
+    "bengaliMeaning": "স্বল্পভাষী; সংক্ষিপ্তভাবে কথা বলা",
+    "detailedExplanation": "Laconic speech is brief and often blunt, but not necessarily rude. The word can suggest strength and self-control, or a frustrating unwillingness to explain.",
+    "example": "His laconic reply, 'We'll see', ended the discussion.",
+    "sentenceExplanation": "He answered with only three words and refused to say more.",
+    "synonyms": [
+      "terse",
+      "concise",
+      "curt",
+      "succinct"
+    ],
+    "antonyms": [
+      "verbose",
+      "garrulous",
+      "long-winded"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of speech style in literature and work.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0042",
+    "word": "lacuna",
+    "pronunciation": "/ləˈkjuːnə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A gap or missing part, especially in a text, argument, or record.",
+    "bengaliMeaning": "ফাঁক; শূন্যস্থান; অনুল্লেখিত অংশ",
+    "detailedExplanation": "A lacuna is a hole where something ought to be, most often in a manuscript, a legal document, or a line of reasoning. Unlike a simple mistake, it marks an absence that weakens the whole.",
+    "example": "The historian found a lacuna in the archive where three years of records were missing.",
+    "sentenceExplanation": "Three years of records were absent from the archive, leaving a gap in the history.",
+    "synonyms": [
+      "gap",
+      "omission",
+      "void",
+      "hiatus"
+    ],
+    "antonyms": [
+      "completeness",
+      "continuity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Scholarship, textual criticism, and formal discussion of missing evidence.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0043",
+    "word": "lambast",
+    "pronunciation": "/læmˈbæst/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To criticise someone or something harshly and at length.",
+    "bengaliMeaning": "তীব্র সমালোচনা করা; ভর্ৎসনা করা",
+    "detailedExplanation": "To lambast is to attack with strong words rather than physical force, usually in public and often unfairly in the target's view. It is stronger than 'criticise' and implies a sustained verbal beating.",
+    "example": "The columnist lambasted the council for wasting public money on consultants.",
+    "sentenceExplanation": "The columnist strongly criticised the council for spending public money on advisers.",
+    "synonyms": [
+      "castigate",
+      "rebuke",
+      "denounce",
+      "upbraid"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "applaud"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Journalism, debate, and sharp public criticism of people or policies.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0094",
+    "word": "lambent",
+    "pronunciation": "/ˈlæmbənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Glowing softly or flickering gently.",
+    "bengaliMeaning": "মৃদুভাবে জ্বলজ্বলে; কোমল দীপ্তি",
+    "detailedExplanation": "Lambent light is gentle and unsteady, like a candle flame or moonlight on water. The word is literary, and it can also describe wit that plays lightly rather than burns.",
+    "example": "A lambent glow from the fireplace filled the quiet room.",
+    "sentenceExplanation": "A soft, flickering light from the fire spread through the silent room.",
+    "synonyms": [
+      "glowing",
+      "flickering",
+      "luminous",
+      "radiant"
+    ],
+    "antonyms": [
+      "harsh",
+      "blinding"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Poetic and literary description of soft light.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0006",
+    "word": "lament",
+    "pronunciation": "/ləˈment/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To express deep sorrow or regret about something.",
+    "bengaliMeaning": "বিলাপ করা; শোক প্রকাশ করা",
+    "detailedExplanation": "To lament is to grieve openly, whether for a person, a lost opportunity, or a change. The noun is a song or statement of mourning.",
+    "example": "The villagers lamented the loss of their ancient market.",
+    "sentenceExplanation": "The villagers expressed deep sadness about the market closing.",
+    "synonyms": [
+      "mourn",
+      "bemoan",
+      "deplore",
+      "grieve"
+    ],
+    "antonyms": [
+      "celebrate",
+      "rejoice",
+      "applaud"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literature, obituaries, and social commentary.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0044",
+    "word": "lampoon",
+    "pronunciation": "/læmˈpuːn/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To mock a person or institution through ridicule, often in writing or performance.",
+    "bengaliMeaning": "ব্যঙ্গ করে বিদ্রূপ করা",
+    "detailedExplanation": "A lampoon uses humour and exaggeration to expose folly, usually aimed at public figures or institutions. Unlike gentle teasing, it is deliberately public and can wound, though its target is the idea as much as the person.",
+    "example": "The satirical magazine lampooned the minister's promises in a mock interview.",
+    "sentenceExplanation": "The magazine mocked the minister's promises by printing a fake interview.",
+    "synonyms": [
+      "satirize",
+      "ridicule",
+      "mock",
+      "parody"
+    ],
+    "antonyms": [
+      "praise",
+      "honour"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Satire, political comedy, and critical journalism.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0007",
+    "word": "languid",
+    "pronunciation": "/ˈlæŋɡwɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Slow, relaxed, and showing little energy.",
+    "bengaliMeaning": "শিথিল; ক্লান্ত ও ধীর",
+    "detailedExplanation": "Languid describes a dreamy, unhurried quality, often in hot weather or elegant prose. It can be attractive or suggest a lack of vigour.",
+    "example": "The afternoon had a languid pace that made work impossible.",
+    "sentenceExplanation": "The hot, slow afternoon made it hard to get anything done.",
+    "synonyms": [
+      "lethargic",
+      "sluggish",
+      "dreamy",
+      "relaxed"
+    ],
+    "antonyms": [
+      "energetic",
+      "brisk",
+      "animated"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of mood, weather, and movement.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0008",
+    "word": "languish",
+    "pronunciation": "/ˈlæŋɡwɪʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To remain in an unpleasant situation without improvement.",
+    "bengaliMeaning": "দুর্দশায় পড়ে থাকা; অবহেলায় ক্ষয় পাওয়া",
+    "detailedExplanation": "To languish is to suffer a slow decline while waiting or trapped. Prisoners languish in cells; proposals languish in committees.",
+    "example": "The proposal languished in committee for three years.",
+    "sentenceExplanation": "The plan sat in the committee without progress for three years.",
+    "synonyms": [
+      "wither",
+      "stagnate",
+      "decline",
+      "linger"
+    ],
+    "antonyms": [
+      "flourish",
+      "thrive",
+      "progress"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, law, and descriptions of neglect.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0095",
+    "word": "languor",
+    "pronunciation": "/ˈlæŋɡə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A pleasant tiredness or lack of energy.",
+    "bengaliMeaning": "শিথিল ক্লান্তি; আলস্য",
+    "detailedExplanation": "Languor is the heavy, dreamy state of a hot afternoon or a long illness, and it can be pleasant or enervating. It is the noun behind 'languorous' and is more literary than 'tiredness'.",
+    "example": "A pleasant languor settled over the town during the summer holidays.",
+    "sentenceExplanation": "During the summer break, a relaxed, sleepy mood spread through the town.",
+    "synonyms": [
+      "lassitude",
+      "torpor",
+      "sluggishness",
+      "weariness"
+    ],
+    "antonyms": [
+      "vigour",
+      "energy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of heat, illness, and relaxed moods.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0045",
+    "word": "languorous",
+    "pronunciation": "/ˈlæŋɡərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Slow and relaxed in a way that suggests tiredness or sensuality.",
+    "bengaliMeaning": "শিথিল; আলস্যময়; ক্লান্তিমাখা",
+    "detailedExplanation": "Languorous describes a heavy, unhurried mood, as in a hot afternoon or a slow piece of music. It differs from 'lazy' in carrying a sensual, almost pleasant drowsiness rather than simple idleness.",
+    "example": "The languorous heat of August made even simple chores feel impossible.",
+    "sentenceExplanation": "The heavy, slow heat of August made ordinary tasks feel very hard.",
+    "synonyms": [
+      "sluggish",
+      "dreamy",
+      "indolent",
+      "lethargic"
+    ],
+    "antonyms": [
+      "energetic",
+      "brisk"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of weather, music, movement, and drowsy moods.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0046",
+    "word": "lapidary",
+    "pronunciation": "/ˈlæpɪdəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Of writing or speech: polished, exact, and elegantly concise.",
+    "bengaliMeaning": "সংক্ষিপ্ত, নির্ভুল ও সুশোভিত (ভাষা সম্পর্কে)",
+    "detailedExplanation": "Lapidary comes from stone-cutting and is used for prose that has been trimmed and polished like a gem. A lapidary style is admired for economy and precision rather than warmth or ornament.",
+    "example": "Her lapidary prose makes even a technical report a pleasure to read.",
+    "sentenceExplanation": "Her writing is so exact and polished that a technical report becomes enjoyable.",
+    "synonyms": [
+      "concise",
+      "polished",
+      "precise",
+      "terse"
+    ],
+    "antonyms": [
+      "verbose",
+      "rambling"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism and praise for precise, elegant writing.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0009",
+    "word": "larceny",
+    "pronunciation": "/ˈlɑːsəni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The crime of stealing personal property.",
+    "bengaliMeaning": "চুরি; সম্পত্তি হরণ",
+    "detailedExplanation": "Larceny is a legal term for theft, especially without force. It is narrower than 'robbery', which involves taking from a person by threat or violence.",
+    "example": "He was charged with grand larceny after the paintings disappeared.",
+    "sentenceExplanation": "He was accused of the serious crime of stealing valuable artwork.",
+    "synonyms": [
+      "theft",
+      "stealing",
+      "pilfering",
+      "misappropriation"
+    ],
+    "antonyms": [
+      "return",
+      "restitution"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criminal law and court reporting.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0010",
+    "word": "largesse",
+    "pronunciation": "/lɑːˈdʒes/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Generous giving of money or gifts.",
+    "bengaliMeaning": "উদার দান; বদান্যতা",
+    "detailedExplanation": "Largesse is open-handed generosity, often on a public or dramatic scale. It can be genuine or a way of buying loyalty.",
+    "example": "The festival depended on the largesse of a few wealthy patrons.",
+    "sentenceExplanation": "The event was paid for by the generous donations of a small group of rich supporters.",
+    "synonyms": [
+      "generosity",
+      "bounty",
+      "munificence",
+      "liberality"
+    ],
+    "antonyms": [
+      "stinginess",
+      "meanness",
+      "parsimony"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Philanthropy, politics, and literary description.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0047",
+    "word": "lascivious",
+    "pronunciation": "/ləˈsɪviəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing open and offensive sexual desire.",
+    "bengaliMeaning": "কামুক; লম্পট",
+    "detailedExplanation": "Lascivious describes looks, remarks, or behaviour that openly advertise lust and make others uncomfortable. It is a strong term of disapproval, stronger than 'flirtatious' and closer to 'lecherous'.",
+    "example": "The supervisor was dismissed for making lascivious remarks to junior staff.",
+    "sentenceExplanation": "The supervisor lost his job because of sexually offensive comments to younger employees.",
+    "synonyms": [
+      "lecherous",
+      "lustful",
+      "lewd",
+      "libidinous"
+    ],
+    "antonyms": [
+      "chaste",
+      "modest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal condemnation of sexual behaviour, harassment cases, and moral commentary.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0011",
+    "word": "lassitude",
+    "pronunciation": "/ˈlæsɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A state of physical or mental weariness.",
+    "bengaliMeaning": "ক্লান্তি; অবসাদ",
+    "detailedExplanation": "Lassitude is more than tiredness: it is a heavy lack of energy that makes effort feel pointless. It is common in descriptions of illness, heat, or depression.",
+    "example": "A deep lassitude settled over the team after months of overtime.",
+    "sentenceExplanation": "After many months of extra work, the team felt completely drained.",
+    "synonyms": [
+      "fatigue",
+      "weariness",
+      "enervation",
+      "listlessness"
+    ],
+    "antonyms": [
+      "vigour",
+      "energy",
+      "animation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medical and literary descriptions of exhaustion.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0012",
+    "word": "latent",
+    "pronunciation": "/ˈleɪtnt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Present but not yet visible or active.",
+    "bengaliMeaning": "সুপ্ত; লুকিয়ে থাকা",
+    "detailedExplanation": "A latent quality or problem exists in potential form and may emerge later. The word is common in medicine, psychology, and risk analysis.",
+    "example": "The investigation revealed latent tensions that had never been discussed.",
+    "sentenceExplanation": "The inquiry showed that conflicts had been present but hidden for a long time.",
+    "synonyms": [
+      "dormant",
+      "hidden",
+      "potential",
+      "undeveloped"
+    ],
+    "antonyms": [
+      "active",
+      "obvious",
+      "manifest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, psychology, and risk assessment.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0048",
+    "word": "lateral",
+    "pronunciation": "/ˈlætərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "At, from, or towards the side.",
+    "bengaliMeaning": "পার্শ্বিক; পাশের দিকের",
+    "detailedExplanation": "Lateral means sideways rather than up-and-down or front-to-back. In business and biology it often describes movement or thinking that goes across rather than along an established line.",
+    "example": "A lateral move to another department gave her broader experience without a promotion.",
+    "sentenceExplanation": "She changed to a different department at the same level and learned more.",
+    "synonyms": [
+      "sideways",
+      "side",
+      "oblique"
+    ],
+    "antonyms": [
+      "vertical",
+      "frontal"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Anatomy, job moves, engineering, and discussions of sideways movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0049",
+    "word": "latitude",
+    "pronunciation": "/ˈlætɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Freedom to act or decide within limits.",
+    "bengaliMeaning": "কর্মস্বাধীনতা; সিদ্ধান্ত নেওয়ার স্বাধীনতা",
+    "detailedExplanation": "Latitude in this sense is room to choose how to do something, granted by an authority or a rule. It is broader than 'permission' because it includes discretion over method, not just approval.",
+    "example": "The teacher gave us latitude to choose our own research topics.",
+    "sentenceExplanation": "The teacher allowed us to decide which topics we would research.",
+    "synonyms": [
+      "leeway",
+      "freedom",
+      "discretion",
+      "scope"
+    ],
+    "antonyms": [
+      "restriction",
+      "constraint"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Management, education, and rules that leave room for personal judgement.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0013",
+    "word": "laud",
+    "pronunciation": "/lɔːd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To praise someone or something highly.",
+    "bengaliMeaning": "প্রশংসা করা; গুণগান করা",
+    "detailedExplanation": "To laud is to speak with strong approval, often publicly. It is more formal than 'praise' and frequently appears in reviews and official statements.",
+    "example": "The report lauded the volunteers for their swift response.",
+    "sentenceExplanation": "The report praised the volunteers highly for acting quickly.",
+    "synonyms": [
+      "praise",
+      "extol",
+      "acclaim",
+      "commend"
+    ],
+    "antonyms": [
+      "criticise",
+      "condemn",
+      "denounce"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reviews, ceremonies, and formal praise.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0050",
+    "word": "laudable",
+    "pronunciation": "/ˈlɔːdəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deserving praise, even if not fully successful.",
+    "bengaliMeaning": "প্রশংসনীয়; প্রশংসার যোগ্য",
+    "detailedExplanation": "Laudable praise is aimed at intention and effort, so a laudable attempt may still fail. It appears often in formal writing to commend motives while leaving room for criticism of results.",
+    "example": "Her aim of housing every homeless family was laudable, if costly.",
+    "sentenceExplanation": "Her goal of giving every homeless family a home deserved praise, though it cost a lot.",
+    "synonyms": [
+      "commendable",
+      "praiseworthy",
+      "admirable",
+      "creditable"
+    ],
+    "antonyms": [
+      "reprehensible",
+      "shameful",
+      "deplorable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal praise of aims, efforts, and public initiatives.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0096",
+    "word": "laudatory",
+    "pronunciation": "/ˈlɔːdətəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Expressing praise.",
+    "bengaliMeaning": "প্রশংসাসূচক",
+    "detailedExplanation": "Laudatory language is written or spoken to commend, and it appears in reviews, obituaries, and formal speeches. It describes the tone of the praise rather than whether it is deserved.",
+    "example": "The biography is laudatory throughout and says nothing about his failures.",
+    "sentenceExplanation": "The whole biography praises him and never mentions his mistakes.",
+    "synonyms": [
+      "complimentary",
+      "admiring",
+      "approving",
+      "eulogistic"
+    ],
+    "antonyms": [
+      "critical",
+      "disparaging"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reviews, tributes, and formal assessments.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0014",
+    "word": "lavish",
+    "pronunciation": "/ˈlævɪʃ/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Extremely generous or extravagant; to give abundantly.",
+    "bengaliMeaning": "বিপুল; অতি উদারভাবে দেওয়া",
+    "detailedExplanation": "Lavish spending or decoration is rich and plentiful, sometimes beyond what is sensible. As a verb, to lavish attention on someone is to give it generously.",
+    "example": "The wedding was a lavish affair with hundreds of guests.",
+    "sentenceExplanation": "The wedding was large, expensive, and richly decorated.",
+    "synonyms": [
+      "extravagant",
+      "opulent",
+      "generous",
+      "sumptuous"
+    ],
+    "antonyms": [
+      "frugal",
+      "sparse",
+      "austere"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Celebrations, spending, and descriptions of abundance.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0015",
+    "word": "lax",
+    "pronunciation": "/læks/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not strict, careful, or severe enough.",
+    "bengaliMeaning": "শিথিল; কঠোরতাহীন",
+    "detailedExplanation": "Lax rules or supervision are too easy-going to prevent problems. The word is a criticism of insufficient control.",
+    "example": "Lax security allowed the intruder to walk into the building.",
+    "sentenceExplanation": "Because security was not strict, the intruder could enter easily.",
+    "synonyms": [
+      "slack",
+      "negligent",
+      "lenient",
+      "careless"
+    ],
+    "antonyms": [
+      "strict",
+      "rigorous",
+      "stringent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Safety, management, and moral standards.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0097",
+    "word": "laxity",
+    "pronunciation": "/ˈlæksəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Lack of strictness or care in enforcing rules.",
+    "bengaliMeaning": "শিথিলতা; নিয়মে ঢিলেমি",
+    "detailedExplanation": "Laxity is the failure to apply rules firmly, whether in a school, a company, or a border. It is usually a criticism, implying that neglect allowed problems to grow.",
+    "example": "Investigators blamed laxity in safety checks for the accident.",
+    "sentenceExplanation": "The inquiry said careless enforcement of safety inspections caused the accident.",
+    "synonyms": [
+      "slackness",
+      "negligence",
+      "carelessness",
+      "permissiveness"
+    ],
+    "antonyms": [
+      "strictness",
+      "rigour"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Audits, management criticism, and discussion of enforcement failures.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0051",
+    "word": "leaven",
+    "pronunciation": "/ˈlevn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To add something that lightens or improves a whole.",
+    "bengaliMeaning": "হালকা বা উন্নত করার জন্য কিছু মেশানো",
+    "detailedExplanation": "Leaven literally makes dough rise, and figuratively it means to introduce a quality that softens or enlivens something heavy. Writers speak of leavening a serious speech with humour.",
+    "example": "A few jokes leavened an otherwise grim presentation on budget cuts.",
+    "sentenceExplanation": "Some humour made a serious and gloomy talk about budget cuts easier to bear.",
+    "synonyms": [
+      "enliven",
+      "lighten",
+      "temper",
+      "brighten"
+    ],
+    "antonyms": [
+      "burden",
+      "weigh down"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of writing, speeches, and moods that are lightened by contrast.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0052",
+    "word": "lecherous",
+    "pronunciation": "/ˈletʃərəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having or showing excessive sexual desire in an unpleasant way.",
+    "bengaliMeaning": "কামলম্পট; কু-কামনার অধিকারী",
+    "detailedExplanation": "Lecherous points to a man's habitual, predatory lust, and it carries open moral disgust. It is close to 'lascivious' but suggests a settled character trait rather than a single incident.",
+    "example": "The novel's lecherous uncle is remembered for his wandering eyes and oily compliments.",
+    "sentenceExplanation": "The uncle in the novel is known for his unpleasant, lustful behaviour and flattery.",
+    "synonyms": [
+      "lascivious",
+      "lustful",
+      "lewd",
+      "libidinous"
+    ],
+    "antonyms": [
+      "chaste",
+      "virtuous"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description and moral condemnation of predatory sexual behaviour.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0053",
+    "word": "leery",
+    "pronunciation": "/ˈlɪəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cautious and suspicious about someone or something.",
+    "bengaliMeaning": "সন্দেহপ্রবণ; সতর্ক",
+    "detailedExplanation": "To be leery is to hold back because you expect a trap or a catch. It is informal but common in speech, and it usually takes 'of': leery of strangers, leery of quick profits.",
+    "example": "Investors are leery of any scheme that promises guaranteed returns.",
+    "sentenceExplanation": "Investors are suspicious of plans that claim they cannot lose money.",
+    "synonyms": [
+      "wary",
+      "suspicious",
+      "distrustful",
+      "cautious"
+    ],
+    "antonyms": [
+      "trusting",
+      "credulous"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Informal and journalistic talk about doubt towards people, offers, or changes.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0016",
+    "word": "legacy",
+    "pronunciation": "/ˈleɡəsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Something handed down from the past or left by a predecessor.",
+    "bengaliMeaning": "উত্তরাধিকার; পূর্বসূরির রেখে যাওয়া",
+    "detailedExplanation": "A legacy can be money, institutions, ideas, or problems. The word is neutral but often invites judgment about what a person or era left behind.",
+    "example": "The mayor's legacy includes both the new hospital and a large debt.",
+    "sentenceExplanation": "The mayor left behind a useful hospital as well as financial problems.",
+    "synonyms": [
+      "inheritance",
+      "heritage",
+      "bequest",
+      "aftermath"
+    ],
+    "antonyms": [
+      "present",
+      "future"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Politics, family, and historical assessment.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0054",
+    "word": "legerdemain",
+    "pronunciation": "/ˌledʒədəˈmeɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Skilful deception, especially in argument or financial dealings.",
+    "bengaliMeaning": "হাতসাফাই; চাতুরীর সঙ্গে প্রতারণা",
+    "detailedExplanation": "Legerdemain began as a word for sleight of hand and now describes clever tricks that hide what is really happening, often in accounting or debate. It implies admiration for the technique as much as disapproval of the deceit.",
+    "example": "The report's cheerful figures are pure legerdemain; the debts are hidden in a footnote.",
+    "sentenceExplanation": "The report looks positive only because clever accounting hides the real debts.",
+    "synonyms": [
+      "trickery",
+      "sleight",
+      "deception",
+      "subterfuge"
+    ],
+    "antonyms": [
+      "candour",
+      "honesty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of financial reporting, rhetoric, and clever but misleading manoeuvres.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0017",
+    "word": "legible",
+    "pronunciation": "/ˈledʒəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Clear enough to be read easily.",
+    "bengaliMeaning": "পাঠযোগ্য; স্পষ্ট লেখা",
+    "detailedExplanation": "Legible handwriting or print can be read without strain. The word is about physical clarity, not literary quality.",
+    "example": "The label was legible only under a strong light.",
+    "sentenceExplanation": "The writing could be read only when the light was bright.",
+    "synonyms": [
+      "readable",
+      "clear",
+      "decipherable",
+      "distinct"
+    ],
+    "antonyms": [
+      "illegible",
+      "unreadable",
+      "faint"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Publishing, design, and handwriting.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0055",
+    "word": "legion",
+    "pronunciation": "/ˈliːdʒən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very numerous.",
+    "bengaliMeaning": "অসংখ্য; বিপুল",
+    "detailedExplanation": "Legion as an adjective means existing in great numbers, and it lends a slightly literary or rhetorical tone. 'Their problems are legion' sounds weightier than 'they have many problems'.",
+    "example": "The reasons for the project's delay were legion, but money was the main one.",
+    "sentenceExplanation": "There were very many reasons for the delay, though funding mattered most.",
+    "synonyms": [
+      "numerous",
+      "countless",
+      "manifold",
+      "abundant"
+    ],
+    "antonyms": [
+      "few",
+      "scarce"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal and rhetorical statements about large numbers of things.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0056",
+    "word": "legislate",
+    "pronunciation": "/ˈledʒɪsleɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make laws.",
+    "bengaliMeaning": "আইন প্রণয়ন করা",
+    "detailedExplanation": "To legislate is to pass laws through a formal body such as a parliament. The verb often appears in the phrase 'legislate against' or 'legislate for', and it can be used disapprovingly when people try to solve behaviour by law.",
+    "example": "Parliament moved to legislate against single-use plastics.",
+    "sentenceExplanation": "Parliament began making laws to ban disposable plastics.",
+    "synonyms": [
+      "enact",
+      "decree",
+      "ordain"
+    ],
+    "antonyms": [
+      "repeal",
+      "deregulate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, legal writing, and news about new statutes.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0057",
+    "word": "legitimacy",
+    "pronunciation": "/lɪˈdʒɪtɪməsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being lawful, valid, or accepted as right.",
+    "bengaliMeaning": "আইনসম্মত বা ন্যায্য হওয়ার গুণ",
+    "detailedExplanation": "Legitimacy covers both legal standing and public acceptance, so a government can be lawful yet still lack legitimacy in people's eyes. The word is central to debates about authority, elections, and protest.",
+    "example": "The court questioned the legitimacy of the emergency decree.",
+    "sentenceExplanation": "The court doubted whether the emergency order was lawful and properly made.",
+    "synonyms": [
+      "validity",
+      "lawfulness",
+      "authority",
+      "rightfulness"
+    ],
+    "antonyms": [
+      "illegitimacy",
+      "invalidity"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, law, and arguments about whether authority is properly grounded.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0058",
+    "word": "leniency",
+    "pronunciation": "/ˈliːniənsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being more merciful or tolerant than expected.",
+    "bengaliMeaning": "নমনীয়তা; সহনশীলতা; শাস্তি হ্রাস",
+    "detailedExplanation": "Leniency is the decision not to apply the full weight of a rule or punishment. Judges show leniency, and so do parents and managers; the word is neutral, though critics may call it weakness.",
+    "example": "The judge showed leniency because the offender had confessed immediately.",
+    "sentenceExplanation": "The judge gave a lighter punishment because the person admitted guilt at once.",
+    "synonyms": [
+      "mercy",
+      "clemency",
+      "forbearance",
+      "indulgence"
+    ],
+    "antonyms": [
+      "severity",
+      "harshness",
+      "strictness"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Courts, discipline, and discussion of how strictly rules are enforced.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0018",
+    "word": "lenient",
+    "pronunciation": "/ˈliːniənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not strict or severe in punishment.",
+    "bengaliMeaning": "সহনশীল; নরম",
+    "detailedExplanation": "A lenient sentence or rule is more forgiving than expected. The word can be sympathetic or critical, depending on whether the leniency seems deserved.",
+    "example": "The judge was lenient because the offender had cooperated fully.",
+    "sentenceExplanation": "The judge punished the person less severely because they had helped the investigation.",
+    "synonyms": [
+      "merciful",
+      "forgiving",
+      "indulgent",
+      "permissive"
+    ],
+    "antonyms": [
+      "strict",
+      "harsh",
+      "severe"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, parenting, and management.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0059",
+    "word": "leonine",
+    "pronunciation": "/ˈliːənaɪn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Resembling a lion, especially in a proud or majestic way.",
+    "bengaliMeaning": "সিংহের মতো; সিংহসুলভ",
+    "detailedExplanation": "Leonine usually describes a person's mane-like hair, strong features, or commanding bearing. It is a literary word that borrows the lion's dignity rather than its ferocity.",
+    "example": "The old professor had a leonine head of white hair and a booming voice.",
+    "sentenceExplanation": "The elderly professor had thick white hair and a powerful voice like a lion's.",
+    "synonyms": [
+      "lionlike",
+      "majestic",
+      "regal"
+    ],
+    "antonyms": [
+      "timid",
+      "mouselike"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of appearance, bearing, and physical presence.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0060",
+    "word": "lethal",
+    "pronunciation": "/ˈliːθl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Capable of causing death.",
+    "bengaliMeaning": "মারাত্মক; প্রাণঘাতী",
+    "detailedExplanation": "Lethal means deadly in the strict sense, though it is often stretched to mean devastating in effect, as in a lethal argument. In science and law it usually keeps its literal force.",
+    "example": "The lab stores a lethal dose of the compound in a locked cabinet.",
+    "sentenceExplanation": "The laboratory keeps an amount of the chemical that could kill in a locked cupboard.",
+    "synonyms": [
+      "deadly",
+      "fatal",
+      "mortal",
+      "poisonous"
+    ],
+    "antonyms": [
+      "harmless",
+      "benign",
+      "safe"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medicine, weapons, toxic substances, and strong figurative emphasis.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0019",
+    "word": "lethargic",
+    "pronunciation": "/ləˈθɑːdʒɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sluggish and lacking energy.",
+    "bengaliMeaning": "নিস্তেজ; অলস",
+    "detailedExplanation": "Lethargic describes a body or system that moves slowly and without vigour. It can be caused by illness, boredom, or a dull environment.",
+    "example": "The hot, humid weather made everyone lethargic.",
+    "sentenceExplanation": "The heat and moisture drained people's energy.",
+    "synonyms": [
+      "sluggish",
+      "listless",
+      "torpid",
+      "languid"
+    ],
+    "antonyms": [
+      "energetic",
+      "lively",
+      "vigorous"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, weather, and descriptions of low energy.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0020",
+    "word": "levity",
+    "pronunciation": "/ˈlevəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Humour or lightness in a situation that is usually serious.",
+    "bengaliMeaning": "গুরুতর পরিস্থিতিতে হালকা রসিকতা",
+    "detailedExplanation": "Levity can relieve tension, but the word often implies that the joking is inappropriate to the occasion. It is the opposite of solemnity.",
+    "example": "His attempt at levity during the memorial service was met with silence.",
+    "sentenceExplanation": "He made a joke at a serious ceremony, and nobody responded.",
+    "synonyms": [
+      "frivolity",
+      "flippancy",
+      "joking",
+      "lightness"
+    ],
+    "antonyms": [
+      "solemnity",
+      "gravity",
+      "seriousness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of tone in formal or grave settings.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0061",
+    "word": "lewd",
+    "pronunciation": "/luːd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Crude and sexually offensive.",
+    "bengaliMeaning": "অশ্লীল; কামুক",
+    "detailedExplanation": "Lewd describes language, images, or gestures that openly violate sexual decency. It is a legal and moral label, and in statutes it often defines obscenity rather than private behaviour.",
+    "example": "He was asked to leave after making lewd gestures at other guests.",
+    "sentenceExplanation": "He was told to go because of his offensive sexual gestures towards other guests.",
+    "synonyms": [
+      "obscene",
+      "indecent",
+      "crude",
+      "lascivious"
+    ],
+    "antonyms": [
+      "decent",
+      "modest",
+      "chaste"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Legal language, public behaviour, and moral condemnation.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0062",
+    "word": "lexicon",
+    "pronunciation": "/ˈleksɪkən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The full set of words used by a person, group, or field.",
+    "bengaliMeaning": "শব্দভাণ্ডার; অভিধান",
+    "detailedExplanation": "A lexicon is not just a dictionary but the working vocabulary of a community or subject, so one can speak of the lexicon of medicine or of teenage slang. It emphasises the collection of terms rather than their definitions.",
+    "example": "The word 'algorithm' has entered the everyday lexicon of journalists.",
+    "sentenceExplanation": "Journalists now use the word 'algorithm' in ordinary conversation.",
+    "synonyms": [
+      "vocabulary",
+      "wordlist",
+      "glossary",
+      "terminology"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Linguistics, cultural commentary, and discussion of specialist vocabulary.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0021",
+    "word": "liable",
+    "pronunciation": "/ˈlaɪəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Legally responsible; likely to experience something.",
+    "bengaliMeaning": "দায়ী; সম্ভাব্য",
+    "detailedExplanation": "Liable has two common senses: legally answerable, as in liable for damages, and likely, as in liable to fail. Context makes the meaning clear.",
+    "example": "The company is liable for any damage caused by its equipment.",
+    "sentenceExplanation": "The company is legally responsible for harm caused by its machines.",
+    "synonyms": [
+      "responsible",
+      "accountable",
+      "prone",
+      "likely"
+    ],
+    "antonyms": [
+      "exempt",
+      "immune",
+      "unlikely"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, insurance, and risk prediction.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0022",
+    "word": "liaison",
+    "pronunciation": "/liˈeɪzn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Communication between groups; a person who connects them.",
+    "bengaliMeaning": "যোগাযোগ; সংযোগরক্ষাকারী",
+    "detailedExplanation": "A liaison officer coordinates between organisations, while a liaison can also be a secret romantic relationship. The professional sense dominates in formal writing.",
+    "example": "She acted as liaison between the hospital and the local council.",
+    "sentenceExplanation": "She was the person who kept the hospital and the council in contact.",
+    "synonyms": [
+      "connection",
+      "contact",
+      "coordination",
+      "affair"
+    ],
+    "antonyms": [
+      "separation",
+      "isolation",
+      "break"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, diplomacy, and military coordination.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0098",
+    "word": "libation",
+    "pronunciation": "/laɪˈbeɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A drink poured out as an offering to a god.",
+    "bengaliMeaning": "দেবতাকে উৎসর্গ করা পানীয়; তর্পণ",
+    "detailedExplanation": "A libation is a liquid poured in honour of a deity or the dead, a practice found in many ancient cultures. In humorous modern use it can mean simply a drink raised in celebration.",
+    "example": "The priests made a libation of wine before the harvest festival.",
+    "sentenceExplanation": "Before the harvest celebration, the priests poured wine as an offering.",
+    "synonyms": [
+      "offering",
+      "oblation",
+      "drink"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Ancient religion, anthropology, and mock-formal writing about drink.",
+    "greRelevance": "Low",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0063",
+    "word": "libel",
+    "pronunciation": "/ˈlaɪbl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A published false statement that damages a person's reputation.",
+    "bengaliMeaning": "লিখিত মানহানি; অপবাদ",
+    "detailedExplanation": "Libel is written or broadcast defamation, as opposed to spoken slander. In law it concerns published statements that harm reputation, and truth is usually a defence.",
+    "example": "The actor sued the newspaper for libel over the claim that he had lied.",
+    "sentenceExplanation": "The actor took the newspaper to court because it printed a false claim that harmed him.",
+    "synonyms": [
+      "defamation",
+      "calumny",
+      "smear",
+      "vilification"
+    ],
+    "antonyms": [
+      "praise",
+      "commendation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Media law, journalism, and disputes about reputation.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0064",
+    "word": "libertine",
+    "pronunciation": "/ˈlɪbətiːn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who lives without moral restraint, especially sexually.",
+    "bengaliMeaning": "স্বেচ্ছাচারী; নৈতিক বন্ধনহীন ব্যক্তি",
+    "detailedExplanation": "A libertine rejects conventional morals in favour of pleasure, and the word carries a mixture of disapproval and fascination. In historical writing it often describes aristocratic freethinkers as much as sensualists.",
+    "example": "The memoir portrays the poet as a charming libertine who abandoned every obligation.",
+    "sentenceExplanation": "The memoir shows the poet as a likeable but immoral man who ignored all duties.",
+    "synonyms": [
+      "rake",
+      "hedonist",
+      "profligate",
+      "debauchee"
+    ],
+    "antonyms": [
+      "ascetic",
+      "puritan"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and historical description of dissolute characters.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0065",
+    "word": "libidinous",
+    "pronunciation": "/lɪˈbɪdɪnəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Driven by strong sexual desire.",
+    "bengaliMeaning": "কামাক্রান্ত; যৌনকামনায় চালিত",
+    "detailedExplanation": "Libidinous is a clinical or literary word for lustful, and it points to inner drive rather than outward behaviour. It appears in psychology and in fiction more often than in everyday speech.",
+    "example": "The film depicts a libidinous court where intrigue and desire decide policy.",
+    "sentenceExplanation": "The film shows a royal court where sexual desire and scheming shape political decisions.",
+    "synonyms": [
+      "lustful",
+      "lascivious",
+      "lecherous",
+      "wanton"
+    ],
+    "antonyms": [
+      "chaste",
+      "ascetic"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Psychology, literary criticism, and formal description of sexual appetite.",
+    "greRelevance": "Low",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0023",
+    "word": "licentious",
+    "pronunciation": "/laɪˈsenʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sexually unrestrained and disregarding moral rules.",
+    "bengaliMeaning": "লম্পট; উচ্ছৃঙ্খল",
+    "detailedExplanation": "Licentious behaviour is considered immoral because it ignores sexual or social restraints. The word is strongly judgemental and somewhat old-fashioned.",
+    "example": "The novel was banned for its licentious scenes.",
+    "sentenceExplanation": "The book was prohibited because of its sexually explicit content.",
+    "synonyms": [
+      "lewd",
+      "dissolute",
+      "debauched",
+      "promiscuous"
+    ],
+    "antonyms": [
+      "chaste",
+      "virtuous",
+      "restrained"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Moral criticism, censorship, and literary history.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0066",
+    "word": "lieu",
+    "pronunciation": "/luː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Used in the phrase 'in lieu of', meaning instead of.",
+    "bengaliMeaning": "পরিবর্তে; বদলে",
+    "detailedExplanation": "Lieu survives almost only in the fixed phrase 'in lieu of', which appears in formal writing about payments, leave, and substitutions. It is not used on its own in modern English.",
+    "example": "Staff may take extra holiday in lieu of a cash bonus.",
+    "sentenceExplanation": "Employees can choose additional holiday instead of receiving a cash bonus.",
+    "synonyms": [
+      "stead",
+      "place",
+      "substitution"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal notices about pay, leave, and replacements.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0067",
+    "word": "limbo",
+    "pronunciation": "/ˈlɪmbəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A state of uncertainty in which no decision or progress is possible.",
+    "bengaliMeaning": "অনিশ্চিত অবস্থা; ঝুলে থাকা অবস্থা",
+    "detailedExplanation": "Limbo names the painful middle ground between two outcomes, as when an application is neither approved nor rejected. It comes from theology but is now used for bureaucracy, immigration, and stalled projects.",
+    "example": "Their visa application sat in limbo for eleven months.",
+    "sentenceExplanation": "For almost a year nobody approved or refused their visa application.",
+    "synonyms": [
+      "uncertainty",
+      "suspension",
+      "stalemate",
+      "abeyance"
+    ],
+    "antonyms": [
+      "resolution",
+      "certainty"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Bureaucracy, legal processes, and stalled plans.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0024",
+    "word": "limpid",
+    "pronunciation": "/ˈlɪmpɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Completely clear and transparent; easy to understand.",
+    "bengaliMeaning": "স্বচ্ছ; সহজে বোঝা যায় এমন",
+    "detailedExplanation": "Limpid water is perfectly clear, and limpid prose is effortlessly readable. The word is a compliment to clarity and calm.",
+    "example": "The lake was so limpid that the stones on the bottom were visible.",
+    "sentenceExplanation": "The water was so clear that you could see the stones underneath.",
+    "synonyms": [
+      "transparent",
+      "clear",
+      "lucid",
+      "pellucid"
+    ],
+    "antonyms": [
+      "murky",
+      "opaque",
+      "turbid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Nature writing and praise for clear prose.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0068",
+    "word": "lineage",
+    "pronunciation": "/ˈlɪniɪdʒ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The line of ancestors from whom a person or group descends.",
+    "bengaliMeaning": "বংশধারা; বংশপরম্পরা",
+    "detailedExplanation": "Lineage traces descent through a family, clan, or species, and it can be claimed with pride or studied scientifically. It stresses continuity over generations rather than a single ancestor.",
+    "example": "The family claims a lineage that reaches back to the seventeenth century.",
+    "sentenceExplanation": "The family says its ancestors can be traced to the 1600s.",
+    "synonyms": [
+      "ancestry",
+      "descent",
+      "pedigree",
+      "bloodline"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Genealogy, anthropology, and descriptions of family background.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0069",
+    "word": "linger",
+    "pronunciation": "/ˈlɪŋɡə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stay somewhere or continue longer than expected.",
+    "bengaliMeaning": "থেকে যাওয়া; দীর্ঘস্থায়ী হওয়া",
+    "detailedExplanation": "To linger is to remain past the point when leaving would be normal, whether in a place, a memory, or a smell. The word often carries a gentle or wistful tone, unlike 'loiter', which suggests idleness.",
+    "example": "The smell of woodsmoke lingered in her coat for days.",
+    "sentenceExplanation": "The smoky smell stayed in her coat for several days.",
+    "synonyms": [
+      "remain",
+      "tarry",
+      "persist",
+      "stay"
+    ],
+    "antonyms": [
+      "depart",
+      "vanish"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday description of smells, memories, guests, and moods that persist.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0070",
+    "word": "linguistic",
+    "pronunciation": "/lɪŋˈɡwɪstɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to language or the study of language.",
+    "bengaliMeaning": "ভাষাবিষয়ক; ভাষাগত",
+    "detailedExplanation": "Linguistic describes anything to do with language as a system, from grammar to dialect. It is a neutral academic adjective and appears in phrases such as linguistic diversity and linguistic barrier.",
+    "example": "The region's linguistic diversity makes translation unusually difficult.",
+    "sentenceExplanation": "Because so many languages are spoken there, translating is especially hard.",
+    "synonyms": [
+      "language-related",
+      "philological",
+      "semantic"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Academia, education policy, and discussions of language.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0071",
+    "word": "lionize",
+    "pronunciation": "/ˈlaɪənaɪz/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To treat someone as a celebrity or hero.",
+    "bengaliMeaning": "নায়ক হিসেবে প্রশংসা করা; বিশিষ্ট করে তোলা",
+    "detailedExplanation": "To lionize is to shower a person with public admiration, often more than their achievements justify. The word can be neutral but frequently hints that the praise has become excessive.",
+    "example": "The press lionized the young inventor before her device had even been tested.",
+    "sentenceExplanation": "Newspapers treated the young inventor as a hero before her invention was tested.",
+    "synonyms": [
+      "idolize",
+      "glorify",
+      "celebrate",
+      "fete"
+    ],
+    "antonyms": [
+      "vilify",
+      "denigrate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Media coverage, public reception of figures, and cultural criticism.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0099",
+    "word": "liquidate",
+    "pronunciation": "/ˈlɪkwɪdeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To close a business and sell its assets to pay debts.",
+    "bengaliMeaning": "সম্পত্তি বিক্রি করে দেনা শোধ করা; ব্যবসা বন্ধ করা",
+    "detailedExplanation": "To liquidate a company is to wind it up by turning assets into cash, usually because it has failed. The verb can also mean to kill someone, a usage best avoided in ordinary writing.",
+    "example": "The chain was forced to liquidate its remaining stores.",
+    "sentenceExplanation": "The company had to close its leftover shops and sell everything to pay what it owed.",
+    "synonyms": [
+      "wind up",
+      "dissolve",
+      "close",
+      "sell off"
+    ],
+    "antonyms": [
+      "establish",
+      "expand"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Business news, insolvency, and financial reporting.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0072",
+    "word": "lissome",
+    "pronunciation": "/ˈlɪsəm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Supple and graceful in movement.",
+    "bengaliMeaning": "নমনীয় ও সুন্দরভাবে চলাফেরা করতে সক্ষম",
+    "detailedExplanation": "Lissome describes bodies that bend and move with easy grace, and it is almost always complimentary. It is a literary word, more often applied to dancers and athletes than to everyday movement.",
+    "example": "The dancer's lissome turns drew gasps from the front rows.",
+    "sentenceExplanation": "The dancer bent and turned so gracefully that the nearest audience members gasped.",
+    "synonyms": [
+      "lithe",
+      "supple",
+      "agile",
+      "limber"
+    ],
+    "antonyms": [
+      "stiff",
+      "clumsy",
+      "ungainly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of bodies, dance, and graceful movement.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0073",
+    "word": "listless",
+    "pronunciation": "/ˈlɪstləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having no energy or interest in anything.",
+    "bengaliMeaning": "নিরুৎসাহ; ক্লান্ত ও উদাসীন",
+    "detailedExplanation": "Listless suggests a flat, weary indifference rather than sadness, often from illness, heat, or boredom. A listless patient barely responds; a lazy one simply chooses not to act.",
+    "example": "After the fever, the boy was listless and refused to play.",
+    "sentenceExplanation": "Once the fever passed, the boy had no energy and did not want to play.",
+    "synonyms": [
+      "lethargic",
+      "apathetic",
+      "sluggish",
+      "indifferent"
+    ],
+    "antonyms": [
+      "energetic",
+      "lively",
+      "alert"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, mood, and descriptions of low energy.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0100",
+    "word": "litany",
+    "pronunciation": "/ˈlɪtəni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A long, repetitive list of complaints or requests.",
+    "bengaliMeaning": "দীর্ঘ পুনরাবৃত্ত তালিকা (অভিযোগ বা অনুরোধের)",
+    "detailedExplanation": "A litany was originally a set prayer with repeated responses, and it now means a wearisome recital of items, usually grievances. The word implies that the list is long and has been heard before.",
+    "example": "She recited a litany of delays, lost files, and broken promises.",
+    "sentenceExplanation": "She listed many familiar problems: delays, missing documents, and promises not kept.",
+    "synonyms": [
+      "recital",
+      "catalogue",
+      "enumeration",
+      "refrain"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Complaints, political speeches, and reports of repeated failures.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0074",
+    "word": "literal",
+    "pronunciation": "/ˈlɪtərəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Following the exact words of a text without interpretation.",
+    "bengaliMeaning": "আক্ষরিক",
+    "detailedExplanation": "A literal reading sticks to the plain words and ignores metaphor or intent. The word can also mean actual rather than figurative, as in a literal wall of fire, and it is often used to contrast with 'figurative'.",
+    "example": "His literal reading of the rule banned even harmless exceptions.",
+    "sentenceExplanation": "He followed the exact wording so strictly that even harmless cases were forbidden.",
+    "synonyms": [
+      "exact",
+      "word-for-word",
+      "verbatim",
+      "strict"
+    ],
+    "antonyms": [
+      "figurative",
+      "metaphorical"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Interpretation of texts, laws, and everyday contrasts with metaphor.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0025",
+    "word": "lithe",
+    "pronunciation": "/laɪð/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Thin, flexible, and graceful in movement.",
+    "bengaliMeaning": "নমনীয় ও সুডৌল",
+    "detailedExplanation": "Lithe describes a body that moves easily and elegantly, often suggesting athletic or feline grace. It is a compliment about movement rather than mere slenderness.",
+    "example": "The dancer's lithe movements made the difficult routine look simple.",
+    "sentenceExplanation": "The dancer moved so gracefully that the complex steps seemed easy.",
+    "synonyms": [
+      "supple",
+      "agile",
+      "willowy",
+      "graceful"
+    ],
+    "antonyms": [
+      "stiff",
+      "clumsy",
+      "ungainly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Dance, sport, and physical description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0075",
+    "word": "litigant",
+    "pronunciation": "/ˈlɪtɪɡənt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person or group involved in a lawsuit.",
+    "bengaliMeaning": "মামলার পক্ষ; মোকদ্দমাকারী",
+    "detailedExplanation": "A litigant is anyone who is a party to legal proceedings, whether suing or being sued. The word is neutral and technical, used in court reports and legal commentary.",
+    "example": "The judge urged both litigants to settle before the trial began.",
+    "sentenceExplanation": "The judge asked the two sides in the case to reach an agreement before the trial.",
+    "synonyms": [
+      "party",
+      "claimant",
+      "plaintiff",
+      "defendant"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Court reporting and legal writing about the parties in a case.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0076",
+    "word": "litigate",
+    "pronunciation": "/ˈlɪtɪɡeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take a dispute to court.",
+    "bengaliMeaning": "মামলা করা; আদালতে মোকদ্দমা চালানো",
+    "detailedExplanation": "To litigate is to resolve a conflict through formal legal action rather than negotiation. It often appears in the phrase 'litigate a claim' and suggests a long, costly process.",
+    "example": "The company chose to litigate rather than accept the settlement offer.",
+    "sentenceExplanation": "The company decided to go to court instead of agreeing to the offered deal.",
+    "synonyms": [
+      "sue",
+      "prosecute",
+      "contest"
+    ],
+    "antonyms": [
+      "settle",
+      "arbitrate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legal disputes, business conflicts, and court procedure.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0026",
+    "word": "litigation",
+    "pronunciation": "/ˌlɪtɪˈɡeɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The process of taking a dispute to court.",
+    "bengaliMeaning": "মামলা-মোকদ্দমা; আদালতের কার্যক্রম",
+    "detailedExplanation": "Litigation is formal legal action, often long and expensive. The word is neutral but frequently appears in warnings about cost and delay.",
+    "example": "The dispute ended in years of costly litigation.",
+    "sentenceExplanation": "The disagreement led to a long and expensive court case.",
+    "synonyms": [
+      "lawsuit",
+      "legal action",
+      "proceedings",
+      "case"
+    ],
+    "antonyms": [
+      "settlement",
+      "mediation",
+      "agreement"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, business, insurance, and dispute resolution.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0077",
+    "word": "litotes",
+    "pronunciation": "/laɪˈtəʊtiːz/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A figure of speech that affirms something by denying its opposite.",
+    "bengaliMeaning": "অপ্রস্তুত প্রশংসার অলংকার; 'মন্দ নয়' বলে ভালো বোঝানো",
+    "detailedExplanation": "Litotes works by understatement, as when 'not bad' means 'quite good'. It is common in polite English and in rhetoric, where the double negative softens or ironically intensifies the claim.",
+    "example": "Calling the hurricane 'not a small inconvenience' was a deliberate litotes.",
+    "sentenceExplanation": "Saying the storm was 'not a small inconvenience' understated how serious it was.",
+    "synonyms": [
+      "understatement",
+      "meiosis",
+      "underplaying"
+    ],
+    "antonyms": [
+      "hyperbole",
+      "exaggeration"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Rhetoric, literary analysis, and discussion of understatement.",
+    "greRelevance": "Low",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0027",
+    "word": "livid",
+    "pronunciation": "/ˈlɪvɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Furiously angry; also bluish-grey in colour.",
+    "bengaliMeaning": "অত্যন্ত ক্রুদ্ধ; নীলাভ-ধূসর",
+    "detailedExplanation": "In everyday use livid means extremely angry, as if the face has changed colour. Medically it describes bruised skin. The emotional sense is far more common.",
+    "example": "She was livid when she discovered the decision had been made without her.",
+    "sentenceExplanation": "She was extremely angry that the choice had been taken without consulting her.",
+    "synonyms": [
+      "furious",
+      "enraged",
+      "incensed",
+      "seething"
+    ],
+    "antonyms": [
+      "calm",
+      "pleased",
+      "delighted"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Everyday and journalistic descriptions of anger.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0028",
+    "word": "loath",
+    "pronunciation": "/ləʊθ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Reluctant or unwilling to do something.",
+    "bengaliMeaning": "অনিচ্ছুক; বিরত থাকতে চায় এমন",
+    "detailedExplanation": "To be loath to do something is to be strongly disinclined. It is an adjective, unlike the verb 'loathe', which means to hate.",
+    "example": "The committee was loath to approve the plan without more evidence.",
+    "sentenceExplanation": "The committee did not want to approve the plan until it had more proof.",
+    "synonyms": [
+      "reluctant",
+      "unwilling",
+      "disinclined",
+      "averse"
+    ],
+    "antonyms": [
+      "eager",
+      "willing",
+      "keen"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about reluctance.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0029",
+    "word": "loathe",
+    "pronunciation": "/ləʊð/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To hate someone or something intensely.",
+    "bengaliMeaning": "ঘৃণা করা",
+    "detailedExplanation": "To loathe is to feel deep disgust or hatred, stronger than simple dislike. It can be directed at people, foods, or ideas.",
+    "example": "He loathed the way the meetings were run but said nothing.",
+    "sentenceExplanation": "He hated the way the meetings were organised but kept quiet.",
+    "synonyms": [
+      "detest",
+      "abhor",
+      "despise",
+      "hate"
+    ],
+    "antonyms": [
+      "love",
+      "adore",
+      "cherish"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Strong personal and moral dislike.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0030",
+    "word": "lofty",
+    "pronunciation": "/ˈlɒfti/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very high; noble in aim, or arrogantly superior.",
+    "bengaliMeaning": "উঁচু; মহৎ; অহংকারী",
+    "detailedExplanation": "Lofty can praise high ideals or describe something physically tall. It can also criticise a manner that looks down on ordinary people.",
+    "example": "The project began with lofty ambitions but ended in confusion.",
+    "sentenceExplanation": "The plan started with noble and ambitious goals but became chaotic.",
+    "synonyms": [
+      "elevated",
+      "noble",
+      "towering",
+      "haughty"
+    ],
+    "antonyms": [
+      "lowly",
+      "humble",
+      "modest"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Architecture, ideals, and descriptions of manner.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0078",
+    "word": "loiter",
+    "pronunciation": "/ˈlɔɪtə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stand or wait around with no clear purpose.",
+    "bengaliMeaning": "অকাজে ঘোরাফেরা করা; দাঁড়িয়ে থাকা",
+    "detailedExplanation": "To loiter is to hang about a place without an aim, and the word often carries suspicion, especially in signs and laws about public spaces. It is less neutral than 'wait' and more idle than 'linger'.",
+    "example": "The sign warns people not to loiter outside the station entrance.",
+    "sentenceExplanation": "A notice tells people not to stand around idly at the station door.",
+    "synonyms": [
+      "dawdle",
+      "idle",
+      "dally",
+      "hang about"
+    ],
+    "antonyms": [
+      "hurry",
+      "proceed"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Public notices, policing, and descriptions of idle waiting.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0031",
+    "word": "longevity",
+    "pronunciation": "/lɒnˈdʒevəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Long life or long duration.",
+    "bengaliMeaning": "দীর্ঘায়ু; দীর্ঘস্থায়িত্ব",
+    "detailedExplanation": "Longevity applies to people, animals, and products. In business it means lasting a long time, not just surviving.",
+    "example": "The longevity of the design is remarkable in a field that changes every year.",
+    "sentenceExplanation": "It is impressive that the design has lasted so long in a fast-changing industry.",
+    "synonyms": [
+      "durability",
+      "endurance",
+      "long life",
+      "persistence"
+    ],
+    "antonyms": [
+      "briefness",
+      "short life",
+      "transience"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, product design, and organisational life.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0079",
+    "word": "loom",
+    "pronunciation": "/luːm/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To appear large and threatening, especially as an approaching event.",
+    "bengaliMeaning": "বিশাল ও ভয়ংকরভাবে সামনে ভেসে ওঠা",
+    "detailedExplanation": "Something that looms seems to rise up and fill the view, whether a cliff in fog or an approaching deadline. The word implies both size and nearness, and usually a sense of dread.",
+    "example": "With the exam looming, she stopped accepting social invitations.",
+    "sentenceExplanation": "As the exam came closer, she turned down invitations to go out.",
+    "synonyms": [
+      "threaten",
+      "impend",
+      "tower",
+      "overshadow"
+    ],
+    "antonyms": [
+      "recede",
+      "vanish"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Deadlines, storms, mountains, and any approaching threat.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0080",
+    "word": "loophole",
+    "pronunciation": "/ˈluːphəʊl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A gap in a rule that allows people to avoid its purpose.",
+    "bengaliMeaning": "আইনের ফাঁক; ফাঁকফোকর",
+    "detailedExplanation": "A loophole is a technical omission that lets someone escape an obligation while formally obeying the text. It suggests clever exploitation and is a favourite target of reformers.",
+    "example": "Wealthy firms exploited a loophole to pay almost no tax.",
+    "sentenceExplanation": "Rich companies used a gap in the law to avoid paying tax.",
+    "synonyms": [
+      "gap",
+      "omission",
+      "technicality",
+      "evasion"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Tax, contracts, and criticism of rules that fail to close gaps.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0032",
+    "word": "loquacious",
+    "pronunciation": "/ləˈkweɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very talkative.",
+    "bengaliMeaning": "বাচাল; অতিরিক্ত কথা বলা",
+    "detailedExplanation": "Loquacious describes someone who talks easily and at length. It is more formal than 'chatty' and can be neutral or mildly critical.",
+    "example": "The loquacious host kept the conversation going for hours.",
+    "sentenceExplanation": "The host talked a great deal and kept everyone engaged for a long time.",
+    "synonyms": [
+      "talkative",
+      "garrulous",
+      "voluble",
+      "chatty"
+    ],
+    "antonyms": [
+      "taciturn",
+      "reticent",
+      "silent"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of speech and personality.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0081",
+    "word": "lordly",
+    "pronunciation": "/ˈlɔːdli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing a proud, commanding manner, often with contempt for others.",
+    "bengaliMeaning": "প্রভুত্বপূর্ণ; অহংকারী আভিজাত্য",
+    "detailedExplanation": "Lordly describes the bearing of someone who expects deference, and it can be admiring or critical. In modern use the critical sense dominates: a lordly wave dismisses people rather than greets them.",
+    "example": "He gave the waiter a lordly nod and never looked up from his paper.",
+    "sentenceExplanation": "He nodded at the waiter in a proud, dismissive way without looking at him.",
+    "synonyms": [
+      "haughty",
+      "imperious",
+      "arrogant",
+      "disdainful"
+    ],
+    "antonyms": [
+      "humble",
+      "deferential"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Descriptions of manner, especially arrogance dressed as nobility.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0082",
+    "word": "lout",
+    "pronunciation": "/laʊt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A rude, clumsy man.",
+    "bengaliMeaning": "রুক্ষ ও অভদ্র ব্যক্তি; অশিষ্ট ব্যক্তি",
+    "detailedExplanation": "A lout is judged by behaviour rather than class: noisy, insensitive, and awkward. The word is insulting but mild enough for journalism, and it often describes men in groups.",
+    "example": "A group of louts shouted at passengers from the back of the bus.",
+    "sentenceExplanation": "Some rude, noisy men yelled at the passengers from the rear of the bus.",
+    "synonyms": [
+      "boor",
+      "oaf",
+      "ruffian",
+      "churl"
+    ],
+    "antonyms": [
+      "gentleman",
+      "sophisticate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Everyday complaint about rude public behaviour.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0033",
+    "word": "lucid",
+    "pronunciation": "/ˈluːsɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Clear and easy to understand; mentally clear.",
+    "bengaliMeaning": "স্পষ্ট; বোধগম্য",
+    "detailedExplanation": "Lucid writing or speech is transparent in structure and meaning. The word can also describe a person who is thinking clearly, especially after confusion or illness.",
+    "example": "The guide gives a lucid explanation of a notoriously difficult theory.",
+    "sentenceExplanation": "The guide explains a very hard theory in a clear and understandable way.",
+    "synonyms": [
+      "clear",
+      "coherent",
+      "intelligible",
+      "transparent"
+    ],
+    "antonyms": [
+      "confusing",
+      "murky",
+      "obscure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Teaching, writing, and medical descriptions of awareness.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0034",
+    "word": "lucrative",
+    "pronunciation": "/ˈluːkrətɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Producing a large amount of money.",
+    "bengaliMeaning": "লাভজনক; প্রচুর অর্থ উপার্জনকারী",
+    "detailedExplanation": "A lucrative activity or job earns a lot of money. The word is neutral but can imply that profit is the main motive.",
+    "example": "Consulting proved far more lucrative than teaching.",
+    "sentenceExplanation": "Advising companies earned much more money than teaching did.",
+    "synonyms": [
+      "profitable",
+      "well-paid",
+      "remunerative",
+      "gainful"
+    ],
+    "antonyms": [
+      "unprofitable",
+      "loss-making",
+      "poorly paid"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, careers, and investment.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0083",
+    "word": "lucre",
+    "pronunciation": "/ˈluːkə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Money gained in a way that is considered shameful.",
+    "bengaliMeaning": "কু-উপার্জিত অর্থ; লোভনীয় ধন",
+    "detailedExplanation": "Lucre almost always appears in the phrase 'filthy lucre', echoing the idea of money as morally dirty. It is a literary and slightly ironic word, rarely used for honest earnings.",
+    "example": "He abandoned journalism for the lucre of corporate public relations.",
+    "sentenceExplanation": "He left journalism and took a public relations job purely for the money.",
+    "synonyms": [
+      "profit",
+      "gain",
+      "money",
+      "pelf"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and ironic comment on money, especially when motives are suspect.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0084",
+    "word": "ludicrous",
+    "pronunciation": "/ˈluːdɪkrəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "So absurd that it invites laughter or scorn.",
+    "bengaliMeaning": "হাস্যকর; অযৌক্তিকভাবে অসম্ভব",
+    "detailedExplanation": "Ludicrous describes something laughably unreasonable, stronger than 'ridiculous' and often used for official decisions that defy sense. It can be playful or contemptuous depending on tone.",
+    "example": "The proposal to charge people for walking on the beach was ludicrous.",
+    "sentenceExplanation": "The idea of making people pay to walk on the beach was absurd.",
+    "synonyms": [
+      "absurd",
+      "ridiculous",
+      "preposterous",
+      "farcical"
+    ],
+    "antonyms": [
+      "sensible",
+      "reasonable"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Criticism of absurd plans, excuses, and mismatches.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0035",
+    "word": "lugubrious",
+    "pronunciation": "/ləˈɡuːbriəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Mournful, gloomy, and exaggeratedly sad.",
+    "bengaliMeaning": "শোকাচ্ছন্ন; বিষণ্ন",
+    "detailedExplanation": "Lugubrious describes a mood or manner that is heavy with sorrow, sometimes to the point of being theatrical. It often appears in literary descriptions of faces, music, or voices.",
+    "example": "The lugubrious music made the celebration feel like a funeral.",
+    "sentenceExplanation": "The sad, heavy music turned the party into something mournful.",
+    "synonyms": [
+      "mournful",
+      "dismal",
+      "somber",
+      "gloomy"
+    ],
+    "antonyms": [
+      "cheerful",
+      "upbeat",
+      "joyful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of mood and sound.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0037",
+    "word": "lull",
+    "pronunciation": "/lʌl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A temporary period of calm; to soothe someone to sleep.",
+    "bengaliMeaning": "সাময়িক শান্তি; ঘুম পাড়ানো",
+    "detailedExplanation": "A lull is a pause in activity or noise, often one that creates a false sense of safety. As a verb, to lull is to calm someone into relaxation or sleep.",
+    "example": "The lull in the fighting allowed aid workers to enter the city.",
+    "sentenceExplanation": "The brief pause in the violence let relief workers reach the city.",
+    "synonyms": [
+      "pause",
+      "calm",
+      "respite",
+      "soothe"
+    ],
+    "antonyms": [
+      "storm",
+      "commotion",
+      "agitation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, conflict, and descriptions of calm.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0085",
+    "word": "lumber",
+    "pronunciation": "/ˈlʌmbə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move in a slow, heavy, awkward way.",
+    "bengaliMeaning": "ভারী ও আনাড়িভাবে চলা",
+    "detailedExplanation": "To lumber is to move like a loaded cart, with weight and little grace. It is often used for large animals, trucks, or people carrying something bulky, and it contrasts with smooth, quick motion.",
+    "example": "The bear lumbered across the road and disappeared into the trees.",
+    "sentenceExplanation": "The heavy bear moved slowly across the road and went into the forest.",
+    "synonyms": [
+      "trudge",
+      "plod",
+      "shamble",
+      "stomp"
+    ],
+    "antonyms": [
+      "glide",
+      "dart"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Description of heavy movement by people, animals, or vehicles.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0086",
+    "word": "luminary",
+    "pronunciation": "/ˈluːmɪnəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who is admired as an expert or leader in a field.",
+    "bengaliMeaning": "বিশিষ্ট ব্যক্তিত্ব; প্রখ্যাত ব্যক্তি",
+    "detailedExplanation": "A luminary is a star in their profession, and the word is used at conferences, obituaries, and formal tributes. It implies established eminence rather than passing fame.",
+    "example": "A luminary in physics opened the conference with a short speech.",
+    "sentenceExplanation": "A famous expert in physics gave the opening talk at the conference.",
+    "synonyms": [
+      "notable",
+      "celebrity",
+      "dignitary",
+      "leader"
+    ],
+    "antonyms": [
+      "nobody",
+      "nonentity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing about distinguished figures and professional gatherings.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0036",
+    "word": "luminous",
+    "pronunciation": "/ˈluːmɪnəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Giving off light; bright and glowing.",
+    "bengaliMeaning": "দীপ্তিমান; আলোকিত",
+    "detailedExplanation": "Luminous describes objects that shine or reflect light, and figuratively ideas or faces that seem to glow with clarity or joy. It is a warm, often poetic word.",
+    "example": "The watch has luminous hands that can be read in the dark.",
+    "sentenceExplanation": "The hands of the watch glow so they can be seen at night.",
+    "synonyms": [
+      "glowing",
+      "radiant",
+      "shining",
+      "brilliant"
+    ],
+    "antonyms": [
+      "dark",
+      "dull",
+      "dim"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physics, art, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0038",
+    "word": "lure",
+    "pronunciation": "/lʊə/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To tempt someone into doing something; an attraction or bait.",
+    "bengaliMeaning": "প্রলোভিত করা; প্রলোভন",
+    "detailedExplanation": "To lure is to attract someone, often toward something risky or unwise. The noun can be a physical bait or a tempting quality.",
+    "example": "High salaries lured graduates away from public service.",
+    "sentenceExplanation": "Large pay packets tempted new graduates to leave government work.",
+    "synonyms": [
+      "tempt",
+      "entice",
+      "attract",
+      "seduce"
+    ],
+    "antonyms": [
+      "repel",
+      "deter",
+      "warn"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Recruitment, marketing, and moral warning.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0039",
+    "word": "lurid",
+    "pronunciation": "/ˈlʊərɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shocking and sensational; unnaturally bright in colour.",
+    "bengaliMeaning": "ভয়ানক ও উত্তেজনাপূর্ণ; কুৎসিতভাবে উজ্জ্বল",
+    "detailedExplanation": "Lurid details are gruesome or sensational, designed to shock. The word can also describe harsh, unnatural colours that feel unpleasant.",
+    "example": "The newspaper printed lurid details that added nothing to the public's understanding.",
+    "sentenceExplanation": "The paper included shocking details that did not help readers understand the story.",
+    "synonyms": [
+      "sensational",
+      "gruesome",
+      "garish",
+      "shocking"
+    ],
+    "antonyms": [
+      "tasteful",
+      "restrained",
+      "wholesome"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Journalism, criticism, and descriptions of colour.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0087",
+    "word": "lurk",
+    "pronunciation": "/lɜːk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To remain hidden while waiting, often with a hostile intent.",
+    "bengaliMeaning": "লুকিয়ে থাকা; ওত পেতে থাকা",
+    "detailedExplanation": "To lurk is to stay out of sight while watching or waiting, and the word usually carries menace. In online use it is milder, describing people who read a forum without posting.",
+    "example": "A stranger had been lurking near the school gate for an hour.",
+    "sentenceExplanation": "An unknown man had stayed hidden near the school entrance for an hour.",
+    "synonyms": [
+      "skulk",
+      "prowl",
+      "sneak",
+      "hide"
+    ],
+    "antonyms": [
+      "emerge",
+      "appear"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of hidden threats and, informally, silent online readers.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0088",
+    "word": "luscious",
+    "pronunciation": "/ˈlʌʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Richly sweet, juicy, and pleasant to the senses.",
+    "bengaliMeaning": "সুস্বাদু ও রসালো; ইন্দ্রিয়গ্রাহ্য",
+    "detailedExplanation": "Luscious describes fruit, flavours, or colours that are intensely pleasurable, and it can extend to writing or music with a sensuous quality. It is warmer and more physical than 'delicious'.",
+    "example": "The bakery windows displayed luscious cakes dripping with dark chocolate.",
+    "sentenceExplanation": "The shop windows showed rich, tempting cakes covered in dark chocolate.",
+    "synonyms": [
+      "delicious",
+      "succulent",
+      "delectable",
+      "rich"
+    ],
+    "antonyms": [
+      "bland",
+      "unappetising"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food writing, sensory description, and lush visual imagery.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0089",
+    "word": "lustrous",
+    "pronunciation": "/ˈlʌstrəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Shining with a soft, deep brightness.",
+    "bengaliMeaning": "উজ্জ্বল; দীপ্তিময়",
+    "detailedExplanation": "Lustrous describes surfaces that reflect light richly, such as hair, silk, or polished metal. It suggests depth and health rather than the harsh glare of 'glossy'.",
+    "example": "Her lustrous black hair caught the light of the candles.",
+    "sentenceExplanation": "Her shiny dark hair reflected the candlelight.",
+    "synonyms": [
+      "shining",
+      "glossy",
+      "radiant",
+      "gleaming"
+    ],
+    "antonyms": [
+      "dull",
+      "matte",
+      "tarnished"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Description of hair, fabric, metals, and other reflective surfaces.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0090",
+    "word": "luxuriant",
+    "pronunciation": "/lʌɡˈʒʊəriənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Growing thickly and abundantly.",
+    "bengaliMeaning": "ঘন ও সমৃদ্ধভাবে বর্ধিত",
+    "detailedExplanation": "Luxuriant is mainly for plant growth that is dense and vigorous, and by extension for abundant hair or prose. It should not be confused with 'luxurious', which concerns luxury.",
+    "example": "Luxuriant vines covered the entire wall of the old house.",
+    "sentenceExplanation": "Thick, healthy climbing plants had grown over the whole wall.",
+    "synonyms": [
+      "lush",
+      "abundant",
+      "prolific",
+      "flourishing"
+    ],
+    "antonyms": [
+      "sparse",
+      "barren"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Botany, gardening, and descriptions of dense natural growth.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-l-0040",
+    "word": "lyric",
+    "pronunciation": "/ˈlɪrɪk/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Expressing personal emotion in a song-like way; the words of a song.",
+    "bengaliMeaning": "গীতিধর্মী; গানের কথা",
+    "detailedExplanation": "Lyric poetry is personal and musical, and lyrics are the words of a song. The adjective can also describe a voice or style that is sweet and expressive.",
+    "example": "The novel's lyric prose makes even ordinary scenes feel musical.",
+    "sentenceExplanation": "The book's expressive, song-like writing gives beauty to everyday events.",
+    "synonyms": [
+      "melodic",
+      "expressive",
+      "poetic",
+      "songlike"
+    ],
+    "antonyms": [
+      "prosaic",
+      "harsh",
+      "unmusical"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Poetry, music, and literary criticism.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

@@ -1,0 +1,3599 @@
+[
+  {
+    "id": "w-f-0101",
+    "word": "fable",
+    "pronunciation": "/ˈfeɪbəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A short story with a moral, often about animals.",
+    "bengaliMeaning": "নীতিকথামূলক গল্প",
+    "detailedExplanation": "A fable is a brief fictional tale, usually with animal characters, that teaches a moral lesson. The word can also mean a false story or myth.",
+    "example": "The teacher read a fable about a clever fox.",
+    "sentenceExplanation": "The teacher read a moral story about a clever fox.",
+    "synonyms": [
+      "parable",
+      "tale",
+      "allegory",
+      "myth"
+    ],
+    "antonyms": [
+      "fact"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Literature, moral teaching, and storytelling.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0041",
+    "word": "fabricate",
+    "pronunciation": "/ˈfæbrɪkeɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To invent false information or to construct something.",
+    "bengaliMeaning": "বানিয়ে বলা; নির্মাণ করা",
+    "detailedExplanation": "To fabricate is to make something up, especially evidence or a story, with intent to deceive. In manufacturing it simply means to build or assemble.",
+    "example": "The witness had fabricated the entire account.",
+    "sentenceExplanation": "The person giving evidence had invented the whole story.",
+    "synonyms": [
+      "invent",
+      "concoct",
+      "manufacture",
+      "falsify"
+    ],
+    "antonyms": [
+      "verify",
+      "confirm",
+      "authenticate"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Investigations, journalism, and industrial production.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0102",
+    "word": "fabulous",
+    "pronunciation": "/ˈfæbjələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely good, or imaginary and mythical.",
+    "bengaliMeaning": "অসাধারণ; কল্পিত",
+    "detailedExplanation": "Fabulous means wonderful or excellent in informal use, or belonging to fable and myth in older usage. Context decides whether praise or fantasy is meant.",
+    "example": "They had a fabulous time at the festival.",
+    "sentenceExplanation": "They had a wonderful time at the festival.",
+    "synonyms": [
+      "wonderful",
+      "marvellous",
+      "fantastic",
+      "mythical"
+    ],
+    "antonyms": [
+      "ordinary",
+      "real"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Praise, celebration, and mythology.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0042",
+    "word": "facade",
+    "pronunciation": "/fəˈsɑːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The front of a building or a deceptive outward appearance.",
+    "bengaliMeaning": "ভবনের সম্মুখভাগ; বাহ্যিক আড়াল",
+    "detailedExplanation": "A facade is literally the face of a building and figuratively a false front that hides true feelings or conditions. The word often implies pretence.",
+    "example": "Behind the cheerful facade, she was exhausted.",
+    "sentenceExplanation": "She appeared happy on the surface, but in reality she was very tired.",
+    "synonyms": [
+      "front",
+      "veneer",
+      "exterior",
+      "mask"
+    ],
+    "antonyms": [
+      "interior",
+      "reality",
+      "substance"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Architecture, psychology, and criticism of pretence.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0001",
+    "word": "facetious",
+    "pronunciation": "/fəˈsiːʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Treating a serious matter with inappropriate humour.",
+    "bengaliMeaning": "অসময়ে রসিকতাপূর্ণ; হালকা মেজাজে বলা",
+    "detailedExplanation": "A facetious remark is a joke made where seriousness is expected, often to deflect or provoke. The word criticises the mismatch between the tone and the occasion rather than the humour itself.",
+    "example": "His facetious answer during the safety briefing annoyed the supervisor.",
+    "sentenceExplanation": "He joked when the supervisor needed the safety instructions taken seriously.",
+    "synonyms": [
+      "flippant",
+      "glib",
+      "tongue-in-cheek",
+      "joking"
+    ],
+    "antonyms": [
+      "earnest",
+      "serious",
+      "solemn"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used to criticise jokes in formal or grave situations.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0103",
+    "word": "facile",
+    "pronunciation": "/ˈfæsaɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Appearing neat but too simple, or easily achieved.",
+    "bengaliMeaning": "সহজ কিন্তু অতিসরল; অনায়াস",
+    "detailedExplanation": "Facile describes an explanation or solution that sounds clever but ignores complexity, or something achieved with little effort. It often carries criticism of superficiality.",
+    "example": "The article offered a facile answer to a complex problem.",
+    "sentenceExplanation": "The article gave a too-simple answer to a complex problem.",
+    "synonyms": [
+      "simplistic",
+      "superficial",
+      "effortless",
+      "glib"
+    ],
+    "antonyms": [
+      "profound",
+      "laborious"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criticism of shallow reasoning and easy success.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0002",
+    "word": "facilitate",
+    "pronunciation": "/fəˈsɪlɪteɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make an action or process easier.",
+    "bengaliMeaning": "সহজতর করা; সুবিধা দেওয়া",
+    "detailedExplanation": "To facilitate is to remove obstacles or provide the conditions for something to happen. It does not mean to do the work for someone, only to make it more possible.",
+    "example": "The new software facilitates collaboration between distant teams.",
+    "sentenceExplanation": "The software makes it easier for teams in different places to work together.",
+    "synonyms": [
+      "ease",
+      "enable",
+      "assist",
+      "expedite"
+    ],
+    "antonyms": [
+      "hinder",
+      "obstruct",
+      "impede"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Business, education, and public administration.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0003",
+    "word": "faction",
+    "pronunciation": "/ˈfækʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small, often dissenting group within a larger organisation.",
+    "bengaliMeaning": "উপদল; দলীয় কোন্দল",
+    "detailedExplanation": "A faction forms around a shared interest and may compete with the parent group. The word often implies internal conflict and loyalty that is narrower than the organisation's stated purpose.",
+    "example": "A faction within the party blocked the leader's reform proposal.",
+    "sentenceExplanation": "A smaller group inside the party prevented the leader's plan from passing.",
+    "synonyms": [
+      "clique",
+      "bloc",
+      "caucus",
+      "splinter group"
+    ],
+    "antonyms": [
+      "whole",
+      "unity",
+      "consensus"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, unions, and organisational conflict.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0004",
+    "word": "fallacious",
+    "pronunciation": "/fəˈleɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Based on a mistaken belief or faulty reasoning.",
+    "bengaliMeaning": "ভ্রান্ত; যুক্তিহীন",
+    "detailedExplanation": "A fallacious argument may sound convincing but rests on a logical error. The word is used in formal debate and critical thinking to separate persuasion from valid reasoning.",
+    "example": "The essay's conclusion was fallacious because it assumed correlation proved causation.",
+    "sentenceExplanation": "The conclusion was logically wrong because it treated two related events as cause and effect.",
+    "synonyms": [
+      "erroneous",
+      "misleading",
+      "invalid",
+      "specious"
+    ],
+    "antonyms": [
+      "valid",
+      "sound",
+      "logical"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Logic, debate, and academic criticism.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0104",
+    "word": "fallacy",
+    "pronunciation": "/ˈfæləsi/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A mistaken belief or a flaw in reasoning.",
+    "bengaliMeaning": "ভ্রান্ত ধারণা; যুক্তিদোষ",
+    "detailedExplanation": "A fallacy is a false belief or an error in logic that makes an argument invalid. The word is central to critical thinking and debate.",
+    "example": "The idea that money guarantees happiness is a fallacy.",
+    "sentenceExplanation": "The belief that money guarantees happiness is mistaken.",
+    "synonyms": [
+      "misconception",
+      "error",
+      "delusion",
+      "sophism"
+    ],
+    "antonyms": [
+      "truth",
+      "validity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Logic, debate, and critical thinking.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0005",
+    "word": "fallible",
+    "pronunciation": "/ˈfæləbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Capable of making mistakes or being wrong.",
+    "bengaliMeaning": "ভুলপ্রবণ; ভুল করার সম্ভাবনা আছে এমন",
+    "detailedExplanation": "Fallible describes any person or system that can err, which is to say all human ones. It is often used to argue for checks, humility, and second opinions.",
+    "example": "The report reminded readers that expert judgment is still fallible.",
+    "sentenceExplanation": "Even specialists can make mistakes, the report warned.",
+    "synonyms": [
+      "imperfect",
+      "error-prone",
+      "human",
+      "unreliable"
+    ],
+    "antonyms": [
+      "infallible",
+      "flawless",
+      "certain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Philosophy, science, and discussions of expertise.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0006",
+    "word": "fallow",
+    "pronunciation": "/ˈfæləʊ/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Left unused for a period, especially farmland; inactive.",
+    "bengaliMeaning": "পতিত; অক্রিয়",
+    "detailedExplanation": "Fallow land is deliberately rested so it can recover fertility. Figuratively, a fallow period is one of low activity that may prepare for later growth.",
+    "example": "The fields were left fallow for a season to restore the soil.",
+    "sentenceExplanation": "The farmers did not plant crops for a season so the land could recover.",
+    "synonyms": [
+      "uncultivated",
+      "idle",
+      "dormant",
+      "unused"
+    ],
+    "antonyms": [
+      "cultivated",
+      "productive",
+      "active"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Agriculture and figurative talk about creative or economic pauses.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0043",
+    "word": "falter",
+    "pronunciation": "/ˈfɔːltə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To lose strength or confidence and hesitate.",
+    "bengaliMeaning": "টলে পড়া; দ্বিধা করা",
+    "detailedExplanation": "To falter is to move or speak unsteadily, or to weaken in resolve. The word often describes a brief failure of courage or momentum.",
+    "example": "Her voice faltered as she read the letter.",
+    "sentenceExplanation": "She spoke unsteadily and paused while reading the message aloud.",
+    "synonyms": [
+      "hesitate",
+      "waver",
+      "stumble",
+      "weaken"
+    ],
+    "antonyms": [
+      "persist",
+      "steady",
+      "persevere"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Public speaking, sport, and descriptions of wavering resolve.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0105",
+    "word": "famine",
+    "pronunciation": "/ˈfæmɪn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A severe shortage of food over a wide area.",
+    "bengaliMeaning": "দুর্ভিক্ষ",
+    "detailedExplanation": "A famine is an extreme and widespread scarcity of food, causing hunger and death. It usually results from crop failure, war, or failed distribution rather than a single cause.",
+    "example": "The drought led to famine across the region.",
+    "sentenceExplanation": "The dry weather caused severe food shortages across the region.",
+    "synonyms": [
+      "starvation",
+      "hunger",
+      "dearth",
+      "scarcity"
+    ],
+    "antonyms": [
+      "abundance",
+      "plenty"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Humanitarian crises, agriculture, and history.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0044",
+    "word": "famished",
+    "pronunciation": "/ˈfæmɪʃt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely hungry.",
+    "bengaliMeaning": "অত্যন্ত ক্ষুধার্ত",
+    "detailedExplanation": "To be famished is to be painfully hungry, often after long exertion or deprivation. The word is stronger and more dramatic than 'hungry'.",
+    "example": "The hikers were famished after the long climb.",
+    "sentenceExplanation": "The walkers were desperately hungry following their lengthy ascent.",
+    "synonyms": [
+      "starving",
+      "ravenous",
+      "hungry",
+      "undernourished"
+    ],
+    "antonyms": [
+      "satiated",
+      "full",
+      "nourished"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, exercise, and descriptions of severe hunger.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0007",
+    "word": "fanatic",
+    "pronunciation": "/fəˈnætɪk/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person with extreme, uncritical enthusiasm for a cause.",
+    "bengaliMeaning": "উগ্র সমর্থক; ধর্মান্ধ",
+    "detailedExplanation": "A fanatic pursues a belief with intensity that shuts out doubt or compromise. The word is usually negative, implying that passion has replaced judgment.",
+    "example": "The debate was dominated by fanatics on both sides who refused to listen.",
+    "sentenceExplanation": "Extreme supporters from each side controlled the discussion and would not consider other views.",
+    "synonyms": [
+      "zealot",
+      "extremist",
+      "militant",
+      "radical"
+    ],
+    "antonyms": [
+      "moderate",
+      "skeptic",
+      "centrist"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, religion, sports, and criticism of extremism.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0008",
+    "word": "fanciful",
+    "pronunciation": "/ˈfænsɪfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Led by imagination rather than reason or reality.",
+    "bengaliMeaning": "কল্পনাপ্রবণ; অবাস্তব",
+    "detailedExplanation": "Fanciful ideas are creative and decorative but often impractical. The word can be gently admiring of imagination or dismissive of a plan that ignores facts.",
+    "example": "The proposal relied on fanciful projections of unlimited growth.",
+    "sentenceExplanation": "The plan depended on unrealistic guesses that growth would never stop.",
+    "synonyms": [
+      "imaginative",
+      "whimsical",
+      "unrealistic",
+      "fantastic"
+    ],
+    "antonyms": [
+      "realistic",
+      "practical",
+      "sober"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for art, stories, and impractical plans.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0045",
+    "word": "farcical",
+    "pronunciation": "/ˈfɑːsɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Absurd to the point of being ridiculous.",
+    "bengaliMeaning": "হাস্যকরভাবে অযৌক্তিক",
+    "detailedExplanation": "A farcical situation is so badly organised or improbable that it seems like comedy. The word criticises incompetence as much as it amuses.",
+    "example": "The trial descended into a farcical display of confusion.",
+    "sentenceExplanation": "The legal proceedings became so chaotic that they looked like a comedy.",
+    "synonyms": [
+      "absurd",
+      "ludicrous",
+      "ridiculous",
+      "preposterous"
+    ],
+    "antonyms": [
+      "sensible",
+      "solemn",
+      "orderly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political commentary, reviews, and descriptions of chaos.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0106",
+    "word": "fascinate",
+    "pronunciation": "/ˈfæsɪneɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To attract and hold someone's intense interest.",
+    "bengaliMeaning": "মুগ্ধ করা; আকর্ষণ করা",
+    "detailedExplanation": "To fascinate is to capture attention so strongly that someone wants to keep looking or learning. It is stronger than merely interesting.",
+    "example": "Ancient maps fascinate the young historian.",
+    "sentenceExplanation": "Old maps hold the young historian's attention completely.",
+    "synonyms": [
+      "captivate",
+      "enthrall",
+      "intrigue",
+      "absorb"
+    ],
+    "antonyms": [
+      "bore",
+      "repel"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Curiosity, learning, and strong interest.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0009",
+    "word": "fastidious",
+    "pronunciation": "/fæˈstɪdiəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Very attentive to detail and hard to please.",
+    "bengaliMeaning": "খুঁতখুঁতে; অতি সূক্ষ্মদর্শী",
+    "detailedExplanation": "A fastidious person notices small flaws and insists on high standards. The word can praise care and precision, or criticise an excessive fussiness that makes cooperation difficult.",
+    "example": "The fastidious editor caught inconsistencies that three other readers had missed.",
+    "sentenceExplanation": "The meticulous editor found errors that others had overlooked.",
+    "synonyms": [
+      "meticulous",
+      "punctilious",
+      "particular",
+      "finicky"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy",
+      "easy-going"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Used for work habits, taste, and personal standards.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0046",
+    "word": "fatalism",
+    "pronunciation": "/ˈfeɪtəlɪzəm/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The belief that events are fixed and cannot be changed.",
+    "bengaliMeaning": "নিয়তিবাদ",
+    "detailedExplanation": "Fatalism accepts that outcomes are predetermined, which can produce calm endurance or passive resignation. The word is common in philosophy and social analysis.",
+    "example": "Poverty bred a fatalism that discouraged ambition.",
+    "sentenceExplanation": "Hardship created a belief that effort was pointless, which reduced people's drive.",
+    "synonyms": [
+      "resignation",
+      "predetermination",
+      "passivity",
+      "acceptance"
+    ],
+    "antonyms": [
+      "free will",
+      "agency",
+      "optimism"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Philosophy, sociology, and discussions of helplessness.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0107",
+    "word": "fateful",
+    "pronunciation": "/ˈfeɪtfəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having important, often bad, consequences.",
+    "bengaliMeaning": "ভাগ্যনির্ধারক; পরিণতিগর্ভ",
+    "detailedExplanation": "Fateful describes a decision or moment that decisively shapes the future, usually with a sense of doom or gravity. It is stronger than simply important.",
+    "example": "That fateful meeting changed both their lives.",
+    "sentenceExplanation": "That decisive meeting altered both their lives.",
+    "synonyms": [
+      "decisive",
+      "momentous",
+      "critical",
+      "ominous"
+    ],
+    "antonyms": [
+      "trivial",
+      "unimportant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Turning points, history, and dramatic narrative.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0010",
+    "word": "fathom",
+    "pronunciation": "/ˈfæðəm/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To understand something difficult after thought; a measure of water depth.",
+    "bengaliMeaning": "গভীরভাবে বোঝা; জলের গভীরতার মাপ",
+    "detailedExplanation": "The original sense is a nautical measure of depth, and the verb retains the image of reaching down to grasp something submerged. 'I cannot fathom why' is a common formal phrase.",
+    "example": "Investigators could not fathom how the security system had been bypassed.",
+    "sentenceExplanation": "The investigators were unable to understand how someone had got past the security.",
+    "synonyms": [
+      "comprehend",
+      "grasp",
+      "understand",
+      "penetrate"
+    ],
+    "antonyms": [
+      "misunderstand",
+      "overlook",
+      "be baffled"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Formal writing about understanding motives and complex systems.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0108",
+    "word": "fatigue",
+    "pronunciation": "/fəˈtiːɡ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Extreme tiredness, or to make someone tired.",
+    "bengaliMeaning": "ক্লান্তি",
+    "detailedExplanation": "Fatigue is a deep, persistent tiredness that may come from exertion, illness, or stress. As a verb it means to exhaust someone.",
+    "example": "The long march left the soldiers with severe fatigue.",
+    "sentenceExplanation": "The long march left the soldiers extremely tired.",
+    "synonyms": [
+      "exhaustion",
+      "weariness",
+      "tiredness",
+      "lethargy"
+    ],
+    "antonyms": [
+      "energy",
+      "vigor"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, work, and physical exertion.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0011",
+    "word": "fatuous",
+    "pronunciation": "/ˈfætʃuəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Silly and pointless in a self-satisfied way.",
+    "bengaliMeaning": "নির্বোধ; অর্থহীনভাবে আত্মতুষ্ট",
+    "detailedExplanation": "Fatuous describes remarks or people that are foolish while appearing complacent. It adds a note of smugness that 'silly' does not have.",
+    "example": "The article was full of fatuous claims about technology solving every social problem.",
+    "sentenceExplanation": "The article made foolish, confident claims that technology would fix all social issues.",
+    "synonyms": [
+      "inane",
+      "vacuous",
+      "foolish",
+      "asinine"
+    ],
+    "antonyms": [
+      "wise",
+      "profound",
+      "sensible"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Critical writing about empty rhetoric and smug foolishness.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0012",
+    "word": "fawn",
+    "pronunciation": "/fɔːn/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To flatter someone servilely in order to gain favour.",
+    "bengaliMeaning": "তোষামোদ করা; লেজুড়বৃত্তি করা",
+    "detailedExplanation": "To fawn is to behave like an eager subordinate, praising and agreeing in the hope of approval. The tone is always critical, suggesting a loss of dignity.",
+    "example": "Junior staff fawned over the director whenever the board visited.",
+    "sentenceExplanation": "The junior employees flattered the director excessively when the board was watching.",
+    "synonyms": [
+      "flatter",
+      "grovel",
+      "kowtow",
+      "adulate"
+    ],
+    "antonyms": [
+      "challenge",
+      "defy",
+      "criticise"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Workplace politics and criticism of sycophancy.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0013",
+    "word": "fealty",
+    "pronunciation": "/ˈfiːəlti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Sworn loyalty to a lord or cause.",
+    "bengaliMeaning": "আনুগত্য; বিশ্বস্ততার শপথ",
+    "detailedExplanation": "Fealty is the formal loyalty a vassal owed a lord in feudal society. It is used today, often slightly archaically, for strong and pledged allegiance.",
+    "example": "The knights pledged fealty to the new queen.",
+    "sentenceExplanation": "The knights formally swore to be loyal to the queen.",
+    "synonyms": [
+      "allegiance",
+      "loyalty",
+      "fidelity",
+      "devotion"
+    ],
+    "antonyms": [
+      "treason",
+      "betrayal",
+      "disloyalty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "History, fantasy literature, and formal pledges of loyalty.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0014",
+    "word": "feasible",
+    "pronunciation": "/ˈfiːzəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Possible to do practically.",
+    "bengaliMeaning": "সম্ভবপর; কার্যকরভাবে করা সম্ভব",
+    "detailedExplanation": "Feasible means achievable with the available time, money, and skill. A feasible plan is not necessarily desirable, only workable.",
+    "example": "The engineers concluded that a bridge at that location was technically feasible.",
+    "sentenceExplanation": "The engineers decided the bridge could realistically be built there.",
+    "synonyms": [
+      "practicable",
+      "viable",
+      "workable",
+      "achievable"
+    ],
+    "antonyms": [
+      "impossible",
+      "impractical",
+      "unworkable"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Engineering, business planning, and policy.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0047",
+    "word": "feckless",
+    "pronunciation": "/ˈfekləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Irresponsible and lacking effective purpose.",
+    "bengaliMeaning": "অকেজো ও দায়িত্বহীন",
+    "detailedExplanation": "A feckless person fails to take responsibility and achieves little. The word is a strong criticism of character rather than of circumstance.",
+    "example": "The feckless manager ignored every warning.",
+    "sentenceExplanation": "The irresponsible supervisor paid no attention to repeated alerts.",
+    "synonyms": [
+      "irresponsible",
+      "ineffectual",
+      "shiftless",
+      "worthless"
+    ],
+    "antonyms": [
+      "responsible",
+      "capable",
+      "dependable"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political criticism, management, and character description.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0015",
+    "word": "fecund",
+    "pronunciation": "/ˈfiːkənd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Highly fertile or productive, especially in creating new things.",
+    "bengaliMeaning": "উর্বর; সৃজনশীল",
+    "detailedExplanation": "Fecund describes soil that yields abundantly or a mind that produces many ideas. It is a literary word, richer and more formal than 'productive'.",
+    "example": "The decade was a fecund period for experimental theatre.",
+    "sentenceExplanation": "That decade produced a great number of new and experimental plays.",
+    "synonyms": [
+      "fertile",
+      "prolific",
+      "fruitful",
+      "productive"
+    ],
+    "antonyms": [
+      "barren",
+      "sterile",
+      "unproductive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and scientific writing about fertility and creativity.",
+    "greRelevance": "High",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0016",
+    "word": "feign",
+    "pronunciation": "/feɪn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To pretend to have a feeling or condition.",
+    "bengaliMeaning": "ভান করা; ছল করা",
+    "detailedExplanation": "To feign is to put on a false appearance, often to deceive or avoid trouble. Common phrases include feign illness, feign surprise, and feign indifference.",
+    "example": "He feigned ignorance when asked about the missing documents.",
+    "sentenceExplanation": "He pretended not to know anything about the missing papers.",
+    "synonyms": [
+      "pretend",
+      "simulate",
+      "affect",
+      "fake"
+    ],
+    "antonyms": [
+      "reveal",
+      "admit",
+      "confess"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for false emotions, illnesses, and ignorance.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0017",
+    "word": "felicitous",
+    "pronunciation": "/fəˈlɪsɪtəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Well chosen and apt, especially in wording.",
+    "bengaliMeaning": "যথোপযুক্ত; সুন্দরভাবে প্রযোজ্য",
+    "detailedExplanation": "A felicitous phrase fits the occasion so neatly that it seems effortless. The word praises taste and precision rather than mere correctness.",
+    "example": "Her felicitous choice of words defused the tension in the room.",
+    "sentenceExplanation": "She found exactly the right words, which calmed everyone down.",
+    "synonyms": [
+      "apt",
+      "apposite",
+      "fitting",
+      "happy"
+    ],
+    "antonyms": [
+      "awkward",
+      "inapt",
+      "clumsy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism and praise for elegant expression.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0048",
+    "word": "felicity",
+    "pronunciation": "/fəˈlɪsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great happiness or an apt and pleasing expression.",
+    "bengaliMeaning": "পরম সুখ; উপযুক্ত ভাষাপ্রয়োগ",
+    "detailedExplanation": "Felicity can mean deep contentment or a gift for choosing exactly the right words. The literary sense often appears in praise of style.",
+    "example": "The speech was delivered with remarkable felicity.",
+    "sentenceExplanation": "The address was given with an unusually apt and graceful choice of words.",
+    "synonyms": [
+      "bliss",
+      "happiness",
+      "aptness",
+      "eloquence"
+    ],
+    "antonyms": [
+      "misery",
+      "awkwardness",
+      "clumsiness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism, ceremonies, and descriptions of happiness.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0018",
+    "word": "fell",
+    "pronunciation": "/fel/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Fierce, cruel, and destructive.",
+    "bengaliMeaning": "ভয়ংকর; ধ্বংসকারী",
+    "detailedExplanation": "Fell is an archaic adjective for something deadly or savagely destructive. It survives in phrases such as 'a fell swoop' and in literary descriptions of violence.",
+    "example": "The army left a fell reputation for cruelty in the villages it passed.",
+    "sentenceExplanation": "People remembered the army as terrifyingly brutal.",
+    "synonyms": [
+      "ferocious",
+      "savage",
+      "deadly",
+      "ruthless"
+    ],
+    "antonyms": [
+      "gentle",
+      "merciful",
+      "harmless"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and historical writing about violence.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0109",
+    "word": "felony",
+    "pronunciation": "/ˈfeləni/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A serious crime punishable by imprisonment.",
+    "bengaliMeaning": "গুরুতর অপরাধ",
+    "detailedExplanation": "A felony is a crime of a serious nature, such as robbery or murder, typically carrying a heavy penalty. The distinction from a misdemeanour varies by legal system.",
+    "example": "He was charged with a felony after the break-in.",
+    "sentenceExplanation": "He was charged with a serious crime after the break-in.",
+    "synonyms": [
+      "crime",
+      "offence",
+      "misdeed"
+    ],
+    "antonyms": [
+      "misdemeanour"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Criminal law, courts, and sentencing.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0019",
+    "word": "ferment",
+    "pronunciation": "/fəˈment/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To stir up unrest or change; to undergo chemical breakdown.",
+    "bengaliMeaning": "উত্তেজনা সৃষ্টি করা; গাঁজন করা",
+    "detailedExplanation": "The literal sense is the bubbling of yeast and sugar, and the figurative sense is social or political agitation. Both imply a process that builds pressure and transforms the original material.",
+    "example": "Rumours of the tax increase fermented discontent across the city.",
+    "sentenceExplanation": "Talk of the new tax stirred up growing anger throughout the city.",
+    "synonyms": [
+      "foment",
+      "agitate",
+      "brew",
+      "incite"
+    ],
+    "antonyms": [
+      "calm",
+      "settle",
+      "suppress"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, brewing, and descriptions of growing unrest.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0020",
+    "word": "ferocious",
+    "pronunciation": "/fəˈrəʊʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Savagely fierce and violent.",
+    "bengaliMeaning": "হিংস্র; ভয়ংকর",
+    "detailedExplanation": "Ferocious describes extreme aggression in animals, people, or contests. It can be used admiringly for intense effort, but the core image is of wild, uncontrolled force.",
+    "example": "The debate turned ferocious when the budget cuts were announced.",
+    "sentenceExplanation": "The discussion became extremely aggressive after the funding reductions were revealed.",
+    "synonyms": [
+      "savage",
+      "fierce",
+      "vicious",
+      "brutal"
+    ],
+    "antonyms": [
+      "gentle",
+      "tame",
+      "mild"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Used for animals, conflicts, and intensely competitive events.",
+    "greRelevance": "Low",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0110",
+    "word": "ferocity",
+    "pronunciation": "/fəˈrɒsəti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The quality of being fierce and violent.",
+    "bengaliMeaning": "হিংস্রতা; প্রখরতা",
+    "detailedExplanation": "Ferocity is savage intensity in attack, opposition, or feeling. It can describe animals, battles, or even the force of an argument.",
+    "example": "The storm struck the coast with unexpected ferocity.",
+    "sentenceExplanation": "The storm hit the coast with surprising violence.",
+    "synonyms": [
+      "fierceness",
+      "savagery",
+      "intensity",
+      "brutality"
+    ],
+    "antonyms": [
+      "gentleness",
+      "mildness"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Conflict, weather, and intense emotions.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0049",
+    "word": "ferret",
+    "pronunciation": "/ˈferɪt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To search persistently for something; a small hunting animal.",
+    "bengaliMeaning": "খুঁজে বের করা; ফেরেট (বেজিজাতীয় ছোট মাংসাশী প্রাণী)",
+    "detailedExplanation": "To ferret out information is to search until hidden facts are exposed. The image comes from the animal's habit of driving rabbits from burrows.",
+    "example": "Journalists ferreted out the truth behind the contract.",
+    "sentenceExplanation": "Reporters persistently searched until they uncovered the real facts about the deal.",
+    "synonyms": [
+      "unearth",
+      "discover",
+      "hunt",
+      "dig out"
+    ],
+    "antonyms": [
+      "conceal",
+      "hide",
+      "bury"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Investigative journalism, research, and detective work.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0021",
+    "word": "fertile",
+    "pronunciation": "/ˈfɜːtaɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Able to produce abundant crops, offspring, or new ideas.",
+    "bengaliMeaning": "উর্বর; ফলপ্রসূ",
+    "detailedExplanation": "Fertile land produces plentiful growth, and a fertile imagination produces many ideas. The word is generally positive, suggesting capacity rather than excess.",
+    "example": "The river delta is one of the most fertile farming regions in the country.",
+    "sentenceExplanation": "The area near the river is extremely good for growing crops.",
+    "synonyms": [
+      "productive",
+      "fruitful",
+      "rich",
+      "fecund"
+    ],
+    "antonyms": [
+      "barren",
+      "infertile",
+      "sterile"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Agriculture, biology, and descriptions of creative minds.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0022",
+    "word": "fervent",
+    "pronunciation": "/ˈfɜːvənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having or showing intense passion.",
+    "bengaliMeaning": "তীব্র আবেগপূর্ণ; উৎসাহী",
+    "detailedExplanation": "Fervent describes belief or hope that is deeply felt and openly expressed. It is close to 'ardent' but often appears with prayer, support, and wishes.",
+    "example": "She was a fervent supporter of free public libraries.",
+    "sentenceExplanation": "She believed very strongly in libraries that are free for everyone.",
+    "synonyms": [
+      "ardent",
+      "passionate",
+      "zealous",
+      "impassioned"
+    ],
+    "antonyms": [
+      "apathetic",
+      "indifferent",
+      "lukewarm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for beliefs, hopes, supporters, and prayers.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0023",
+    "word": "fervid",
+    "pronunciation": "/ˈfɜːvɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Heatedly enthusiastic or intense.",
+    "bengaliMeaning": "উত্তপ্ত; আবেগপ্রবণ",
+    "detailedExplanation": "Fervid is closely related to fervent but often sounds more heated and less controlled. It can describe imagination, speech, or atmosphere that is almost feverish.",
+    "example": "The novel's fervid prose exhausted some readers and thrilled others.",
+    "sentenceExplanation": "The book's intensely emotional style divided its audience.",
+    "synonyms": [
+      "impassioned",
+      "heated",
+      "ardent",
+      "burning"
+    ],
+    "antonyms": [
+      "cool",
+      "detached",
+      "placid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism and descriptions of intense emotion.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0111",
+    "word": "fervor",
+    "pronunciation": "/ˈfɜːrvər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Intense and passionate feeling.",
+    "bengaliMeaning": "প্রগাঢ় আবেগ; উৎসাহ",
+    "detailedExplanation": "Fervor is warm, intense enthusiasm or devotion, often for a cause, belief, or person. It suggests emotional heat rather than calm commitment.",
+    "example": "The crowd sang with religious fervor.",
+    "sentenceExplanation": "The crowd sang with intense religious feeling.",
+    "synonyms": [
+      "passion",
+      "zeal",
+      "ardor",
+      "intensity"
+    ],
+    "antonyms": [
+      "apathy",
+      "indifference"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Religion, politics, and passionate belief.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0050",
+    "word": "fester",
+    "pronunciation": "/ˈfestə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To become infected or to grow worse over time.",
+    "bengaliMeaning": "পচে যাওয়া; ক্রমে বেড়ে ওঠা",
+    "detailedExplanation": "A wound festers when it is infected, and resentment festers when it is left unaddressed. The word always suggests slow, unhealthy growth.",
+    "example": "The grievance festered for years before it erupted.",
+    "sentenceExplanation": "The complaint grew more bitter over a long period before it finally broke out.",
+    "synonyms": [
+      "suppurate",
+      "worsen",
+      "rankle",
+      "decay"
+    ],
+    "antonyms": [
+      "heal",
+      "improve",
+      "soothe"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medicine, conflict resolution, and descriptions of resentment.",
+    "greRelevance": "High",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0112",
+    "word": "festive",
+    "pronunciation": "/ˈfestɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cheerful and celebrating a special occasion.",
+    "bengaliMeaning": "উৎসবমুখর",
+    "detailedExplanation": "Festive describes the happy, decorated atmosphere of a celebration such as a holiday or party. It implies shared enjoyment and a break from routine.",
+    "example": "The street looked festive with lights and ribbons.",
+    "sentenceExplanation": "The street looked cheerful with lights and ribbons for the celebration.",
+    "synonyms": [
+      "celebratory",
+      "joyful",
+      "merry",
+      "carnival"
+    ],
+    "antonyms": [
+      "somber",
+      "mournful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Holidays, parties, and public celebrations.",
+    "greRelevance": "Low",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0051",
+    "word": "fetid",
+    "pronunciation": "/ˈfetɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Smelling foul and rotten.",
+    "bengaliMeaning": "দুর্গন্ধযুক্ত; পচা গন্ধ",
+    "detailedExplanation": "A fetid place or substance has a heavy, offensive smell, usually from decay. The word is stronger and more literary than 'smelly'.",
+    "example": "A fetid smell rose from the blocked drain.",
+    "sentenceExplanation": "A disgusting odour came up from the obstructed pipe.",
+    "synonyms": [
+      "stinking",
+      "putrid",
+      "rancid",
+      "noxious"
+    ],
+    "antonyms": [
+      "fragrant",
+      "sweet-smelling",
+      "fresh"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sanitation reporting, descriptions of decay, and literary prose.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0024",
+    "word": "fetter",
+    "pronunciation": "/ˈfetə/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To restrain someone's freedom; a chain fixed to the ankles.",
+    "bengaliMeaning": "শৃঙ্খলিত করা; পায়ের বেড়ি",
+    "detailedExplanation": "Fetters are physical chains, but the verb is more often figurative, describing rules or fears that limit action. It implies unjust or painful restriction.",
+    "example": "Excessive regulation fettered the growth of small businesses.",
+    "sentenceExplanation": "Too many rules held back small companies from expanding.",
+    "synonyms": [
+      "shackle",
+      "restrain",
+      "hamper",
+      "bind"
+    ],
+    "antonyms": [
+      "free",
+      "liberate",
+      "release"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political writing, law, and metaphors of restriction.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0113",
+    "word": "feud",
+    "pronunciation": "/fjuːd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A long and bitter quarrel between people or groups.",
+    "bengaliMeaning": "দীর্ঘস্থায়ী বিরোধ",
+    "detailedExplanation": "A feud is a prolonged state of hostility, often between families or factions, marked by repeated acts of retaliation. As a verb it means to carry on such a quarrel.",
+    "example": "The two families carried on a feud for generations.",
+    "sentenceExplanation": "The two families kept up a bitter quarrel for generations.",
+    "synonyms": [
+      "vendetta",
+      "quarrel",
+      "dispute",
+      "strife"
+    ],
+    "antonyms": [
+      "peace",
+      "reconciliation"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Family conflict, politics, and history.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0052",
+    "word": "fiasco",
+    "pronunciation": "/fiˈæskəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A complete and humiliating failure.",
+    "bengaliMeaning": "সম্পূর্ণ ব্যর্থতা; নিষ্ফল প্রচেষ্টা",
+    "detailedExplanation": "A fiasco is a venture that fails spectacularly and publicly. The word is common in politics, sport, and event management.",
+    "example": "The conference turned into a fiasco after the speakers cancelled.",
+    "sentenceExplanation": "The meeting became a public disaster when the invited presenters withdrew.",
+    "synonyms": [
+      "debacle",
+      "disaster",
+      "failure",
+      "catastrophe"
+    ],
+    "antonyms": [
+      "success",
+      "triumph",
+      "achievement"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, events, and descriptions of public failure.",
+    "greRelevance": "Medium",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0053",
+    "word": "fiat",
+    "pronunciation": "/ˈfiːæt/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An official order issued without discussion.",
+    "bengaliMeaning": "আদেশ; ফরমান",
+    "detailedExplanation": "A fiat is a decision imposed by authority rather than agreement. The word often implies that the order is arbitrary or undemocratic.",
+    "example": "The change was imposed by ministerial fiat.",
+    "sentenceExplanation": "The alteration was forced through by an order from the minister.",
+    "synonyms": [
+      "decree",
+      "edict",
+      "order",
+      "dictate"
+    ],
+    "antonyms": [
+      "consensus",
+      "referendum",
+      "negotiation"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, law, and criticism of arbitrary authority.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0025",
+    "word": "fickle",
+    "pronunciation": "/ˈfɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Changing one's loyalties or preferences unpredictably.",
+    "bengaliMeaning": "চঞ্চল; অস্থিরমতি",
+    "detailedExplanation": "Fickle describes people or audiences that shift affection easily. It is a criticism of unreliability, especially in relationships, politics, and public taste.",
+    "example": "The fickle crowd cheered the same player it had booed minutes earlier.",
+    "sentenceExplanation": "The audience quickly changed from hostility to praise.",
+    "synonyms": [
+      "capricious",
+      "volatile",
+      "inconstant",
+      "changeable"
+    ],
+    "antonyms": [
+      "steadfast",
+      "loyal",
+      "constant"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for public opinion, romance, and unstable support.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0054",
+    "word": "fictitious",
+    "pronunciation": "/fɪkˈtɪʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Invented rather than real.",
+    "bengaliMeaning": "কাল্পনিক; বানানো",
+    "detailedExplanation": "A fictitious name, company, or event exists only in imagination or deception. The word is common in literature and fraud reporting.",
+    "example": "The applicant used a fictitious address.",
+    "sentenceExplanation": "The person applying gave a home address that did not really exist.",
+    "synonyms": [
+      "imaginary",
+      "invented",
+      "fabricated",
+      "fictional"
+    ],
+    "antonyms": [
+      "real",
+      "genuine",
+      "actual"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literature, fraud investigations, and official records.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0026",
+    "word": "fidelity",
+    "pronunciation": "/fɪˈdeləti/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Faithfulness to a person or cause; accuracy of a copy.",
+    "bengaliMeaning": "বিশ্বস্ততা; নিখুঁততা",
+    "detailedExplanation": "Fidelity can mean loyalty in relationships or exactness in reproduction, as in high-fidelity sound. Both senses involve staying true to an original.",
+    "example": "The recording is prized for its fidelity to the live performance.",
+    "sentenceExplanation": "People value the recording because it sounds very close to the actual concert.",
+    "synonyms": [
+      "loyalty",
+      "accuracy",
+      "faithfulness",
+      "exactness"
+    ],
+    "antonyms": [
+      "betrayal",
+      "infidelity",
+      "distortion"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Relationships, audio equipment, translation, and research.",
+    "greRelevance": "Medium",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0114",
+    "word": "fiend",
+    "pronunciation": "/fiːnd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A cruel or wicked person, or a demon.",
+    "bengaliMeaning": "দুষ্ট ব্যক্তি; অপদেবতা",
+    "detailedExplanation": "A fiend is an evil spirit or a person of extreme cruelty, though informally it can mean an obsessive enthusiast, as in a fitness fiend. The tone depends on context.",
+    "example": "The villain was portrayed as a fiend.",
+    "sentenceExplanation": "The villain was shown as a wicked person.",
+    "synonyms": [
+      "demon",
+      "monster",
+      "villain",
+      "devil"
+    ],
+    "antonyms": [
+      "angel",
+      "saint"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, morality, and informal enthusiasm.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0027",
+    "word": "figurative",
+    "pronunciation": "/ˈfɪɡərətɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Using words in a non-literal, metaphorical sense.",
+    "bengaliMeaning": "রূপক; আক্ষরিক নয় এমন",
+    "detailedExplanation": "Figurative language compares or suggests rather than states literally. Calling someone 'a rock' is figurative; calling a rock a rock is literal.",
+    "example": "The phrase 'breaking the ice' is figurative, not a description of physical force.",
+    "sentenceExplanation": "The expression means starting a conversation, not actually smashing frozen water.",
+    "synonyms": [
+      "metaphorical",
+      "symbolic",
+      "non-literal",
+      "allegorical"
+    ],
+    "antonyms": [
+      "literal",
+      "exact",
+      "factual"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary analysis, language teaching, and criticism.",
+    "greRelevance": "Medium",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0115",
+    "word": "filch",
+    "pronunciation": "/fɪltʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To steal something small or of little value.",
+    "bengaliMeaning": "ছোটখাটো জিনিস চুরি করা",
+    "detailedExplanation": "To filch is to steal something in a sneaky, petty way, often a small item. It is less serious than robbery and often used humorously.",
+    "example": "He tried to filch a biscuit from the tin.",
+    "sentenceExplanation": "He tried to steal a biscuit from the tin.",
+    "synonyms": [
+      "pilfer",
+      "steal",
+      "snatch",
+      "purloin"
+    ],
+    "antonyms": [
+      "return"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Petty theft, humour, and informal description.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0055",
+    "word": "filibuster",
+    "pronunciation": "/ˈfɪlɪbʌstə/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A long speech used to delay a legislative decision.",
+    "bengaliMeaning": "আইনসভায় বিলম্বনমূলক দীর্ঘ বক্তৃতা",
+    "detailedExplanation": "A filibuster blocks or delays a vote by holding the floor with endless speech. The tactic is associated with the United States Senate but occurs elsewhere.",
+    "example": "The senator launched a filibuster to block the bill.",
+    "sentenceExplanation": "The politician began a very long speech in order to prevent the law from being voted on.",
+    "synonyms": [
+      "delay tactic",
+      "obstruction",
+      "stonewalling",
+      "speechmaking"
+    ],
+    "antonyms": [
+      "closure",
+      "vote",
+      "expedition"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Legislative politics and constitutional procedure.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0056",
+    "word": "filigree",
+    "pronunciation": "/ˈfɪlɪɡriː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Delicate ornamental work made of fine wire.",
+    "bengaliMeaning": "সূক্ষ্ম তারের অলংকরণ",
+    "detailedExplanation": "Filigree is intricate metalwork in which thin threads form patterns. The word can describe anything finely and delicately constructed.",
+    "example": "The necklace was decorated with silver filigree.",
+    "sentenceExplanation": "The piece of jewellery was ornamented with very fine silver wirework.",
+    "synonyms": [
+      "wirework",
+      "ornamentation",
+      "tracery",
+      "openwork"
+    ],
+    "antonyms": [
+      "plainness",
+      "solidity",
+      "simplicity"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Jewellery, craft, and descriptions of delicate ornament.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0116",
+    "word": "finale",
+    "pronunciation": "/fɪˈnɑːli/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The last part of a performance or event.",
+    "bengaliMeaning": "শেষাংশ; সমাপ্তি",
+    "detailedExplanation": "A finale is the concluding section of a show, piece of music, or series, often designed to be dramatic or satisfying. It implies a deliberate, emphatic ending.",
+    "example": "The fireworks formed a spectacular finale.",
+    "sentenceExplanation": "The fireworks made a spectacular ending.",
+    "synonyms": [
+      "climax",
+      "ending",
+      "conclusion",
+      "culmination"
+    ],
+    "antonyms": [
+      "opening",
+      "premiere"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Performance, music, and event planning.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0057",
+    "word": "finesse",
+    "pronunciation": "/fɪˈnes/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Great skill and delicacy in handling something.",
+    "bengaliMeaning": "কৌশল; সূক্ষ্ম দক্ষতা",
+    "detailedExplanation": "Finesse is the ability to achieve a result with subtle skill rather than force. The word is used in diplomacy, sport, cooking, and the arts.",
+    "example": "She handled the negotiation with great finesse.",
+    "sentenceExplanation": "She managed the discussion with subtle skill and sensitivity.",
+    "synonyms": [
+      "dexterity",
+      "tact",
+      "subtlety",
+      "polish"
+    ],
+    "antonyms": [
+      "clumsiness",
+      "bluntness",
+      "ineptitude"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Diplomacy, performance, and praise for delicate skill.",
+    "greRelevance": "High",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0058",
+    "word": "finicky",
+    "pronunciation": "/ˈfɪnɪki/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Fussy and hard to please, especially about details.",
+    "bengaliMeaning": "খুঁতখুঁতে; সূক্ষ্ম বিষয়ে অতিরিক্ত মনোযোগী",
+    "detailedExplanation": "A finicky person or task demands excessive care and is difficult to satisfy. The word can criticise fussiness or simply describe precision.",
+    "example": "He is finicky about how his tea is made.",
+    "sentenceExplanation": "He is very particular and easily dissatisfied about the way his drink is prepared.",
+    "synonyms": [
+      "fussy",
+      "fastidious",
+      "particular",
+      "pernickety"
+    ],
+    "antonyms": [
+      "easygoing",
+      "careless",
+      "undemanding"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Food, dress, work habits, and descriptions of fussiness.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0028",
+    "word": "finite",
+    "pronunciation": "/ˈfaɪnaɪt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Having definite limits; not infinite.",
+    "bengaliMeaning": "সসীম; সীমিত",
+    "detailedExplanation": "Finite describes anything with a boundary, whether time, money, or mathematical sets. It is often used to stress scarcity and the need to choose.",
+    "example": "The team had finite resources and could not pursue every idea.",
+    "sentenceExplanation": "The team had limited money and time, so it had to choose between options.",
+    "synonyms": [
+      "limited",
+      "bounded",
+      "restricted",
+      "measurable"
+    ],
+    "antonyms": [
+      "infinite",
+      "boundless",
+      "unlimited"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Mathematics, economics, and planning under constraints.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0059",
+    "word": "fiscal",
+    "pronunciation": "/ˈfɪskl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to government revenue, taxes, and spending.",
+    "bengaliMeaning": "রাজস্বসংক্রান্ত; অর্থসংক্রান্ত",
+    "detailedExplanation": "Fiscal policy concerns how a state raises and spends money. The word is standard in economics and political reporting.",
+    "example": "The government announced a tighter fiscal policy.",
+    "sentenceExplanation": "The authorities said they would tax and spend more cautiously.",
+    "synonyms": [
+      "financial",
+      "budgetary",
+      "monetary",
+      "revenue"
+    ],
+    "antonyms": [
+      "non-financial",
+      "commercial",
+      "private"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Economics, taxation, and government budgeting.",
+    "greRelevance": "High",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0029",
+    "word": "fissure",
+    "pronunciation": "/ˈfɪʃə/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A long, narrow crack or split.",
+    "bengaliMeaning": "ফাটল; দীর্ঘ সরু চিড়",
+    "detailedExplanation": "A fissure can be a physical crack in rock or a metaphor for division within a group. It suggests a separation that may widen over time.",
+    "example": "A fissure in the coalition widened after the vote.",
+    "sentenceExplanation": "A division inside the alliance became larger after the vote.",
+    "synonyms": [
+      "crack",
+      "cleft",
+      "split",
+      "rift"
+    ],
+    "antonyms": [
+      "seam",
+      "union",
+      "closure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Geology, medicine, and political metaphor.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0060",
+    "word": "fitful",
+    "pronunciation": "/ˈfɪtfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Happening irregularly in short bursts.",
+    "bengaliMeaning": "অনিয়মিত; থেমে থেমে ঘটে এমন",
+    "detailedExplanation": "Fitful sleep, progress, or wind starts and stops unpredictably. The word suggests restlessness rather than steady activity.",
+    "example": "She slept a fitful sleep before the exam.",
+    "sentenceExplanation": "Her rest was broken and disturbed in the night before the test.",
+    "synonyms": [
+      "intermittent",
+      "sporadic",
+      "irregular",
+      "restless"
+    ],
+    "antonyms": [
+      "steady",
+      "continuous",
+      "regular"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sleep, weather, and descriptions of uneven progress.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0117",
+    "word": "fizzle",
+    "pronunciation": "/ˈfɪzəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To end weakly or fail after a promising start.",
+    "bengaliMeaning": "শেষে গিয়ে ব্যর্থ হওয়া",
+    "detailedExplanation": "To fizzle is to fade out feebly, especially after initial energy or excitement. It often appears as 'fizzle out' and implies disappointment rather than dramatic failure.",
+    "example": "The protest began loudly but soon fizzled.",
+    "sentenceExplanation": "The protest started loudly but soon faded away weakly.",
+    "synonyms": [
+      "dwindle",
+      "fail",
+      "sputter",
+      "peter out"
+    ],
+    "antonyms": [
+      "succeed",
+      "flourish"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Projects, events, and gradual failure.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0061",
+    "word": "flaccid",
+    "pronunciation": "/ˈflæsɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Soft and limp, lacking firmness.",
+    "bengaliMeaning": "নরম ও শিথিল; দৃঢ়তাহীন",
+    "detailedExplanation": "Flaccid muscles or plants have lost their tension. The word can also criticise weak, lifeless arguments or policies.",
+    "example": "The plant's leaves were flaccid from lack of water.",
+    "sentenceExplanation": "The leaves had gone soft and drooping because they had no moisture.",
+    "synonyms": [
+      "limp",
+      "drooping",
+      "soft",
+      "slack"
+    ],
+    "antonyms": [
+      "firm",
+      "rigid",
+      "taut"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biology, medicine, and criticism of weak argument.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0030",
+    "word": "flag",
+    "pronunciation": "/flæɡ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To become tired, weaker, or less enthusiastic.",
+    "bengaliMeaning": "ক্লান্ত হয়ে পড়া; দুর্বল হয়ে যাওয়া",
+    "detailedExplanation": "When energy or interest flags, it droops like a flag without wind. The verb is common in descriptions of long efforts, conversations, and markets.",
+    "example": "Attention flagged during the third hour of the lecture.",
+    "sentenceExplanation": "People found it harder to concentrate as the lecture went on.",
+    "synonyms": [
+      "weaken",
+      "wane",
+      "droop",
+      "fade"
+    ],
+    "antonyms": [
+      "strengthen",
+      "revive",
+      "rally"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for energy, interest, sales, and momentum.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0031",
+    "word": "flagrant",
+    "pronunciation": "/ˈfleɪɡrənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Conspicuously and offensively wrong or bad.",
+    "bengaliMeaning": "স্পষ্টভাবে ঘৃণ্য; প্রকাশ্য লঙ্ঘনকারী",
+    "detailedExplanation": "A flagrant violation is open and shocking, leaving no doubt about intent. It is stronger than 'obvious' because it carries moral condemnation.",
+    "example": "The referee ignored a flagrant foul in the final minute.",
+    "sentenceExplanation": "The official failed to penalise a clearly obvious and serious foul.",
+    "synonyms": [
+      "blatant",
+      "glaring",
+      "egregious",
+      "brazen"
+    ],
+    "antonyms": [
+      "subtle",
+      "minor",
+      "hidden"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, sport, and criticism of open wrongdoing.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0062",
+    "word": "flail",
+    "pronunciation": "/fleɪl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To wave the arms or legs wildly.",
+    "bengaliMeaning": "হাত-পা ছুড়ে নাড়ানো",
+    "detailedExplanation": "To flail is to move about without control, often in panic or while struggling. The word can also describe ineffective, panicky action.",
+    "example": "He flailed in the water until the lifeguard reached him.",
+    "sentenceExplanation": "He moved his arms and legs wildly in the sea until the rescuer arrived.",
+    "synonyms": [
+      "thrash",
+      "wave",
+      "struggle",
+      "flounder"
+    ],
+    "antonyms": [
+      "still",
+      "steady",
+      "compose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Swimming, panic, and descriptions of uncontrolled movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0063",
+    "word": "flair",
+    "pronunciation": "/fleə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A natural ability or stylish talent.",
+    "bengaliMeaning": "সহজাত প্রতিভা; দক্ষতা",
+    "detailedExplanation": "Flair is an instinctive gift for doing something well and attractively. The word often praises style as well as competence.",
+    "example": "She has a flair for languages.",
+    "sentenceExplanation": "She is naturally gifted at learning and using different tongues.",
+    "synonyms": [
+      "aptitude",
+      "talent",
+      "gift",
+      "knack"
+    ],
+    "antonyms": [
+      "ineptitude",
+      "clumsiness",
+      "inability"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Work, art, and praise for natural talent.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0032",
+    "word": "flamboyant",
+    "pronunciation": "/flæmˈbɔɪənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showy, colourful, and confidently extravagant.",
+    "bengaliMeaning": "জমকালো; রঙচঙে ও প্রদর্শনপ্রবণ",
+    "detailedExplanation": "Flamboyant describes a style that deliberately attracts attention through colour, gesture, or ornament. It can be admiring or mildly critical, depending on whether the display feels authentic.",
+    "example": "The flamboyant conductor wore a scarlet coat and conducted without a baton.",
+    "sentenceExplanation": "The conductor had a dramatic, attention-grabbing style and appearance.",
+    "synonyms": [
+      "showy",
+      "extravagant",
+      "dazzling",
+      "theatrical"
+    ],
+    "antonyms": [
+      "understated",
+      "plain",
+      "subdued"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fashion, performance, architecture, and personality.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0033",
+    "word": "flatter",
+    "pronunciation": "/ˈflætə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To praise insincerely for personal gain; to make someone feel pleased.",
+    "bengaliMeaning": "তোষামোদ করা; খুশি করা",
+    "detailedExplanation": "Flattery can be harmless or manipulative. The verb often implies that the praise is exaggerated or motivated by self-interest, though 'to be flattered' simply means to feel honoured.",
+    "example": "He flattered the client's taste in order to win the contract.",
+    "sentenceExplanation": "He praised the client's judgement insincerely so that he would get the job.",
+    "synonyms": [
+      "adulate",
+      "compliment",
+      "fawn",
+      "butter up"
+    ],
+    "antonyms": [
+      "insult",
+      "criticise",
+      "offend"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Social interaction, sales, and workplace politics.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0034",
+    "word": "flaunt",
+    "pronunciation": "/flɔːnt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To display something ostentatiously.",
+    "bengaliMeaning": "প্রদর্শন করা; জাহির করা",
+    "detailedExplanation": "To flaunt is to show off wealth, beauty, or success in a way meant to be noticed. It is not the same as 'flout', which means to disobey openly.",
+    "example": "The company flaunted its profits while cutting staff benefits.",
+    "sentenceExplanation": "The company showed off its wealth at the same time as reducing help for employees.",
+    "synonyms": [
+      "display",
+      "show off",
+      "parade",
+      "boast"
+    ],
+    "antonyms": [
+      "conceal",
+      "hide",
+      "downplay"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Criticism of conspicuous wealth and self-promotion.",
+    "greRelevance": "High",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0035",
+    "word": "fledgling",
+    "pronunciation": "/ˈfledʒlɪŋ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A young bird that has just grown feathers; a new and inexperienced person or organisation.",
+    "bengaliMeaning": "নবীন; সদ্য উড়তে শেখা পাখি",
+    "detailedExplanation": "A fledgling is literally a bird leaving the nest, and figuratively any young enterprise or beginner. The word usually implies promise combined with vulnerability.",
+    "example": "The fledgling newspaper struggled to attract advertisers in its first year.",
+    "sentenceExplanation": "The new newspaper found it hard to get advertising money at the start.",
+    "synonyms": [
+      "novice",
+      "beginner",
+      "nascent",
+      "emerging"
+    ],
+    "antonyms": [
+      "veteran",
+      "established",
+      "mature"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Business, politics, and descriptions of new ventures.",
+    "greRelevance": "Medium",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0036",
+    "word": "fleeting",
+    "pronunciation": "/ˈfliːtɪŋ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lasting for only a very short time.",
+    "bengaliMeaning": "ক্ষণস্থায়ী",
+    "detailedExplanation": "Fleeting describes moments, feelings, or opportunities that pass almost immediately. It often adds a tone of regret because the thing is too brief to hold.",
+    "example": "She caught a fleeting glimpse of the actor before the crowd closed in.",
+    "sentenceExplanation": "She saw the actor for only a second before people blocked the view.",
+    "synonyms": [
+      "brief",
+      "transient",
+      "momentary",
+      "ephemeral"
+    ],
+    "antonyms": [
+      "lasting",
+      "enduring",
+      "permanent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Used for moments, emotions, and brief appearances.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0037",
+    "word": "flexible",
+    "pronunciation": "/ˈfleksəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Able to bend or adapt to new conditions.",
+    "bengaliMeaning": "নমনীয়; পরিবর্তনে সক্ষম",
+    "detailedExplanation": "Flexible can describe a material that bends without breaking or a person who adjusts plans easily. In work and policy it is usually a virtue, though it can imply a lack of firm principles.",
+    "example": "The schedule is flexible enough to accommodate unexpected delays.",
+    "sentenceExplanation": "The timetable can be changed if something takes longer than planned.",
+    "synonyms": [
+      "adaptable",
+      "pliable",
+      "adjustable",
+      "versatile"
+    ],
+    "antonyms": [
+      "rigid",
+      "inflexible",
+      "fixed"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Work arrangements, materials, and personal temperament.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0064",
+    "word": "flimsy",
+    "pronunciation": "/ˈflɪmzi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Thin and easily damaged, or weak as an argument.",
+    "bengaliMeaning": "দুর্বল; পাতলা ও ভঙ্গুর",
+    "detailedExplanation": "A flimsy object is light and easily broken, while a flimsy excuse is unconvincing. The word links physical weakness with lack of substance.",
+    "example": "The prosecution's case was based on flimsy evidence.",
+    "sentenceExplanation": "The legal accusation rested on proof that was weak and unreliable.",
+    "synonyms": [
+      "fragile",
+      "feeble",
+      "insubstantial",
+      "unconvincing"
+    ],
+    "antonyms": [
+      "sturdy",
+      "solid",
+      "convincing"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Materials, legal argument, and criticism of weak reasoning.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0065",
+    "word": "flinch",
+    "pronunciation": "/flɪntʃ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make a quick nervous movement away from pain or fear.",
+    "bengaliMeaning": "কুঁকড়ে যাওয়া; ভয়ে পিছিয়ে যাওয়া",
+    "detailedExplanation": "To flinch is to recoil instinctively, or to avoid facing something unpleasant. The word often appears in the phrase 'without flinching'.",
+    "example": "She did not flinch when the criticism was read aloud.",
+    "sentenceExplanation": "She showed no fear or discomfort when the critical remarks were spoken.",
+    "synonyms": [
+      "recoil",
+      "wince",
+      "shrink",
+      "quail"
+    ],
+    "antonyms": [
+      "endure",
+      "face",
+      "stand firm"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physical reactions, courage, and criticism.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0038",
+    "word": "flippant",
+    "pronunciation": "/ˈflɪpənt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not showing the seriousness or respect a situation deserves.",
+    "bengaliMeaning": "হালকা-মেজাজি; অগুরুত্বপূর্ণভাবে বলা",
+    "detailedExplanation": "A flippant remark treats something important as a joke or inconvenience. The word criticises attitude rather than content, suggesting a lack of care.",
+    "example": "His flippant response to the safety concerns angered the inspectors.",
+    "sentenceExplanation": "He answered the serious safety worries in a careless, joking way.",
+    "synonyms": [
+      "frivolous",
+      "glib",
+      "disrespectful",
+      "offhand"
+    ],
+    "antonyms": [
+      "serious",
+      "respectful",
+      "earnest"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Criticism of tone in meetings, interviews, and public statements.",
+    "greRelevance": "High",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0066",
+    "word": "florid",
+    "pronunciation": "/ˈflɒrɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessively ornate in style or ruddy in complexion.",
+    "bengaliMeaning": "অতিরঞ্জিত অলংকরণপূর্ণ; রক্তিম",
+    "detailedExplanation": "Florid prose is heavily decorated and may seem overdone. Applied to a face, the word means red or flushed.",
+    "example": "The novel's florid descriptions slow the story down.",
+    "sentenceExplanation": "The book's over-elaborate descriptions make the narrative move slowly.",
+    "synonyms": [
+      "ornate",
+      "flowery",
+      "baroque",
+      "ruddy"
+    ],
+    "antonyms": [
+      "plain",
+      "austere",
+      "pale"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism, art, and descriptions of complexion.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0039",
+    "word": "flourish",
+    "pronunciation": "/ˈflʌrɪʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To grow or develop successfully; a dramatic gesture.",
+    "bengaliMeaning": "সমৃদ্ধ হওয়া; বৃদ্ধি পাওয়া",
+    "detailedExplanation": "To flourish is to thrive visibly, whether a plant, a business, or a culture. The noun form can also mean an ornamental gesture or decorative phrase.",
+    "example": "Small bookshops have flourished since the chain store closed.",
+    "sentenceExplanation": "Independent bookshops have done well and grown since the large chain shut down.",
+    "synonyms": [
+      "thrive",
+      "prosper",
+      "blossom",
+      "boom"
+    ],
+    "antonyms": [
+      "decline",
+      "wither",
+      "fail"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Business, biology, culture, and personal development.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0067",
+    "word": "flout",
+    "pronunciation": "/flaʊt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To openly disregard a rule or convention.",
+    "bengaliMeaning": "প্রকাশ্যে অমান্য করা",
+    "detailedExplanation": "To flout is to break or mock a rule without hiding it. The word is stronger than 'ignore' because it implies defiance.",
+    "example": "The company flouted safety regulations for years.",
+    "sentenceExplanation": "The firm openly ignored the rules protecting workers for a long time.",
+    "synonyms": [
+      "defy",
+      "disregard",
+      "violate",
+      "scorn"
+    ],
+    "antonyms": [
+      "obey",
+      "respect",
+      "comply"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, regulation, and criticism of open defiance.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0040",
+    "word": "fluctuate",
+    "pronunciation": "/ˈflʌktʃueɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To rise and fall irregularly.",
+    "bengaliMeaning": "ওঠানামা করা; অস্থির থাকা",
+    "detailedExplanation": "Prices, temperatures, and moods fluctuate when they change repeatedly without settling. The word implies unpredictability rather than a steady trend.",
+    "example": "Energy prices fluctuated wildly throughout the winter.",
+    "sentenceExplanation": "The cost of energy went up and down a lot during the winter.",
+    "synonyms": [
+      "vary",
+      "swing",
+      "oscillate",
+      "waver"
+    ],
+    "antonyms": [
+      "stabilise",
+      "steady",
+      "remain constant"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Economics, science, and descriptions of changeable states.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0118",
+    "word": "fluster",
+    "pronunciation": "/ˈflʌstər/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To make someone nervous and confused, or such a state.",
+    "bengaliMeaning": "বিভ্রান্ত ও উদ্বিগ্ন করা",
+    "detailedExplanation": "To fluster is to upset someone's composure so that they become hurried and confused. The noun means a state of nervous agitation.",
+    "example": "The unexpected question seemed to fluster the speaker.",
+    "sentenceExplanation": "The surprise question seemed to make the speaker nervous and confused.",
+    "synonyms": [
+      "agitate",
+      "rattle",
+      "perturb",
+      "disconcert"
+    ],
+    "antonyms": [
+      "calm",
+      "compose"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Public speaking, pressure, and embarrassment.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0119",
+    "word": "foible",
+    "pronunciation": "/ˈfɔɪbəl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A minor weakness or eccentric habit.",
+    "bengaliMeaning": "ছোটখাটো দুর্বলতা",
+    "detailedExplanation": "A foible is a small, harmless flaw in character, such as a fondness for gossip or an odd habit. It is gentler than a vice and often affectionate.",
+    "example": "His foible was quoting poetry at every meal.",
+    "sentenceExplanation": "His small odd habit was quoting poetry at every meal.",
+    "synonyms": [
+      "weakness",
+      "quirk",
+      "idiosyncrasy",
+      "failing"
+    ],
+    "antonyms": [
+      "strength"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Character description and personality.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0120",
+    "word": "folly",
+    "pronunciation": "/ˈfɒli/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Foolishness, or a foolish act or building.",
+    "bengaliMeaning": "মূর্খতা; নির্বুদ্ধিতা",
+    "detailedExplanation": "Folly is lack of good sense, or a costly foolish undertaking. In architecture it can mean a decorative building with no practical purpose.",
+    "example": "They regretted the folly of ignoring the warnings.",
+    "sentenceExplanation": "They regretted the foolishness of ignoring the warnings.",
+    "synonyms": [
+      "foolishness",
+      "absurdity",
+      "imprudence",
+      "madness"
+    ],
+    "antonyms": [
+      "wisdom",
+      "prudence"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Judgment, history, and criticism of bad decisions.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0068",
+    "word": "foment",
+    "pronunciation": "/fəˈment/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stir up trouble or encourage a strong reaction.",
+    "bengaliMeaning": "উসকে দেওয়া; উত্তেজনা সৃষ্টি করা",
+    "detailedExplanation": "To foment is to encourage unrest, rebellion, or conflict, often deliberately. The word is common in political and historical reporting.",
+    "example": "Agitators fomented unrest in the capital.",
+    "sentenceExplanation": "Troublemakers deliberately encouraged disorder in the main city.",
+    "synonyms": [
+      "incite",
+      "provoke",
+      "instigate",
+      "stir up"
+    ],
+    "antonyms": [
+      "calm",
+      "suppress",
+      "pacify"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, conflict analysis, and historical narrative.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0069",
+    "word": "foolhardy",
+    "pronunciation": "/ˈfuːlhɑːdi/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Recklessly bold without regard for risk.",
+    "bengaliMeaning": "বেপরোয়া; নির্বিবেচক সাহসী",
+    "detailedExplanation": "A foolhardy action shows courage but no judgement. The word criticises risk-taking that is likely to end badly.",
+    "example": "It was foolhardy to climb without a guide.",
+    "sentenceExplanation": "Going up the mountain without an expert was a reckless decision.",
+    "synonyms": [
+      "reckless",
+      "rash",
+      "imprudent",
+      "audacious"
+    ],
+    "antonyms": [
+      "cautious",
+      "prudent",
+      "careful"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Adventure, finance, and criticism of reckless decisions.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0070",
+    "word": "forage",
+    "pronunciation": "/ˈfɒrɪdʒ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To search widely for food or supplies.",
+    "bengaliMeaning": "খাবারের সন্ধানে ঘোরা; খাদ্য সংগ্রহ করা",
+    "detailedExplanation": "To forage is to look for food in the wild or to rummage for provisions. The word is used of animals, soldiers, and people living off the land.",
+    "example": "The troops foraged for supplies in the village.",
+    "sentenceExplanation": "The soldiers searched the settlement for food and equipment.",
+    "synonyms": [
+      "scavenge",
+      "hunt",
+      "rummage",
+      "search"
+    ],
+    "antonyms": [
+      "provide",
+      "stock",
+      "supply"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Military history, ecology, and survival writing.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0071",
+    "word": "forbear",
+    "pronunciation": "/fɔːˈbeə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To refrain from doing something or to be patient.",
+    "bengaliMeaning": "বিরত থাকা; ধৈর্য ধরা",
+    "detailedExplanation": "To forbear is to hold back, especially from anger or action. The word is formal and often appears in legal or moral contexts.",
+    "example": "He chose to forbear from replying to the insult.",
+    "sentenceExplanation": "He decided to hold back and not answer the offensive remark.",
+    "synonyms": [
+      "refrain",
+      "abstain",
+      "endure",
+      "restrain"
+    ],
+    "antonyms": [
+      "indulge",
+      "retaliate",
+      "proceed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Moral restraint, law, and formal writing.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0072",
+    "word": "forbearance",
+    "pronunciation": "/fɔːˈbeərəns/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Patient self-control and tolerance.",
+    "bengaliMeaning": "সহনশীলতা; আত্মসংযম",
+    "detailedExplanation": "Forbearance is the ability to endure provocation without reacting harshly. The word is formal and often used in praise of restraint.",
+    "example": "The negotiator showed remarkable forbearance under pressure.",
+    "sentenceExplanation": "The person handling the talks stayed unusually patient and controlled despite stress.",
+    "synonyms": [
+      "patience",
+      "restraint",
+      "tolerance",
+      "self-control"
+    ],
+    "antonyms": [
+      "impatience",
+      "intolerance",
+      "aggression"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Diplomacy, law, and praise for patient restraint.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0073",
+    "word": "foreboding",
+    "pronunciation": "/fɔːˈbəʊdɪŋ/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A feeling that something bad is going to happen.",
+    "bengaliMeaning": "অশুভ আশঙ্কা; পূর্বাভাস",
+    "detailedExplanation": "A foreboding is an uneasy sense of approaching trouble. The word is atmospheric and common in fiction and memoir.",
+    "example": "A sense of foreboding hung over the town.",
+    "sentenceExplanation": "People felt that something unfortunate was about to occur in the town.",
+    "synonyms": [
+      "premonition",
+      "apprehension",
+      "unease",
+      "misgiving"
+    ],
+    "antonyms": [
+      "confidence",
+      "reassurance",
+      "optimism"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, psychology, and descriptions of atmosphere.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0074",
+    "word": "forensic",
+    "pronunciation": "/fəˈrensɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Relating to the scientific investigation of crime.",
+    "bengaliMeaning": "ফরেনসিক; বিচার-বিজ্ঞানসম্পর্কিত",
+    "detailedExplanation": "Forensic evidence is gathered and analysed for legal purposes, such as DNA or ballistics. The word can also mean rigorously argumentative.",
+    "example": "Forensic tests linked the suspect to the scene.",
+    "sentenceExplanation": "Scientific examinations showed a connection between the accused person and the place of the crime.",
+    "synonyms": [
+      "scientific",
+      "investigative",
+      "legal",
+      "analytical"
+    ],
+    "antonyms": [
+      "speculative",
+      "informal",
+      "unscientific"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime investigation, law, and formal debate.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0075",
+    "word": "foreshadow",
+    "pronunciation": "/fɔːˈʃædəʊ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To indicate or hint at a future event.",
+    "bengaliMeaning": "পূর্বাভাস দেওয়া; ইঙ্গিত দেওয়া",
+    "detailedExplanation": "To foreshadow is to plant a sign of what will happen later, especially in a story. The word is central to literary analysis.",
+    "example": "The opening scene foreshadows the final tragedy.",
+    "sentenceExplanation": "The first part of the story hints at the disastrous ending.",
+    "synonyms": [
+      "presage",
+      "portend",
+      "hint at",
+      "augur"
+    ],
+    "antonyms": [
+      "conceal",
+      "surprise",
+      "belie"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary criticism, film analysis, and prediction.",
+    "greRelevance": "High",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0076",
+    "word": "forfeit",
+    "pronunciation": "/ˈfɔːfɪt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To lose something as a penalty for a mistake or rule-breaking.",
+    "bengaliMeaning": "বাজেয়াপ্ত হওয়া; জরিমানায় হারানো",
+    "detailedExplanation": "To forfeit is to give up a right or possession because of failure or misconduct. The word is common in sport, law, and contracts.",
+    "example": "The team forfeited the match by arriving late.",
+    "sentenceExplanation": "The side lost the game as a punishment because they turned up after the start time.",
+    "synonyms": [
+      "lose",
+      "surrender",
+      "relinquish",
+      "give up"
+    ],
+    "antonyms": [
+      "retain",
+      "win",
+      "keep"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Sport, contracts, and legal penalties.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0077",
+    "word": "forge",
+    "pronunciation": "/fɔːdʒ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make an illegal copy, shape metal, or create something strong.",
+    "bengaliMeaning": "জাল করা; গড়ে তোলা",
+    "detailedExplanation": "To forge a signature is to fake it, while to forge a relationship is to build it through effort. The metalworking sense involves heating and hammering.",
+    "example": "He forged his employer's signature on the cheque.",
+    "sentenceExplanation": "He copied his boss's name dishonestly on the payment order.",
+    "synonyms": [
+      "counterfeit",
+      "fabricate",
+      "construct",
+      "shape"
+    ],
+    "antonyms": [
+      "authenticate",
+      "destroy",
+      "break"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Fraud, metalwork, and descriptions of building alliances.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0078",
+    "word": "forlorn",
+    "pronunciation": "/fəˈlɔːn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Sad, lonely, and without hope.",
+    "bengaliMeaning": "নিরাশ ও নিঃসঙ্গ",
+    "detailedExplanation": "A forlorn person or place feels abandoned and miserable. The word is literary and often adds a note of pity.",
+    "example": "A forlorn dog waited outside the closed shop.",
+    "sentenceExplanation": "A lonely, unhappy dog remained by the shut store.",
+    "synonyms": [
+      "desolate",
+      "wretched",
+      "abandoned",
+      "hopeless"
+    ],
+    "antonyms": [
+      "cheerful",
+      "hopeful",
+      "accompanied"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description, travel writing, and pity.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0079",
+    "word": "formidable",
+    "pronunciation": "/fəˈmɪdəbl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Inspiring fear or respect through strength or difficulty.",
+    "bengaliMeaning": "ভীতিকর; দুর্ধর্ষ",
+    "detailedExplanation": "A formidable opponent or task is serious and hard to overcome. The word can express admiration as well as apprehension.",
+    "example": "She faced a formidable opponent in the final.",
+    "sentenceExplanation": "In the last round she competed against a very strong and intimidating rival.",
+    "synonyms": [
+      "daunting",
+      "intimidating",
+      "powerful",
+      "redoubtable"
+    ],
+    "antonyms": [
+      "weak",
+      "easy",
+      "unimpressive"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Sport, politics, and descriptions of difficult challenges.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0080",
+    "word": "fortitude",
+    "pronunciation": "/ˈfɔːtɪtjuːd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Courage and strength in facing pain or adversity.",
+    "bengaliMeaning": "সাহস; ধৈর্য",
+    "detailedExplanation": "Fortitude is quiet endurance rather than aggression. The word is formal and often used in praise of people who suffer without complaint.",
+    "example": "She bore her illness with great fortitude.",
+    "sentenceExplanation": "She endured her sickness with remarkable courage and patience.",
+    "synonyms": [
+      "resilience",
+      "courage",
+      "endurance",
+      "grit"
+    ],
+    "antonyms": [
+      "cowardice",
+      "weakness",
+      "frailty"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Biography, medicine, and praise for endurance.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0081",
+    "word": "fortuitous",
+    "pronunciation": "/fɔːˈtjuːɪtəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Happening by chance, often luckily.",
+    "bengaliMeaning": "আকস্মিক; ভাগ্যক্রমে ঘটিত",
+    "detailedExplanation": "A fortuitous event occurs by accident rather than design, usually with a fortunate result. The word is often misused to mean simply 'lucky'.",
+    "example": "Their meeting was entirely fortuitous.",
+    "sentenceExplanation": "They encountered each other purely by chance.",
+    "synonyms": [
+      "accidental",
+      "chance",
+      "unplanned",
+      "serendipitous"
+    ],
+    "antonyms": [
+      "deliberate",
+      "planned",
+      "intentional"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Research discoveries, biography, and formal description.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0082",
+    "word": "foster",
+    "pronunciation": "/ˈfɒstə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To encourage the development of something.",
+    "bengaliMeaning": "লালন করা; উৎসাহ দেওয়া",
+    "detailedExplanation": "To foster is to nurture growth, whether of a child, skill, or relationship. The word is common in education and policy.",
+    "example": "The programme fosters cooperation between schools.",
+    "sentenceExplanation": "The scheme encourages schools to work together.",
+    "synonyms": [
+      "nurture",
+      "encourage",
+      "promote",
+      "cultivate"
+    ],
+    "antonyms": [
+      "suppress",
+      "neglect",
+      "hinder"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Education, parenting, and institutional policy.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0083",
+    "word": "fracas",
+    "pronunciation": "/ˈfrækɑː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A noisy disturbance or quarrel.",
+    "bengaliMeaning": "হৈচৈপূর্ণ ঝগড়া; গোলমাল",
+    "detailedExplanation": "A fracas is a brief but loud fight or argument, often in public. The word is common in news reports of disorder.",
+    "example": "A fracas broke out outside the stadium.",
+    "sentenceExplanation": "A noisy fight started in the street near the sports ground.",
+    "synonyms": [
+      "brawl",
+      "scuffle",
+      "commotion",
+      "altercation"
+    ],
+    "antonyms": [
+      "calm",
+      "peace",
+      "order"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime reporting, sport, and public disorder.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0084",
+    "word": "fractious",
+    "pronunciation": "/ˈfrækʃəs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Irritable, quarrelsome, and hard to control.",
+    "bengaliMeaning": "খিটখিটে; ঝগড়াটে",
+    "detailedExplanation": "A fractious person or group is restless and easily provoked. The word is often used of children, committees, and political parties.",
+    "example": "The fractious meeting ended without agreement.",
+    "sentenceExplanation": "The bad-tempered discussion finished with no decision reached.",
+    "synonyms": [
+      "irritable",
+      "peevish",
+      "truculent",
+      "unruly"
+    ],
+    "antonyms": [
+      "docile",
+      "calm",
+      "cooperative"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Meetings, politics, and descriptions of difficult groups.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0085",
+    "word": "fraught",
+    "pronunciation": "/frɔːt/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Full of danger, anxiety, or difficulty.",
+    "bengaliMeaning": "উদ্বেগপূর্ণ; বিপদসংকুল",
+    "detailedExplanation": "A fraught situation is tense and likely to produce problems. The word is almost always followed by 'with'.",
+    "example": "The negotiations were fraught with difficulty.",
+    "sentenceExplanation": "The talks were full of obstacles and tension.",
+    "synonyms": [
+      "tense",
+      "perilous",
+      "anxious",
+      "hazardous"
+    ],
+    "antonyms": [
+      "calm",
+      "safe",
+      "relaxed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Diplomacy, relationships, and risk description.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0086",
+    "word": "frenetic",
+    "pronunciation": "/frəˈnetɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Fast, energetic, and chaotic.",
+    "bengaliMeaning": "উন্মত্তবৎ তৎপর; অতি ব্যস্ত",
+    "detailedExplanation": "Frenetic activity is frantic and often lacks control. The word is common in descriptions of modern work and city life.",
+    "example": "The office was a scene of frenetic activity.",
+    "sentenceExplanation": "The workplace was full of wild, hurried movement.",
+    "synonyms": [
+      "frantic",
+      "hectic",
+      "feverish",
+      "manic"
+    ],
+    "antonyms": [
+      "calm",
+      "leisurely",
+      "composed"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Work culture, cities, and descriptions of frantic pace.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0087",
+    "word": "fresco",
+    "pronunciation": "/ˈfreskəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A painting done on fresh, wet plaster.",
+    "bengaliMeaning": "দেয়ালচিত্র; ভেজা প্লাস্টারে আঁকা চিত্র",
+    "detailedExplanation": "A fresco is created by applying pigment to damp plaster so that the image becomes part of the wall. The word is used in art history and architecture.",
+    "example": "The chapel ceiling is covered with frescoes.",
+    "sentenceExplanation": "The roof of the small church is decorated with paintings made on wet plaster.",
+    "synonyms": [
+      "mural",
+      "wall painting",
+      "painting",
+      "decoration"
+    ],
+    "antonyms": [
+      "sculpture",
+      "print",
+      "drawing"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Art history, architecture, and heritage description.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0088",
+    "word": "fret",
+    "pronunciation": "/fret/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To worry continuously about something.",
+    "bengaliMeaning": "দুশ্চিন্তা করা; অস্থির হওয়া",
+    "detailedExplanation": "To fret is to be anxious in a restless, repetitive way. The word often describes small worries that gnaw at someone.",
+    "example": "She fretted about the interview all night.",
+    "sentenceExplanation": "She worried repeatedly about the meeting throughout the night.",
+    "synonyms": [
+      "worry",
+      "agonise",
+      "stew",
+      "brood"
+    ],
+    "antonyms": [
+      "relax",
+      "ignore",
+      "compose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Everyday anxiety, parenting, and informal description.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0089",
+    "word": "frivolous",
+    "pronunciation": "/ˈfrɪvələs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Not serious, sensible, or worth attention.",
+    "bengaliMeaning": "তুচ্ছ; হালকা",
+    "detailedExplanation": "Frivolous behaviour or claims lack seriousness and may waste time or resources. The word is common in legal and political criticism.",
+    "example": "The court dismissed the claim as frivolous.",
+    "sentenceExplanation": "The judges rejected the accusation because it had no serious basis.",
+    "synonyms": [
+      "trivial",
+      "flippant",
+      "silly",
+      "superficial"
+    ],
+    "antonyms": [
+      "serious",
+      "substantial",
+      "grave"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, politics, and criticism of triviality.",
+    "greRelevance": "High",
+    "category": "Criticism & Judgment",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0090",
+    "word": "frolic",
+    "pronunciation": "/ˈfrɒlɪk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To play and move about happily.",
+    "bengaliMeaning": "আনন্দে লাফানো; ক্রীড়া করা",
+    "detailedExplanation": "To frolic is to run and play with light-hearted energy. The word is often used of animals, children, and holiday moods.",
+    "example": "The lambs frolicked in the spring sunshine.",
+    "sentenceExplanation": "The young sheep jumped and played happily in the warm spring weather.",
+    "synonyms": [
+      "romp",
+      "caper",
+      "gambol",
+      "play"
+    ],
+    "antonyms": [
+      "trudge",
+      "mope",
+      "labour"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Nature writing, childhood, and descriptions of play.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0091",
+    "word": "frugal",
+    "pronunciation": "/ˈfruːɡl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Careful with money and resources; simple and cheap.",
+    "bengaliMeaning": "মিতব্যয়ী; সাদামাটা",
+    "detailedExplanation": "A frugal person spends little and avoids waste, while a frugal meal is plain but adequate. The word is generally approving.",
+    "example": "Years of frugal living allowed them to buy a house.",
+    "sentenceExplanation": "They saved carefully for a long time, which made it possible to purchase a home.",
+    "synonyms": [
+      "thrifty",
+      "economical",
+      "sparing",
+      "prudent"
+    ],
+    "antonyms": [
+      "extravagant",
+      "wasteful",
+      "lavish"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Personal finance, household management, and policy.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0092",
+    "word": "fruition",
+    "pronunciation": "/fruˈɪʃn/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The point at which a plan or hope is realised.",
+    "bengaliMeaning": "ফলপ্রাপ্তি; সফল পরিণতি",
+    "detailedExplanation": "To bring something to fruition is to make it actually happen after effort. The word suggests a long process reaching completion.",
+    "example": "The project finally came to fruition last year.",
+    "sentenceExplanation": "The scheme was at last successfully completed during the previous year.",
+    "synonyms": [
+      "realisation",
+      "completion",
+      "fulfilment",
+      "achievement"
+    ],
+    "antonyms": [
+      "failure",
+      "abandonment",
+      "collapse"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Projects, careers, and descriptions of long-term plans.",
+    "greRelevance": "High",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0093",
+    "word": "fugitive",
+    "pronunciation": "/ˈfjuːdʒətɪv/",
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "englishMeaning": "A person who has escaped or is fleeing.",
+    "bengaliMeaning": "পলাতক",
+    "detailedExplanation": "A fugitive is someone running from the law or danger. The adjective can also describe something fleeting or hard to capture.",
+    "example": "The fugitive was caught at the border.",
+    "sentenceExplanation": "The person who had escaped was arrested at the frontier.",
+    "synonyms": [
+      "escapee",
+      "runaway",
+      "refugee",
+      "fleeing"
+    ],
+    "antonyms": [
+      "captive",
+      "resident",
+      "settled"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Crime reporting, asylum, and descriptions of flight.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0094",
+    "word": "fulminate",
+    "pronunciation": "/ˈfʊlmɪneɪt/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To protest or criticise violently.",
+    "bengaliMeaning": "তীব্র নিন্দা করা; গর্জে ওঠা",
+    "detailedExplanation": "To fulminate is to speak or write with explosive anger against something. The word is formal and often slightly mocking.",
+    "example": "The columnist fulminated against the new tax.",
+    "sentenceExplanation": "The writer angrily attacked the recently introduced charge.",
+    "synonyms": [
+      "denounce",
+      "rant",
+      "rail",
+      "condemn"
+    ],
+    "antonyms": [
+      "praise",
+      "approve",
+      "commend"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Political commentary, editorials, and formal protest.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0095",
+    "word": "fulsome",
+    "pronunciation": "/ˈfʊlsəm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Excessively flattering or elaborate, often insincerely.",
+    "bengaliMeaning": "অতিরিক্ত তোষামোদপূর্ণ",
+    "detailedExplanation": "Fulsome praise is so lavish that it seems false or embarrassing. The word is a criticism of excessive compliment.",
+    "example": "The review was full of fulsome praise.",
+    "sentenceExplanation": "The assessment contained praise so exaggerated that it seemed insincere.",
+    "synonyms": [
+      "effusive",
+      "gushing",
+      "unctuous",
+      "overdone"
+    ],
+    "antonyms": [
+      "restrained",
+      "sincere",
+      "measured"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Reviews, politics, and criticism of insincere praise.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0096",
+    "word": "functionary",
+    "pronunciation": "/ˈfʌŋkʃənəri/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An official who performs routine duties.",
+    "bengaliMeaning": "কর্মকর্তা; পদস্থ কর্মচারী",
+    "detailedExplanation": "A functionary is a person who carries out the business of an organisation, often without much independent power. The word can sound dismissive.",
+    "example": "A party functionary handled the paperwork.",
+    "sentenceExplanation": "An official of the political group dealt with the documents.",
+    "synonyms": [
+      "official",
+      "bureaucrat",
+      "administrator",
+      "apparatchik"
+    ],
+    "antonyms": [
+      "leader",
+      "outsider",
+      "volunteer"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, bureaucracy, and organisational description.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0097",
+    "word": "funereal",
+    "pronunciation": "/fjuːˈnɪəriəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Gloomy and suited to a funeral.",
+    "bengaliMeaning": "শোকপূর্ণ; শ্মশানিক",
+    "detailedExplanation": "A funereal atmosphere is solemn, dark, and depressing. The word is literary and often describes music, rooms, or moods.",
+    "example": "The office had a funereal atmosphere after the announcement.",
+    "sentenceExplanation": "The workplace felt gloomy and mournful once the news was given.",
+    "synonyms": [
+      "gloomy",
+      "sombre",
+      "mournful",
+      "dismal"
+    ],
+    "antonyms": [
+      "festive",
+      "cheerful",
+      "lively"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, music, and descriptions of gloomy atmosphere.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0098",
+    "word": "furor",
+    "pronunciation": "/ˈfjʊərɔː/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A sudden outburst of public anger or excitement.",
+    "bengaliMeaning": "তুমুল ক্ষোভ; উত্তেজনা",
+    "detailedExplanation": "A furor is widespread, intense reaction to an event or remark. The word is common in media and political reporting.",
+    "example": "The remark caused a furor on social media.",
+    "sentenceExplanation": "The comment produced a huge wave of angry reaction online.",
+    "synonyms": [
+      "uproar",
+      "outcry",
+      "commotion",
+      "furore"
+    ],
+    "antonyms": [
+      "calm",
+      "silence",
+      "indifference"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Media, politics, and public controversy.",
+    "greRelevance": "High",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0099",
+    "word": "furtive",
+    "pronunciation": "/ˈfɜːtɪv/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Done secretly to avoid notice.",
+    "bengaliMeaning": "গোপন; চোরাগোপ্তা",
+    "detailedExplanation": "Furtive behaviour suggests guilt or a wish to hide something. The word is common in descriptions of suspicious glances and quiet movements.",
+    "example": "He cast a furtive glance at the door.",
+    "sentenceExplanation": "He looked quickly and secretly towards the exit.",
+    "synonyms": [
+      "stealthy",
+      "surreptitious",
+      "clandestine",
+      "sly"
+    ],
+    "antonyms": [
+      "open",
+      "overt",
+      "candid"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime writing, psychology, and descriptions of secrecy.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-f-0100",
+    "word": "futile",
+    "pronunciation": "/ˈfjuːtaɪl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Useless and incapable of producing a result.",
+    "bengaliMeaning": "নিষ্ফল; বৃথা",
+    "detailedExplanation": "A futile effort is doomed to fail, however much energy is spent. The word often expresses despair or criticism of wasted action.",
+    "example": "Their attempts to save the building were futile.",
+    "sentenceExplanation": "Their efforts to rescue the structure could not succeed.",
+    "synonyms": [
+      "pointless",
+      "vain",
+      "fruitless",
+      "unavailing"
+    ],
+    "antonyms": [
+      "useful",
+      "effective",
+      "productive"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Conflict, policy, and descriptions of wasted effort.",
+    "greRelevance": "High",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]

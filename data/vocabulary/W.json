@@ -1,0 +1,2961 @@
+[
+  {
+    "id": "w-w-0041",
+    "word": "wad",
+    "pronunciation": "/wɒd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A small mass of soft material, or a bundle of paper money.",
+    "bengaliMeaning": "কাগজ বা নরম বস্তুর গুটলি; নোটের বান্ডিল",
+    "detailedExplanation": "A wad is a compact lump of soft material, and informally a thick roll of banknotes. The word is concrete and often describes stuffing or padding.",
+    "example": "He pulled a wad of cotton from the first-aid kit.",
+    "sentenceExplanation": "He took a small lump of cotton from the medical box.",
+    "synonyms": [
+      "lump",
+      "bundle",
+      "mass",
+      "roll"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "First aid, packing, and informal money descriptions.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0042",
+    "word": "waddle",
+    "pronunciation": "/ˈwɒdəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To walk with short steps and a side-to-side motion.",
+    "bengaliMeaning": "হাঁসের মতো দুলে দুলে হাঁটা",
+    "detailedExplanation": "To waddle is to walk awkwardly from side to side, like a duck or a heavily pregnant person. The word is descriptive rather than insulting on its own.",
+    "example": "The duck waddled across the garden path.",
+    "sentenceExplanation": "The duck moved across the path with a side-to-side walk.",
+    "synonyms": [
+      "shuffle",
+      "totter",
+      "stump",
+      "lumber"
+    ],
+    "antonyms": [
+      "glide",
+      "stride"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Describing ducks, toddlers, and awkward walking.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0043",
+    "word": "wade",
+    "pronunciation": "/weɪd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To walk through water or something difficult and slow.",
+    "bengaliMeaning": "পানি ভেঙে হাঁটা; কষ্ট করে এগোনো",
+    "detailedExplanation": "To wade is to walk through water, mud, or a mass of something that resists movement. Figuratively, it means to work through a difficult quantity of material.",
+    "example": "We waded through the shallow river.",
+    "sentenceExplanation": "We walked through the shallow water of the river.",
+    "synonyms": [
+      "ford",
+      "trudge",
+      "plod",
+      "slog"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Rivers, mud, crowds, and paperwork.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0044",
+    "word": "wafer",
+    "pronunciation": "/ˈweɪfər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A thin, crisp biscuit or a very thin slice.",
+    "bengaliMeaning": "পাতলা বিস্কুট; অতি পাতলা টুকরো",
+    "detailedExplanation": "A wafer is a very thin, dry biscuit, or a thin slice of material used in electronics. The word emphasizes extreme thinness and fragility.",
+    "example": "She ate a vanilla wafer with her tea.",
+    "sentenceExplanation": "She had a thin vanilla biscuit with her tea.",
+    "synonyms": [
+      "cracker",
+      "biscuit",
+      "slice",
+      "disc"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Food, religious rituals, and electronics.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0008",
+    "word": "waffle",
+    "pronunciation": "/ˈwɒfl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To speak or write at length without saying much.",
+    "bengaliMeaning": "অপ্রয়োজনীয়ভাবে কথা বলা; ঘুরিয়ে বলা",
+    "detailedExplanation": "To waffle is to be vague and long-winded, often to avoid a clear answer. The word is a criticism in interviews and meetings.",
+    "example": "The minister waffled when asked for a direct commitment.",
+    "sentenceExplanation": "The minister spoke vaguely and at length instead of giving a clear promise.",
+    "synonyms": [
+      "ramble",
+      "equivocate",
+      "dither",
+      "prevaricate"
+    ],
+    "antonyms": [
+      "decide",
+      "answer directly",
+      "commit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, interviews, and criticism of unclear speech.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/waffle"
+    ]
+  },
+  {
+    "id": "w-w-0007",
+    "word": "waft",
+    "pronunciation": "/wɑːft/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move gently through the air.",
+    "bengaliMeaning": "বাতাসে ভেসে বেড়ানো",
+    "detailedExplanation": "A smell or sound wafts when it is carried lightly on the air. The word suggests a soft, drifting movement.",
+    "example": "The smell of bread wafted from the bakery.",
+    "sentenceExplanation": "The scent of freshly baked bread drifted through the air from the shop.",
+    "synonyms": [
+      "drift",
+      "float",
+      "glide",
+      "blow"
+    ],
+    "antonyms": [
+      "plunge",
+      "settle",
+      "remain"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Descriptions of scent, sound, and air movement.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/waft"
+    ]
+  },
+  {
+    "id": "w-w-0045",
+    "word": "wage",
+    "pronunciation": "/weɪdʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Payment for work, or to carry on a campaign.",
+    "bengaliMeaning": "মজুরি; চালানো (যুদ্ধ বা প্রচার)",
+    "detailedExplanation": "Wage usually means money paid for work, but as a verb it means to conduct a campaign or conflict. The two senses are common and clearly distinguished by context.",
+    "example": "The workers demanded a fair wage.",
+    "sentenceExplanation": "The workers asked for fair pay for their labor.",
+    "synonyms": [
+      "pay",
+      "salary",
+      "earnings",
+      "conduct"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Employment, labor disputes, and military campaigns.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0046",
+    "word": "wager",
+    "pronunciation": "/ˈweɪdʒər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A bet, or to risk money on an uncertain outcome.",
+    "bengaliMeaning": "বাজি; বাজি ধরা",
+    "detailedExplanation": "A wager is a bet, and the verb means to stake something on a result. It is slightly more formal or literary than 'bet'.",
+    "example": "He placed a small wager on the final score.",
+    "sentenceExplanation": "He bet a small amount on the final result.",
+    "synonyms": [
+      "bet",
+      "stake",
+      "gamble",
+      "pledge"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Gambling, sport, and formal bets.",
+    "greRelevance": "Low",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0047",
+    "word": "waggish",
+    "pronunciation": "/ˈwæɡɪʃ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Playfully mischievous or humorous.",
+    "bengaliMeaning": "দুষ্টু-মজার; রসিক",
+    "detailedExplanation": "Waggish describes a playful, teasing sense of humor, often with a hint of mischief. It is a literary word for someone who enjoys jokes and tricks.",
+    "example": "His waggish remark made the whole table laugh.",
+    "sentenceExplanation": "His playful joke made everyone at the table laugh.",
+    "synonyms": [
+      "mischievous",
+      "playful",
+      "joking",
+      "impish"
+    ],
+    "antonyms": [
+      "serious",
+      "solemn"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of humor and playful character.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0048",
+    "word": "waif",
+    "pronunciation": "/weɪf/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A thin, homeless child or a stray person or animal.",
+    "bengaliMeaning": "পথের শিশু; আশ্রয়হীন প্রাণী",
+    "detailedExplanation": "A waif is a neglected or homeless person, especially a child, or a stray animal. The word often evokes pity and fragility.",
+    "example": "The waif was found sleeping in the doorway.",
+    "sentenceExplanation": "The homeless child was discovered asleep in the entrance.",
+    "synonyms": [
+      "stray",
+      "orphan",
+      "urchin",
+      "outcast"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Literature, social description, and animal rescue.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0049",
+    "word": "wail",
+    "pronunciation": "/weɪl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To cry out with grief or pain, or such a cry.",
+    "bengaliMeaning": "বিলাপ করা; কান্নার শব্দ",
+    "detailedExplanation": "To wail is to make a long, high sound of grief, pain, or protest. It can describe human crying, sirens, or wind.",
+    "example": "The child wailed when the toy broke.",
+    "sentenceExplanation": "The child cried loudly when the toy was broken.",
+    "synonyms": [
+      "howl",
+      "moan",
+      "lament",
+      "sob"
+    ],
+    "antonyms": [
+      "laugh",
+      "rejoice"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Grief, pain, sirens, and wind.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0050",
+    "word": "wait",
+    "pronunciation": "/weɪt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To stay until something happens, or a period of waiting.",
+    "bengaliMeaning": "অপেক্ষা করা",
+    "detailedExplanation": "To wait is to remain in place or delay action until an event occurs. It is a basic verb with many idiomatic uses.",
+    "example": "We waited for the bus in the rain.",
+    "sentenceExplanation": "We stayed in the rain until the bus came.",
+    "synonyms": [
+      "linger",
+      "pause",
+      "remain",
+      "await"
+    ],
+    "antonyms": [
+      "proceed",
+      "leave"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Transport, appointments, and everyday timing.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0001",
+    "word": "waive",
+    "pronunciation": "/weɪv/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To voluntarily give up a right or claim.",
+    "bengaliMeaning": "স্বেচ্ছায় অধিকার ছেড়ে দেওয়া",
+    "detailedExplanation": "To waive is to choose not to insist on a right, fee, or rule. The word is common in law and customer service.",
+    "example": "The bank agreed to waive the transfer fee.",
+    "sentenceExplanation": "The bank said it would not charge for sending the money.",
+    "synonyms": [
+      "relinquish",
+      "forgo",
+      "surrender",
+      "drop"
+    ],
+    "antonyms": [
+      "claim",
+      "insist",
+      "enforce"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, contracts, and customer service.",
+    "greRelevance": "High",
+    "category": "Law & Justice",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/waive"
+    ]
+  },
+  {
+    "id": "w-w-0051",
+    "word": "wake",
+    "pronunciation": "/weɪk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To stop sleeping, or a trail left by a moving ship.",
+    "bengaliMeaning": "জাগা; জাগানো; জাহাজের পিছনের ঢেউ",
+    "detailedExplanation": "To wake is to become awake or to rouse someone. A wake can also be the track left behind a moving vessel or a vigil for the dead.",
+    "example": "She did not wake until the alarm rang.",
+    "sentenceExplanation": "She stayed asleep until the alarm sounded.",
+    "synonyms": [
+      "awaken",
+      "rouse",
+      "stir",
+      "trail"
+    ],
+    "antonyms": [
+      "sleep",
+      "doze"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Sleep, ships, and funeral customs.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0052",
+    "word": "waken",
+    "pronunciation": "/ˈweɪkən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To wake or cause someone to wake.",
+    "bengaliMeaning": "জাগানো; জেগে ওঠা",
+    "detailedExplanation": "To waken is a more formal or literary way to say wake. It can be transitive or intransitive, though 'wake' is more common in speech.",
+    "example": "The sound of birds wakened him at dawn.",
+    "sentenceExplanation": "The birds' noise made him wake at sunrise.",
+    "synonyms": [
+      "awaken",
+      "rouse",
+      "wake",
+      "stir"
+    ],
+    "antonyms": [
+      "lull",
+      "sleep"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literary writing and formal description of waking.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0053",
+    "word": "walk",
+    "pronunciation": "/wɔːk/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To move on foot, or a journey on foot.",
+    "bengaliMeaning": "হাঁটা; পদযাত্রা",
+    "detailedExplanation": "To walk is to move at a regular pace on foot. As a noun it names the act or a route taken on foot.",
+    "example": "They walked along the beach at sunset.",
+    "sentenceExplanation": "They traveled on foot beside the sea as the sun set.",
+    "synonyms": [
+      "stroll",
+      "stride",
+      "amble",
+      "trek"
+    ],
+    "antonyms": [
+      "run",
+      "ride"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Exercise, transport, and everyday movement.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0054",
+    "word": "wall",
+    "pronunciation": "/wɔːl/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A vertical structure enclosing an area, or to enclose with one.",
+    "bengaliMeaning": "দেয়াল; প্রাচীর",
+    "detailedExplanation": "A wall is a solid vertical surface that divides or protects space. As a verb it means to enclose or block with a wall.",
+    "example": "A high stone wall surrounded the garden.",
+    "sentenceExplanation": "A tall stone structure enclosed the garden.",
+    "synonyms": [
+      "barrier",
+      "partition",
+      "rampart",
+      "fence"
+    ],
+    "antonyms": [
+      "opening",
+      "passage"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Architecture, boundaries, and figurative barriers.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0055",
+    "word": "wallow",
+    "pronunciation": "/ˈwɒloʊ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To roll about in mud or water, or to indulge in an emotion.",
+    "bengaliMeaning": "কাদায় গড়াগড়ি করা; আবেগে ডুবে থাকা",
+    "detailedExplanation": "To wallow is to roll in mud or water, or figuratively to indulge in self-pity or an emotion. The figurative sense is usually critical.",
+    "example": "The pigs wallowed in the cool mud.",
+    "sentenceExplanation": "The pigs rolled around in the cool mud.",
+    "synonyms": [
+      "roll",
+      "flounder",
+      "indulge",
+      "revel"
+    ],
+    "antonyms": [
+      "rise",
+      "resist"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Animals, mud, and excessive self-pity.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0009",
+    "word": "wan",
+    "pronunciation": "/wɒn/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Pale and looking unwell or tired.",
+    "bengaliMeaning": "ফ্যাকাশে; অসুস্থ দেখতে",
+    "detailedExplanation": "A wan face is pale and lacks energy, often because of illness or worry. The word is literary and gentle.",
+    "example": "She looked wan after the long journey.",
+    "sentenceExplanation": "She appeared pale and tired following the lengthy trip.",
+    "synonyms": [
+      "pale",
+      "pallid",
+      "sickly",
+      "drained"
+    ],
+    "antonyms": [
+      "ruddy",
+      "glowing",
+      "healthy"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and medical descriptions of appearance.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/wan"
+    ]
+  },
+  {
+    "id": "w-w-0056",
+    "word": "wander",
+    "pronunciation": "/ˈwɒndər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To move around without a fixed route or aim.",
+    "bengaliMeaning": "ঘুরে বেড়ানো; পথ হারিয়ে চলা",
+    "detailedExplanation": "To wander is to move without a clear destination, often slowly or aimlessly. It can also describe a mind or conversation drifting from the subject.",
+    "example": "They wandered through the old streets for hours.",
+    "sentenceExplanation": "They walked around the old streets for a long time without a fixed route.",
+    "synonyms": [
+      "roam",
+      "ramble",
+      "stroll",
+      "drift"
+    ],
+    "antonyms": [
+      "settle",
+      "focus",
+      "hurry"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Travel, exploration, and distracted thought.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0002",
+    "word": "wane",
+    "pronunciation": "/weɪn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To decrease gradually in strength or size.",
+    "bengaliMeaning": "ধীরে ধীরে কমে যাওয়া; ক্ষয় পাওয়া",
+    "detailedExplanation": "Interest, power, or moonlight can wane, becoming weaker over time. The word is the opposite of 'wax' in descriptions of cycles.",
+    "example": "Public enthusiasm for the project began to wane.",
+    "sentenceExplanation": "People's excitement about the scheme started to fade.",
+    "synonyms": [
+      "decline",
+      "diminish",
+      "fade",
+      "decrease"
+    ],
+    "antonyms": [
+      "grow",
+      "increase",
+      "wax"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, economics, and descriptions of gradual decline.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/wane"
+    ]
+  },
+  {
+    "id": "w-w-0057",
+    "word": "wangle",
+    "pronunciation": "/ˈwæŋɡəl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To obtain something by clever or slightly dishonest persuasion.",
+    "bengaliMeaning": "চালাকি করে আদায় করা",
+    "detailedExplanation": "To wangle is to get something through clever manipulation or influence rather than fair means. It often carries a tone of mild disapproval.",
+    "example": "He wangled a free ticket from the organizer.",
+    "sentenceExplanation": "He used clever persuasion to get a free ticket.",
+    "synonyms": [
+      "maneuver",
+      "contrive",
+      "scheme",
+      "obtain"
+    ],
+    "antonyms": [
+      "earn",
+      "deserve"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal descriptions of favors and manipulation.",
+    "greRelevance": "Medium",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0058",
+    "word": "want",
+    "pronunciation": "/wɒnt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To desire something, or a lack of something.",
+    "bengaliMeaning": "চাওয়া; অভাব",
+    "detailedExplanation": "To want is to desire or need something. As a noun, want can mean a lack or poverty, especially in formal or literary writing.",
+    "example": "The children want a larger playground.",
+    "sentenceExplanation": "The children desire a bigger place to play.",
+    "synonyms": [
+      "desire",
+      "need",
+      "lack",
+      "wish"
+    ],
+    "antonyms": [
+      "have",
+      "abundance"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Desire, needs, and formal descriptions of poverty.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0003",
+    "word": "wanton",
+    "pronunciation": "/ˈwɒntən/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deliberate and unprovoked; reckless or sexually unrestrained.",
+    "bengaliMeaning": "ইচ্ছাকৃত ও অপ্ররোচিত ক্ষতিকর; উচ্ছৃঙ্খল",
+    "detailedExplanation": "Wanton destruction is done for no reason and without restraint. The word is strong and often used in legal condemnation of violence.",
+    "example": "The report condemned the wanton destruction of civilian homes.",
+    "sentenceExplanation": "The report strongly criticised the needless and reckless ruining of people's houses.",
+    "synonyms": [
+      "reckless",
+      "gratuitous",
+      "unrestrained",
+      "deliberate"
+    ],
+    "antonyms": [
+      "justified",
+      "restrained",
+      "careful"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, conflict reporting, and moral condemnation.",
+    "greRelevance": "High",
+    "category": "Morality & Ethics",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/wanton"
+    ]
+  },
+  {
+    "id": "w-w-0059",
+    "word": "war",
+    "pronunciation": "/wɔːr/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "Armed conflict between groups or countries.",
+    "bengaliMeaning": "যুদ্ধ",
+    "detailedExplanation": "War is organized armed conflict, often between states or large groups. It can also be used figuratively for a sustained campaign against something.",
+    "example": "The country was exhausted after years of war.",
+    "sentenceExplanation": "The nation was very tired after many years of fighting.",
+    "synonyms": [
+      "conflict",
+      "warfare",
+      "combat",
+      "hostilities"
+    ],
+    "antonyms": [
+      "peace",
+      "truce"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Politics, history, and figurative campaigns.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0060",
+    "word": "warble",
+    "pronunciation": "/ˈwɔːrbəl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To sing with trills or a gentle fluctuating voice.",
+    "bengaliMeaning": "সুরেলা কণ্ঠে গান গাওয়া; পাখির গান",
+    "detailedExplanation": "To warble is to sing with a light, trilling quality, often used of birds or a sweet voice. It suggests a pleasant but not powerful sound.",
+    "example": "A bird warbled outside the window.",
+    "sentenceExplanation": "A bird sang with a light, shifting melody outside the window.",
+    "synonyms": [
+      "trill",
+      "chirp",
+      "sing",
+      "carol"
+    ],
+    "antonyms": [
+      "squawk",
+      "croak"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Birdsong, music, and gentle singing.",
+    "greRelevance": "Low",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0061",
+    "word": "ward",
+    "pronunciation": "/wɔːrd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A separate room in a hospital, or to protect against something.",
+    "bengaliMeaning": "হাসপাতালের ওয়ার্ড; প্রতিরোধ করা",
+    "detailedExplanation": "A ward is a division of a hospital or city, and as a verb it means to keep away danger. It appears in phrases like 'ward off'.",
+    "example": "The patient was moved to a quieter ward.",
+    "sentenceExplanation": "The patient was taken to a calmer section of the hospital.",
+    "synonyms": [
+      "room",
+      "division",
+      "district",
+      "avert"
+    ],
+    "antonyms": [
+      "invite",
+      "expose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Hospitals, local government, and protection.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0062",
+    "word": "warden",
+    "pronunciation": "/ˈwɔːrdən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person responsible for supervising a place or group.",
+    "bengaliMeaning": "তত্ত্বাবধায়ক; কারাগারের প্রধান",
+    "detailedExplanation": "A warden supervises a prison, park, dormitory, or similar institution. The role implies authority and responsibility for safety and rules.",
+    "example": "The warden locked the prison gates at night.",
+    "sentenceExplanation": "The official in charge locked the prison gates in the evening.",
+    "synonyms": [
+      "supervisor",
+      "guard",
+      "custodian",
+      "keeper"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Prisons, parks, housing, and institutional authority.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0063",
+    "word": "wardrobe",
+    "pronunciation": "/ˈwɔːrdroʊb/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A collection of clothes, or a cupboard for storing them.",
+    "bengaliMeaning": "পোশাকের সংগ্রহ; আলমারি",
+    "detailedExplanation": "A wardrobe is a person's set of clothes or the furniture used to store them. It can also mean the costume department of a theater.",
+    "example": "She packed a small wardrobe for the trip.",
+    "sentenceExplanation": "She packed a limited set of clothes for the journey.",
+    "synonyms": [
+      "clothes",
+      "costumes",
+      "cupboard",
+      "closet"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Fashion, travel, furniture, and theater.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0064",
+    "word": "warehouse",
+    "pronunciation": "/ˈwerhaʊs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large building for storing goods.",
+    "bengaliMeaning": "গুদাম; মালখানা",
+    "detailedExplanation": "A warehouse is a large storage building for commercial goods before distribution or sale. It is central to logistics and supply chains.",
+    "example": "The goods were moved to a warehouse near the port.",
+    "sentenceExplanation": "The products were taken to a large storage building near the harbor.",
+    "synonyms": [
+      "depot",
+      "storehouse",
+      "repository",
+      "stockroom"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Logistics, retail, and industrial storage.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0065",
+    "word": "warfare",
+    "pronunciation": "/ˈwɔːrfer/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The activity of fighting a war.",
+    "bengaliMeaning": "যুদ্ধকৌশল; যুদ্ধ পরিচালনা",
+    "detailedExplanation": "Warfare is the conduct of war, including its methods and strategies. It can be used figuratively for intense competition, as in class warfare.",
+    "example": "The book examines modern urban warfare.",
+    "sentenceExplanation": "The book studies how fighting is carried out in modern cities.",
+    "synonyms": [
+      "combat",
+      "conflict",
+      "fighting",
+      "hostilities"
+    ],
+    "antonyms": [
+      "peace",
+      "diplomacy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Military history, strategy, and figurative conflict.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0066",
+    "word": "warhead",
+    "pronunciation": "/ˈwɔːrhed/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "The explosive or destructive front part of a missile or torpedo.",
+    "bengaliMeaning": "ক্ষেপণাস্ত্রের বিস্ফোরক অংশ",
+    "detailedExplanation": "A warhead is the part of a weapon that carries the explosive, nuclear, or chemical payload. It is a technical military term.",
+    "example": "The missile carried a conventional warhead.",
+    "sentenceExplanation": "The missile contained a standard explosive front section.",
+    "synonyms": [
+      "payload",
+      "charge",
+      "bomb"
+    ],
+    "antonyms": [],
+    "difficulty": "Advanced",
+    "usageContext": "Weapons technology, defense, and arms control.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0010",
+    "word": "wariness",
+    "pronunciation": "/ˈweərinəs/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Caution about possible danger or problems.",
+    "bengaliMeaning": "সতর্কতা; সন্দেহপ্রবণতা",
+    "detailedExplanation": "Wariness is the state of being watchful and reluctant to trust too quickly. The word is neutral and often sensible.",
+    "example": "There was understandable wariness about the sudden offer.",
+    "sentenceExplanation": "People were reasonably cautious about the unexpected proposal.",
+    "synonyms": [
+      "caution",
+      "suspicion",
+      "circumspection",
+      "guardedness"
+    ],
+    "antonyms": [
+      "trust",
+      "recklessness",
+      "confidence"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Finance, negotiation, and social judgement.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0067",
+    "word": "warlike",
+    "pronunciation": "/ˈwɔːrlaɪk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Eager for war or suggesting aggression.",
+    "bengaliMeaning": "যুদ্ধপ্রবণ; আক্রমণাত্মক",
+    "detailedExplanation": "Warlike describes people, groups, or actions that are aggressive or inclined toward conflict. It can describe a mood as well as a policy.",
+    "example": "The tribe was known for its warlike reputation.",
+    "sentenceExplanation": "The group was famous for being eager to fight.",
+    "synonyms": [
+      "aggressive",
+      "bellicose",
+      "hostile",
+      "combative"
+    ],
+    "antonyms": [
+      "peaceful",
+      "pacifist",
+      "friendly"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, history, and descriptions of aggression.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0068",
+    "word": "warm",
+    "pronunciation": "/wɔːrm/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "At a comfortably high temperature, or friendly.",
+    "bengaliMeaning": "উষ্ণ; আন্তরিক; গরম করা",
+    "detailedExplanation": "Warm can describe temperature or a friendly manner. As a verb it means to make something warmer, literally or emotionally.",
+    "example": "The room was warm and welcoming.",
+    "sentenceExplanation": "The room felt comfortably heated and friendly.",
+    "synonyms": [
+      "heated",
+      "mild",
+      "friendly",
+      "affectionate"
+    ],
+    "antonyms": [
+      "cold",
+      "cool",
+      "hostile"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Weather, emotions, and everyday comfort.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0011",
+    "word": "warmonger",
+    "pronunciation": "/ˈwɔːmʌŋɡə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who encourages war or conflict.",
+    "bengaliMeaning": "যুদ্ধপ্ররোচক; সংঘাত উসকে দেয় এমন ব্যক্তি",
+    "detailedExplanation": "A warmonger seeks or stirs up war, often for political gain. The word is a strong criticism in foreign policy debate.",
+    "example": "Critics called the columnist a warmonger for urging intervention.",
+    "sentenceExplanation": "Opponents labelled the writer a promoter of war because he wanted the country to intervene.",
+    "synonyms": [
+      "militarist",
+      "hawk",
+      "agitator",
+      "belligerent"
+    ],
+    "antonyms": [
+      "pacifist",
+      "peacemaker",
+      "dove"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Foreign policy debate and anti-war criticism.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0069",
+    "word": "warmth",
+    "pronunciation": "/wɔːrmθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A comfortable degree of heat, or friendliness.",
+    "bengaliMeaning": "উষ্ণতা; আন্তরিকতা",
+    "detailedExplanation": "Warmth is moderate heat or the quality of being kind and welcoming. The figurative sense is common in descriptions of hospitality.",
+    "example": "The warmth of the fire dried their wet clothes.",
+    "sentenceExplanation": "The heat from the fire dried their wet clothing.",
+    "synonyms": [
+      "heat",
+      "affection",
+      "kindness",
+      "coziness"
+    ],
+    "antonyms": [
+      "cold",
+      "hostility"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Weather, hospitality, and emotional tone.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0070",
+    "word": "warn",
+    "pronunciation": "/wɔːrn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To tell someone about a possible danger or problem.",
+    "bengaliMeaning": "সতর্ক করা",
+    "detailedExplanation": "To warn is to alert someone to a risk or likely problem so they can act. It can be gentle advice or a formal notice.",
+    "example": "The guide warned us about the steep path.",
+    "sentenceExplanation": "The guide told us the path would be steep and dangerous.",
+    "synonyms": [
+      "alert",
+      "caution",
+      "advise",
+      "forewarn"
+    ],
+    "antonyms": [
+      "reassure",
+      "conceal"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Safety, weather, health, and formal notices.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0071",
+    "word": "warp",
+    "pronunciation": "/wɔːrp/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To become bent or twisted out of shape, or to distort something.",
+    "bengaliMeaning": "বেঁকে যাওয়া; বিকৃত করা",
+    "detailedExplanation": "To warp is to bend or twist, especially under heat or moisture, or to distort judgment and meaning. The figurative sense often describes bias or corruption.",
+    "example": "The wooden door had warped in the damp air.",
+    "sentenceExplanation": "The wooden door had bent out of shape in the wet air.",
+    "synonyms": [
+      "bend",
+      "twist",
+      "distort",
+      "contort"
+    ],
+    "antonyms": [
+      "straighten",
+      "flatten"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Woodwork, physics, and distorted judgment.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0004",
+    "word": "warrant",
+    "pronunciation": "/ˈwɒrənt/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To justify an action; an official authorisation.",
+    "bengaliMeaning": "যুক্তিসঙ্গত হওয়া; আনুষ্ঠানিক অনুমতিপত্র",
+    "detailedExplanation": "Evidence may warrant an investigation, and a court issues a warrant for arrest or search. The word links justification with formal authority.",
+    "example": "The new evidence warranted a fresh inquiry.",
+    "sentenceExplanation": "The fresh proof made a new investigation reasonable and necessary.",
+    "synonyms": [
+      "justify",
+      "merit",
+      "authorise",
+      "permit"
+    ],
+    "antonyms": [
+      "forbid",
+      "prohibit"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, policing, and formal justification.",
+    "greRelevance": "Medium",
+    "category": "Law & Justice",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0072",
+    "word": "warrior",
+    "pronunciation": "/ˈwɒriər/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A person who fights in battles, especially a skilled one.",
+    "bengaliMeaning": "যোদ্ধা",
+    "detailedExplanation": "A warrior is someone experienced in fighting, often in a historical or tribal setting. The word can carry admiration for courage and discipline.",
+    "example": "The warrior carried a shield and a long spear.",
+    "sentenceExplanation": "The fighter carried a shield and a long spear.",
+    "synonyms": [
+      "fighter",
+      "soldier",
+      "combatant",
+      "serviceman"
+    ],
+    "antonyms": [
+      "civilian",
+      "pacifist"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "History, mythology, and descriptions of combat.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0073",
+    "word": "warship",
+    "pronunciation": "/ˈwɔːrʃɪp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large naval vessel armed for combat.",
+    "bengaliMeaning": "যুদ্ধজাহাজ",
+    "detailedExplanation": "A warship is a ship built and equipped for naval warfare, such as a destroyer or frigate. The term is broader than a specific class of vessel.",
+    "example": "The warship patrolled the narrow strait.",
+    "sentenceExplanation": "The armed naval vessel guarded the narrow passage.",
+    "synonyms": [
+      "battleship",
+      "destroyer",
+      "frigate",
+      "vessel"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Naval history, defense, and maritime affairs.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0005",
+    "word": "wary",
+    "pronunciation": "/ˈweəri/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Cautious about possible danger or deception.",
+    "bengaliMeaning": "সতর্ক; সন্দেহপ্রবণ",
+    "detailedExplanation": "A wary person watches for traps or risks, often because of past experience. The word is a sensible caution rather than fear.",
+    "example": "Investors were wary of promises that seemed too generous.",
+    "sentenceExplanation": "People putting in money were suspicious of offers that looked unrealistically good.",
+    "synonyms": [
+      "cautious",
+      "suspicious",
+      "guarded",
+      "circumspect"
+    ],
+    "antonyms": [
+      "trusting",
+      "reckless",
+      "careless"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Finance, consumer advice, and social caution.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0074",
+    "word": "wash",
+    "pronunciation": "/wɒʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To clean with water, or a thin layer of color.",
+    "bengaliMeaning": "ধোয়া; পাতলা রঙের আস্তরণ",
+    "detailedExplanation": "To wash is to clean with water or another liquid. As a noun it can mean the act of cleaning or a thin, transparent layer of paint.",
+    "example": "She washed the mud from her boots.",
+    "sentenceExplanation": "She cleaned the mud off her boots with water.",
+    "synonyms": [
+      "cleanse",
+      "rinse",
+      "bathe",
+      "coat"
+    ],
+    "antonyms": [
+      "dirty",
+      "soil"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Housework, art, and everyday cleaning.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0075",
+    "word": "wasp",
+    "pronunciation": "/wɒsp/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A flying insect with a narrow waist and a painful sting.",
+    "bengaliMeaning": "বোলতা",
+    "detailedExplanation": "A wasp is a stinging insect related to bees but usually more aggressive and brightly marked. The word can also describe a sharp temper.",
+    "example": "A wasp built a nest under the roof.",
+    "sentenceExplanation": "A stinging insect made a home beneath the roof.",
+    "synonyms": [
+      "hornet",
+      "insect",
+      "stinger"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Nature, gardens, and insect encounters.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0076",
+    "word": "wasteland",
+    "pronunciation": "/ˈweɪstlænd/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An empty, barren area of land, or a neglected field of activity.",
+    "bengaliMeaning": "পরিত্যক্ত ভূমি; অনুর্বর এলাকা",
+    "detailedExplanation": "A wasteland is land that is empty, damaged, or unable to support life. Figuratively, it describes a field or period lacking value or progress.",
+    "example": "The factory left behind a polluted wasteland.",
+    "sentenceExplanation": "The factory left an area of land that was polluted and empty.",
+    "synonyms": [
+      "desert",
+      "barrens",
+      "wilderness",
+      "void"
+    ],
+    "antonyms": [
+      "oasis",
+      "garden"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Geography, environmental damage, and figurative emptiness.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0077",
+    "word": "watch",
+    "pronunciation": "/wɒtʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To look at attentively, or a small clock worn on the wrist.",
+    "bengaliMeaning": "দেখা; নজর রাখা; হাতঘড়ি",
+    "detailedExplanation": "To watch is to observe something over time, often with care. As a noun it can be a wrist clock or a period of guard duty.",
+    "example": "They watched the storm approach from the porch.",
+    "sentenceExplanation": "They observed the storm coming closer from the porch.",
+    "synonyms": [
+      "observe",
+      "view",
+      "monitor",
+      "guard"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Observation, security, and everyday timekeeping.",
+    "greRelevance": "Low",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0078",
+    "word": "watchful",
+    "pronunciation": "/ˈwɒtʃfəl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Careful to notice danger or changes.",
+    "bengaliMeaning": "সতর্ক; সজাগ",
+    "detailedExplanation": "Watchful describes close and alert attention, especially to possible danger. It suggests sustained vigilance rather than a single glance.",
+    "example": "A watchful guard stood beside the gate.",
+    "sentenceExplanation": "An alert guard stood next to the gate.",
+    "synonyms": [
+      "alert",
+      "vigilant",
+      "attentive",
+      "observant"
+    ],
+    "antonyms": [
+      "careless",
+      "inattentive",
+      "sleepy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Security, parenting, and careful observation.",
+    "greRelevance": "High",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0079",
+    "word": "water",
+    "pronunciation": "/ˈwɔːtər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The clear liquid essential for life, or to supply plants with it.",
+    "bengaliMeaning": "পানি; পানি দেওয়া",
+    "detailedExplanation": "Water is the common liquid that forms rivers, rain, and seas and is essential to life. As a verb it means to pour water on plants or land.",
+    "example": "He watered the plants before leaving.",
+    "sentenceExplanation": "He gave the plants water before going away.",
+    "synonyms": [
+      "liquid",
+      "rain",
+      "irrigate",
+      "moisten"
+    ],
+    "antonyms": [
+      "drought",
+      "dryness"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Nature, gardening, and everyday life.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0080",
+    "word": "waterfall",
+    "pronunciation": "/ˈwɔːtərfɔːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A place where a river falls over a steep drop.",
+    "bengaliMeaning": "জলপ্রপাত",
+    "detailedExplanation": "A waterfall is a natural cascade where water drops from a height. The word often appears in landscape description and tourism.",
+    "example": "The waterfall thundered into the pool below.",
+    "sentenceExplanation": "The falling water roared into the pool beneath it.",
+    "synonyms": [
+      "cascade",
+      "falls",
+      "cataract",
+      "chute"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Geography, travel, and nature writing.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0006",
+    "word": "watershed",
+    "pronunciation": "/ˈwɔːtəʃed/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A turning point that changes the course of events.",
+    "bengaliMeaning": "যুগান্তকারী বাঁক; গুরুত্বপূর্ণ পরিবর্তনবিন্দু",
+    "detailedExplanation": "A watershed is literally a ridge that divides river systems and figuratively a moment after which things are different. The word is common in history and politics.",
+    "example": "The ruling was a watershed in the struggle for equal pay.",
+    "sentenceExplanation": "The decision marked a major turning point in the campaign for fair wages.",
+    "synonyms": [
+      "turning point",
+      "milestone",
+      "crossroads",
+      "landmark"
+    ],
+    "antonyms": [
+      "continuation",
+      "routine",
+      "non-event"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "History, politics, and analysis of major change.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0081",
+    "word": "waver",
+    "pronunciation": "/ˈweɪvər/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To become unsteady or to hesitate between choices.",
+    "bengaliMeaning": "দোল খাওয়া; দ্বিধা করা",
+    "detailedExplanation": "To waver is to move unsteadily or to lose confidence in a decision. It often describes someone whose courage or commitment is weakening.",
+    "example": "Her voice wavered as she gave the news.",
+    "sentenceExplanation": "Her voice shook as she told the news.",
+    "synonyms": [
+      "falter",
+      "hesitate",
+      "tremble",
+      "vacillate"
+    ],
+    "antonyms": [
+      "steady",
+      "persist",
+      "decide"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Emotional speech, indecision, and physical unsteadiness.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0082",
+    "word": "wax",
+    "pronunciation": "/wæks/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A soft substance used for polish, or to grow larger.",
+    "bengaliMeaning": "মোম; বৃদ্ধি পাওয়া",
+    "detailedExplanation": "Wax is a soft material used in candles and polish. As a verb it means to increase or grow, especially in literary phrases like 'wax lyrical'.",
+    "example": "The moon will wax until it is full.",
+    "sentenceExplanation": "The moon will grow larger until it is completely round.",
+    "synonyms": [
+      "polish",
+      "increase",
+      "grow",
+      "expand"
+    ],
+    "antonyms": [
+      "wane",
+      "shrink"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Candles, moon phases, and literary growth.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0012",
+    "word": "waylay",
+    "pronunciation": "/weɪˈleɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To stop someone on their way, often by ambush.",
+    "bengaliMeaning": "পথ আটকে থামানো; অতর্কিতে আক্রমণ করা",
+    "detailedExplanation": "To waylay is to intercept someone, either to rob or to speak with them unexpectedly. The word implies surprise.",
+    "example": "Reporters waylaid the actor outside the theatre.",
+    "sentenceExplanation": "Journalists stopped the actor unexpectedly as he left the theatre.",
+    "synonyms": [
+      "ambush",
+      "intercept",
+      "accost",
+      "detain"
+    ],
+    "antonyms": [
+      "avoid",
+      "evade",
+      "release"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Crime reporting, journalism, and literary description.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/waylay"
+    ]
+  },
+  {
+    "id": "w-w-0083",
+    "word": "wayward",
+    "pronunciation": "/ˈweɪwərd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Difficult to control and likely to disobey.",
+    "bengaliMeaning": "একগুঁয়ে; অবাধ্য",
+    "detailedExplanation": "Wayward describes someone or something that resists guidance and goes its own way. It can be affectionate when used of a child or pet.",
+    "example": "The wayward dog ignored every command.",
+    "sentenceExplanation": "The disobedient dog paid no attention to any order.",
+    "synonyms": [
+      "unruly",
+      "willful",
+      "errant",
+      "defiant"
+    ],
+    "antonyms": [
+      "obedient",
+      "docile",
+      "compliant"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Character description, parenting, and unpredictable behavior.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0084",
+    "word": "weak",
+    "pronunciation": "/wiːk/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Lacking strength, power, or conviction.",
+    "bengaliMeaning": "দুর্বল",
+    "detailedExplanation": "Weak describes a lack of physical strength, influence, or persuasive force. It can refer to a person, an argument, or a structure.",
+    "example": "The bridge was too weak to carry heavy trucks.",
+    "sentenceExplanation": "The bridge did not have enough strength for heavy trucks.",
+    "synonyms": [
+      "feeble",
+      "frail",
+      "fragile",
+      "faint"
+    ],
+    "antonyms": [
+      "strong",
+      "powerful",
+      "sturdy"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Health, structures, and arguments.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0085",
+    "word": "weaken",
+    "pronunciation": "/ˈwiːkən/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make or become less strong.",
+    "bengaliMeaning": "দুর্বল করা বা হওয়া",
+    "detailedExplanation": "To weaken is to reduce strength, influence, or intensity. It can describe physical damage, failing resolve, or a diluted argument.",
+    "example": "The illness weakened him for several weeks.",
+    "sentenceExplanation": "The sickness left him with less strength for many weeks.",
+    "synonyms": [
+      "undermine",
+      "impair",
+      "dilute",
+      "soften"
+    ],
+    "antonyms": [
+      "strengthen",
+      "fortify",
+      "reinforce"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, politics, and structural damage.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0086",
+    "word": "wealth",
+    "pronunciation": "/welθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A large amount of money or valuable possessions.",
+    "bengaliMeaning": "সম্পদ; ধন",
+    "detailedExplanation": "Wealth is the accumulation of valuable resources, money, or property. It can also mean an abundance of something desirable, such as ideas or experience.",
+    "example": "The family's wealth came from shipping.",
+    "sentenceExplanation": "The family's great fortune came from the shipping business.",
+    "synonyms": [
+      "fortune",
+      "riches",
+      "affluence",
+      "abundance"
+    ],
+    "antonyms": [
+      "poverty",
+      "deprivation"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Economics, inheritance, and descriptions of abundance.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0087",
+    "word": "wean",
+    "pronunciation": "/wiːn/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To make someone gradually stop depending on something.",
+    "bengaliMeaning": "ধীরে ধীরে অভ্যাস ছাড়ানো; দুধ ছাড়ানো",
+    "detailedExplanation": "To wean is to accustom a baby or animal to food other than milk, or to gradually free someone from a habit or dependency. The process is always gradual.",
+    "example": "Farmers wean the calves in early autumn.",
+    "sentenceExplanation": "Farmers gradually stop feeding the young cattle on milk in early autumn.",
+    "synonyms": [
+      "detach",
+      "disengage",
+      "withdraw",
+      "separate"
+    ],
+    "antonyms": [
+      "accustom",
+      "addict"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Childcare, farming, and breaking habits.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0088",
+    "word": "weapon",
+    "pronunciation": "/ˈwepən/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An object used to cause harm in fighting.",
+    "bengaliMeaning": "অস্ত্র",
+    "detailedExplanation": "A weapon is a tool or device designed to injure or defeat an opponent. The word can be figurative, as when information is called a weapon.",
+    "example": "The guards confiscated every weapon at the door.",
+    "sentenceExplanation": "The guards took away all the arms at the entrance.",
+    "synonyms": [
+      "arm",
+      "arms",
+      "gun",
+      "instrument"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Conflict, law, and figurative leverage.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0089",
+    "word": "wear",
+    "pronunciation": "/wer/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To have clothing on the body, or damage from use.",
+    "bengaliMeaning": "পরা; ক্ষয়",
+    "detailedExplanation": "To wear is to carry clothing or decoration on the body. As a noun it means clothing or the damage caused by continuous use.",
+    "example": "She decided to wear a blue coat to the interview.",
+    "sentenceExplanation": "She chose to have a blue coat on for the interview.",
+    "synonyms": [
+      "don",
+      "clothe",
+      "dress",
+      "erosion"
+    ],
+    "antonyms": [
+      "remove",
+      "undress"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Clothing, fashion, and mechanical damage.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0090",
+    "word": "wearisome",
+    "pronunciation": "/ˈwɪərisəm/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Causing tiredness or boredom, especially over time.",
+    "bengaliMeaning": "ক্লান্তিকর; একঘেয়ে",
+    "detailedExplanation": "Wearisome describes something that exhausts patience through length or repetition. It is stronger and more formal than merely 'tiring'.",
+    "example": "The wearisome debate dragged on for hours.",
+    "sentenceExplanation": "The tiring discussion continued for hours without progress.",
+    "synonyms": [
+      "tedious",
+      "exhausting",
+      "monotonous",
+      "tiresome"
+    ],
+    "antonyms": [
+      "refreshing",
+      "engaging",
+      "brief"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Long meetings, repetitive tasks, and dull writing.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0013",
+    "word": "weary",
+    "pronunciation": "/ˈwɪəri/",
+    "partOfSpeech": [
+      "adjective",
+      "verb"
+    ],
+    "englishMeaning": "Very tired; to become tired of something.",
+    "bengaliMeaning": "ক্লান্ত; ক্লান্ত হয়ে পড়া",
+    "detailedExplanation": "Weary describes deep physical or emotional tiredness. As a verb, to weary of something is to lose patience with it.",
+    "example": "The weary travellers reached the shelter at midnight.",
+    "sentenceExplanation": "The exhausted travellers arrived at the safe place late at night.",
+    "synonyms": [
+      "tired",
+      "exhausted",
+      "fatigued",
+      "worn out"
+    ],
+    "antonyms": [
+      "refreshed",
+      "energetic",
+      "rested"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Travel, work, and descriptions of exhaustion.",
+    "greRelevance": "Low",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0091",
+    "word": "weather",
+    "pronunciation": "/ˈweðər/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The state of the atmosphere, or to survive a difficult period.",
+    "bengaliMeaning": "আবহাওয়া; টিকে থাকা",
+    "detailedExplanation": "Weather is the condition of the air at a given time. As a verb it means to come through danger or criticism successfully.",
+    "example": "The company weathered the recession better than expected.",
+    "sentenceExplanation": "The company survived the economic downturn better than expected.",
+    "synonyms": [
+      "climate",
+      "conditions",
+      "survive",
+      "endure"
+    ],
+    "antonyms": [
+      "succumb",
+      "fail"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Meteorology, business, and surviving hardship.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0092",
+    "word": "weave",
+    "pronunciation": "/wiːv/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To make cloth by crossing threads, or to move in a winding way.",
+    "bengaliMeaning": "বোনা; আঁকাবাঁকা পথে চলা",
+    "detailedExplanation": "To weave is to form fabric from threads, or to move in and out around obstacles. Figuratively, it means to combine elements into a story.",
+    "example": "The driver weaved through the crowded market.",
+    "sentenceExplanation": "The driver moved in and out through the busy market.",
+    "synonyms": [
+      "interlace",
+      "braid",
+      "wind",
+      "thread"
+    ],
+    "antonyms": [
+      "unravel",
+      "separate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Textiles, driving, and storytelling.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0093",
+    "word": "web",
+    "pronunciation": "/web/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A network of fine threads, or a complex system of connections.",
+    "bengaliMeaning": "জাল; জটিল নেটওয়ার্ক",
+    "detailedExplanation": "A web is the silk network spun by a spider or any complex arrangement of links. It is also a common metaphor for the internet or a trap.",
+    "example": "A spider spun a web across the window.",
+    "sentenceExplanation": "A spider made a fine thread net across the window.",
+    "synonyms": [
+      "net",
+      "network",
+      "mesh",
+      "tangle"
+    ],
+    "antonyms": [],
+    "difficulty": "Beginner",
+    "usageContext": "Nature, technology, and complex systems.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0094",
+    "word": "wed",
+    "pronunciation": "/wed/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To marry, or to join two things closely.",
+    "bengaliMeaning": "বিবাহ করা; যুক্ত করা",
+    "detailedExplanation": "To wed is to marry or to unite two elements, often in a formal or literary tone. The figurative sense appears in phrases like 'wed technology to tradition'.",
+    "example": "They wed in a small village church.",
+    "sentenceExplanation": "They married in a little church in the village.",
+    "synonyms": [
+      "marry",
+      "unite",
+      "join",
+      "combine"
+    ],
+    "antonyms": [
+      "divorce",
+      "separate"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Marriage, ceremonies, and figurative union.",
+    "greRelevance": "Medium",
+    "category": "Society & Politics",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0095",
+    "word": "wedge",
+    "pronunciation": "/wedʒ/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "A piece of material thick at one end and thin at the other, or to force apart.",
+    "bengaliMeaning": "কীলক; গোঁজা",
+    "detailedExplanation": "A wedge is a triangular tool used to split or secure things. As a verb it means to force something tightly into a narrow space.",
+    "example": "He drove a wedge into the log to split it.",
+    "sentenceExplanation": "He forced a triangular piece into the wood to break it apart.",
+    "synonyms": [
+      "chock",
+      "block",
+      "jam",
+      "force"
+    ],
+    "antonyms": [],
+    "difficulty": "Intermediate",
+    "usageContext": "Carpentry, mechanics, and figurative division.",
+    "greRelevance": "Medium",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0096",
+    "word": "weed",
+    "pronunciation": "/wiːd/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "An unwanted plant, or to remove such plants.",
+    "bengaliMeaning": "আগাছা; আগাছা পরিষ্কার করা",
+    "detailedExplanation": "A weed is a plant growing where it is not wanted. As a verb it means to remove weeds from a garden or field.",
+    "example": "They spent the morning weeding the vegetable beds.",
+    "sentenceExplanation": "They spent the morning removing unwanted plants from the vegetable beds.",
+    "synonyms": [
+      "pest",
+      "undergrowth",
+      "clear",
+      "uproot"
+    ],
+    "antonyms": [
+      "crop",
+      "plant"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Gardening, farming, and unwanted growth.",
+    "greRelevance": "Low",
+    "category": "Nature & Science",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0097",
+    "word": "weep",
+    "pronunciation": "/wiːp/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cry, usually with tears.",
+    "bengaliMeaning": "কাঁদা; অশ্রুপাত করা",
+    "detailedExplanation": "To weep is to shed tears in grief, pain, or strong emotion. It is more formal and literary than 'cry' and often suggests quiet sorrow.",
+    "example": "The mourners began to weep as the coffin passed.",
+    "sentenceExplanation": "The mourners started to cry as the coffin went by.",
+    "synonyms": [
+      "cry",
+      "sob",
+      "lament",
+      "mourn"
+    ],
+    "antonyms": [
+      "laugh",
+      "rejoice"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Grief, literature, and emotional scenes.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0098",
+    "word": "weigh",
+    "pronunciation": "/weɪ/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To measure heaviness, or to consider something carefully.",
+    "bengaliMeaning": "ওজন করা; বিবেচনা করা",
+    "detailedExplanation": "To weigh is to find out how heavy something is, or to assess the merits of a choice. The figurative sense often appears in decisions and arguments.",
+    "example": "The nurse weighed the baby at the clinic.",
+    "sentenceExplanation": "The nurse measured how heavy the baby was at the clinic.",
+    "synonyms": [
+      "measure",
+      "assess",
+      "consider",
+      "evaluate"
+    ],
+    "antonyms": [
+      "ignore",
+      "dismiss"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Health, science, and decision making.",
+    "greRelevance": "Medium",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0099",
+    "word": "weight",
+    "pronunciation": "/weɪt/",
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "englishMeaning": "The heaviness of an object, or importance given to something.",
+    "bengaliMeaning": "ওজন; গুরুত্ব",
+    "detailedExplanation": "Weight is the measure of how heavy something is, or the influence and importance assigned to an idea. As a verb it means to hold something down.",
+    "example": "The weight of the evidence favored the defense.",
+    "sentenceExplanation": "The strength of the evidence supported the defense.",
+    "synonyms": [
+      "heaviness",
+      "mass",
+      "importance",
+      "burden"
+    ],
+    "antonyms": [
+      "lightness",
+      "triviality"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Physics, arguments, and emotional burden.",
+    "greRelevance": "High",
+    "category": "Quantity & Degree",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0100",
+    "word": "weird",
+    "pronunciation": "/wɪrd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Strange or unusual in a way that is hard to explain.",
+    "bengaliMeaning": "অদ্ভুত; আজব",
+    "detailedExplanation": "Weird describes something that seems unnatural, eerie, or simply odd. It is informal but widely used for both unsettling and amusing strangeness.",
+    "example": "A weird noise came from the empty attic.",
+    "sentenceExplanation": "A strange sound came from the empty attic.",
+    "synonyms": [
+      "strange",
+      "odd",
+      "peculiar",
+      "eerie"
+    ],
+    "antonyms": [
+      "normal",
+      "ordinary",
+      "familiar"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Everyday speech, mystery, and the supernatural.",
+    "greRelevance": "Low",
+    "category": "Appearance & Quality",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0014",
+    "word": "welter",
+    "pronunciation": "/ˈweltə/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "A confused mass or jumble of things.",
+    "bengaliMeaning": "বিশৃঙ্খল মিশ্রণ; জটলা",
+    "detailedExplanation": "A welter of detail, emotion, or rules is overwhelming and disordered. The word is literary and often appears as 'a welter of'.",
+    "example": "The report was a welter of statistics without any clear argument.",
+    "sentenceExplanation": "The document was a confusing mass of numbers with no obvious point.",
+    "synonyms": [
+      "jumble",
+      "muddle",
+      "confusion",
+      "tangle"
+    ],
+    "antonyms": [
+      "order",
+      "clarity",
+      "arrangement"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Formal writing and descriptions of confusion.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0015",
+    "word": "whet",
+    "pronunciation": "/wet/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To sharpen or stimulate interest or appetite.",
+    "bengaliMeaning": "আগ্রহ জাগানো; ধারালো করা",
+    "detailedExplanation": "To whet is literally to sharpen a blade and figuratively to increase desire, as in 'whet the appetite'. The word implies making something more eager.",
+    "example": "The first chapter whetted her appetite for the rest of the book.",
+    "sentenceExplanation": "The opening section made her want to read the whole book.",
+    "synonyms": [
+      "stimulate",
+      "sharpen",
+      "arouse",
+      "kindle"
+    ],
+    "antonyms": [
+      "dull",
+      "satisfy",
+      "blunt"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary response, food writing, and descriptions of curiosity.",
+    "greRelevance": "High",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0016",
+    "word": "whimsical",
+    "pronunciation": "/ˈwɪmzɪkl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Playful and unusual in an unpredictable way.",
+    "bengaliMeaning": "খামখেয়ালি; মজার ও অপ্রত্যাশিত",
+    "detailedExplanation": "Whimsical art or behaviour follows fancy rather than logic. The word can be charming or gently critical of unreliability.",
+    "example": "The garden was full of whimsical statues and hidden paths.",
+    "sentenceExplanation": "The garden contained playful, unusual figures and secret walkways.",
+    "synonyms": [
+      "fanciful",
+      "playful",
+      "quirky",
+      "capricious"
+    ],
+    "antonyms": [
+      "serious",
+      "predictable",
+      "practical"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Art, design, and descriptions of playful imagination.",
+    "greRelevance": "Medium",
+    "category": "Literature & Arts",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0017",
+    "word": "whittle",
+    "pronunciation": "/ˈwɪtl/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To carve wood gradually; to reduce something slowly.",
+    "bengaliMeaning": "ধীরে ধীরে কেটে ছোট করা; কমিয়ে আনা",
+    "detailedExplanation": "To whittle is to shape wood with a knife or to reduce a list or budget piece by piece. The word implies gradual, repeated removal.",
+    "example": "The committee whittled the list of candidates down to three.",
+    "sentenceExplanation": "The committee gradually reduced the number of applicants until only three remained.",
+    "synonyms": [
+      "carve",
+      "reduce",
+      "trim",
+      "pare"
+    ],
+    "antonyms": [
+      "expand",
+      "increase",
+      "add"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Craft, budgeting, and selection processes.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0018",
+    "word": "wield",
+    "pronunciation": "/wiːld/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To hold and use a tool or weapon; to exercise power.",
+    "bengaliMeaning": "চালানো; ক্ষমতা প্রয়োগ করা",
+    "detailedExplanation": "To wield a sword is literal, and to wield influence is figurative. The word stresses active use of power or skill.",
+    "example": "The small committee wields enormous influence over planning decisions.",
+    "sentenceExplanation": "The tiny group has great power over choices about new buildings.",
+    "synonyms": [
+      "exercise",
+      "employ",
+      "brandish",
+      "command"
+    ],
+    "antonyms": [
+      "surrender",
+      "relinquish",
+      "drop"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Politics, management, and descriptions of power.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/wield"
+    ]
+  },
+  {
+    "id": "w-w-0019",
+    "word": "wilful",
+    "pronunciation": "/ˈwɪlfl/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Deliberate and stubborn; determined to have one's own way.",
+    "bengaliMeaning": "ইচ্ছাকৃত ও একগুঁয়ে",
+    "detailedExplanation": "Wilful behaviour is intentional, often in defiance of rules or advice. The word can describe a strong will or a blameworthy refusal to comply.",
+    "example": "The inquiry found wilful neglect of safety procedures.",
+    "sentenceExplanation": "The investigation concluded that the safety rules had been ignored on purpose.",
+    "synonyms": [
+      "deliberate",
+      "intentional",
+      "headstrong",
+      "obstinate"
+    ],
+    "antonyms": [
+      "accidental",
+      "compliant",
+      "involuntary"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Law, management, and moral judgement.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0020",
+    "word": "wily",
+    "pronunciation": "/ˈwaɪli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Skilful at tricking or manipulating others.",
+    "bengaliMeaning": "ধূর্ত; কৌশলী",
+    "detailedExplanation": "A wily person uses cunning to get what they want, often without force. The word can be admiring in fiction but is usually suspicious.",
+    "example": "The wily negotiator secured concessions that others had missed.",
+    "sentenceExplanation": "The clever negotiator won advantages that the other people had not noticed.",
+    "synonyms": [
+      "cunning",
+      "crafty",
+      "shrewd",
+      "sly"
+    ],
+    "antonyms": [
+      "naive",
+      "straightforward",
+      "honest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Negotiation, politics, and literary character description.",
+    "greRelevance": "High",
+    "category": "Behavior & Character",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0021",
+    "word": "wince",
+    "pronunciation": "/wɪns/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To react with a slight movement of pain or embarrassment.",
+    "bengaliMeaning": "ব্যথায় বা লজ্জায় মুখ বিকৃত করা; সংকুচিত হওয়া",
+    "detailedExplanation": "To wince is to flinch involuntarily at pain, a bad memory, or an embarrassing remark. The word captures a small but visible reaction.",
+    "example": "She winced when the dentist touched the damaged tooth.",
+    "sentenceExplanation": "She flinched slightly as the dentist made contact with the broken tooth.",
+    "synonyms": [
+      "flinch",
+      "recoil",
+      "grimace",
+      "shrink"
+    ],
+    "antonyms": [
+      "relax",
+      "smile",
+      "endure"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Medical description and reactions to embarrassment.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/wince"
+    ]
+  },
+  {
+    "id": "w-w-0022",
+    "word": "windfall",
+    "pronunciation": "/ˈwɪndfɔːl/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "An unexpected gain or piece of good fortune.",
+    "bengaliMeaning": "আকস্মিক লাভ; অপ্রত্যাশিত সৌভাগ্য",
+    "detailedExplanation": "A windfall is money or advantage that arrives without being planned for, such as an inheritance or a tax rebate. The word is neutral but often implies a pleasant surprise.",
+    "example": "The council used the unexpected windfall to repair the library.",
+    "sentenceExplanation": "The local authority spent the surprise extra money on fixing the library.",
+    "synonyms": [
+      "bonanza",
+      "godsend",
+      "boon",
+      "gain"
+    ],
+    "antonyms": [
+      "loss",
+      "penalty",
+      "setback"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Finance, public budgets, and personal luck.",
+    "greRelevance": "Medium",
+    "category": "Economy & Work",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/windfall"
+    ]
+  },
+  {
+    "id": "w-w-0023",
+    "word": "withdraw",
+    "pronunciation": "/wɪðˈdrɔː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To remove or take back something; to retreat.",
+    "bengaliMeaning": "প্রত্যাহার করা; পিছিয়ে নেওয়া",
+    "detailedExplanation": "To withdraw is to pull back troops, money, support, or a statement. The word is neutral and used across banking, politics, and personal life.",
+    "example": "The company withdrew the product after safety complaints.",
+    "sentenceExplanation": "The firm took the item off the market following concerns about safety.",
+    "synonyms": [
+      "retract",
+      "remove",
+      "retreat",
+      "pull out"
+    ],
+    "antonyms": [
+      "deposit",
+      "advance",
+      "offer"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Banking, politics, and military movement.",
+    "greRelevance": "Low",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0024",
+    "word": "wither",
+    "pronunciation": "/ˈwɪðə/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To dry up and shrivel; to decline or fade.",
+    "bengaliMeaning": "শুকিয়ে যাওয়া; ক্ষয় পাওয়া",
+    "detailedExplanation": "Plants wither without water, and institutions or hopes can wither without support. The word suggests a slow loss of vitality.",
+    "example": "The crops withered during the long drought.",
+    "sentenceExplanation": "The plants dried up and died during the prolonged period without rain.",
+    "synonyms": [
+      "shrivel",
+      "dry up",
+      "fade",
+      "decline"
+    ],
+    "antonyms": [
+      "flourish",
+      "thrive",
+      "bloom"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Agriculture, biology, and literary descriptions of decline.",
+    "greRelevance": "Medium",
+    "category": "Nature & Science",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/wither"
+    ]
+  },
+  {
+    "id": "w-w-0025",
+    "word": "withhold",
+    "pronunciation": "/wɪðˈhəʊld/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To refuse to give or reveal something.",
+    "bengaliMeaning": "আটকে রাখা; দেওয়া বা প্রকাশ করতে অস্বীকার করা",
+    "detailedExplanation": "To withhold is to keep back information, money, or approval. The word often implies a deliberate choice with consequences.",
+    "example": "The department decided to withhold the report until the investigation ended.",
+    "sentenceExplanation": "The department kept the document secret until the inquiry was complete.",
+    "synonyms": [
+      "retain",
+      "suppress",
+      "hold back",
+      "conceal"
+    ],
+    "antonyms": [
+      "release",
+      "provide",
+      "disclose"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Law, employment, and information disclosure.",
+    "greRelevance": "Medium",
+    "category": "Communication",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0026",
+    "word": "withstand",
+    "pronunciation": "/wɪðˈstænd/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To resist or endure pressure or attack.",
+    "bengaliMeaning": "প্রতিরোধ করা; সহ্য করা",
+    "detailedExplanation": "To withstand is to hold up against force, criticism, or hardship. The word is common in engineering and personal resilience.",
+    "example": "The bridge was designed to withstand severe storms.",
+    "sentenceExplanation": "The structure was built to remain standing in very bad weather.",
+    "synonyms": [
+      "resist",
+      "endure",
+      "survive",
+      "bear"
+    ],
+    "antonyms": [
+      "collapse",
+      "yield",
+      "surrender"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Engineering, health, and descriptions of resilience.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/withstand"
+    ]
+  },
+  {
+    "id": "w-w-0027",
+    "word": "witless",
+    "pronunciation": "/ˈwɪtləs/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Foolish or lacking intelligence.",
+    "bengaliMeaning": "বোকা; বুদ্ধিহীন",
+    "detailedExplanation": "Witless describes someone acting without sense, often in a way that causes problems. The word is a blunt criticism.",
+    "example": "The witless prank damaged the equipment and delayed the experiment.",
+    "sentenceExplanation": "The foolish trick broke the machinery and held up the research.",
+    "synonyms": [
+      "foolish",
+      "stupid",
+      "senseless",
+      "mindless"
+    ],
+    "antonyms": [
+      "intelligent",
+      "sensible",
+      "astute"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Informal and literary criticism of foolishness.",
+    "greRelevance": "Medium",
+    "category": "Mind & Thought",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0028",
+    "word": "woe",
+    "pronunciation": "/wəʊ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Great sorrow or trouble.",
+    "bengaliMeaning": "দুঃখ; দুর্দশা",
+    "detailedExplanation": "Woe is deep distress or a source of suffering. The word is literary and often appears in warnings such as 'woe betide'.",
+    "example": "The story is full of woe but ends with a fragile hope.",
+    "sentenceExplanation": "The tale contains much suffering but finishes with a small amount of hope.",
+    "synonyms": [
+      "sorrow",
+      "misery",
+      "distress",
+      "affliction"
+    ],
+    "antonyms": [
+      "joy",
+      "happiness",
+      "comfort"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literature, religion, and dramatic description.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/woe"
+    ]
+  },
+  {
+    "id": "w-w-0029",
+    "word": "wont",
+    "pronunciation": "/wəʊnt/",
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "englishMeaning": "Accustomed to doing something; a habitual practice.",
+    "bengaliMeaning": "অভ্যস্ত; অভ্যাস",
+    "detailedExplanation": "To be wont to do something is to do it habitually. The word is formal and literary and should not be confused with 'won't'.",
+    "example": "She was wont to walk by the river before breakfast.",
+    "sentenceExplanation": "She usually took a walk beside the river before eating in the morning.",
+    "synonyms": [
+      "accustomed",
+      "used",
+      "habitual",
+      "inclined"
+    ],
+    "antonyms": [
+      "unaccustomed",
+      "unused"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary and formal descriptions of habit.",
+    "greRelevance": "High",
+    "category": "Time & Order",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0030",
+    "word": "woo",
+    "pronunciation": "/wuː/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To try to gain someone's support or affection.",
+    "bengaliMeaning": "আকৃষ্ট করার চেষ্টা করা; প্রেম নিবেদন করা",
+    "detailedExplanation": "To woo is to court someone romantically or to seek support from voters or investors. The word implies active persuasion.",
+    "example": "The party tried to woo younger voters with promises of cheaper housing.",
+    "sentenceExplanation": "The party attempted to win the support of young voters by offering lower housing costs.",
+    "synonyms": [
+      "court",
+      "attract",
+      "win over",
+      "charm"
+    ],
+    "antonyms": [
+      "repel",
+      "alienate",
+      "reject"
+    ],
+    "difficulty": "Beginner",
+    "usageContext": "Politics, marketing, and romantic courtship.",
+    "greRelevance": "Low",
+    "category": "Communication",
+    "verificationStatus": "Partially Verified",
+    "sources": [
+      "https://api.dictionaryapi.dev/api/v2/entries/en/woo"
+    ]
+  },
+  {
+    "id": "w-w-0031",
+    "word": "worldly",
+    "pronunciation": "/ˈwɜːldli/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Experienced in practical affairs; concerned with material things.",
+    "bengaliMeaning": "জাগতিক; বাস্তব-অভিজ্ঞতাসম্পন্ন",
+    "detailedExplanation": "A worldly person understands how power and money work, while worldly goods are material possessions. The word can praise sophistication or criticise materialism.",
+    "example": "Her worldly advice saved the young team from several mistakes.",
+    "sentenceExplanation": "Her practical experience helped the inexperienced group avoid various errors.",
+    "synonyms": [
+      "sophisticated",
+      "experienced",
+      "practical",
+      "materialistic"
+    ],
+    "antonyms": [
+      "naive",
+      "spiritual",
+      "innocent"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Biography, moral writing, and descriptions of experience.",
+    "greRelevance": "Medium",
+    "category": "Knowledge & Learning",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0032",
+    "word": "wrangle",
+    "pronunciation": "/ˈræŋɡl/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To argue or dispute at length.",
+    "bengaliMeaning": "দীর্ঘ তর্ক করা; ঝগড়া করা",
+    "detailedExplanation": "To wrangle is to engage in a prolonged and often petty dispute. The word is common in politics and negotiations.",
+    "example": "The partners wrangled for months over the division of profits.",
+    "sentenceExplanation": "The business partners argued for a long time about how to split the earnings.",
+    "synonyms": [
+      "argue",
+      "quarrel",
+      "bicker",
+      "dispute"
+    ],
+    "antonyms": [
+      "agree",
+      "concede",
+      "harmonise"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, business, and family disputes.",
+    "greRelevance": "Medium",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0033",
+    "word": "wrath",
+    "pronunciation": "/rɒθ/",
+    "partOfSpeech": [
+      "noun"
+    ],
+    "englishMeaning": "Extreme anger, often with a desire for punishment.",
+    "bengaliMeaning": "প্রচণ্ড ক্রোধ; রোষ",
+    "detailedExplanation": "Wrath is intense, often righteous anger that seeks to punish. The word is literary and frequently used of gods, rulers, or nature.",
+    "example": "The villagers feared the landlord's wrath.",
+    "sentenceExplanation": "The local people were afraid of the landowner's furious anger.",
+    "synonyms": [
+      "fury",
+      "rage",
+      "ire",
+      "indignation"
+    ],
+    "antonyms": [
+      "calm",
+      "forgiveness",
+      "mercy"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Literature, religion, and dramatic description.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0034",
+    "word": "wreak",
+    "pronunciation": "/riːk/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To cause great damage or harm.",
+    "bengaliMeaning": "ব্যাপক ক্ষতি সাধন করা",
+    "detailedExplanation": "To wreak is almost always followed by 'havoc' or 'revenge', meaning to inflict destruction or punishment. The word is strong and literary.",
+    "example": "The storm wreaked havoc on the coastal towns.",
+    "sentenceExplanation": "The bad weather caused widespread destruction in the seaside settlements.",
+    "synonyms": [
+      "inflict",
+      "cause",
+      "unleash",
+      "devastate"
+    ],
+    "antonyms": [
+      "spare",
+      "protect",
+      "repair"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Disaster reporting, conflict, and literary description.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0035",
+    "word": "wrench",
+    "pronunciation": "/rentʃ/",
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "englishMeaning": "To pull or twist something violently; a painful separation.",
+    "bengaliMeaning": "ঝাঁকিয়ে টানা; যন্ত্রণাদায়ক বিচ্ছেদ",
+    "detailedExplanation": "To wrench is to twist or pull with force, and the noun can mean a painful emotional separation. The word suggests sudden violence or grief.",
+    "example": "He wrenched the door open despite the broken lock.",
+    "sentenceExplanation": "He pulled the door open with force even though the lock was damaged.",
+    "synonyms": [
+      "yank",
+      "twist",
+      "jerk",
+      "tear"
+    ],
+    "antonyms": [
+      "ease",
+      "release",
+      "soothe"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Physical action, injury, and emotional separation.",
+    "greRelevance": "Medium",
+    "category": "Change & Movement",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0036",
+    "word": "wrest",
+    "pronunciation": "/rest/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To take something by force or effort.",
+    "bengaliMeaning": "জোর করে ছিনিয়ে নেওয়া",
+    "detailedExplanation": "To wrest is to pull something away from someone, literally or figuratively, as in wresting control from a rival. The word implies struggle.",
+    "example": "The reformers wrested control of the committee from the old guard.",
+    "sentenceExplanation": "The reformers took power in the committee away from the established group after a struggle.",
+    "synonyms": [
+      "seize",
+      "wrench",
+      "take",
+      "extract"
+    ],
+    "antonyms": [
+      "surrender",
+      "give",
+      "relinquish"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Politics, conflict, and descriptions of struggle.",
+    "greRelevance": "High",
+    "category": "Conflict & Power",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0037",
+    "word": "wretched",
+    "pronunciation": "/ˈretʃɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Extremely unhappy, miserable, or of very poor quality.",
+    "bengaliMeaning": "দুর্দশাগ্রস্ত; অত্যন্ত নিম্নমানের",
+    "detailedExplanation": "Wretched describes deep misery or something so bad it is pitiful. The word is strong and often used in humanitarian writing.",
+    "example": "The refugees were living in wretched conditions.",
+    "sentenceExplanation": "The displaced people were surviving in extremely poor and miserable circumstances.",
+    "synonyms": [
+      "miserable",
+      "pitiful",
+      "abject",
+      "dismal"
+    ],
+    "antonyms": [
+      "comfortable",
+      "happy",
+      "splendid"
+    ],
+    "difficulty": "Intermediate",
+    "usageContext": "Humanitarian reporting and literary description.",
+    "greRelevance": "Medium",
+    "category": "Attitude & Emotion",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0038",
+    "word": "writhe",
+    "pronunciation": "/raɪð/",
+    "partOfSpeech": [
+      "verb"
+    ],
+    "englishMeaning": "To twist the body in pain or discomfort.",
+    "bengaliMeaning": "যন্ত্রণায় ছটফট করা",
+    "detailedExplanation": "To writhe is to move with uncontrolled twisting, usually because of pain or embarrassment. The word can also describe moral discomfort.",
+    "example": "The injured player writhed on the ground.",
+    "sentenceExplanation": "The hurt player twisted and turned on the grass in pain.",
+    "synonyms": [
+      "squirm",
+      "contort",
+      "thrash",
+      "twist"
+    ],
+    "antonyms": [
+      "still",
+      "relax",
+      "rest"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Medical and literary descriptions of pain.",
+    "greRelevance": "Medium",
+    "category": "Health & Body",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0039",
+    "word": "wrongheaded",
+    "pronunciation": "/ˌrɒŋˈhedɪd/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Stubbornly based on mistaken ideas.",
+    "bengaliMeaning": "ভুল মতামতের প্রতি একগুঁয়ে",
+    "detailedExplanation": "A wrongheaded policy or belief is not just mistaken but held with stubborn persistence. The word criticises both the idea and the attitude.",
+    "example": "The report called the ban wrongheaded and likely to harm small shops.",
+    "sentenceExplanation": "The report described the prohibition as based on bad reasoning and likely to hurt small businesses.",
+    "synonyms": [
+      "misguided",
+      "obstinate",
+      "erroneous",
+      "perverse"
+    ],
+    "antonyms": [
+      "sound",
+      "sensible",
+      "well-judged"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Policy criticism and formal debate.",
+    "greRelevance": "Medium",
+    "category": "Argument & Logic",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  },
+  {
+    "id": "w-w-0040",
+    "word": "wry",
+    "pronunciation": "/raɪ/",
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "englishMeaning": "Showing dry humour mixed with irony.",
+    "bengaliMeaning": "শুষ্ক রসিকতাপূর্ণ; ব্যঙ্গমিশ্রিত",
+    "detailedExplanation": "A wry smile or remark acknowledges something absurd without openly laughing. The word suggests intelligence and emotional restraint.",
+    "example": "She gave a wry smile when asked whether the plan had gone smoothly.",
+    "sentenceExplanation": "She smiled in a dry, ironic way when questioned about whether the scheme had worked well.",
+    "synonyms": [
+      "ironic",
+      "dry",
+      "sardonic",
+      "mocking"
+    ],
+    "antonyms": [
+      "earnest",
+      "straightforward",
+      "sentimental"
+    ],
+    "difficulty": "Advanced",
+    "usageContext": "Literary description of humour and expression.",
+    "greRelevance": "High",
+    "category": "Language & Rhetoric",
+    "verificationStatus": "Needs Review",
+    "sources": []
+  }
+]
